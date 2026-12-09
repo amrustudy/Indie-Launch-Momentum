@@ -77,7 +77,8 @@
     "url": "https://dev.to/alifar/chrome-teases-its-2026-update-direction-around-everyday-browsing-challenges-34pn",
     "source": "devto_launches",
     "firstPeak": "2026-12-09",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-09"
   },
   {
     "id": "hn:50825231",
@@ -105,6 +106,14 @@
     "firstPeak": "2026-12-09",
     "momentum": 90,
     "lastPeak": "2026-12-09"
+  },
+  {
+    "id": "devto:5225846",
+    "title": "A tamper-evident invoice archive: hash chains, Object Lock and one qualified time stamp a day",
+    "url": "https://dev.to/revobill/a-tamper-evident-invoice-archive-hash-chains-object-lock-and-one-qualified-time-stamp-a-day-3pkf",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-09",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -161,6 +170,14 @@
     "lastPeak": "2026-12-09"
   },
   {
+    "id": "ph:1350899",
+    "title": "Solid — Autonomymaxxing your business.",
+    "url": "https://www.producthunt.com/r/MCQTXXL3CHZWSF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-09",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -211,7 +228,8 @@
     "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
     "source": "hn_front",
     "firstPeak": "2026-12-09",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-09"
   },
   {
     "id": "hn:50825217",
@@ -245,7 +263,8 @@
     "url": "https://experienceham.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-09",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-09"
   },
   {
     "id": "hn:50827829",
@@ -253,7 +272,8 @@
     "url": "https://github.com/LIT-Protocol/boxcop",
     "source": "hn_show",
     "firstPeak": "2026-12-09",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-09"
   },
   {
     "id": "hn:50827737",
@@ -261,13 +281,31 @@
     "url": "https://vibestreak.dev/wrapped",
     "source": "hn_show",
     "firstPeak": "2026-12-09",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-09"
   },
   {
     "id": "hn:50827568",
     "title": "Show HN: Causal Analysis based on System Theory (akin to root cause analysis)",
     "url": "https://causal-analysis-based-on-system-theory.github.io/en-001/",
     "source": "hn_show",
+    "firstPeak": "2026-12-09",
+    "momentum": 86,
+    "lastPeak": "2026-12-09"
+  },
+  {
+    "id": "hn:50828281",
+    "title": "Show HN: Calendo.js, a date parser I put in front of my LLM",
+    "url": "https://github.com/m-sanchez/calendo",
+    "source": "hn_show",
+    "firstPeak": "2026-12-09",
+    "momentum": 86
+  },
+  {
+    "id": "ph:1343882",
+    "title": "Lenz — The second pair of eyes for your ChatGPT & Claude work",
+    "url": "https://www.producthunt.com/r/372WIPOGYPJYS4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
     "firstPeak": "2026-12-09",
     "momentum": 86
   }
