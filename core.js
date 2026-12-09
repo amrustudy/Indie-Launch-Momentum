@@ -1,0 +1,270 @@
+/* core.js — isomorphic scoring engine (Node + browser).
+   Percentile momentum ported from the upcurrent.dev pattern, adapted for
+   indie launches: per-HOUR velocity for engagement sources (launch cycles
+   are hours, not days), GitHub stars/day kept as the velocity/proof track.
+   No dependencies, no I/O. */
+(function (global) {
+  "use strict";
+
+  var BANDS = { breakout: 90, rising: 75, warming: 50 };
+  var HIST_WRITE_MS = 60 * 60 * 1000;  // write a new reading at most hourly
+  var HIST_PACE_MS = 60 * 60 * 1000;   // >1h old reading yields a true /hr pace
+  var HIST_EXPIRE_MS = 72 * 60 * 60 * 1000;
+
+  function band(m) {
+    if (m == null) return "cool";
+    if (m >= BANDS.breakout) return "breakout";
+    if (m >= BANDS.rising) return "rising";
+    if (m >= BANDS.warming) return "warming";
+    return "cool";
+  }
+
+  /* Percentile: ascending sort, first-occurrence index / (n-1). Ties share
+     the lowest rank. n < 2 -> 1. */
+  function percentile(sortedAsc, v) {
+    var n = sortedAsc.length;
+    if (n < 2) return 1;
+    for (var i = 0; i < n; i++) if (sortedAsc[i] >= v) return i / (n - 1);
+    return 1;
+  }
+
+  function ageMsOf(iso, now) {
+    if (!iso) return null;
+    var t = Date.parse(iso);
+    if (Number.isNaN(t)) return null;
+    return Math.max(0, now - t);
+  }
+  function ageDaysOf(iso, now) {
+    var ms = ageMsOf(iso, now);
+    return ms == null ? null : ms / 864e5;
+  }
+  function ageHoursOf(iso, now) {
+    var ms = ageMsOf(iso, now);
+    return ms == null ? null : ms / 36e5;
+  }
+
+  /* attention per hour. Age floored at 1h so a 4-minute-old post with
+     30 points is not scored as 450/hr. */
+  function perHour(attention, ageHours) {
+    if (attention == null || ageHours == null) return null;
+    return attention / Math.max(1, ageHours);
+  }
+  function perDay(attention, ageDays) {
+    if (attention == null || ageDays == null) return null;
+    return attention / Math.max(ageDays, 1 / 24);
+  }
+
+  /* Engagement: min(95, 45 + 40*p(attention/hr)), freshness <= +6 over 24h.
+     Velocity:  min(99, 45 + 45*p(attention/day) + max(0, 9 - ageDays)). */
+  function momentumOf(item, sortedValues, now) {
+    var mode = item.scoreMode;
+    if (mode === "velocity") {
+      var ad = ageDaysOf(item.publishedAt, now);
+      var vpd = perDay(item.attention, ad);
+      var p = vpd == null ? 0 : percentile(sortedValues, vpd);
+      var fresh = ad == null ? 0 : Math.max(0, 9 - ad);
+      return { momentum: Math.min(99, Math.round(45 + 45 * p + fresh)), base: Math.round(45 + 45 * p), fresh: Math.round(fresh) };
+    }
+    if (mode === "engagement") {
+      var ah = ageHoursOf(item.publishedAt, now);
+      var vph = perHour(item.attention, ah);
+      var p2 = vph == null ? 0 : percentile(sortedValues, vph);
+      var fresh2 = ah == null || ah >= 24 ? 0 : Math.max(0, Math.round(6 * (1 - ah / 24)));
+      var base2 = Math.round(45 + 40 * p2);
+      return { momentum: Math.min(95, base2 + fresh2), base: base2, fresh: fresh2 };
+    }
+    return { momentum: null, base: null, fresh: 0 };
+  }
+
+  function followsMatch(item, pattern) {
+    if (!pattern) return false;
+    try {
+      var re = new RegExp(pattern, "i");
+      return re.test(item.title || "") || re.test(item.url || "");
+    } catch (e) { return false; }
+  }
+
+  /* Cross-source identity (v1, conservative): exact URL match, or a GitHub
+     repo (owner/repo) extracted from a PH/HN/Reddit URL matching a gh: item. */
+  function ghSlugOfUrl(url) {
+    if (!url) return null;
+    var m = String(url).match(/github\.com\/([\w.-]+\/[\w.-]+)/i);
+    return m ? m[1].replace(/\.git$/i, "").toLowerCase() : null;
+  }
+  function normUrl(url) {
+    if (!url) return null;
+    return String(url).replace(/#.*$/, "").replace(/\/$/, "").toLowerCase();
+  }
+  function crossRefsOf(items) {
+    var byUrl = {}, byGh = {}, out = {};
+    items.forEach(function (it) {
+      var u = normUrl(it.url);
+      if (u) (byUrl[u] = byUrl[u] || []).push(it);
+      var slug = ghSlugOfUrl(it.url);
+      if (slug) (byGh[slug] = byGh[slug] || []).push(it);
+      if (it.source === "github_new") {
+        var s2 = String(it.id).replace(/^gh:/i, "").toLowerCase();
+        (byGh[s2] = byGh[s2] || []).push(it);
+      }
+    });
+    items.forEach(function (it) {
+      var refs = {};
+      [normUrl(it.url) ? byUrl[normUrl(it.url)] : null,
+       ghSlugOfUrl(it.url) ? byGh[ghSlugOfUrl(it.url)] : null,
+       it.source === "github_new" ? byGh[String(it.id).replace(/^gh:/i, "").toLowerCase()] : null]
+        .forEach(function (group) {
+          (group || []).forEach(function (other) {
+            if (other.id !== it.id && other.source !== it.source) refs[other.id] = other.source;
+          });
+        });
+      var ids = Object.keys(refs);
+      if (ids.length) out[it.id] = ids;
+    });
+    return out;
+  }
+
+  /* Hype check: talk (engagement momentum) vs real use (GitHub proof). */
+  function hypeLabel(talk, use) {
+    if (talk == null && use == null) return null;
+    var t = talk != null && talk >= 75, u = use != null && use >= 75;
+    if (t && u) return "Both loud and used";
+    if (t) return "Loud, thin proof";
+    if (u) return "Used a lot, hardly talked about";
+    return "Neither yet";
+  }
+
+  /* History maintenance: prune >72h, per-hour pace from >1h-old readings. */
+  function applyHist(items, histPrev, now) {
+    var hist = {};
+    Object.keys(histPrev || {}).forEach(function (k) {
+      var r = histPrev[k];
+      if (now - r.ts <= HIST_EXPIRE_MS) hist[k] = r;
+    });
+    items.forEach(function (it) {
+      if (it.scored === false || it.attention == null) return;
+      var prev = hist[it.id];
+      if (prev) {
+        var dtH = (now - prev.ts) / 36e5;
+        if (now - prev.ts > HIST_PACE_MS && dtH > 0) {
+          var rate = (it.attention - prev.v) / dtH;
+          it.velocityPerHour = Math.round(rate * 10) / 10;
+          it.grow = prev.v > 0 ? Math.round(((it.attention - prev.v) / prev.v) * 100 / dtH) : null;
+          it.est = false;
+        }
+      }
+      if (!prev || now - prev.ts >= HIST_WRITE_MS) hist[it.id] = { v: it.attention, ts: now };
+    });
+    return hist;
+  }
+
+  /* Main entry: enrich + sort raw items. Pure w.r.t. inputs except hist copy. */
+  function build(input, opt) {
+    opt = opt || {};
+    var now = opt.now || Date.now();
+    var items = (input || []).map(function (x) { return Object.assign({}, x); });
+    var bySource = {};
+    items.forEach(function (it) {
+      if (it.scored === false || !it.scoreMode) return;
+      (bySource[it.source] = bySource[it.source] || []).push(it);
+    });
+    Object.keys(bySource).forEach(function (src) {
+      var group = bySource[src];
+      var mode = group[0].scoreMode;
+      var vals = group.map(function (it) {
+        return mode === "velocity"
+          ? perDay(it.attention, ageDaysOf(it.publishedAt, now)) || 0
+          : perHour(it.attention, ageHoursOf(it.publishedAt, now)) || 0;
+      }).sort(function (a, b) { return a - b; });
+      group.forEach(function (it) {
+        var r = momentumOf(it, vals, now);
+        it.momentum = r.momentum; it.base = r.base; it.fresh = r.fresh;
+        it.band = band(r.momentum);
+        it.ageDays = ageDaysOf(it.publishedAt, now);
+        it.ageHours = ageHoursOf(it.publishedAt, now);
+        it.velocityPerHour = mode === "engagement"
+          ? (function () { var v = perHour(it.attention, it.ageHours); return v == null ? null : Math.round(v * 10) / 10; })()
+          : null;
+        it.perDay = mode === "velocity"
+          ? (function () { var v = perDay(it.attention, it.ageDays); return v == null ? null : Math.round(v); })()
+          : null;
+      });
+    });
+    items.forEach(function (it) {
+      if (it.momentum == null && it.scored !== false) return;
+      if (it.ageDays == null) it.ageDays = ageDaysOf(it.publishedAt, now);
+      if (it.ageHours == null) it.ageHours = ageHoursOf(it.publishedAt, now);
+    });
+
+    var hist = applyHist(items, opt.histPrev || {}, now);
+    var refs = crossRefsOf(items);
+    var byId = {};
+    items.forEach(function (it) { byId[it.id] = it; });
+    items.forEach(function (it) {
+      var ids = refs[it.id] || [];
+      it.crossRefs = ids;
+      it.crossSources = ids.map(function (id) { return byId[id] ? byId[id].source : null; }).filter(Boolean);
+      if (new Set([it.source].concat(it.crossSources)).size < 2) it.crossSources = [];
+    });
+
+    var breakouts = items.filter(function (it) { return it.crossSources && it.crossSources.length; })
+      .sort(function (a, b) { return (b.momentum || 0) - (a.momentum || 0); });
+
+    var hype = [];
+    items.forEach(function (it) {
+      var talk = (it.scoreMode === "engagement" && it.momentum != null) ? it.momentum : null;
+      var use = null, proof = null;
+      var gh = it.source === "github_new" ? it : null;
+      if (!gh && it.crossRefs) {
+        for (var i = 0; i < it.crossRefs.length; i++) {
+          var other = byId[it.crossRefs[i]];
+          if (other && other.source === "github_new") { gh = other; break; }
+        }
+      }
+      if (gh) { use = gh.momentum; proof = { ghId: gh.id, ghStars: gh.attention, starsPerDay: gh.perDay }; }
+      if (it.source === "github_new") { use = it.momentum; talk = null; }
+      var label = hypeLabel(talk, use);
+      // Only meaningful hype signals surface (chips tab): loud, used, or both.
+      // "Neither yet" items stay unlabelled instead of noise-tagging the board.
+      var meaningful = (talk != null && talk >= BANDS.rising) || (use != null && use >= BANDS.rising) || (talk != null && use != null);
+      if (label && meaningful) { it.hype = { talk: talk, use: use, proof: proof, label: label }; hype.push(it); }
+    });
+    hype.sort(function (a, b) { return ((b.hype.talk || 0) + (b.hype.use || 0)) - ((a.hype.talk || 0) + (a.hype.use || 0)); });
+
+    items.sort(function (a, b) {
+      if (a.scored === false && b.scored !== false) return 1;
+      if (b.scored === false && a.scored !== false) return -1;
+      return (b.momentum || 0) - (a.momentum || 0);
+    });
+
+    return { raw: items, hist: hist, breakouts: breakouts, hype: hype, refs: refs };
+  }
+
+  /* First-crossing receipts: momentum >= 85, date-pinned, merged by id. */
+  function mergeReceipts(prev, scoredItems, now) {
+    var byId = {};
+    (prev || []).forEach(function (r) { byId[r.id] = r; });
+    var today = new Date(now).toISOString().slice(0, 10);
+    scoredItems.forEach(function (it) {
+      if (it.momentum == null || it.momentum < 85) return;
+      var ex = byId[it.id];
+      if (!ex) {
+        byId[it.id] = { id: it.id, title: it.title, url: it.url, source: it.source, firstPeak: today, momentum: it.momentum };
+      } else {
+        ex.lastPeak = today;
+        if (it.momentum > ex.momentum) ex.momentum = it.momentum;
+      }
+    });
+    return Object.values(byId).sort(function (a, b) { return b.momentum - a.momentum; });
+  }
+
+  var api = {
+    BANDS: BANDS, band: band, percentile: percentile,
+    ageDaysOf: ageDaysOf, ageHoursOf: ageHoursOf,
+    perHour: perHour, perDay: perDay, momentumOf: momentumOf,
+    followsMatch: followsMatch, crossRefsOf: crossRefsOf, ghSlugOfUrl: ghSlugOfUrl,
+    hypeLabel: hypeLabel, applyHist: applyHist, build: build, mergeReceipts: mergeReceipts,
+    HIST_WRITE_MS: HIST_WRITE_MS, HIST_PACE_MS: HIST_PACE_MS, HIST_EXPIRE_MS: HIST_EXPIRE_MS,
+  };
+  if (typeof module !== "undefined" && module.exports) module.exports = api;
+  global.ILM = api;
+})(typeof window !== "undefined" ? window : globalThis);
