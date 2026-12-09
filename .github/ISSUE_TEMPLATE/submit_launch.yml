@@ -1,0 +1,48 @@
+name: Submit a launch
+description: Tell us about a launch worth tracking on Indie Launch Momentum.
+title: "[Launch] "
+labels: []
+body:
+  - type: input
+    id: launch_url
+    attributes:
+      label: Launch URL
+      description: The Product Hunt, Show HN, GitHub, or dev.to URL of your launch.
+      placeholder: "https://www.producthunt.com/posts/your-product"
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Where did you launch?
+      options:
+        - Product Hunt
+        - Show HN (Hacker News)
+        - GitHub
+        - dev.to
+        - Other (add details below)
+    validations:
+      required: true
+  - type: textarea
+    id: pitch
+    attributes:
+      label: One-line pitch
+      description: What it is, in one sentence.
+      placeholder: "A tiny tool that does X for Y."
+    validations:
+      required: true
+  - type: textarea
+    id: relation
+    attributes:
+      label: Your relationship to it
+      description: "Maker, user, or just a fan? Links to your profile help."
+      placeholder: "I'm the maker."
+  - type: checkboxes
+    id: guidelines
+    attributes:
+      label: Before you submit
+      options:
+        - label: "It's a real, live launch (not vaporware)"
+          required: true
+        - label: "I understand listings are curated and never guaranteed/pay-to-play"
+          required: true

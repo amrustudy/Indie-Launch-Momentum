@@ -53,7 +53,15 @@ function makeHttp(env) {
         return give(b, "link");
       };
       blocks.slice(0, 30).forEach((b) => {
-        const link = linkOf(b), title = give(b, "title");
+        const link = linkOf(b);
+        let title = give(b, "title");
+        if (!title) {
+          // Title-less feeds (e.g. Mastodon hashtag RSS): derive from description.
+          const desc = give(b, "description")
+            .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, "&")
+            .replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+          title = desc.slice(0, 140);
+        }
         if (!link || !title) return;
         out.push({ title, link, pubDate: give(b, "pubDate") || give(b, "published") || give(b, "updated"), author: give(b, "dc:creator") || give(b, "author") });
       });
@@ -158,7 +166,7 @@ async function main() {
     hype: built.hype.map(publicItem),
     hist: built.hist, receipts, errors,
     stale: Object.keys(errors),
-    meta: { cronMinutes: 10, scoreVersion: 2, generatedBy: "scripts/update-data.cjs" },
+    meta: { cronMinutes: 10, scoreVersion: 2, generatedBy: "scripts/update-data.cjs", license: "https://creativecommons.org/licenses/by/4.0/" },
   });
 
   fs.mkdirSync(path.join(ROOT, "data"), { recursive: true });
@@ -172,7 +180,7 @@ async function main() {
   fs.writeFileSync(path.join(ROOT, `data/daily/${day}.json`), json);
 
   const top = scored.slice(0, 30);
-  const rss = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>\n<title>${xmlEsc(config.title)} — rising</title><link>./</link><description>Top indie launches by momentum, refreshed every 10 minutes.</description><lastBuildDate>${new Date(now).toUTCString()}</lastBuildDate>\n` +
+  const rss = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>\n<title>${xmlEsc(config.title)} — rising</title><link>./</link><description>Top indie launches by momentum, refreshed every 10 minutes. Data licensed CC BY 4.0 — reuse with credit and a link to Indie Launch Momentum.</description><lastBuildDate>${new Date(now).toUTCString()}</lastBuildDate>\n` +
     top.map((it) => `<item><title>${xmlEsc(it.title)}</title><link>${xmlEsc(it.url)}</link><guid>${xmlEsc(it.id)}</guid><pubDate>${it.publishedAt ? new Date(it.publishedAt).toUTCString() : new Date(now).toUTCString()}</pubDate><description>${xmlEsc("Momentum " + it.momentum + " · " + it.sourceLabel + (it.velocityPerHour != null ? " · " + it.velocityPerHour + "/hr" : ""))}</description></item>`).join("\n") +
     `\n</channel></rss>\n`;
   fs.writeFileSync(path.join(ROOT, "feeds/rss.xml"), rss);

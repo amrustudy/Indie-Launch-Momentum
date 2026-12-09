@@ -142,6 +142,36 @@ module.exports = {
       },
     },
     {
+      key: "rss_lobsters", label: "Lobsters (community)", category: "news", scored: false,
+      scoreMode: null, unit: null,
+      auth: { type: "none", env: [] }, enabled: true,
+      doc: "Lobsters RSS newest feed. Developer-community chatter around launches; unscored News pilot (Plan 3) until a per-hour attention metric proves out.",
+      fetch: async ({ http }) => {
+        const xml = await http.text("https://lobste.rs/rss");
+        return http.rssItems(xml).map((x) => ({
+          id: "rss:" + x.link,
+          source: "rss_lobsters",
+          title: x.title, url: x.link, author: x.author || null,
+          attention: null, publishedAt: x.pubDate, topics: [], extra: {},
+        }));
+      },
+    },
+    {
+      key: "rss_mastodon", label: "Mastodon #indiehackers (chatter)", category: "news", scored: false,
+      scoreMode: null, unit: null,
+      auth: { type: "none", env: [] }, enabled: true,
+      doc: "Mastodon hashtag RSS for #indiehackers. Maker chatter context only; unscored News pilot (Plan 3).",
+      fetch: async ({ http }) => {
+        const xml = await http.text("https://mastodon.social/tags/indiehackers.rss");
+        return http.rssItems(xml).map((x) => ({
+          id: "rss:" + x.link,
+          source: "rss_mastodon",
+          title: x.title, url: x.link, author: x.author || null,
+          attention: null, publishedAt: x.pubDate, topics: ["indiehackers"], extra: {},
+        }));
+      },
+    },
+    {
       key: "rss_betalist", label: "BetaList (coverage)", category: "news", scored: false,
       scoreMode: null, unit: null,
       auth: { type: "none", env: [] }, enabled: false,

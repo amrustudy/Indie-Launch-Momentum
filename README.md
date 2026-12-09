@@ -5,6 +5,10 @@ momentum, scored 0–100, refreshed every **10 minutes**, served as pure static
 files. No runtime server, no database, no framework: a cron collects,
 `core.js` scores, git commits, GitHub Pages serves.
 
+**Data licence.** Indie Launch Momentum's own data files are licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you can reuse them,
+including commercially, if you credit Indie Launch Momentum with a link.
+
 ## Quickstart (60 seconds, keyless)
 
 ```bash
@@ -60,6 +64,7 @@ velocity (GitHub — the proof track):
 | `github_new` | `GITHUB_TOKEN` optional | ✅ live (`created:>7d stars:>10 forks:>1` + profile/thin-repo quality guard in `core.js`) |
 | `devto_launches` | none | ✅ live |
 | `rss_startups` | none | ✅ live, unscored (News) |
+| `rss_lobsters`, `rss_mastodon` | none | ✅ live, unscored (News pilots — chatter, not scored) |
 | `ph_posts` | `PRODUCTHUNT_TOKEN` | ⏸ key-missing until set |
 | `rss_betalist` | none | ⛔ disabled (feed 404, verified 2026-12-08) |
 
@@ -75,13 +80,17 @@ Follow topics with a saved regex
 (`waitlist|boilerplate|chrome extension`) — matching cards get an accent ring
 (`localStorage`). Previous-visit momentum deltas ("▲n since your last visit")
 are kept locally. Feature card leads with the top *launch*, not GitHub. Every
-card has a Share button (native share sheet, clipboard fallback).
+card has a Share button (X intent, clipboard fallback). The footer **About**
+link opens a short viewer guide (how to read scores, data licence). Makers can
+submit a launch via GitHub Issues (`.github/ISSUE_TEMPLATE/submit_launch.yml`);
+listings are manually curated, never pay-to-play.
 Motion: first-paint entrance only, then instant re-renders; hover gated to
 fine pointers; reduced-motion keeps gentle opacity only.
 
 ## Deploy
 
-Push to GitHub, enable Pages (branch `main`, `/root`), optionally add
+Each run also pre-renders daily archive + per-launch pages and the sitemap
+(`scripts/build-static.cjs`). Push to GitHub, enable Pages (branch `main`, `/root`), optionally add
 `PRODUCTHUNT_TOKEN` secret. `.github/workflows/update.yml` runs
 every 10 minutes and commits `[skip ci]`. $0. (Note: ~144 commits/day — hist
 pruning keeps `latest.json` bounded; watch repo size.)
@@ -100,6 +109,10 @@ data/latest.json              generated snapshot (raw, hist, receipts, errors, s
 data/receipts.json            "called it" log (momentum ≥85 first crossings)
 data/daily/YYYY-MM-DD.json    daily snapshots
 feeds/rss.xml                 top 30 by momentum
+scripts/build-static.cjs      pre-renders daily/ + launch/ pages and sitemap.xml
+robots.txt                    crawl rules + sitemap pointer
+daily/<date>.html             generated archive page per snapshot day
+launch/<slug>/index.html      generated per-launch page (top 50, per-launch OG)
 ```
 
 ## Honest limitations
@@ -110,4 +123,4 @@ feeds/rss.xml                 top 30 by momentum
 - Cross-source matching v1 is conservative (exact URL / GitHub slug only); false negatives are fine, false positives would not be.
 - Actions cron can drift by minutes under load; the header shows actual age.
 
-Code MIT, generated data CC0. Inspired by the architecture of upcurrent.dev; not affiliated with it. `startingPoint/` is the original prototype snapshot, kept for reference.
+Code MIT, generated data [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Inspired by the architecture of upcurrent.dev; not affiliated with it. `startingPoint/` is the original prototype snapshot, kept for reference.

@@ -129,6 +129,8 @@
   .srcchip { transition: transform 120ms var(--ease-out, cubic-bezier(0.23,1,0.32,1)), color 150ms ease, border-color 150ms ease, background-color 150ms ease; }
   .srcchip[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); color: var(--text); font-weight: 600; }
   .shareBtn { transition: transform 120ms var(--ease-out, cubic-bezier(0.23,1,0.32,1)), color 150ms ease; }
+  .about-dialog { background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 20px; padding: 0; max-width: min(640px, 92vw); max-height: 88vh; box-shadow: var(--shadow-lift); }
+  .about-dialog::backdrop { background: rgba(0, 0, 0, 0.55); backdrop-filter: blur(3px); }
   .tabbtn, #themeBtn { transition: transform 120ms var(--ease-out, cubic-bezier(0.23,1,0.32,1)), color 150ms ease, background-color 150ms ease; }
   body.no-enter .animate-fadeUp { animation: none !important; }
 
@@ -197,7 +199,7 @@
       <h1 class="mt-2.5 text-balance text-3xl font-extrabold leading-[1.06] tracking-tight sm:text-[42px]">Who is actually moving today.</h1>
       <p class="mt-3 max-w-xl text-[15px] leading-relaxed text-[var(--muted)]">
         Show HN, GitHub, Product Hunt and dev.to launches, ranked 0&ndash;100 by momentum per hour &mdash; with GitHub stars as the hype-check receipt.
-        Collected by a cron, committed to git, served from a CDN &mdash; no login, no ads.
+        Collected by a cron, refreshed every 10 min, served from a CDN &mdash; no login, no ads.
       </p>
     </div>
     <div class="w-full sm:w-auto sm:min-w-[360px]">
@@ -279,10 +281,38 @@
     </div>
     <div class="flex flex-col items-start gap-1.5 sm:items-end">
       <a class="underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--text)]" href="feeds/rss.xml">rss feed</a>
-      <p>code MIT &middot; data CC0 &middot; Created with Love</p>
+      <button id="aboutBtn" type="button" class="underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--text)] transition-colors cursor-pointer">About</button>
+      <p>code MIT &middot; data <a class="underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--text)] transition-colors" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> &middot; Created with Love</p>
+      <p class="max-w-[280px] text-[11px] leading-relaxed sm:text-right">Indie Launch Momentum&rsquo;s own data files are licensed under CC BY 4.0: you can reuse them, including commercially, if you credit Indie Launch Momentum with a link.</p>
     </div>
   </div>
 </footer>
+
+<dialog id="aboutDialog" class="about-dialog" aria-labelledby="aboutTitle">
+  <div class="relative p-6 sm:p-8" style="overflow-y:auto;max-height:88vh">
+    <button id="aboutClose" type="button" aria-label="Close" class="absolute right-4 top-4 grid size-8 place-items-center rounded-lg border border-[var(--line)] text-[var(--muted)] transition-colors hover:text-[var(--text)] cursor-pointer">&times;</button>
+    <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">About</p>
+    <h2 id="aboutTitle" class="mt-2 text-2xl font-extrabold tracking-tight">What&rsquo;s climbing, without the noise.</h2>
+    <p class="mt-3 text-[14px] leading-relaxed text-[var(--muted)]">Indie Launch Momentum is a free board for people who build and launch independent products. Every 10 minutes it checks what launched on Show HN, Product Hunt, GitHub and dev.to — then ranks what is actually picking up speed right now, not what was loudest yesterday.</p>
+
+    <h3 class="mt-6 text-[15px] font-bold">What you get here</h3>
+    <ul class="mt-2 list-disc space-y-1.5 pl-5 text-[14px] leading-relaxed text-[var(--muted)]">
+      <li><strong class="text-[var(--text)]">Early signals:</strong> launches ranked by momentum per hour, hours before daily leaderboards settle.</li>
+      <li><strong class="text-[var(--text)]">Hype vs proof:</strong> launch-day votes and points shown next to real GitHub traction, so inflated buzz is easy to spot.</li>
+      <li><strong class="text-[var(--text)]">Receipts:</strong> the moment a launch crosses into breakout territory is pinned with its date — claims stay checkable.</li>
+      <li><strong class="text-[var(--text)]">Your topics only:</strong> follow what you care about and matching launches highlight instantly. No account, nothing to sign up for.</li>
+    </ul>
+
+    <h3 class="mt-6 text-[15px] font-bold">How to read the board</h3>
+    <p class="mt-2 text-[14px] leading-relaxed text-[var(--muted)]">Scores run 0&ndash;100 and are <em>relative to today</em>: 90+ is a breakout, 75+ rising, 50+ warming. A score answers &ldquo;who is moving right now?&rdquo; — not &ldquo;who is biggest?&rdquo; Product Hunt resets daily (midnight Pacific), so launch-day numbers move fast by design.</p>
+
+    <h3 class="mt-6 text-[15px] font-bold">Using our data</h3>
+    <p class="mt-2 text-[14px] leading-relaxed text-[var(--muted)]">Indie Launch Momentum&rsquo;s own data files are licensed under <a class="underline decoration-[var(--line)] underline-offset-2" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>: you can reuse them, including commercially, if you credit Indie Launch Momentum with a link. Numbers are as reported by each source when checked; outbound links always go to the original source.</p>
+
+    <h3 class="mt-6 text-[15px] font-bold">Get involved</h3>
+    <p class="mt-2 text-[14px] leading-relaxed text-[var(--muted)]">Subscribe via <a class="underline decoration-[var(--line)] underline-offset-2" href="feeds/rss.xml">RSS</a>, <a class="underline decoration-[var(--line)] underline-offset-2" href="https://github.com/amrustudy/Indie-Launch-Momentum/issues/new?template=submit_launch.yml" target="_blank" rel="noopener">submit your launch</a>, or send feedback on GitHub. Maker? See how your launch is doing before the daily lists catch up.</p>
+  </div>
+</dialog>
 
 <script>
 /* SNAPSHOT:BEGIN — data/latest.json baked in as a fallback, so this file still
@@ -391,7 +421,7 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-09T19:11:40.649Z","niche":"indie-l
     if (it.grow != null) bits.push(deltaChip(it.grow, false));
     if (it.extra && it.extra.comments) bits.push(chip(fmt(it.extra.comments) + " comments"));
     if (it.demo) bits.push('<span class="' + CHIP + ' bg-violet-500/15 text-violet-500 dark:text-violet-300">demo</span>');
-    bits.push('<button type="button" class="shareBtn ' + CHIP + ' text-[var(--muted)] hover:text-[var(--accent)] cursor-pointer" data-url="' + esc(it.url) + '" data-title="' + esc(it.title) + '" aria-label="Share this launch">Share</button>');
+    bits.push('<button type="button" class="shareBtn ' + CHIP + ' text-[var(--muted)] hover:text-[var(--accent)] cursor-pointer" data-url="' + esc(it.url) + '" data-title="' + esc(it.title) + '" data-momentum="' + (it.momentum != null ? it.momentum : "") + '" aria-label="Share this launch">Share</button>');
     return bits.join(" ");
   }
 
@@ -609,7 +639,15 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-09T19:11:40.649Z","niche":"indie-l
     const bar = $("#controlsBar");
     if (!bar) return;
     bar.style.display = isList ? "none" : "";
-    $$(".srcchip").forEach(ch => ch.setAttribute("aria-pressed", String(ch.dataset.srcfilter === srcFilter)));
+    const CHIP_LABELS = { all: "All sources", hn: "Show HN", ph: "Product Hunt", github: "GitHub", devto: "dev.to" };
+    $$(".srcchip").forEach(ch => {
+      const f = ch.dataset.srcfilter || "all";
+      ch.setAttribute("aria-pressed", String(f === srcFilter));
+      if (DATA && DATA.raw) {
+        const n = f === "all" ? DATA.raw.filter(i => i.scored !== false).length : DATA.raw.filter(i => i.scored !== false && srcGroup(i) === f).length;
+        ch.textContent = (CHIP_LABELS[f] || f) + " · " + n;
+      }
+    });
     const sel = $("#sortSel");
     if (sel) sel.value = sortMode;
   }
@@ -681,24 +719,30 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-09T19:11:40.649Z","niche":"indie-l
     if (DATA) render();
   });
 
-  /* ---------- share (native sheet, clipboard fallback) ---------- */
+  /* ---------- about dialog ---------- */
+  const aboutDialog = $("#aboutDialog");
+  const aboutBtn = $("#aboutBtn");
+  if (aboutBtn && aboutDialog) aboutBtn.addEventListener("click", () => { if (typeof aboutDialog.showModal === "function") aboutDialog.showModal(); });
+  const aboutClose = $("#aboutClose");
+  if (aboutClose && aboutDialog) aboutClose.addEventListener("click", () => aboutDialog.close());
+  if (aboutDialog) aboutDialog.addEventListener("click", e => { if (e.target === aboutDialog) aboutDialog.close(); });
+
+  /* ---------- share (X intent, clipboard fallback) ---------- */
   document.addEventListener("click", async e => {
     const btn = e.target.closest ? e.target.closest(".shareBtn") : null;
     if (!btn) return;
     const url = btn.dataset.url || "";
     const title = btn.dataset.title || "Indie Launch Momentum";
+    const text = title + (btn.dataset.momentum ? " — M" + btn.dataset.momentum + " on Indie Launch Momentum" : " — via Indie Launch Momentum");
+    const intent = "https://twitter.com/intent/tweet?text=" + encodeURIComponent(text.slice(0, 240)) + "&url=" + encodeURIComponent(url);
+    const win = window.open(intent, "_blank", "noopener,width=550,height=460");
+    if (win) return;
     try {
-      if (navigator.share) { await navigator.share({ title, url }); return; }
-      throw new Error("no native share");
-    } catch (err) {
-      if (err && err.name === "AbortError") return;
-      try {
-        await navigator.clipboard.writeText(url);
-        const old = btn.textContent;
-        btn.textContent = "Copied";
-        setTimeout(() => { btn.textContent = old; }, 1200);
-      } catch (err2) { btn.textContent = "Copy failed"; }
-    }
+      await navigator.clipboard.writeText(url);
+      const old = btn.textContent;
+      btn.textContent = "Copied";
+      setTimeout(() => { btn.textContent = old; }, 1200);
+    } catch (err) { btn.textContent = "Copy failed"; }
   });
 
   /* ---------- tick ---------- */
