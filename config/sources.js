@@ -2,6 +2,7 @@
    This is the ONLY file to edit to add a source (Plan 1, §Sources).
    Requires Node 18+ fetch. Keyless sources run with no env vars; sources
    with `requires` are skipped (public key-missing error) until keys exist. */
+const core = require("../core.js");
 
 function hnItem(h, sourceKey) {
   return {
@@ -52,7 +53,7 @@ module.exports = {
         const q = encodeURIComponent(`created:>${since} stars:>10 forks:>1`);
         const headers = env.GITHUB_TOKEN ? { Authorization: `Bearer ${env.GITHUB_TOKEN}` } : {};
         const j = await http.json(`https://api.github.com/search/repositories?q=${q}&sort=stars&order=desc&per_page=40`, { headers });
-        return (j.items || []).map((r) => ({
+        return (j.items || []).filter((r) => core.githubQualityOk(r)).map((r) => ({
           id: "gh:" + r.full_name.toLowerCase(),
           source: "github_new",
           title: `${r.full_name} — ${r.description || "(no description)"}`,
@@ -116,44 +117,6 @@ module.exports = {
             extra: { comments: n.commentsCount || 0, phUrl: n.url },
           };
         });
-      },
-    },
-    {
-      key: "reddit_launches", label: "Reddit — r/SideProject, r/IMadeThis", category: "launch", scored: true,
-      scoreMode: "engagement", unit: "upvotes",
-      auth: { type: "oauth client-credentials", env: ["REDDIT_CLIENT_ID", "REDDIT_CLIENT_SECRET"] }, enabled: true,
-      requires: ["REDDIT_CLIENT_ID", "REDDIT_CLIENT_SECRET"],
-      doc: "App-only OAuth client-credentials, then oauth.reddit.com /new. Create a 'script' app at reddit.com/prefs/apps; skipped publicly until set (keyless start).",
-      fetch: async ({ http, env }) => {
-        const ua = env.REDDIT_USERAGENT || "indie-launch-momentum/1.0 (static board)";
-        const basic = Buffer.from(`${env.REDDIT_CLIENT_ID}:${env.REDDIT_CLIENT_SECRET}`).toString("base64");
-        const tok = await http.json("https://www.reddit.com/api/v1/access_token", {
-          method: "POST",
-          headers: { Authorization: `Basic ${basic}`, "Content-Type": "application/x-www-form-urlencoded", "User-Agent": ua },
-          body: "grant_type=client_credentials",
-        });
-        const out = [];
-        for (const sub of ["SideProject", "IMadeThis"]) {
-          const j = await http.json(`https://oauth.reddit.com/r/${sub}/new?limit=25`, {
-            headers: { Authorization: `Bearer ${tok.access_token}`, "User-Agent": ua },
-          });
-          const kids = (((j.data || {}).children) || []);
-          kids.forEach((c) => {
-            const d = c.data;
-            out.push({
-              id: "reddit:" + d.id,
-              source: "reddit_launches",
-              title: d.title,
-              url: d.url && !d.url.startsWith("http://") ? d.url : (d.url || `https://www.reddit.com${d.permalink}`),
-              author: d.author,
-              attention: d.score || 0,
-              publishedAt: new Date((d.created_utc || 0) * 1000).toISOString(),
-              topics: [],
-              extra: { comments: d.num_comments || 0, subreddit: sub },
-            });
-          });
-        }
-        return out;
       },
     },
     {

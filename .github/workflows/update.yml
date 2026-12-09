@@ -20,9 +20,6 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PRODUCTHUNT_TOKEN: ${{ secrets.PRODUCTHUNT_TOKEN }}
-          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
-          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
-          REDDIT_USERAGENT: ${{ secrets.REDDIT_USERAGENT }}
         run: node scripts/update-data.cjs
       - name: Bake single-file snapshot
         run: node scripts/embed-snapshot.cjs
@@ -30,7 +27,7 @@ jobs:
         run: |
           git config user.name "momentum-bot"
           git config user.email "momentum-bot@users.noreply.github.com"
-          git add data feeds index.html
+          git add data feeds index.html sitemap.xml
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "data refresh [skip ci]"
           git push

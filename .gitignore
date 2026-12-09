@@ -2,4 +2,8 @@
 node_modules/
 .DS_Store
 .firecrawl/
+.env.example
 .gitSpu.md
+.sessions/
+Reference/
+startingPoint/

@@ -71,4 +71,37 @@ assert.strictEqual(core.followsMatch({ title: "x", url: "y" }, "["), false);
 assert.ok(core.followsMatch({ title: "My Boilerplate thing", url: "" }, "boilerplate"));
 console.log("ok follows");
 
+// githubQualityOk: profile repos + thin/low-fork spam excluded
+assert.strictEqual(core.githubQualityOk({ name: ".github", description: "profile readme long enough", forks_count: 99 }), false);
+assert.strictEqual(core.githubQualityOk({ name: "x", description: "", forks_count: 2 }), false);
+assert.strictEqual(core.githubQualityOk({ name: "x", description: "short", forks_count: 15 }), true);
+assert.strictEqual(core.githubQualityOk({ name: "x", description: "a real launch description here", forks_count: 0 }), true);
+console.log("ok githubQualityOk");
+
+// sanitizePublic: no sources/auth/env/message leaks; aggregates in meta; legacy hist purged
+const dirty = {
+  generatedAt: "2026-12-09T00:00:00Z", count: 2,
+  sources: [
+    { key: "hn_show", state: "ok", count: 60, auth: { type: "none", env: [] }, doc: "secret-ish doc" },
+    { key: "ph_posts", state: "key-missing", count: null, auth: { type: "bearer (required)", env: ["PRODUCTHUNT_TOKEN"] }, enabled: true },
+    { key: "rss_betalist", state: "disabled", count: null, enabled: false },
+  ],
+  errors: { ph_posts: { code: "key-missing", message: "Missing env: PRODUCTHUNT_TOKEN blah" } },
+  stale: ["ph_posts"],
+  hist: { "hn:1": { v: 1, ts: 1 }, "reddit:abc": { v: 5, ts: 1 }, "hn:demo1": { v: 9, ts: 1 } },
+  meta: { cronMinutes: 10 },
+  raw: [],
+};
+const clean = core.sanitizePublic(dirty);
+assert.strictEqual(clean.sources, undefined);
+assert.strictEqual(clean.stale, undefined);
+assert.strictEqual(clean.meta.sourcesOnline, 1);
+assert.strictEqual(clean.meta.sourcesTotal, 2);
+assert.deepStrictEqual(clean.errors, { ph_posts: { code: "key-missing" } });
+assert.deepStrictEqual(Object.keys(clean.hist), ["hn:1"]);
+const cleanJson = JSON.stringify(clean);
+["PRODUCTHUNT_TOKEN", "auth", "Missing env", "reddit:"].forEach((bad) => assert.ok(!cleanJson.includes(bad), "leak: " + bad));
+assert.strictEqual(dirty.sources.length, 3, "input not mutated");
+console.log("ok sanitizePublic");
+
 console.log("ALL CORE TESTS PASSED");

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amrustudy.github.io/Indie-Launch-Momentum/sitemap.xml

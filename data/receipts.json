@@ -1,11 +1,11 @@
 [
   {
-    "id": "gh:bunnymarcus/nano-banana-3-api",
-    "title": "bunnymarcus/nano-banana-3-api — 🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
-    "url": "https://github.com/bunnymarcus/nano-banana-3-api",
+    "id": "gh:tiann/idroid",
+    "title": "tiann/iDroid — (no description)",
+    "url": "https://github.com/tiann/iDroid",
     "source": "github_new",
     "firstPeak": "2026-12-09",
-    "momentum": 98,
+    "momentum": 99,
     "lastPeak": "2026-12-09"
   },
   {
@@ -14,7 +14,7 @@
     "url": "https://github.com/RitOnchain/awesome-claude-trading",
     "source": "github_new",
     "firstPeak": "2026-12-09",
-    "momentum": 97,
+    "momentum": 95,
     "lastPeak": "2026-12-09"
   },
   {
@@ -23,7 +23,16 @@
     "url": "https://github.com/larpcity/larp",
     "source": "github_new",
     "firstPeak": "2026-12-09",
-    "momentum": 95,
+    "momentum": 94,
+    "lastPeak": "2026-12-09"
+  },
+  {
+    "id": "gh:bunnymarcus/nano-banana-3-api",
+    "title": "bunnymarcus/nano-banana-3-api — 🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
+    "url": "https://github.com/bunnymarcus/nano-banana-3-api",
+    "source": "github_new",
+    "firstPeak": "2026-12-09",
+    "momentum": 93,
     "lastPeak": "2026-12-09"
   },
   {
@@ -32,7 +41,16 @@
     "url": "https://github.com/HKUDS/Game-Anything",
     "source": "github_new",
     "firstPeak": "2026-12-09",
-    "momentum": 94,
+    "momentum": 92,
+    "lastPeak": "2026-12-09"
+  },
+  {
+    "id": "hn:50825765",
+    "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+    "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-09",
+    "momentum": 91,
     "lastPeak": "2026-12-09"
   },
   {
@@ -41,65 +59,61 @@
     "url": "https://github.com/sai2fast/zword",
     "source": "github_new",
     "firstPeak": "2026-12-09",
-    "momentum": 93,
-    "lastPeak": "2026-12-09"
-  },
-  {
-    "id": "gh:shengshu-ai/vidu-s3",
-    "title": "shengshu-ai/Vidu-S3 — The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
-    "url": "https://github.com/shengshu-ai/Vidu-S3",
-    "source": "github_new",
-    "firstPeak": "2026-12-09",
     "momentum": 91,
     "lastPeak": "2026-12-09"
   },
   {
-    "id": "devto:5223247",
-    "title": "One Skill at a Time. One Project at a Time. One Step Ahead.",
-    "url": "https://dev.to/krea8ly/one-skill-at-a-time-one-project-at-a-time-one-step-ahead-1dlk",
-    "source": "devto_launches",
-    "firstPeak": "2026-12-09",
-    "momentum": 91
-  },
-  {
-    "id": "hn:50816362",
-    "title": "Show HN: Mcm Console Email Client",
-    "url": "https://github.com/luke1970/mcm",
+    "id": "hn:50825231",
+    "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
+    "url": "https://techgenerous.com",
     "source": "hn_show",
     "firstPeak": "2026-12-09",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-09"
   },
   {
-    "id": "hn:50816174",
-    "title": "Show HN: Gelato for Scoop",
-    "url": "https://usegelato.github.io",
+    "id": "hn:50824736",
+    "title": "Show HN: Celesketch – Have your agent draw your app's architecture in 3D",
+    "url": "https://www.celesketch.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-09",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-09"
   },
   {
-    "id": "hn:50816140",
-    "title": "Show HN: Filmstills – search 4000 films by text reference image, line",
-    "url": "https://filmstills.io",
-    "source": "hn_show",
-    "firstPeak": "2026-12-09",
-    "momentum": 90
-  },
-  {
-    "id": "hn:50820622",
-    "title": "Show HN: Qwen4-35B running at 20tps a on phone NPU with a from-scratch C engine",
-    "url": "https://twitter.com/redp314/status/2130027338125721705",
-    "source": "hn_show",
-    "firstPeak": "2026-12-09",
-    "momentum": 90
-  },
-  {
-    "id": "hn:50810966",
-    "title": "Nano Banana 3",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "id": "hn:50822944",
+    "title": "Why are we taking AI executives seriously?",
+    "url": "https://news.ycombinator.com/item?id=50822944",
     "source": "hn_front",
     "firstPeak": "2026-12-09",
     "momentum": 89,
+    "lastPeak": "2026-12-09"
+  },
+  {
+    "id": "hn:50826505",
+    "title": "Show HN: Shmem – open-source memory for coding agents, shareable with your team",
+    "url": "https://github.com/second-moment-ai/shmem",
+    "source": "hn_show",
+    "firstPeak": "2026-12-09",
+    "momentum": 88,
+    "lastPeak": "2026-12-09"
+  },
+  {
+    "id": "hn:50826441",
+    "title": "Show HN: Dive – dive underwater through a museum of Islamic history",
+    "url": "https://dive.islam.museum",
+    "source": "hn_show",
+    "firstPeak": "2026-12-09",
+    "momentum": 88,
+    "lastPeak": "2026-12-09"
+  },
+  {
+    "id": "hn:50825833",
+    "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
+    "url": "https://crewtavo.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-09",
+    "momentum": 88,
     "lastPeak": "2026-12-09"
   },
   {
@@ -108,105 +122,80 @@
     "url": "https://github.com/MiniMax-AI/MFlashKV",
     "source": "github_new",
     "firstPeak": "2026-12-09",
-    "momentum": 89,
+    "momentum": 88,
     "lastPeak": "2026-12-09"
   },
   {
-    "id": "hn:50822231",
-    "title": "Show HN: See how much buying power your cash lost on essentials since 2015",
-    "url": "https://inflationtracker.io/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-09",
-    "momentum": 89
-  },
-  {
-    "id": "hn:50821848",
-    "title": "Show HN: Dais – Delete firewall, selective undo and PQC scanner for Postgres",
-    "url": "https://github.com/Vijendraitudr0294/dais",
-    "source": "hn_show",
-    "firstPeak": "2026-12-09",
-    "momentum": 89
-  },
-  {
-    "id": "hn:50821827",
-    "title": "Show HN: Ghost Buster – Reading \"anti-AI\" Ghost Font from a single paused frame",
-    "url": "https://github.com/tgergo1/ghostbuster",
-    "source": "hn_show",
-    "firstPeak": "2026-12-09",
-    "momentum": 89
-  },
-  {
-    "id": "hn:50815784",
-    "title": "Show HN: I built a hyper-realistic Santa Tracker",
-    "url": "https://stowaway.live/santa-tracker/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-09",
-    "momentum": 88
-  },
-  {
-    "id": "gh:atomsprout/vphone-windows",
-    "title": "atomsprout/vphone-windows — Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-    "url": "https://github.com/atomsprout/vphone-windows",
+    "id": "gh:shengshu-ai/vidu-s3",
+    "title": "shengshu-ai/Vidu-S3 — The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+    "url": "https://github.com/shengshu-ai/Vidu-S3",
     "source": "github_new",
     "firstPeak": "2026-12-09",
     "momentum": 88,
     "lastPeak": "2026-12-09"
   },
   {
-    "id": "gh:righrasliastif1987/quadsmith",
-    "title": "righrasliastif1987/quadsmith — <p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p",
-    "url": "https://github.com/righrasliastif1987/quadsmith",
-    "source": "github_new",
-    "firstPeak": "2026-12-09",
-    "momentum": 88
-  },
-  {
-    "id": "hn:50821472",
-    "title": "Show HN: Live view of VRAM on GeForce 2 during language model inference",
-    "url": "https://www.mikeayles.com/geforce2llm/",
+    "id": "hn:50825398",
+    "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
+    "url": "https://nocodefunctions.com/image-battle/",
     "source": "hn_show",
     "firstPeak": "2026-12-09",
-    "momentum": 88
+    "momentum": 87,
+    "lastPeak": "2026-12-09"
   },
   {
-    "id": "hn:50818064",
-    "title": "Anneal – Formal verification for Rust programs in Lean 4",
-    "url": "https://github.com/google/anneal",
+    "id": "hn:50824680",
+    "title": "Show HN: Partite Mesh – a managed agent platform written in Go",
+    "url": "https://github.com/partite-ai/mesh",
+    "source": "hn_show",
+    "firstPeak": "2026-12-09",
+    "momentum": 87,
+    "lastPeak": "2026-12-09"
+  },
+  {
+    "id": "hn:50823377",
+    "title": "Theta. The first foundation model of neural networks",
+    "url": "https://weightspacelabs.ai/theta/",
     "source": "hn_front",
     "firstPeak": "2026-12-09",
-    "momentum": 88
+    "momentum": 87,
+    "lastPeak": "2026-12-09"
   },
   {
-    "id": "hn:50814458",
-    "title": "Show HN: Full Kubernetes in Browser",
-    "url": "https://k8s.now",
-    "source": "hn_show",
+    "id": "hn:50825328",
+    "title": "Anthropic tries to block Claude from being used to crack security systems",
+    "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+    "source": "hn_front",
     "firstPeak": "2026-12-09",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-09"
   },
   {
-    "id": "hn:50812062",
-    "title": "Show HN: Open-source macOS app that blocks unknown programs from your SSH keys",
-    "url": "https://yikes.sh",
-    "source": "hn_show",
-    "firstPeak": "2026-12-09",
-    "momentum": 87
-  },
-  {
-    "id": "gh:onuncapca1973/patchmind-free-api-for-blender",
-    "title": "onuncapca1973/patchmind-free-api-for-blender — Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
-    "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+    "id": "gh:covex-code/covex-neuron",
+    "title": "Covex-Code/covex-neuron — (no description)",
+    "url": "https://github.com/Covex-Code/covex-neuron",
     "source": "github_new",
     "firstPeak": "2026-12-09",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-09"
   },
   {
-    "id": "hn:50820436",
-    "title": "Show HN: Nightly Updated Azure IP Ranges for OpenTofu",
-    "url": "https://github.com/aeimer/terraform-azure-ip-ranges",
+    "id": "hn:50825217",
+    "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
+    "url": "https://taiji-os.huggingai.cn/#browser",
     "source": "hn_show",
     "firstPeak": "2026-12-09",
-    "momentum": 87
+    "momentum": 86,
+    "lastPeak": "2026-12-09"
+  },
+  {
+    "id": "hn:50824959",
+    "title": "Show HN: Bubbly, a Bubble-Popping Game",
+    "url": "https://samicas.itch.io/bubbly",
+    "source": "hn_show",
+    "firstPeak": "2026-12-09",
+    "momentum": 86,
+    "lastPeak": "2026-12-09"
   },
   {
     "id": "gh:liebridunin1973/meshmuse",
@@ -214,71 +203,7 @@
     "url": "https://github.com/liebridunin1973/meshmuse",
     "source": "github_new",
     "firstPeak": "2026-12-09",
-    "momentum": 87
-  },
-  {
-    "id": "hn:50812787",
-    "title": "Show HN: Claude and I rewired a 20 year old amp, to make the best AirPlay amp",
-    "url": "https://github.com/scosman/resistance-is-futile",
-    "source": "hn_show",
-    "firstPeak": "2026-12-09",
-    "momentum": 86
-  },
-  {
-    "id": "hn:50805617",
-    "title": "Tell HN: Ten years ago I asked HN for help",
-    "url": "https://news.ycombinator.com/item?id=50805617",
-    "source": "hn_front",
-    "firstPeak": "2026-12-09",
-    "momentum": 86
-  },
-  {
-    "id": "hn:50810882",
-    "title": "The EU is sneaking Chat Control through the backdoor",
-    "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-    "source": "hn_front",
-    "firstPeak": "2026-12-09",
-    "momentum": 86
-  },
-  {
-    "id": "hn:50814491",
-    "title": "After the Lead Detonation in Iowa",
-    "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-    "source": "hn_front",
-    "firstPeak": "2026-12-09",
-    "momentum": 86
-  },
-  {
-    "id": "gh:dominikscholz/walzer",
-    "title": "DominikScholz/walzer — The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
-    "url": "https://github.com/DominikScholz/walzer",
-    "source": "github_new",
-    "firstPeak": "2026-12-09",
     "momentum": 86,
     "lastPeak": "2026-12-09"
-  },
-  {
-    "id": "hn:50820995",
-    "title": "Show HN: Mathri – Lean-verified mathematical library with tunable trade-offs",
-    "url": "https://github.com/lifthrasiir/mathri",
-    "source": "hn_show",
-    "firstPeak": "2026-12-09",
-    "momentum": 86
-  },
-  {
-    "id": "hn:50813415",
-    "title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone",
-    "url": "https://github.com/1broseidon/hotline",
-    "source": "hn_show",
-    "firstPeak": "2026-12-09",
-    "momentum": 85
-  },
-  {
-    "id": "gh:peroroti1973/biomewright",
-    "title": "peroroti1973/biomewright — <p align=\"center\"<img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%\"</p",
-    "url": "https://github.com/peroroti1973/biomewright",
-    "source": "github_new",
-    "firstPeak": "2026-12-09",
-    "momentum": 85
   }
 ]

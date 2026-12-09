@@ -62,6 +62,8 @@ function makeHttp(env) {
   };
 }
 
+function escapePipe(s) { return String(s == null ? "" : s).replace(/\|/g, "\\|").replace(/\n/g, " "); }
+
 function xmlEsc(s) {
   return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 }
@@ -86,7 +88,7 @@ async function main() {
       if (s.enabled === false) { sourceStates.push(Object.assign(pub, { state: "disabled", count: null })); continue; }
       const missing = (s.requires || []).filter((k) => !env[k]);
       if (missing.length) {
-        const code = "key-missing", message = `Missing env: ${missing.join(", ")} (source skipped, gap is public by design)`;
+        const code = "key-missing", message = `Missing env: ${missing.join(", ")} (source skipped; detail in operator summary only)`;
         errors[s.key] = { code, message: redact(message, env), ts: nowIso };
         sourceStates.push(Object.assign(pub, { state: "key-missing", count: null }));
         continue;
@@ -145,7 +147,9 @@ async function main() {
   const receipts = core.mergeReceipts(prevReceipts, built.raw, now);
   const scored = built.raw.filter((i) => i.scored !== false);
 
-  const out = {
+  // Public payload is sanitized (Plan 2): no per-source auth/docs/error
+  // messages. Operator detail goes to the Actions run summary below.
+  const out = core.sanitizePublic({
     generatedAt: nowIso, niche: config.niche,
     count: built.raw.length, scoredCount: scored.length,
     demo: DEMO || built.raw.some((i) => i.demo),
@@ -155,7 +159,7 @@ async function main() {
     hist: built.hist, receipts, errors,
     stale: Object.keys(errors),
     meta: { cronMinutes: 10, scoreVersion: 2, generatedBy: "scripts/update-data.cjs" },
-  };
+  });
 
   fs.mkdirSync(path.join(ROOT, "data"), { recursive: true });
   fs.mkdirSync(path.join(ROOT, "feeds"), { recursive: true });
@@ -173,8 +177,25 @@ async function main() {
     `\n</channel></rss>\n`;
   fs.writeFileSync(path.join(ROOT, "feeds/rss.xml"), rss);
 
+  // Sitemap (homepage; extend when launch/daily pages land). SITE_URL env
+  // overrides the default so a future custom domain needs no code change.
+  const siteUrl = (env.SITE_URL || "https://amrustudy.github.io/Indie-Launch-Momentum").replace(/\/+$/, "");
+  const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${xmlEsc(siteUrl)}/</loc><lastmod>${nowIso}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url></urlset>\n`;
+  fs.writeFileSync(path.join(ROOT, "sitemap.xml"), sitemap);
+
   console.log(`[update-data] ${DEMO ? "demo " : ""}count=${out.count} scored=${out.scoredCount} sources=${sourceStates.map((s) => s.key + ":" + s.state + "(" + (s.count == null ? "-" : s.count) + ")").join(" ")}`);
-  if (Object.keys(errors).length) console.log("[update-data] public errors:", Object.keys(errors).join(", "));
+  if (Object.keys(errors).length) console.log("[update-data] errors:", Object.keys(errors).join(", "));
+
+  // Operator-only status: GitHub Actions run summary (collaborators only,
+  // never published in the public payload).
+  if (env.GITHUB_STEP_SUMMARY) {
+    const rows = sourceStates.map((s) => {
+      const err = errors[s.key];
+      return `| ${s.key} | ${s.state} | ${s.count == null ? "-" : s.count} | ${(s.auth.env || []).join(", ") || "-"} | ${err ? escapePipe(redact(err.message, env)) : ""} |`;
+    }).join("\n");
+    const summary = `\n## Collector status (private)\n\nGenerated ${nowIso} · count=${out.count} scored=${out.scoredCount} demo=${!!out.demo}\n\n| source | state | items | auth env | error |\n| --- | --- | --- | --- | --- |\n${rows}\n`;
+    try { fs.appendFileSync(env.GITHUB_STEP_SUMMARY, summary); } catch (e) { /* local runs have no summary file */ }
+  }
 }
 
 function publicSource(s) {

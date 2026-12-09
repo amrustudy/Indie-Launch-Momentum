@@ -85,7 +85,7 @@
   }
 
   /* Cross-source identity (v1, conservative): exact URL match, or a GitHub
-     repo (owner/repo) extracted from a PH/HN/Reddit URL matching a gh: item. */
+     repo (owner/repo) extracted from a PH/HN/dev.to URL matching a gh: item. */
   function ghSlugOfUrl(url) {
     if (!url) return null;
     var m = String(url).match(/github\.com\/([\w.-]+\/[\w.-]+)/i);
@@ -257,12 +257,54 @@
     return Object.values(byId).sort(function (a, b) { return b.momentum - a.momentum; });
   }
 
+  /* GitHub quality guard: profile repos (.github) are not launches, and
+     thin-description/low-fork repos are usually bought-star spam. */
+  function githubQualityOk(repo) {
+    if (!repo || !repo.name) return false;
+    if (repo.name === ".github") return false;
+    var desc = String(repo.description || "").trim();
+    var forks = repo.forks_count || 0;
+    if (desc.length < 10 && forks < 10) return false;
+    return true;
+  }
+
+  /* Public-payload sanitizer (Plan 2): the public snapshot must never carry
+     collector internals. Drops per-source auth/docs/error messages, folds
+     counts into meta aggregates, purges legacy hist keys (removed `reddit:`
+     source, `:demo` keys). Operator detail lives in Actions run summaries. */
+  function sanitizePublic(payload) {
+    var out = Object.assign({}, payload);
+    var sources = Array.isArray(payload.sources) ? payload.sources : [];
+    var meta = Object.assign({}, payload.meta || {});
+    meta.sourcesOnline = sources.filter(function (s) { return s.state === "ok"; }).length;
+    meta.sourcesTotal = sources.filter(function (s) { return s.enabled !== false; }).length;
+    out.meta = meta;
+    delete out.sources;
+    delete out.stale;
+    var errs = {};
+    Object.keys(payload.errors || {}).forEach(function (k) {
+      var e = payload.errors[k] || {};
+      errs[k] = { code: e.code || "error" };
+    });
+    out.errors = errs;
+    if (payload.hist) {
+      var hist = {};
+      Object.keys(payload.hist).forEach(function (k) {
+        if (k.indexOf("reddit:") === 0 || k.indexOf(":demo") !== -1) return;
+        hist[k] = payload.hist[k];
+      });
+      out.hist = hist;
+    }
+    return out;
+  }
+
   var api = {
     BANDS: BANDS, band: band, percentile: percentile,
     ageDaysOf: ageDaysOf, ageHoursOf: ageHoursOf,
     perHour: perHour, perDay: perDay, momentumOf: momentumOf,
     followsMatch: followsMatch, crossRefsOf: crossRefsOf, ghSlugOfUrl: ghSlugOfUrl,
     hypeLabel: hypeLabel, applyHist: applyHist, build: build, mergeReceipts: mergeReceipts,
+    githubQualityOk: githubQualityOk, sanitizePublic: sanitizePublic,
     HIST_WRITE_MS: HIST_WRITE_MS, HIST_PACE_MS: HIST_PACE_MS, HIST_EXPIRE_MS: HIST_EXPIRE_MS,
   };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
