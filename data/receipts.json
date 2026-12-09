@@ -72,6 +72,14 @@
     "lastPeak": "2026-12-09"
   },
   {
+    "id": "devto:5225202",
+    "title": "Chrome Teases Its 2026 Update Direction Around Everyday Browsing Challenges",
+    "url": "https://dev.to/alifar/chrome-teases-its-2026-update-direction-around-everyday-browsing-challenges-34pn",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-09",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -117,6 +125,15 @@
     "lastPeak": "2026-12-09"
   },
   {
+    "id": "hn:50826306",
+    "title": "The internet needs new locks. Don't let NSA pick them",
+    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-09",
+    "momentum": 89,
+    "lastPeak": "2026-12-09"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -142,14 +159,6 @@
     "firstPeak": "2026-12-09",
     "momentum": 88,
     "lastPeak": "2026-12-09"
-  },
-  {
-    "id": "hn:50826306",
-    "title": "The internet needs new locks. Don't let NSA pick them",
-    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-09",
-    "momentum": 88
   },
   {
     "id": "hn:50825398",
@@ -188,6 +197,23 @@
     "lastPeak": "2026-12-09"
   },
   {
+    "id": "gh:liebridunin1973/meshmuse",
+    "title": "liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+    "url": "https://github.com/liebridunin1973/meshmuse",
+    "source": "github_new",
+    "firstPeak": "2026-12-09",
+    "momentum": 87,
+    "lastPeak": "2026-12-09"
+  },
+  {
+    "id": "hn:50826852",
+    "title": "France bill would jail Monero and crypto-mixer users for five years",
+    "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+    "source": "hn_front",
+    "firstPeak": "2026-12-09",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -206,18 +232,41 @@
     "lastPeak": "2026-12-09"
   },
   {
-    "id": "gh:liebridunin1973/meshmuse",
-    "title": "liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-    "url": "https://github.com/liebridunin1973/meshmuse",
-    "source": "github_new",
-    "firstPeak": "2026-12-09",
-    "momentum": 86,
-    "lastPeak": "2026-12-09"
-  },
-  {
     "id": "hn:50824440",
     "title": "Show HN: Android running on an iPod Nano 7th gen",
     "url": "https://github.com/Shimku/OSoniPodNano",
+    "source": "hn_show",
+    "firstPeak": "2026-12-09",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50828098",
+    "title": "Show HN: HAM: A Radio Story",
+    "url": "https://experienceham.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-09",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50827829",
+    "title": "Show HN: BoxCop – Open-source local guardrails for AI coding agents on macOS",
+    "url": "https://github.com/LIT-Protocol/boxcop",
+    "source": "hn_show",
+    "firstPeak": "2026-12-09",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50827737",
+    "title": "Show HN: Wrapped for your 2026 in AI coding",
+    "url": "https://vibestreak.dev/wrapped",
+    "source": "hn_show",
+    "firstPeak": "2026-12-09",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50827568",
+    "title": "Show HN: Causal Analysis based on System Theory (akin to root cause analysis)",
+    "url": "https://causal-analysis-based-on-system-theory.github.io/en-001/",
     "source": "hn_show",
     "firstPeak": "2026-12-09",
     "momentum": 86
