@@ -94,21 +94,42 @@ module.exports = {
       requires: ["PRODUCTHUNT_TOKEN"],
       doc: "GraphQL API v2, today (PT day), order VOTES. Free dev token at producthunt.com/v2/oauth/applications; skipped publicly until set (keyless start).",
       fetch: async ({ http, env, now }) => {
-        // Today in Pacific time; PH launches reset at midnight PT. The
-        // postedBefore bound must be TOMORROW: both bounds are midnight-PT
-        // boundaries, so postedAfter=postedBefore=today is an empty window
-        // (collector "ok" with 0 posts — the bug fixed 2026-12-09).
+        // Today in Pacific time; PH launches reset at midnight PT. Bounds
+        // are DateTime (ISO UTC midnights PT): postedAfter=today 00:00 PT,
+        // postedBefore=tomorrow 00:00 PT. (Fixes 2026-12-09: the schema has
+        // no `Date` scalar, and same-day bounds are an empty window — both
+        // silently returned 0 posts with state "ok".)
+        const TZ = "America/Los_Angeles";
         const ptParts = {};
-        new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit" })
+        new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" })
           .formatToParts(new Date(now)).forEach((p) => { if (p.type === "year" || p.type === "month" || p.type === "day") ptParts[p.type] = p.value; });
-        const day = `${ptParts.year}-${ptParts.month}-${ptParts.day}`;
-        const nextDay = new Date(Date.UTC(+ptParts.year, +ptParts.month - 1, +ptParts.day + 1)).toISOString().slice(0, 10);
-        const query = `query($day: Date!, $nextDay: Date!) { posts(postedAfter: $day, postedBefore: $nextDay, order: VOTES, first: 30) { edges { node { id name tagline votesCount commentsCount createdAt url website topics { edges { node { name } } } makers { edges { node { username } } } } } } }`;
+        const tzOffsetMs = (instant) => {
+          const o = {};
+          new Intl.DateTimeFormat("en-US", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false })
+            .formatToParts(new Date(instant)).forEach((p) => { if (p.type !== "literal") o[p.type] = +p.value; });
+          return Date.UTC(o.year, o.month - 1, o.day, o.hour % 24, o.minute, o.second) - Math.floor(instant / 1000) * 1000;
+        };
+        // Two-pass: offset depends on the instant itself around DST changes,
+        // so estimate at noon UTC, then re-evaluate at the estimated midnight.
+        const midnightUtc = (y, m, d) => {
+          const wall = Date.UTC(y, m - 1, d);
+          let t = wall - tzOffsetMs(wall + 12 * 36e5);
+          t = wall - tzOffsetMs(t);
+          return new Date(t).toISOString().replace(/\.\d{3}Z$/, "Z");
+        };
+        const y = +ptParts.year, mo = +ptParts.month, da = +ptParts.day;
+        const nextDate = new Date(Date.UTC(y, mo - 1, da + 1));
+        const from = midnightUtc(y, mo, da);
+        const to = midnightUtc(nextDate.getUTCFullYear(), nextDate.getUTCMonth() + 1, nextDate.getUTCDate());
+        const query = `query($from: DateTime!, $to: DateTime!) { posts(postedAfter: $from, postedBefore: $to, order: VOTES, first: 30) { edges { node { id name tagline votesCount commentsCount createdAt url website topics { edges { node { name } } } makers { username } } } } }`;
         const j = await http.json("https://api.producthunt.com/v2/api/graphql", {
           method: "POST",
           headers: { Authorization: `Bearer ${env.PRODUCTHUNT_TOKEN}`, "Content-Type": "application/json" },
-          body: JSON.stringify({ query, variables: { day, nextDay } }),
+          body: JSON.stringify({ query, variables: { from, to } }),
         });
+        // GraphQL errors arrive as HTTP 200 with data:null — surface them
+        // (lands in the private operator summary) instead of fake "ok 0".
+        if (j.errors && j.errors.length) throw new Error("PH GraphQL: " + j.errors.map((e) => e.message).join("; "));
         const edges = (((j.data || {}).posts || {}).edges) || [];
         return edges.map((e) => {
           const n = e.node;
@@ -117,7 +138,7 @@ module.exports = {
             source: "ph_posts",
             title: `${n.name}${n.tagline ? " — " + n.tagline : ""}`,
             url: n.website || n.url,
-            author: null,
+            author: (n.makers && n.makers[0] && n.makers[0].username) || null,
             attention: n.votesCount || 0,
             publishedAt: n.createdAt,
             topics: (((n.topics || {}).edges) || []).map((t) => t.node.name),
