@@ -81,6 +81,14 @@
     "lastPeak": "2026-12-09"
   },
   {
+    "id": "devto:5226025",
+    "title": "Google Brings Nano Banana 3 and a Redesigned Image Workflow to Gemini",
+    "url": "https://dev.to/alifar/google-brings-nano-banana-3-and-a-redesigned-image-workflow-to-gemini-3llb",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-09",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -116,6 +124,39 @@
     "momentum": 90
   },
   {
+    "id": "hn:50826306",
+    "title": "The internet needs new locks. Don't let NSA pick them",
+    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-09",
+    "momentum": 90,
+    "lastPeak": "2026-12-09"
+  },
+  {
+    "id": "hn:50830791",
+    "title": "Show HN: BoltOS kernel: an x86-64 hobby kernel",
+    "url": "https://github.com/adriantips/boltkernel",
+    "source": "hn_show",
+    "firstPeak": "2026-12-09",
+    "momentum": 90
+  },
+  {
+    "id": "hn:50830378",
+    "title": "Show HN: Tutki – LaTeX editor with sub-second compile and agentic support",
+    "url": "https://tutki.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-09",
+    "momentum": 90
+  },
+  {
+    "id": "hn:50829555",
+    "title": "Show HN: NearAuth – Your phone being next to your laptop is the second factor",
+    "url": "https://nearauth.ai/continuous-authentication",
+    "source": "hn_show",
+    "firstPeak": "2026-12-09",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -134,13 +175,12 @@
     "lastPeak": "2026-12-09"
   },
   {
-    "id": "hn:50826306",
-    "title": "The internet needs new locks. Don't let NSA pick them",
-    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+    "id": "hn:50826766",
+    "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+    "url": "https://twitter.com/i/trending/2130681329087906197",
     "source": "hn_front",
     "firstPeak": "2026-12-09",
-    "momentum": 89,
-    "lastPeak": "2026-12-09"
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -174,6 +214,15 @@
     "title": "Solid — Autonomymaxxing your business.",
     "url": "https://www.producthunt.com/r/MCQTXXL3CHZWSF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
+    "firstPeak": "2026-12-09",
+    "momentum": 88,
+    "lastPeak": "2026-12-09"
+  },
+  {
+    "id": "hn:50829046",
+    "title": "Show HN: Kudzu, a free open-source Mac text expander and clipboard history",
+    "url": "https://github.com/Stringsaeed/kudzu",
+    "source": "hn_show",
     "firstPeak": "2026-12-09",
     "momentum": 88
   },
@@ -230,6 +279,22 @@
     "firstPeak": "2026-12-09",
     "momentum": 87,
     "lastPeak": "2026-12-09"
+  },
+  {
+    "id": "hn:50829595",
+    "title": "Show HN: Deadlock-free 3D assembly planner in WebGL for modular climbing frames",
+    "url": "https://qframe3d.com/en/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-09",
+    "momentum": 87
+  },
+  {
+    "id": "hn:50828982",
+    "title": "After Oakland installed classroom air purifiers, kids missed less school",
+    "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-09",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -306,6 +371,15 @@
     "title": "Lenz — The second pair of eyes for your ChatGPT & Claude work",
     "url": "https://www.producthunt.com/r/372WIPOGYPJYS4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
+    "firstPeak": "2026-12-09",
+    "momentum": 86,
+    "lastPeak": "2026-12-09"
+  },
+  {
+    "id": "hn:50827884",
+    "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+    "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+    "source": "hn_front",
     "firstPeak": "2026-12-09",
     "momentum": 86
   }
