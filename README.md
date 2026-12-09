@@ -5,8 +5,6 @@ momentum, scored 0–100, refreshed every **10 minutes**, served as pure static
 files. No runtime server, no database, no framework: a cron collects,
 `core.js` scores, git commits, GitHub Pages serves.
 
-Plan: [`Plans/plans_1.md`](Plans/plans_1.md) · Completion log: [`Update/plan_1_update.md`](Update/plan_1_update.md)
-
 ## Quickstart (60 seconds, keyless)
 
 ```bash
@@ -81,11 +79,6 @@ fine pointers; reduced-motion keeps gentle opacity only.
 
 ## Deploy
 
-Full step-by-step: [`DEPLOYMENT.md`](DEPLOYMENT.md) — prerequisites, the manual
-changes table (Pages source, Actions write permission, secrets, `startingPoint/`
-decision), live verification, optional PH/Reddit tokens + custom domain,
-day-2 ops and troubleshooting.
-
 Push to GitHub, enable Pages (branch `main`, `/root`), optionally add
 `PRODUCTHUNT_TOKEN` / `REDDIT_*` secrets. `.github/workflows/update.yml` runs
 every 10 minutes and commits `[skip ci]`. $0. (Note: ~144 commits/day — hist
@@ -105,7 +98,6 @@ data/latest.json              generated snapshot (raw, hist, receipts, errors, s
 data/receipts.json            "called it" log (momentum ≥85 first crossings)
 data/daily/YYYY-MM-DD.json    daily snapshots
 feeds/rss.xml                 top 30 by momentum
-Plans/plans_N.md              plan per phase · Update/plan_N_update.md completion log
 ```
 
 ## Honest limitations
