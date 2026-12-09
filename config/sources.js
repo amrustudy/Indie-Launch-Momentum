@@ -94,13 +94,20 @@ module.exports = {
       requires: ["PRODUCTHUNT_TOKEN"],
       doc: "GraphQL API v2, today (PT day), order VOTES. Free dev token at producthunt.com/v2/oauth/applications; skipped publicly until set (keyless start).",
       fetch: async ({ http, env, now }) => {
-        // Today in Pacific time; PH launches reset at midnight PT.
-        const day = new Date(now).toLocaleDateString("en-CA", { timeZone: "America/Los_Angeles" });
-        const query = `query($day: Date!) { posts(postedAfter: $day, postedBefore: $day, order: VOTES, first: 30) { edges { node { id name tagline votesCount commentsCount createdAt url website topics { edges { node { name } } } makers { edges { node { username } } } } } } }`;
+        // Today in Pacific time; PH launches reset at midnight PT. The
+        // postedBefore bound must be TOMORROW: both bounds are midnight-PT
+        // boundaries, so postedAfter=postedBefore=today is an empty window
+        // (collector "ok" with 0 posts — the bug fixed 2026-12-09).
+        const ptParts = {};
+        new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit" })
+          .formatToParts(new Date(now)).forEach((p) => { if (p.type === "year" || p.type === "month" || p.type === "day") ptParts[p.type] = p.value; });
+        const day = `${ptParts.year}-${ptParts.month}-${ptParts.day}`;
+        const nextDay = new Date(Date.UTC(+ptParts.year, +ptParts.month - 1, +ptParts.day + 1)).toISOString().slice(0, 10);
+        const query = `query($day: Date!, $nextDay: Date!) { posts(postedAfter: $day, postedBefore: $nextDay, order: VOTES, first: 30) { edges { node { id name tagline votesCount commentsCount createdAt url website topics { edges { node { name } } } makers { edges { node { username } } } } } } }`;
         const j = await http.json("https://api.producthunt.com/v2/api/graphql", {
           method: "POST",
           headers: { Authorization: `Bearer ${env.PRODUCTHUNT_TOKEN}`, "Content-Type": "application/json" },
-          body: JSON.stringify({ query, variables: { day } }),
+          body: JSON.stringify({ query, variables: { day, nextDay } }),
         });
         const edges = (((j.data || {}).posts || {}).edges) || [];
         return edges.map((e) => {
