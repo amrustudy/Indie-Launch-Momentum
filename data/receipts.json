@@ -5,15 +5,8 @@
     "url": "https://github.com/bunnymarcus/nano-banana-3-api",
     "source": "github_new",
     "firstPeak": "2026-12-09",
-    "momentum": 98
-  },
-  {
-    "id": "gh:larpcity/larp",
-    "title": "larpcity/larp — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-    "url": "https://github.com/larpcity/larp",
-    "source": "github_new",
-    "firstPeak": "2026-12-09",
-    "momentum": 95
+    "momentum": 98,
+    "lastPeak": "2026-12-09"
   },
   {
     "id": "gh:ritonchain/awesome-claude-trading",
@@ -21,7 +14,17 @@
     "url": "https://github.com/RitOnchain/awesome-claude-trading",
     "source": "github_new",
     "firstPeak": "2026-12-09",
-    "momentum": 95
+    "momentum": 97,
+    "lastPeak": "2026-12-09"
+  },
+  {
+    "id": "gh:larpcity/larp",
+    "title": "larpcity/larp — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+    "url": "https://github.com/larpcity/larp",
+    "source": "github_new",
+    "firstPeak": "2026-12-09",
+    "momentum": 95,
+    "lastPeak": "2026-12-09"
   },
   {
     "id": "gh:hkuds/game-anything",
@@ -29,7 +32,8 @@
     "url": "https://github.com/HKUDS/Game-Anything",
     "source": "github_new",
     "firstPeak": "2026-12-09",
-    "momentum": 94
+    "momentum": 94,
+    "lastPeak": "2026-12-09"
   },
   {
     "id": "gh:sai2fast/zword",
@@ -37,13 +41,23 @@
     "url": "https://github.com/sai2fast/zword",
     "source": "github_new",
     "firstPeak": "2026-12-09",
-    "momentum": 93
+    "momentum": 93,
+    "lastPeak": "2026-12-09"
   },
   {
     "id": "gh:shengshu-ai/vidu-s3",
     "title": "shengshu-ai/Vidu-S3 — The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
     "url": "https://github.com/shengshu-ai/Vidu-S3",
     "source": "github_new",
+    "firstPeak": "2026-12-09",
+    "momentum": 91,
+    "lastPeak": "2026-12-09"
+  },
+  {
+    "id": "devto:5223247",
+    "title": "One Skill at a Time. One Project at a Time. One Step Ahead.",
+    "url": "https://dev.to/krea8ly/one-skill-at-a-time-one-project-at-a-time-one-step-ahead-1dlk",
+    "source": "devto_launches",
     "firstPeak": "2026-12-09",
     "momentum": 91
   },
@@ -72,18 +86,52 @@
     "momentum": 90
   },
   {
+    "id": "hn:50820622",
+    "title": "Show HN: Qwen4-35B running at 20tps a on phone NPU with a from-scratch C engine",
+    "url": "https://twitter.com/redp314/status/2130027338125721705",
+    "source": "hn_show",
+    "firstPeak": "2026-12-09",
+    "momentum": 90
+  },
+  {
     "id": "hn:50810966",
     "title": "Nano Banana 3",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
     "source": "hn_front",
     "firstPeak": "2026-12-09",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-09"
   },
   {
     "id": "gh:minimax-ai/mflashkv",
     "title": "MiniMax-AI/MFlashKV — (no description)",
     "url": "https://github.com/MiniMax-AI/MFlashKV",
     "source": "github_new",
+    "firstPeak": "2026-12-09",
+    "momentum": 89,
+    "lastPeak": "2026-12-09"
+  },
+  {
+    "id": "hn:50822231",
+    "title": "Show HN: See how much buying power your cash lost on essentials since 2015",
+    "url": "https://inflationtracker.io/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-09",
+    "momentum": 89
+  },
+  {
+    "id": "hn:50821848",
+    "title": "Show HN: Dais – Delete firewall, selective undo and PQC scanner for Postgres",
+    "url": "https://github.com/Vijendraitudr0294/dais",
+    "source": "hn_show",
+    "firstPeak": "2026-12-09",
+    "momentum": 89
+  },
+  {
+    "id": "hn:50821827",
+    "title": "Show HN: Ghost Buster – Reading \"anti-AI\" Ghost Font from a single paused frame",
+    "url": "https://github.com/tgergo1/ghostbuster",
+    "source": "hn_show",
     "firstPeak": "2026-12-09",
     "momentum": 89
   },
@@ -101,13 +149,30 @@
     "url": "https://github.com/atomsprout/vphone-windows",
     "source": "github_new",
     "firstPeak": "2026-12-09",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-09"
   },
   {
     "id": "gh:righrasliastif1987/quadsmith",
     "title": "righrasliastif1987/quadsmith — <p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p",
     "url": "https://github.com/righrasliastif1987/quadsmith",
     "source": "github_new",
+    "firstPeak": "2026-12-09",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50821472",
+    "title": "Show HN: Live view of VRAM on GeForce 2 during language model inference",
+    "url": "https://www.mikeayles.com/geforce2llm/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-09",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50818064",
+    "title": "Anneal – Formal verification for Rust programs in Lean 4",
+    "url": "https://github.com/google/anneal",
+    "source": "hn_front",
     "firstPeak": "2026-12-09",
     "momentum": 88
   },
@@ -131,6 +196,22 @@
     "id": "gh:onuncapca1973/patchmind-free-api-for-blender",
     "title": "onuncapca1973/patchmind-free-api-for-blender — Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+    "source": "github_new",
+    "firstPeak": "2026-12-09",
+    "momentum": 87
+  },
+  {
+    "id": "hn:50820436",
+    "title": "Show HN: Nightly Updated Azure IP Ranges for OpenTofu",
+    "url": "https://github.com/aeimer/terraform-azure-ip-ranges",
+    "source": "hn_show",
+    "firstPeak": "2026-12-09",
+    "momentum": 87
+  },
+  {
+    "id": "gh:liebridunin1973/meshmuse",
+    "title": "liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+    "url": "https://github.com/liebridunin1973/meshmuse",
     "source": "github_new",
     "firstPeak": "2026-12-09",
     "momentum": 87
@@ -172,6 +253,15 @@
     "title": "DominikScholz/walzer — The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
     "url": "https://github.com/DominikScholz/walzer",
     "source": "github_new",
+    "firstPeak": "2026-12-09",
+    "momentum": 86,
+    "lastPeak": "2026-12-09"
+  },
+  {
+    "id": "hn:50820995",
+    "title": "Show HN: Mathri – Lean-verified mathematical library with tunable trade-offs",
+    "url": "https://github.com/lifthrasiir/mathri",
+    "source": "hn_show",
     "firstPeak": "2026-12-09",
     "momentum": 86
   },
