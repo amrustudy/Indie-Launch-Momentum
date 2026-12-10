@@ -115,4 +115,33 @@ assert.strictEqual(core.ownerFlag(hotRepo, null, now), null);
 assert.strictEqual(core.accountAgeDays(new Date(now - 864e5).toISOString(), now), 1);
 console.log("ok ownerFlag (guard v2)");
 
+// receipts window (Plan 4): 30d prune by firstPeak, peak updates survive
+const recs = [
+  { id: "a", firstPeak: "2026-11-06", momentum: 90 }, // 32d before test clock (Dec 8) -> dropped
+  { id: "b", firstPeak: "2026-11-11", momentum: 88 }, // 27d before -> kept
+  { id: "c", firstPeak: "2026-12-07", momentum: 95 },
+];
+const pruned = core.pruneReceipts(recs, now);
+assert.deepStrictEqual(pruned.map((r) => r.id), ["b", "c"]);
+assert.strictEqual(core.RECEIPT_WINDOW_MS, 30 * 864e5);
+const merged = core.mergeReceipts(recs, [{ id: "b", title: "B", url: "https://b.example", source: "hn_show", momentum: 97 }], now);
+const bRec = merged.find((r) => r.id === "b");
+assert.strictEqual(bRec.firstPeak, "2026-11-11", "firstPeak preserved");
+assert.strictEqual(bRec.momentum, 97, "peak updated");
+assert.ok(!merged.some((r) => r.id === "a"), "stale receipt pruned on merge");
+console.log("ok receipts window");
+
+// verifiedTraction (Plan 4): only Both-loud-and-used items get the flag
+const vtItems = [
+  { id: "hn:v1", source: "hn_show", title: "Both", url: "https://github.com/demo/both", attention: 900, publishedAt: isoH(2), scoreMode: "engagement", scored: true },
+  { id: "gh:demo/both", source: "github_new", title: "demo/both", url: "https://github.com/demo/both", attention: 900, publishedAt: isoH(30), scoreMode: "velocity", scored: true },
+  { id: "hn:v2", source: "hn_show", title: "Loud only", url: "https://example.com/loud", attention: 40, publishedAt: isoH(1), scoreMode: "engagement", scored: true },
+];
+const vtBuilt = core.build(vtItems, { now, histPrev: {} });
+const vtById = Object.fromEntries(vtBuilt.raw.map((i) => [i.id, i]));
+assert.strictEqual(vtById["hn:v1"].verifiedTraction, true, "both sides rising -> verified");
+assert.strictEqual(vtById["gh:demo/both"].verifiedTraction, undefined, "proof repo itself not badged");
+assert.ok(!vtById["hn:v2"].verifiedTraction, "loud-only not badged");
+console.log("ok verifiedTraction");
+
 console.log("ALL CORE TESTS PASSED");

@@ -280,7 +280,8 @@
       <div class="max-w-xl">
         <h2 class="text-[17px] font-bold tracking-tight">The weekly breakout digest</h2>
         <p class="mt-1.5 text-[13.5px] leading-relaxed text-[var(--muted)]">The week&rsquo;s biggest launch movers, every Monday. One email, unsubscribe anytime.</p>
-        <p class="mt-1 text-[12px] text-[var(--muted)]">Prefer RSS? <a class="underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--text)]" href="feeds/rss.xml">Subscribe via RSS</a> — same top launches, refreshed every 10 minutes.</p>
+        <p class="mt-1 text-[12px] text-[var(--muted)]">Prefer RSS? <a class="underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--text)]" href="feeds/rss.xml">Subscribe via RSS</a> — same top launches, refreshed every 10 minutes. <a class="underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--text)]" href="digest/latest.html">See this week&rsquo;s sample digest →</a></p>
+        <p class="mt-1 text-[12px] text-[var(--muted)]">Launching soon? Try the free <a class="underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--text)]" href="tools/">launch-day tools</a> (PH countdown + calculator, Show HN checklist).</p>
       </div>
       <div class="eo-form w-full max-w-sm sm:w-[340px]">
         <script async src="https://eocampaign1.com/form/ae54f63c-f428-11f1-9de3-e739d649e433.js" data-form="ae54f63c-f428-11f1-9de3-e739d649e433"></script>
@@ -415,6 +416,7 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-10T23:40:57.927Z","niche":"indie-l
     if (visitChip) bits.push(visitChip);
     if (it.velocityPerHour != null) bits.push(chip(fmt(Math.round(it.velocityPerHour * 10) / 10) + "/hr"));
     else if (it.perDay != null) bits.push(chip("~" + fmt(it.perDay) + "/day"));
+    if (it.verifiedTraction) bits.push('<span class="' + CHIP + ' font-medium" style="background:var(--accent-soft);color:var(--accent)" title="Buzz and GitHub proof both strong right now — see How To on the About page">&#9733; Verified Traction</span>');
     if (it.crossSources && it.crossSources.length) bits.push(chip("also on: " + it.crossSources.length + " source" + (it.crossSources.length > 1 ? "s" : "")));
     if (it.hype && it.hype.label) bits.push(chip(esc(it.hype.label)));
     if (it.d24 != null) bits.push(chip((it.est ? "~" : "+") + fmt(it.d24) + "/day"));
@@ -581,7 +583,7 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-10T23:40:57.927Z","niche":"indie-l
     }).join("");
     boardAlt.innerHTML = '<div class="animate-fadeUp rounded-2xl border border-[var(--line)] bg-[var(--surface)] p-5 sm:p-7">'
       + '<h3 class="text-base font-bold tracking-tight">Receipts &mdash; the &ldquo;called it&rdquo; log</h3>'
-      + '<p class="mt-1.5 max-w-2xl text-[13px] leading-relaxed text-[var(--muted)]">The first run an item crossed momentum 85, it was written down here with a date. Hype claims stay checkable against the link.</p>'
+      + '<p class="mt-1.5 max-w-2xl text-[13px] leading-relaxed text-[var(--muted)]">Last 30 days — the first moment each launch crossed momentum 85, pinned with its date. Hype claims stay checkable against the link.</p>'
       + '<ol class="relative ml-2 mt-6 space-y-6 border-l border-[var(--line)] band-rising">' + (items || '<li class="pl-8 text-[13px] text-[var(--muted)]">Nothing over 85 yet &mdash; receipts fill as the cron runs.</li>') + "</ol></div>";
   }
 
@@ -607,6 +609,17 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-10T23:40:57.927Z","niche":"indie-l
 
   function renderHype() {
     const items = DATA.hype && DATA.hype.length ? DATA.hype : DATA.raw.filter(i => i.hype);
+    const verified = items.filter(i => i.verifiedTraction);
+    const panel = '<div class="mb-4 rounded-2xl border p-4 sm:p-5" style="border-color:var(--accent);background:var(--accent-soft)">'
+      + '<p class="text-[11px] font-bold uppercase tracking-[0.16em]" style="color:var(--accent)">&#9733; Verified Traction — loud <em>and</em> used</p>'
+      + (verified.length
+        ? verified.map(it => {
+            const h = it.hype || {};
+            return '<div class="mt-3 flex flex-wrap items-baseline gap-x-3 gap-y-1"><a href="' + esc(it.url) + '" target="_blank" rel="noopener" class="text-[14px] font-semibold leading-snug transition-colors hover:text-[var(--accent)]">' + esc(it.title) + '</a>'
+              + '<span class="text-[12px] tabular-nums text-[var(--muted)]">Talk M' + (h.talk != null ? h.talk : "—") + (h.proof ? " · GitHub " + fmt(h.proof.ghStars) + " stars" + (h.proof.starsPerDay != null ? " (~" + fmt(h.proof.starsPerDay) + "/day)" : "") : "") + "</span></div>";
+          }).join("")
+        : '<p class="mt-2 text-[13px] text-[var(--muted)]">No launch is both loud and used right now — when buzz and GitHub proof agree, it will show up here first.</p>')
+      + "</div>";
     const list = items.map((it, i) => {
       const h = it.hype || {};
       return '<li class="py-4 animate-fadeUp" style="animation-delay:' + Math.min(i, 14) * 30 + 'ms">'
@@ -614,25 +627,49 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-10T23:40:57.927Z","niche":"indie-l
       + '<span class="rounded-full px-2 py-0.5 text-[11px] font-semibold" style="background:var(--accent-soft);color:var(--accent)">' + esc(h.label || "") + "</span></div>"
       + '<p class="mt-1 text-[12px] text-[var(--muted)]">Talk: ' + (h.talk != null ? "M" + h.talk + " momentum" : "not in talk sources") + " &middot; Real use (GitHub): " + (h.proof ? fmt(h.proof.ghStars) + " stars" + (h.proof.starsPerDay != null ? " &middot; ~" + fmt(h.proof.starsPerDay) + "/day" : "") : (h.use != null ? "M" + h.use : "&mdash;")) + "</p></li>";
     }).join("");
-    boardAlt.innerHTML = '<div class="animate-fadeUp rounded-2xl border border-[var(--line)] bg-[var(--surface)] px-5 py-2 sm:px-6"><p class="py-3 text-[12px] text-[var(--muted)]">PH votes / HN points next to actual GitHub traction. Loud, thin proof is the launch-day vote-inflation tell.</p><ul class="divide-y divide-[var(--line)]">' + (list || '<li class="py-6 text-sm text-[var(--muted)]">No matched talk+proof pairs yet &mdash; this fills in as PH/Reddit tokens are added and HN posts link repos.</li>') + "</ul></div>";
+    boardAlt.innerHTML = '<div class="animate-fadeUp rounded-2xl border border-[var(--line)] bg-[var(--surface)] px-5 py-2 sm:px-6">' + panel + '<p class="py-3 text-[12px] text-[var(--muted)]">PH votes / HN points next to actual GitHub traction. Loud, thin proof is the launch-day vote-inflation tell.</p><ul class="divide-y divide-[var(--line)]">' + (list || '<li class="py-6 text-sm text-[var(--muted)]">No matched talk+proof pairs yet &mdash; this fills in as launches link their repos.</li>') + "</ul></div>";
+  }
+
+  function dayKey(tsMs) {
+    const d = new Date(tsMs);
+    return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
   }
 
   function renderNews() {
     const rows = DATA.raw.filter(i => i.scored === false);
-    const head = '<p class="py-3 text-[12px] text-[var(--muted)]">' + rows.length + ' coverage items — context around the launches, never scored. Newest-ish first as reported.</p>';
-    const list = rows.map((it, i) => {
-      const first = i === 0;
-      return '<li class="py-3.5 animate-fadeUp" style="animation-delay:' + Math.min(i, 14) * 30 + 'ms">'
-        + '<div class="flex items-baseline gap-2.5 sm:gap-3">'
-        + '<span class="w-6 shrink-0 text-right font-mono text-[11px] tabular-nums text-[var(--muted)]/70">' + String(i + 1).padStart(2, "0") + "</span>"
-        + '<a href="' + esc(it.url) + '" target="_blank" rel="noopener" class="min-w-0 flex-1 leading-snug break-words transition-colors hover:text-[var(--accent)] ' + (first ? "text-[15px] font-semibold" : "text-[14px] font-medium") + '">' + esc(it.title) + "</a>"
-        + '<span class="hidden sm:inline-flex shrink-0 ' + CHIP + ' text-[var(--muted)]">' + esc(it.sourceLabel || it.source) + "</span>"
-        + '<span class="w-10 shrink-0 text-right font-mono text-[11px] tabular-nums text-[var(--muted)]">' + agoStr(ILM.ageDaysOf(it.publishedAt, Date.now())) + "</span></div>"
-        + '<div class="mt-1.5 flex flex-wrap items-center gap-1.5 pl-8 sm:hidden">'
-        + '<span class="' + CHIP + ' text-[var(--muted)]">' + esc(it.sourceLabel || it.source) + "</span>"
-        + "</div></li>";
-    }).join("");
-    boardAlt.innerHTML = '<div class="animate-fadeUp rounded-2xl border border-[var(--line)] bg-[var(--surface)] px-5 py-2 sm:px-6">' + head + '<ul class="divide-y divide-[var(--line)]">' + (list || '<li class="py-6 text-sm text-[var(--muted)]">No coverage items yet.</li>') + "</ul></div>";
+    const nowMs = Date.now();
+    const todayKey = dayKey(nowMs);
+    const yestKey = dayKey(nowMs - 864e5);
+    const groups = { today: [], yesterday: [], earlier: [] };
+    rows.forEach(it => {
+      const t = Date.parse(it.publishedAt || "");
+      const k = isNaN(t) ? "" : dayKey(t);
+      if (k === todayKey) groups.today.push(it);
+      else if (k === yestKey) groups.yesterday.push(it);
+      else groups.earlier.push(it);
+    });
+    const headCount = rows.length + ' coverage items — context around the launches, never scored.';
+    const renderGroup = (label, arr, startIdx) => {
+      if (!arr.length) return "";
+      const lis = arr.map((it, j) => {
+        const i = startIdx + j;
+        const first = startIdx === 0 && j === 0;
+        return '<li class="py-3.5 animate-fadeUp" style="animation-delay:' + Math.min(i, 14) * 30 + 'ms">'
+          + '<div class="flex items-baseline gap-2.5 sm:gap-3">'
+          + '<span class="w-6 shrink-0 text-right font-mono text-[11px] tabular-nums text-[var(--muted)]/70">' + String(i + 1).padStart(2, "0") + "</span>"
+          + '<a href="' + esc(it.url) + '" target="_blank" rel="noopener" class="min-w-0 flex-1 leading-snug break-words transition-colors hover:text-[var(--accent)] ' + (first ? "text-[15px] font-semibold" : "text-[14px] font-medium") + '">' + esc(it.title) + "</a>"
+          + '<span class="hidden sm:inline-flex shrink-0 ' + CHIP + ' text-[var(--muted)]">' + esc(it.sourceLabel || it.source) + "</span>"
+          + '<span class="w-10 shrink-0 text-right font-mono text-[11px] tabular-nums text-[var(--muted)]">' + agoStr(ILM.ageDaysOf(it.publishedAt, Date.now())) + "</span></div>"
+          + '<div class="mt-1.5 flex flex-wrap items-center gap-1.5 pl-8 sm:hidden">'
+          + '<span class="' + CHIP + ' text-[var(--muted)]">' + esc(it.sourceLabel || it.source) + "</span>"
+          + "</div></li>";
+      }).join("");
+      return '<h3 class="mt-5 mb-1 text-[11px] font-bold uppercase tracking-[0.16em] text-[var(--muted)]">' + label + ' <span class="font-normal normal-case tracking-normal">(' + arr.length + ')</span></h3><ul class="divide-y divide-[var(--line)]">' + lis + "</ul>";
+    };
+    const body = renderGroup("Today", groups.today, 0)
+      + renderGroup("Yesterday", groups.yesterday, groups.today.length)
+      + renderGroup("Earlier", groups.earlier, groups.today.length + groups.yesterday.length);
+    boardAlt.innerHTML = '<div class="animate-fadeUp rounded-2xl border border-[var(--line)] bg-[var(--surface)] px-5 py-2 sm:px-6"><p class="py-3 text-[12px] text-[var(--muted)]">' + headCount + '</p>' + (body || '<p class="py-6 text-sm text-[var(--muted)]">No coverage items yet.</p>') + "</div>";
   }
 
   function srcGroup(it) {

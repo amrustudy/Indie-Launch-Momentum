@@ -222,6 +222,8 @@
       if (gh) { use = gh.momentum; proof = { ghId: gh.id, ghStars: gh.attention, starsPerDay: gh.perDay }; }
       if (it.source === "github_new") { use = it.momentum; talk = null; }
       var label = hypeLabel(talk, use);
+      // Verified Traction (Plan 4): buzz AND GitHub proof both at Rising+.
+      if (label === "Both loud and used") it.verifiedTraction = true;
       // Only meaningful hype signals surface (chips tab): loud, used, or both.
       // "Neither yet" items stay unlabelled instead of noise-tagging the board.
       var meaningful = (talk != null && talk >= BANDS.rising) || (use != null && use >= BANDS.rising) || (talk != null && use != null);
@@ -238,10 +240,18 @@
     return { raw: items, hist: hist, breakouts: breakouts, hype: hype, refs: refs };
   }
 
-  /* First-crossing receipts: momentum >= 85, date-pinned, merged by id. */
+  /* First-crossing receipts: momentum >= 85, date-pinned, merged by id.
+     Rolling 30-day window (Plan 4): entries older than the window by
+     firstPeak date are pruned on merge, keeping the log fresh and bounded. */
+  var RECEIPT_WINDOW_MS = 30 * 864e5;
+  function pruneReceipts(receipts, now, windowMs) {
+    var win = windowMs == null ? RECEIPT_WINDOW_MS : windowMs;
+    var cutoff = new Date(now - win).toISOString().slice(0, 10);
+    return (receipts || []).filter(function (r) { return !r.firstPeak || r.firstPeak >= cutoff; });
+  }
   function mergeReceipts(prev, scoredItems, now) {
     var byId = {};
-    (prev || []).forEach(function (r) { byId[r.id] = r; });
+    pruneReceipts(prev, now).forEach(function (r) { byId[r.id] = r; });
     var today = new Date(now).toISOString().slice(0, 10);
     scoredItems.forEach(function (it) {
       if (it.momentum == null || it.momentum < 85) return;
@@ -321,6 +331,7 @@
     followsMatch: followsMatch, crossRefsOf: crossRefsOf, ghSlugOfUrl: ghSlugOfUrl,
     hypeLabel: hypeLabel, applyHist: applyHist, build: build, mergeReceipts: mergeReceipts,
     githubQualityOk: githubQualityOk, sanitizePublic: sanitizePublic,
+    pruneReceipts: pruneReceipts, RECEIPT_WINDOW_MS: RECEIPT_WINDOW_MS,
     accountAgeDays: accountAgeDays, ownerFlag: ownerFlag,
     HIST_WRITE_MS: HIST_WRITE_MS, HIST_PACE_MS: HIST_PACE_MS, HIST_EXPIRE_MS: HIST_EXPIRE_MS,
   };

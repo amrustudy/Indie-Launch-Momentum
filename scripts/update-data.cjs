@@ -215,7 +215,7 @@ function publicSource(s) {
   };
 }
 function publicItem(it) {
-  return { id: it.id, source: it.source, sourceLabel: it.sourceLabel, title: it.title, url: it.url, momentum: it.momentum, band: it.band, attention: it.attention, attentionUnit: it.attentionUnit, velocityPerHour: it.velocityPerHour, perDay: it.perDay, crossSources: it.crossSources || [], hype: it.hype || null, publishedAt: it.publishedAt };
+  return { id: it.id, source: it.source, sourceLabel: it.sourceLabel, title: it.title, url: it.url, momentum: it.momentum, band: it.band, attention: it.attention, attentionUnit: it.attentionUnit, velocityPerHour: it.velocityPerHour, perDay: it.perDay, crossSources: it.crossSources || [], hype: it.hype || null, verifiedTraction: !!it.verifiedTraction, publishedAt: it.publishedAt };
 }
 
 main().catch((e) => { console.error("[update-data] fatal:", e.message); process.exit(1); });
