@@ -36,6 +36,15 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "gh:51bodila/all-uncensored-ai",
+    "title": "51bodila/all-uncensored-ai — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "source": "github_new",
+    "firstPeak": "2026-12-10",
+    "momentum": 95,
+    "lastPeak": "2026-12-10"
+  },
+  {
     "id": "gh:larpcity/larp",
     "title": "larpcity/larp — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
     "url": "https://github.com/larpcity/larp",
@@ -48,15 +57,6 @@
     "id": "gh:misakago/langcore-live2d-studio",
     "title": "Misakago/langcore-live2d-studio — Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
     "url": "https://github.com/Misakago/langcore-live2d-studio",
-    "source": "github_new",
-    "firstPeak": "2026-12-10",
-    "momentum": 94,
-    "lastPeak": "2026-12-10"
-  },
-  {
-    "id": "gh:51bodila/all-uncensored-ai",
-    "title": "51bodila/all-uncensored-ai — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "url": "https://github.com/51bodila/all-uncensored-ai",
     "source": "github_new",
     "firstPeak": "2026-12-10",
     "momentum": 94,
