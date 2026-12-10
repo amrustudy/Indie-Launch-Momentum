@@ -262,7 +262,8 @@
     "url": "https://dev.to/hacksore/instant-rollbacks-with-aws-amplify-5fbo",
     "source": "devto_launches",
     "firstPeak": "2026-12-10",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50825231",
@@ -440,6 +441,14 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "devto:5233402",
+    "title": "--- title: Building an LLM-powered translator with Spring Boot and Gemini published: true description: English-to-Darija translator ---",
+    "url": "https://dev.to/idrisophie/-title-building-an-llm-powered-translator-with-spring-boot-and-gemini-published-true-5832",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -598,6 +607,15 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "hn:50841026",
+    "title": "Gemini Transcribe 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-10",
+    "momentum": 88,
+    "lastPeak": "2026-12-10"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -698,15 +716,6 @@
     "title": "Bond — The AI manager for your work",
     "url": "https://www.producthunt.com/r/7YMQ3OX44BLXCB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
-    "firstPeak": "2026-12-10",
-    "momentum": 87,
-    "lastPeak": "2026-12-10"
-  },
-  {
-    "id": "hn:50841026",
-    "title": "Gemini Transcribe 1",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-    "source": "hn_front",
     "firstPeak": "2026-12-10",
     "momentum": 87,
     "lastPeak": "2026-12-10"
