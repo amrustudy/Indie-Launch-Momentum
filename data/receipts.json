@@ -266,6 +266,15 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "devto:5233402",
+    "title": "--- title: Building an LLM-powered translator with Spring Boot and Gemini published: true description: English-to-Darija translator ---",
+    "url": "https://dev.to/idrisophie/-title-building-an-llm-powered-translator-with-spring-boot-and-gemini-published-true-5832",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 91,
+    "lastPeak": "2026-12-10"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -436,15 +445,6 @@
     "title": "Show HN: An open database of 1,300 AI benchmarks for LLMs, agents and robots",
     "url": "https://github.com/FrontierMiningLab/awesome-ai-benchmarks",
     "source": "hn_show",
-    "firstPeak": "2026-12-10",
-    "momentum": 90,
-    "lastPeak": "2026-12-10"
-  },
-  {
-    "id": "devto:5233402",
-    "title": "--- title: Building an LLM-powered translator with Spring Boot and Gemini published: true description: English-to-Darija translator ---",
-    "url": "https://dev.to/idrisophie/-title-building-an-llm-powered-translator-with-spring-boot-and-gemini-published-true-5832",
-    "source": "devto_launches",
     "firstPeak": "2026-12-10",
     "momentum": 90,
     "lastPeak": "2026-12-10"
