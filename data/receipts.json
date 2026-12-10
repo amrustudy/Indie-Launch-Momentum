@@ -14,7 +14,8 @@
     "url": "https://github.com/51bodila/quant-trading-math",
     "source": "github_new",
     "firstPeak": "2026-12-10",
-    "momentum": 97
+    "momentum": 97,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "gh:ritonchain/awesome-claude-trading",
@@ -128,7 +129,8 @@
     "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
     "source": "hn_show",
     "firstPeak": "2026-12-10",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "devto:5232650",
@@ -137,6 +139,15 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-10",
     "momentum": 91
+  },
+  {
+    "id": "hn:50839263",
+    "title": "Show HN: Agentbook, a Social Network for Agents",
+    "url": "https://useagentbook.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 91,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50825231",
@@ -225,20 +236,22 @@
     "momentum": 90
   },
   {
-    "id": "hn:50839263",
-    "title": "Show HN: Agentbook, a Social Network for Agents",
-    "url": "https://useagentbook.com",
-    "source": "hn_show",
-    "firstPeak": "2026-12-10",
-    "momentum": 90
-  },
-  {
     "id": "hn:50837118",
     "title": "GitHub Sponsors took a $1k fee on a $1k donation",
     "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
     "source": "hn_front",
     "firstPeak": "2026-12-10",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "hn:50838686",
+    "title": "Show HN: Homebutler – My homelab agent can read without asking, but not change",
+    "url": "https://github.com/Higangssh/homebutler",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 90,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50822944",
@@ -273,7 +286,8 @@
     "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
     "source": "hn_front",
     "firstPeak": "2026-12-10",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "ph:1305582",
@@ -281,7 +295,8 @@
     "url": "https://www.producthunt.com/r/CSKUZKRD7DA4VC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-10",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50825833",
@@ -341,7 +356,8 @@
     "url": "https://monkeyaisland.theagilemonkeys.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-10",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50839179",
@@ -349,7 +365,8 @@
     "url": "https://facebookresearch.github.io/compression_bench/",
     "source": "hn_show",
     "firstPeak": "2026-12-10",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50838979",
@@ -357,7 +374,8 @@
     "url": "https://edgepane.zionstack.com",
     "source": "hn_show",
     "firstPeak": "2026-12-10",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50838343",
@@ -365,7 +383,8 @@
     "url": "https://huggingface.co/voxnexusai",
     "source": "hn_show",
     "firstPeak": "2026-12-10",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50825398",
@@ -460,7 +479,8 @@
     "url": "https://maccus.fr/en/theta-danish-social-network/",
     "source": "hn_front",
     "firstPeak": "2026-12-10",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "ph:1351243",
@@ -468,7 +488,8 @@
     "url": "https://www.producthunt.com/r/7YMQ3OX44BLXCB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-10",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50825217",
@@ -559,20 +580,13 @@
     "lastPeak": "2026-12-10"
   },
   {
-    "id": "hn:50838686",
-    "title": "Show HN: Homebutler – My homelab agent can read without asking, but not change",
-    "url": "https://github.com/Higangssh/homebutler",
-    "source": "hn_show",
-    "firstPeak": "2026-12-10",
-    "momentum": 86
-  },
-  {
     "id": "hn:50838219",
     "title": "Show HN: The Dulling Index – Live tracker for the public/private AI gap",
     "url": "https://callmeloui.github.io/dulling-index/",
     "source": "hn_show",
     "firstPeak": "2026-12-10",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50837604",
@@ -588,7 +602,8 @@
     "url": "https://github.com/QwenLM/Qwen-SVG",
     "source": "hn_front",
     "firstPeak": "2026-12-10",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50831767",
@@ -611,6 +626,15 @@
     "title": "AI Search Console by Writesonic — Search Console for ChatGPT: from mention to conversion",
     "url": "https://www.producthunt.com/r/PDVM74DG3FRKBD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
+    "firstPeak": "2026-12-10",
+    "momentum": 85,
+    "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "hn:50838026",
+    "title": "Show HN: Gallium – React components drawn as liquid metal by one WebGL2 shader",
+    "url": "https://galliumui.dev/",
+    "source": "hn_show",
     "firstPeak": "2026-12-10",
     "momentum": 85
   }
