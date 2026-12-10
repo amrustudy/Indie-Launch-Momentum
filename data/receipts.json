@@ -984,6 +984,14 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "hn:50843712",
+    "title": "GitLab Pushes a Prompt Injection to Every Instance",
+    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-10",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
