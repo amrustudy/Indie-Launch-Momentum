@@ -491,6 +491,15 @@
     "url": "https://news.ycombinator.com/item?id=50840628",
     "source": "hn_show",
     "firstPeak": "2026-12-10",
+    "momentum": 90,
+    "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "devto:5233597",
+    "title": "A Wallet Is Not a Risk Score: The Hidden Story Behind Every USDT Transaction",
+    "url": "https://dev.to/trontron/a-wallet-is-not-a-risk-score-the-hidden-story-behind-every-usdt-transaction-4nml",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
     "momentum": 90
   },
   {
