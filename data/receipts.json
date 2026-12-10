@@ -549,6 +549,24 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "devto:5233724",
+    "title": "How to find what users complain about in any iOS app: mine 1-2 star App Store reviews with Python",
+    "url": "https://dev.to/bamodjak/how-to-find-what-users-complain-about-in-any-ios-app-mine-1-2-star-app-store-reviews-with-python-3nb0",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 90,
+    "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "devto:5233709",
+    "title": "The phone said $98 was owed. The dashboard said $28. The phone was counting a finished order.",
+    "url": "https://dev.to/matthew_douglas_2fa684680/the-phone-said-98-was-owed-the-dashboard-said-28-the-phone-was-counting-a-finished-order-1f0b",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 90,
+    "lastPeak": "2026-12-10"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -628,22 +646,6 @@
     "firstPeak": "2026-12-10",
     "momentum": 89,
     "lastPeak": "2026-12-10"
-  },
-  {
-    "id": "devto:5233724",
-    "title": "How to find what users complain about in any iOS app: mine 1-2 star App Store reviews with Python",
-    "url": "https://dev.to/bamodjak/how-to-find-what-users-complain-about-in-any-ios-app-mine-1-2-star-app-store-reviews-with-python-3nb0",
-    "source": "devto_launches",
-    "firstPeak": "2026-12-10",
-    "momentum": 89
-  },
-  {
-    "id": "devto:5233709",
-    "title": "The phone said $98 was owed. The dashboard said $28. The phone was counting a finished order.",
-    "url": "https://dev.to/matthew_douglas_2fa684680/the-phone-said-98-was-owed-the-dashboard-said-28-the-phone-was-counting-a-finished-order-1f0b",
-    "source": "devto_launches",
-    "firstPeak": "2026-12-10",
-    "momentum": 89
   },
   {
     "id": "devto:5233708",
