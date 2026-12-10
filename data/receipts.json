@@ -695,6 +695,15 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "hn:50841026",
+    "title": "Gemini Transcribe 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-10",
+    "momentum": 87,
+    "lastPeak": "2026-12-10"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -863,15 +872,6 @@
     "id": "hn:50840859",
     "title": "What 490k people told Anthropic they want from AI",
     "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-10",
-    "momentum": 85,
-    "lastPeak": "2026-12-10"
-  },
-  {
-    "id": "hn:50841026",
-    "title": "Gemini Transcribe 1",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
     "source": "hn_front",
     "firstPeak": "2026-12-10",
     "momentum": 85,
