@@ -347,6 +347,15 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "devto:5233918",
+    "title": "Claude Code deleted a cloud project on its own — the audit log said the human did it",
+    "url": "https://dev.to/ramdai_bista/claude-code-deleted-a-cloud-project-on-its-own-the-audit-log-said-the-human-did-it-3mhd",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 91,
+    "lastPeak": "2026-12-10"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -648,15 +657,6 @@
     "lastPeak": "2026-12-10"
   },
   {
-    "id": "devto:5233918",
-    "title": "Claude Code deleted a cloud project on its own — the audit log said the human did it",
-    "url": "https://dev.to/ramdai_bista/claude-code-deleted-a-cloud-project-on-its-own-the-audit-log-said-the-human-did-it-3mhd",
-    "source": "devto_launches",
-    "firstPeak": "2026-12-10",
-    "momentum": 90,
-    "lastPeak": "2026-12-10"
-  },
-  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -864,7 +864,8 @@
     "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
     "source": "hn_front",
     "firstPeak": "2026-12-10",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50825398",
