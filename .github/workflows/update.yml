@@ -42,12 +42,18 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           # GitHub drops most */10 schedule slots, so each successful run
-          # dispatches the next one. Guard: only chain while the newest
-          # update-data run is fresh (< 25 min) and this run succeeded —
-          # a dead chain is revived by the */30 schedule backstop, and a
-          # manual disable (workflow toggled off) stops the chain for good.
-          # concurrency group serializes dispatches (no runaway loops).
-          sleep 90
+          # dispatches the next one. Cadence guard: sleep until this run
+          # is ~10 minutes old before dispatching (without this the chain
+          # fired every ~2 min in the 2026-12-10 debut — run time + 90s).
+          # Freshness guard: only chain while the newest update-data run
+          # is < 25 min old — a dead chain is revived by the */30 schedule
+          # backstop, and a manually disabled workflow stays disabled.
+          # concurrency group serializes dispatches (no parallel loops).
+          STARTED=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" --jq .created_at)
+          NOW0=$(date -u +%s)
+          THEN0=$(date -u -d "$STARTED" +%s 2>/dev/null || date -u -j -f "%Y-%m-%dT%H:%M:%SZ" "$STARTED" +%s)
+          WAIT=$((600 - (NOW0 - THEN0)))
+          if [ "$WAIT" -gt 30 ]; then echo "pacing: waiting ${WAIT}s to reach ~10-min cadence"; sleep "$WAIT"; fi
           LATEST=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/update.yml/runs?per_page=5" --jq '[.workflow_runs[] | select(.name=="update-data")] | first | .created_at')
           if [ -z "$LATEST" ] || [ "$LATEST" = "null" ]; then echo "no prior runs found; not chaining"; exit 0; fi
           NOW=$(date -u +%s)
