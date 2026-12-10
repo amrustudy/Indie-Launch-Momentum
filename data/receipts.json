@@ -253,7 +253,8 @@
     "url": "https://dev.to/satyamsahu671/best-tools-when-human-code-review-cant-keep-up-with-ai-generated-code-2027-270p",
     "source": "devto_launches",
     "firstPeak": "2026-12-10",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50825231",
@@ -864,6 +865,7 @@
     "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
     "source": "hn_front",
     "firstPeak": "2026-12-10",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-10"
   }
 ]
