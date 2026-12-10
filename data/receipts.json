@@ -365,6 +365,15 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "devto:5233999",
+    "title": "JDK,JRE,JVM",
+    "url": "https://dev.to/shanmugapriyabalasubramaniyan/jdkjrejvm-41n6",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 91,
+    "lastPeak": "2026-12-10"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -666,12 +675,13 @@
     "lastPeak": "2026-12-10"
   },
   {
-    "id": "devto:5233999",
-    "title": "JDK,JRE,JVM",
-    "url": "https://dev.to/shanmugapriyabalasubramaniyan/jdkjrejvm-41n6",
-    "source": "devto_launches",
+    "id": "hn:50842707",
+    "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+    "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+    "source": "hn_front",
     "firstPeak": "2026-12-10",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50822944",
@@ -871,15 +881,6 @@
     "title": "Show HN: Kage Gate – AST sanitizer and SAST non-suppression gate for LLM audits",
     "url": "https://github.com/phobetor-ops/kage-gate",
     "source": "hn_show",
-    "firstPeak": "2026-12-10",
-    "momentum": 88,
-    "lastPeak": "2026-12-10"
-  },
-  {
-    "id": "hn:50842707",
-    "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-    "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-    "source": "hn_front",
     "firstPeak": "2026-12-10",
     "momentum": 88,
     "lastPeak": "2026-12-10"
