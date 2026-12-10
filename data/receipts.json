@@ -513,6 +513,15 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "devto:5233632",
+    "title": "The Crypto You Receive Has a History: Why Checking USDT Before Accepting It Matters",
+    "url": "https://dev.to/cryptolady/the-crypto-you-receive-has-a-history-why-checking-usdt-before-accepting-it-matters-457m",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 90,
+    "lastPeak": "2026-12-10"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -576,9 +585,9 @@
     "lastPeak": "2026-12-10"
   },
   {
-    "id": "devto:5233632",
-    "title": "The Crypto You Receive Has a History: Why Checking USDT Before Accepting It Matters",
-    "url": "https://dev.to/cryptolady/the-crypto-you-receive-has-a-history-why-checking-usdt-before-accepting-it-matters-457m",
+    "id": "devto:5233615",
+    "title": "\"It worked in the AWS CLI\" does not confirm the API: the gaps between AI knowledge, the docs, the AWS CLI, and the real API",
+    "url": "https://dev.to/aws-builders/it-worked-in-the-aws-cli-does-not-confirm-the-api-the-gaps-between-ai-knowledge-the-docs-the-47ad",
     "source": "devto_launches",
     "firstPeak": "2026-12-10",
     "momentum": 89
