@@ -130,8 +130,6 @@
   .srcchip { transition: transform 120ms var(--ease-out, cubic-bezier(0.23,1,0.32,1)), color 150ms ease, border-color 150ms ease, background-color 150ms ease; }
   .srcchip[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); color: var(--text); font-weight: 600; }
   .shareBtn { transition: transform 120ms var(--ease-out, cubic-bezier(0.23,1,0.32,1)), color 150ms ease; }
-  .about-dialog { background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 20px; padding: 0; max-width: min(640px, 92vw); max-height: 88vh; box-shadow: var(--shadow-lift); }
-  .about-dialog::backdrop { background: rgba(0, 0, 0, 0.55); backdrop-filter: blur(3px); }
   .tabbtn, #themeBtn { transition: transform 120ms var(--ease-out, cubic-bezier(0.23,1,0.32,1)), color 150ms ease, background-color 150ms ease; }
   body.no-enter .animate-fadeUp { animation: none !important; }
 
@@ -295,43 +293,21 @@
 <footer class="mt-8 border-t border-[var(--line)]">
   <div class="mx-auto flex max-w-7xl flex-wrap items-start justify-between gap-6 px-4 py-8 text-[13px] text-[var(--muted)] sm:px-6">
     <div class="max-w-xl">
-      <p class="font-semibold text-[var(--text)]">What is climbing right now, measured honestly.</p>
+      <nav class="flex gap-4 text-[12px] font-semibold" aria-label="Footer">
+        <a class="underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--text)] transition-colors" href="about/">About</a>
+        <a class="underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--text)] transition-colors" href="tools/">Tools</a>
+      </nav>
+      <p class="mt-1.5 font-semibold text-[var(--text)]">What is climbing right now, measured honestly.</p>
       <p class="mt-1.5">Every launch is scored 0&ndash;100 by momentum per hour against today&rsquo;s other launches &mdash; votes and points next to real GitHub traction, refreshed every 10 minutes. Follow a topic above and matching launches highlight for you.</p>
     </div>
     <div class="flex flex-col items-start gap-1.5 sm:items-end">
       <a class="underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--text)]" href="feeds/rss.xml">rss feed</a>
-      <button id="aboutBtn" type="button" class="underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--text)] transition-colors cursor-pointer">About</button>
       <p>code MIT &middot; data <a class="underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--text)] transition-colors" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> &middot; Created with Love</p>
       <p class="max-w-[280px] text-[11px] leading-relaxed sm:text-right">Indie Launch Momentum&rsquo;s own data files are licensed under CC BY 4.0: you can reuse them, including commercially, if you credit Indie Launch Momentum with a link.</p>
     </div>
   </div>
 </footer>
 
-<dialog id="aboutDialog" class="about-dialog" aria-labelledby="aboutTitle">
-  <div class="relative p-6 sm:p-8" style="overflow-y:auto;max-height:88vh">
-    <button id="aboutClose" type="button" aria-label="Close" class="absolute right-4 top-4 grid size-8 place-items-center rounded-lg border border-[var(--line)] text-[var(--muted)] transition-colors hover:text-[var(--text)] cursor-pointer">&times;</button>
-    <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">About</p>
-    <h2 id="aboutTitle" class="mt-2 text-2xl font-extrabold tracking-tight">What&rsquo;s climbing, without the noise.</h2>
-    <p class="mt-3 text-[14px] leading-relaxed text-[var(--muted)]">Indie Launch Momentum is a free board for people who build and launch independent products. Every 10 minutes it checks what launched on Show HN, Product Hunt, GitHub and dev.to — then ranks what is actually picking up speed right now, not what was loudest yesterday.</p>
-
-    <h3 class="mt-6 text-[15px] font-bold">What you get here</h3>
-    <ul class="mt-2 list-disc space-y-1.5 pl-5 text-[14px] leading-relaxed text-[var(--muted)]">
-      <li><strong class="text-[var(--text)]">Early signals:</strong> launches ranked by momentum per hour, hours before daily leaderboards settle.</li>
-      <li><strong class="text-[var(--text)]">Hype vs proof:</strong> launch-day votes and points shown next to real GitHub traction, so inflated buzz is easy to spot.</li>
-      <li><strong class="text-[var(--text)]">Receipts:</strong> the moment a launch crosses into breakout territory is pinned with its date — claims stay checkable.</li>
-      <li><strong class="text-[var(--text)]">Your topics only:</strong> follow what you care about and matching launches highlight instantly. No account, nothing to sign up for.</li>
-    </ul>
-
-    <h3 class="mt-6 text-[15px] font-bold">How to read the board</h3>
-    <p class="mt-2 text-[14px] leading-relaxed text-[var(--muted)]">Scores run 0&ndash;100 and are <em>relative to today</em>: 90+ is a breakout, 75+ rising, 50+ warming. A score answers &ldquo;who is moving right now?&rdquo; — not &ldquo;who is biggest?&rdquo; Product Hunt resets daily (midnight Pacific), so launch-day numbers move fast by design.</p>
-
-    <h3 class="mt-6 text-[15px] font-bold">Using our data</h3>
-    <p class="mt-2 text-[14px] leading-relaxed text-[var(--muted)]">Indie Launch Momentum&rsquo;s own data files are licensed under <a class="underline decoration-[var(--line)] underline-offset-2" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>: you can reuse them, including commercially, if you credit Indie Launch Momentum with a link. Numbers are as reported by each source when checked; outbound links always go to the original source.</p>
-
-    <h3 class="mt-6 text-[15px] font-bold">Get involved</h3>
-    <p class="mt-2 text-[14px] leading-relaxed text-[var(--muted)]">Subscribe via <a class="underline decoration-[var(--line)] underline-offset-2" href="feeds/rss.xml">RSS</a>, <a class="underline decoration-[var(--line)] underline-offset-2" href="https://github.com/amrustudy/Indie-Launch-Momentum/issues/new?template=submit_launch.yml" target="_blank" rel="noopener">submit your launch</a>, or send feedback on GitHub. Maker? See how your launch is doing before the daily lists catch up.</p>
-  </div>
-</dialog>
 
 <script>
 /* SNAPSHOT:BEGIN — data/latest.json baked in as a fallback, so this file still
@@ -422,22 +398,26 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-09T23:59:48.254Z","niche":"indie-l
   const CHIP = 'inline-flex items-center gap-1.5 rounded-full bg-[var(--surface2,var(--line))] px-2 py-0.5 text-[11px] leading-4';
   function chip(txt) { return '<span class="' + CHIP + ' text-[var(--muted)]">' + txt + "</span>"; }
 
+  /* Growth chip: fixed slot (always first after the attention chip), light
+     weight, coloured by direction; visit deltas reuse the same slot look. */
   function deltaChip(d, visit) {
-    const cls = d >= 0 ? "up" : "down";
-    const tip = visit ? "since your last visit" : "per day, from history";
-    return '<i class="' + cls + ' font-semibold not-italic" title="' + tip + '">' + (d >= 0 ? "&#9650;" : "&#9660;") + Math.abs(d) + (visit ? "" : "%/day") + "</i>";
+    const tip = visit ? "since your last visit" : "growth per day, from history";
+    const color = d >= 0 ? "var(--up)" : "var(--down)";
+    const txt = (d >= 0 ? "&#9650;" : "&#9660;") + Math.abs(d) + (visit ? "" : "%/day");
+    return '<span class="' + CHIP + ' font-normal" style="color:' + color + '" title="' + tip + '">' + txt + "</span>";
   }
 
-  function chips(it, compact) {
+  function chips(it, compact, visitChip) {
     const bits = [];
     bits.push('<span class="' + CHIP + ' text-[var(--muted)]"><i class="size-1.5 rounded-full" style="background:var(--muted)"></i>' + esc(it.sourceLabel || it.source) + "</span>");
     if (it.attention != null) bits.push(chip(fmt(it.attention) + " " + esc(it.attentionUnit || "") + (it.ageDays != null && !compact ? " &middot; " + agoStr(it.ageDays) : "")));
+    if (it.grow != null) bits.push(deltaChip(it.grow, false));
+    if (visitChip) bits.push(visitChip);
     if (it.velocityPerHour != null) bits.push(chip(fmt(Math.round(it.velocityPerHour * 10) / 10) + "/hr"));
     else if (it.perDay != null) bits.push(chip("~" + fmt(it.perDay) + "/day"));
     if (it.crossSources && it.crossSources.length) bits.push(chip("also on: " + it.crossSources.length + " source" + (it.crossSources.length > 1 ? "s" : "")));
     if (it.hype && it.hype.label) bits.push(chip(esc(it.hype.label)));
     if (it.d24 != null) bits.push(chip((it.est ? "~" : "+") + fmt(it.d24) + "/day"));
-    if (it.grow != null) bits.push(deltaChip(it.grow, false));
     if (it.extra && it.extra.comments) bits.push(chip(fmt(it.extra.comments) + " comments"));
     if (it.demo) bits.push('<span class="' + CHIP + ' bg-violet-500/15 text-violet-500 dark:text-violet-300">demo</span>');
     bits.push('<button type="button" class="shareBtn ' + CHIP + ' text-[var(--muted)] hover:text-[var(--accent)] cursor-pointer" data-url="' + esc(it.url) + '" data-title="' + esc(it.title) + '" data-momentum="' + (it.momentum != null ? it.momentum : "") + '" aria-label="Share this launch">Share</button>');
@@ -473,7 +453,7 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-09T23:59:48.254Z","niche":"indie-l
       + (it.momentum != null ? ringBlock(it, false) : '<div class="grid size-14 shrink-0 place-items-center rounded-xl border border-[var(--line)] text-[var(--muted)]"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="size-5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg></div>')
       + '<a href="' + esc(it.url) + '" target="_blank" rel="noopener" class="line-clamp-2 text-[14.5px] font-semibold leading-snug tracking-[-0.01em] transition-colors hover:text-[var(--accent)]">' + esc(it.title) + "</a>"
       + "</div>"
-      + '<div class="mt-3 flex flex-wrap items-center gap-1.5">' + chips(it, false) + (dVisit ? " " + deltaChip(dVisit, true) : "")
+      + '<div class="mt-3 flex flex-wrap items-center gap-1.5">' + chips(it, false, dVisit != null ? deltaChip(dVisit, true) : "")
       + (followed ? '<span class="' + CHIP + ' text-[var(--accent)]">followed</span>' : "") + "</div>"
       + "</article>";
   }
@@ -729,6 +709,10 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-09T23:59:48.254Z","niche":"indie-l
     board.innerHTML = items.map(card).join("") || emptyPanel(
       srcFilter !== "all" ? "Nothing from " + (SRC_NAMES[srcFilter] || srcFilter) + " right now." : (tab === "rising" ? "Nothing over 75 right now." : "No launches from the last 24h yet."),
       srcFilter !== "all" ? "Try another source above — the next cron run (every 10 min) will move the board." : "The next cron run (every 10 min) will move the board.");
+    /* Fresh cards are born at 0; refill instantly on re-renders (no-enter
+       latch means no animation replays — this fixes rings resetting to 0
+       after tab/filter switches). */
+    animateCards();
   }
 
   /* ---------- motion: rings + count-up ---------- */
@@ -770,14 +754,6 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-09T23:59:48.254Z","niche":"indie-l
     try { localStorage.setItem("ilm-sort", sortMode); } catch (err) {}
     if (DATA) render();
   });
-
-  /* ---------- about dialog ---------- */
-  const aboutDialog = $("#aboutDialog");
-  const aboutBtn = $("#aboutBtn");
-  if (aboutBtn && aboutDialog) aboutBtn.addEventListener("click", () => { if (typeof aboutDialog.showModal === "function") aboutDialog.showModal(); });
-  const aboutClose = $("#aboutClose");
-  if (aboutClose && aboutDialog) aboutClose.addEventListener("click", () => aboutDialog.close());
-  if (aboutDialog) aboutDialog.addEventListener("click", e => { if (e.target === aboutDialog) aboutDialog.close(); });
 
   /* ---------- share (X intent, clipboard fallback) ---------- */
   document.addEventListener("click", async e => {

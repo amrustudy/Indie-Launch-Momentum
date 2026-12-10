@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About &amp; How To | Indie Launch Momentum</title>
+<meta name="description" content="What Indie Launch Momentum is, how to read the board, follow launches, and reuse the data under CC BY 4.0.">
+<meta property="og:title" content="About — Indie Launch Momentum">
+<meta property="og:description" content="What&rsquo;s climbing on Show HN, Product Hunt, GitHub and dev.to right now — and how to use the board.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<script data-goatcounter="https://momentum.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style>
+  :root{--bg:#f7f7f5;--surface:#fff;--surface2:#f1f1ee;--line:#e5e5e1;--text:#1c1917;--muted:#57534e;--accent:#d97706;--accent-soft:rgba(217,119,6,.10)}
+  @media (prefers-color-scheme:dark){:root{--bg:#0a0e13;--surface:#121922;--surface2:#1a232e;--line:#212b36;--text:#f1f5f9;--muted:#94a3b8;--accent:#f59e0b;--accent-soft:rgba(245,158,11,.14)}}
+  *{box-sizing:border-box}
+  body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.55;margin:0;background:var(--bg);color:var(--text)}
+  header{position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(8px)}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px}
+  .bar{display:flex;align-items:center;gap:12px;height:60px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font-weight:700;font-size:15px}
+  .mark{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#fbbf24,#ef4444);color:#fff;font-weight:900}
+  nav.main{margin-left:auto;display:flex;gap:16px;font-size:13px}
+  nav.main a{color:var(--muted);text-decoration:none} nav.main a:hover{color:var(--text);text-decoration:underline}
+  main{max-width:860px;margin:0 auto;padding:28px 20px 8px}
+  h1{font-size:28px;letter-spacing:-.01em;margin:6px 0 4px}
+  h2{font-size:19px;margin:28px 0 6px} h3{font-size:16px;margin:20px 0 4px}
+  p,li{color:var(--muted)} strong{color:var(--text)} a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+  .eyebrow{font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+  .tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:22px 0 4px;overflow-x:auto}
+  .tabs button{appearance:none;border:0;background:none;padding:10px 14px;font-size:14px;font-weight:600;color:var(--muted);cursor:pointer;border-radius:10px 10px 0 0;white-space:nowrap}
+  .tabs button[aria-selected="true"]{color:var(--text);box-shadow:inset 0 -2px 0 var(--accent)}
+  .panel[hidden]{display:none}
+  .card{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:16px 20px;margin:14px 0}
+  footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 30px;font-size:13px;color:var(--muted)}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="../"><span class="mark" aria-hidden="true">↯</span> Indie Launch Momentum</a>
+    <nav class="main" aria-label="Site">
+      <a href="../">Board</a>
+      <a href="../tools/">Tools</a>
+      <a href="../daily/">Daily archive</a>
+      <a href="../feeds/rss.xml">RSS</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <p class="eyebrow">About</p>
+  <h1>What&rsquo;s climbing, without the noise.</h1>
+  <p>Indie Launch Momentum is a free board for people who build and launch independent products. Every 10 minutes it checks what launched on Show HN, Product Hunt, GitHub and dev.to — then ranks what is actually picking up speed right now, not what was loudest yesterday.</p>
+
+  <div class="tabs" role="tablist" aria-label="About sections">
+    <button type="button" role="tab" id="tab-about" aria-selected="true" aria-controls="panel-about" data-panel="panel-about">About</button>
+    <button type="button" role="tab" id="tab-howto" aria-selected="false" aria-controls="panel-howto" data-panel="panel-howto">How To</button>
+  </div>
+
+  <section class="panel" id="panel-about" role="tabpanel" aria-labelledby="tab-about">
+    <h2>What you get here</h2>
+    <ul>
+      <li><strong>Early signals:</strong> launches ranked by momentum per hour, hours before daily leaderboards settle.</li>
+      <li><strong>Hype vs proof:</strong> launch-day votes and points shown next to real GitHub traction, so inflated buzz is easy to spot.</li>
+      <li><strong>Receipts:</strong> the moment a launch crosses into breakout territory is pinned with its date — claims stay checkable.</li>
+      <li><strong>Your topics only:</strong> follow what you care about and matching launches highlight instantly. No account, nothing to sign up for.</li>
+    </ul>
+
+    <h2>How to read the board</h2>
+    <p>Scores run 0–100 and are <em>relative to today</em>: 90+ is a breakout, 75+ rising, 50+ warming. A score answers “who is moving right now?” — not “who is biggest?” Product Hunt resets daily (midnight Pacific), so launch-day numbers move fast by design.</p>
+
+    <h2>Using our data</h2>
+    <p>Indie Launch Momentum&rsquo;s own data files are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>: you can reuse them, including commercially, if you credit Indie Launch Momentum with a link. Numbers are as reported by each source when checked; outbound links always go to the original source.</p>
+
+    <h2>Get involved</h2>
+    <p>Subscribe via <a href="../feeds/rss.xml">RSS</a> or the email form on the <a href="../">board</a>, <a href="https://github.com/amrustudy/Indie-Launch-Momentum/issues/new?template=submit_launch.yml" target="_blank" rel="noopener">submit your launch</a>, or send feedback on GitHub. Maker? See how your launch is doing before the daily lists catch up.</p>
+  </section>
+
+  <section class="panel" id="panel-howto" role="tabpanel" aria-labelledby="tab-howto" hidden>
+    <h2>The tabs <span class="meta">(under the stats on the board)</span></h2>
+    <p>Each tab re-filters the same board — the numbers never change, only what&rsquo;s shown:</p>
+    <ul>
+      <li><strong>Rising</strong> — momentum ≥75, today&rsquo;s escapees.</li>
+      <li><strong>Fresh 24h</strong> — launched in the last 24 hours.</li>
+      <li><strong>All</strong> — every scored launch, hottest first.</li>
+      <li><strong>Breakouts</strong> — the same product picked up on 2+ sources at once.</li>
+      <li><strong>Hype check</strong> — talk vs. proof: e.g. a launch with 400 PH votes but only 12 GitHub stars reads <em>“Loud, thin proof”</em>; one with huge GitHub traction and little buzz reads <em>“Used a lot, hardly talked about.”</em> It&rsquo;s our lie detector for launch-day vote inflation.</li>
+      <li><strong>News</strong> — unscored coverage (TechCrunch, Lobsters, Mastodon) for context.</li>
+      <li><strong>Receipts</strong> — the “called it” log: when a launch first crosses momentum 85 its date is pinned forever, so early-spot claims stay checkable.</li>
+    </ul>
+
+    <h2>Filters, sort &amp; share</h2>
+    <ul>
+      <li><strong>Source chips</strong> (All sources / Show HN / Product Hunt / GitHub / dev.to, with live counts) — show only one source&rsquo;s launches; your choice is remembered.</li>
+      <li><strong>Sort</strong> — Momentum (default), Newest, or Most discussed (by comment count).</li>
+      <li><strong>Share</strong> — the button on every card posts to X with momentum-prefilled text, or copies the launch link.</li>
+    </ul>
+
+    <h2>Followed launches</h2>
+    <p>At the top-right of the board is the <strong>follow box</strong> (placeholder: <em>follow: waitlist|boilerplate</em>). Type keywords separated by <code>|</code> — for example <code>saas|invoice|chrome extension</code> — and every launch whose title or URL matches gets an amber ring and a <strong>followed</strong> chip, instantly as you type. It&rsquo;s saved only in your browser; clear the box to turn it off.</p>
+    <p>You&rsquo;ll also see small growth chips like <strong>▲7%/day</strong> — attention growth per day from our hourly readings (▲ growing, ▼ shrinking; young launches can show big percentages). Numbers like <strong>58.9/hr</strong> are the same idea absolute: votes/points per hour right now.</p>
+    <p><strong>While you were away:</strong> if followed launches gain momentum since your last visit, a banner under the hero lists them. Nothing matches? The banner correctly stays hidden.</p>
+
+    <h2>More on this site</h2>
+    <ul>
+      <li><strong><a href="../daily/">Daily archive</a></strong> — a frozen top-50 page for every day.</li>
+      <li><strong>Per-launch pages</strong> — every top launch has its own page (momentum, proof, receipt date) — use “Details &amp; proof” from the digest email or share links.</li>
+      <li><strong><a href="../tools/">Launch tools</a></strong> — Product Hunt day-end countdown + votes/hour calculator, and a Show HN checklist.</li>
+      <li><strong>Subscribe</strong> — email form on the board (weekly digest) or <a href="../feeds/rss.xml">RSS</a> for the live top-30.</li>
+      <li><strong>Submit your launch</strong> — <a href="https://github.com/amrustudy/Indie-Launch-Momentum/issues/new?template=submit_launch.yml" target="_blank" rel="noopener">open an issue</a>; listings are curated and never pay-to-play.</li>
+    </ul>
+
+    <h2>Good to know</h2>
+    <ul>
+      <li>Product Hunt resets at midnight Pacific — scores re-rank daily by design (they answer “who is moving today”, not “who is biggest”).</li>
+      <li>Numbers are as each source reported them when we checked; the outbound link is always the source of truth.</li>
+      <li>Data is <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> — reuse freely with credit + link.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="../">Board</a> · <a href="../tools/">Tools</a> · <a href="../daily/">Daily archive</a> · <a href="../feeds/rss.xml">RSS</a> · code MIT · data <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Created with Love</p>
+    <p>Indie Launch Momentum&rsquo;s own data files are licensed under CC BY 4.0: you can reuse them, including commercially, if you credit Indie Launch Momentum with a link.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  function activate(tab) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      document.getElementById(t.getAttribute("data-panel")).hidden = !on;
+    });
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener("click", function () { activate(t); });
+    t.addEventListener("keydown", function (e) {
+      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+      e.preventDefault();
+      var next = tabs[(i + (e.key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length];
+      activate(next); next.focus();
+    });
+  });
+  /* Deep link: /about/#howto opens the How To tab. */
+  if (location.hash === "#howto") activate(document.getElementById("tab-howto"));
+})();
+</script>
+</body>
+</html>
