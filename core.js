@@ -1,8 +1,7 @@
 /* core.js — isomorphic scoring engine (Node + browser).
-   Percentile momentum ported from the upcurrent.dev pattern, adapted for
-   indie launches: per-HOUR velocity for engagement sources (launch cycles
-   are hours, not days), GitHub stars/day kept as the velocity/proof track.
-   No dependencies, no I/O. */
+   Percentile momentum, adapted for indie launches: per-HOUR velocity for
+   engagement sources (launch cycles are hours, not days), GitHub
+   stars/day kept as the velocity/proof track. No dependencies, no I/O. */
 (function (global) {
   "use strict";
 

@@ -19,7 +19,7 @@
   .wrap{max-width:860px;margin:0 auto;padding:0 20px}
   .bar{display:flex;align-items:center;gap:12px;height:60px}
   .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font-weight:700;font-size:15px}
-  .mark{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#fbbf24,#ef4444);color:#fff;font-weight:900}
+  .mark{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff}
   nav.main{margin-left:auto;display:flex;gap:16px;font-size:13px}
   nav.main a{color:var(--muted);text-decoration:none} nav.main a:hover{color:var(--text);text-decoration:underline}
   main{max-width:860px;margin:0 auto;padding:28px 20px 8px}
@@ -39,7 +39,7 @@
 <body>
 <header>
   <div class="wrap bar">
-    <a class="logo" href="../"><span class="mark" aria-hidden="true">↯</span> Indie Launch Momentum</a>
+    <a class="logo" href="../"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M13 2 4.5 13.5h6L11 22l8.5-11.5h-6L13 2Z"/></svg></span> Indie Launch Momentum</a>
     <nav class="main" aria-label="Site">
       <a href="../">Board</a>
       <a href="../tools/">Tools</a>
@@ -110,6 +110,22 @@
     <p>At the top-right of the board is the <strong>follow box</strong> (placeholder: <em>follow: waitlist|boilerplate</em>). Type keywords separated by <code>|</code> — for example <code>saas|invoice|chrome extension</code> — and every launch whose title or URL matches gets an amber ring and a <strong>followed</strong> chip, instantly as you type. It&rsquo;s saved only in your browser; clear the box to turn it off.</p>
     <p>You&rsquo;ll also see small growth chips like <strong>▲7%/day</strong> — attention growth per day from our hourly readings (▲ growing, ▼ shrinking; young launches can show big percentages). Numbers like <strong>58.9/hr</strong> are the same idea absolute: votes/points per hour right now. And an <em>also on: 1 source</em> chip means this product also appeared on another source we track — it&rsquo;s also listed in the Everywhere now tab.</p>
     <p><strong>While you were away:</strong> if followed launches gain momentum since your last visit, a banner under the hero lists them. Nothing matches? The banner correctly stays hidden.</p>
+
+    <h2>Reading a card — the chips</h2>
+    <p>Every launch card on Indie Launch Momentum carries small pill labels called chips. They always appear in the same order:</p>
+    <ul>
+      <li><strong>Source</strong> (dot + name, e.g. “Show HN”) — which platform this launch came from. Always shown.</li>
+      <li><strong>Attention + age</strong> (e.g. “412 votes · 7h”) — total votes / points / stars / reactions so far, and how old the launch is.</li>
+      <li><strong>Growth</strong> (e.g. “▲7%/day” green, “▼12%/day” red) — how fast that attention grew per day vs. our earlier hourly reading. Appears once we have a reading at least an hour old; young launches can show big percentages — that&rsquo;s normal.</li>
+      <li><strong>Since your visit</strong> (e.g. “▲3”) — momentum change since you last had this page open in this browser. No “/day” suffix; it&rsquo;s personal to you.</li>
+      <li><strong>Speed</strong> (e.g. “58.9/hr” or “~3.5k/day”) — how fast votes/points (or GitHub stars) are arriving right now.</li>
+      <li><strong>also on: 1 source</strong> — the same product was detected on another source too. It&rsquo;s also listed in the Everywhere now tab.</li>
+      <li><strong>Hype verdict</strong> (e.g. “Loud, thin proof”) — launch talk next to GitHub proof. Only shown when the comparison is meaningful.</li>
+      <li><strong>Comments</strong> (e.g. “96 comments”) — discussion size, when the source reports it.</li>
+      <li><strong>followed</strong> — matches your follow-box keywords (amber ring + this chip).</li>
+      <li><strong>Share</strong> (accent-tinted button with an arrow icon) — the one action chip: posts to X with the momentum score prefilled, or copies the link.</li>
+    </ul>
+    <p>The big ring on the left is the momentum score itself (0–100), and the word at the top-right of the card (BREAKOUT / RISING / WARMING / COOL) is its band — 90+ breakout, 75+ rising, 50+ warming.</p>
 
     <h2>More on this site</h2>
     <ul>

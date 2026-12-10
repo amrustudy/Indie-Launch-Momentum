@@ -128,4 +128,4 @@ launch/<slug>/index.html      generated per-launch page (top 50, per-launch OG)
 - Cross-source matching v1 is conservative (exact URL / GitHub slug only); false negatives are fine, false positives would not be.
 - Actions cron can drift by minutes under load; the header shows actual age.
 
-Code MIT, generated data [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Inspired by the architecture of upcurrent.dev; not affiliated with it. `startingPoint/` is the original prototype snapshot, kept for reference.
+Code MIT, generated data [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Created with Love.
