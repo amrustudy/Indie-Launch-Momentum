@@ -176,6 +176,15 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "devto:5232933",
+    "title": "Making an LLM quote its sources, and checking the quotes in 20 lines of Python",
+    "url": "https://dev.to/paulneumanndev/making-an-llm-quote-its-sources-and-checking-the-quotes-in-20-lines-of-python-41fg",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 91,
+    "lastPeak": "2026-12-10"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -289,19 +298,19 @@
     "lastPeak": "2026-12-10"
   },
   {
-    "id": "devto:5232933",
-    "title": "Making an LLM quote its sources, and checking the quotes in 20 lines of Python",
-    "url": "https://dev.to/paulneumanndev/making-an-llm-quote-its-sources-and-checking-the-quotes-in-20-lines-of-python-41fg",
-    "source": "devto_launches",
+    "id": "hn:50839539",
+    "title": "Show HN: DiffCI – tells your coding agent which tests a change affects (MIT)",
+    "url": "https://github.com/DiffCI/core",
+    "source": "hn_show",
     "firstPeak": "2026-12-10",
     "momentum": 90,
     "lastPeak": "2026-12-10"
   },
   {
-    "id": "hn:50839539",
-    "title": "Show HN: DiffCI – tells your coding agent which tests a change affects (MIT)",
-    "url": "https://github.com/DiffCI/core",
-    "source": "hn_show",
+    "id": "devto:5232912",
+    "title": "Full infrastructure behind working larkos",
+    "url": "https://dev.to/okerew/full-infrastructure-behind-working-larkos-5d0e",
+    "source": "devto_launches",
     "firstPeak": "2026-12-10",
     "momentum": 90,
     "lastPeak": "2026-12-10"
@@ -356,15 +365,6 @@
     "title": "Show HN: Compression_bench - Bounding Kolmogorov Complexity with WASM",
     "url": "https://facebookresearch.github.io/compression_bench/",
     "source": "hn_show",
-    "firstPeak": "2026-12-10",
-    "momentum": 89,
-    "lastPeak": "2026-12-10"
-  },
-  {
-    "id": "devto:5232912",
-    "title": "Full infrastructure behind working larkos",
-    "url": "https://dev.to/okerew/full-infrastructure-behind-working-larkos-5d0e",
-    "source": "devto_launches",
     "firstPeak": "2026-12-10",
     "momentum": 89,
     "lastPeak": "2026-12-10"
