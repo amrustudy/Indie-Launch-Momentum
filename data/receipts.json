@@ -594,6 +594,14 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "devto:5233802",
+    "title": "A documentary deep-dive into the philosophy of nothingness—who coined Nihilism, what Friedrich Nietzsche actually warned us about.",
+    "url": "https://dev.to/noesis_123/a-documentary-deep-dive-into-the-philosophy-of-nothingness-who-coined-nihilism-what-friedrich-375g",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -1121,6 +1129,7 @@
     "url": "https://github.com/maobao-ai/banana3-25d-parallax",
     "source": "github_new",
     "firstPeak": "2026-12-10",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-10"
   }
 ]
