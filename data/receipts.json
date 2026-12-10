@@ -782,6 +782,15 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "hn:50843242",
+    "title": "Worst. Car Rental. Ever.",
+    "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+    "source": "hn_front",
+    "firstPeak": "2026-12-10",
+    "momentum": 90,
+    "lastPeak": "2026-12-10"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -1111,15 +1120,6 @@
     "title": "Show HN: Pqcard: post-quantum SSH keys on a USB smart card",
     "url": "https://github.com/gjolly/pqcard",
     "source": "hn_show",
-    "firstPeak": "2026-12-10",
-    "momentum": 87,
-    "lastPeak": "2026-12-10"
-  },
-  {
-    "id": "hn:50843242",
-    "title": "Worst. Car Rental. Ever.",
-    "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
-    "source": "hn_front",
     "firstPeak": "2026-12-10",
     "momentum": 87,
     "lastPeak": "2026-12-10"
