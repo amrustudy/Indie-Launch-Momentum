@@ -54,6 +54,14 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "gh:51bodila/all-uncensored-ai",
+    "title": "51bodila/all-uncensored-ai — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "source": "github_new",
+    "firstPeak": "2026-12-10",
+    "momentum": 94
+  },
+  {
     "id": "gh:bunnymarcus/nano-banana-3-api",
     "title": "bunnymarcus/nano-banana-3-api — 🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
     "url": "https://github.com/bunnymarcus/nano-banana-3-api",
@@ -434,6 +442,14 @@
     "firstPeak": "2026-12-10",
     "momentum": 91,
     "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "devto:5234473",
+    "title": "Understanding the Physical AI Action Engine: Identify, Sense, Decide and Act",
+    "url": "https://dev.to/isadora_gift/understanding-the-physical-ai-action-engine-identify-sense-decide-and-act-fha",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 91
   },
   {
     "id": "hn:50825231",
@@ -1175,7 +1191,8 @@
     "url": "https://news.ycombinator.com/item?id=50844795",
     "source": "hn_show",
     "firstPeak": "2026-12-10",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50825217",
@@ -1308,6 +1325,22 @@
     "firstPeak": "2026-12-10",
     "momentum": 86,
     "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "hn:50845270",
+    "title": "Show HN: The Last Waltz, but in Chinese",
+    "url": "https://twitter.com/aaaronwill/status/2131095971203620966",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50845234",
+    "title": "Show HN: Hyperion-Zero VSTE – no_std Rust SHA-256 state sealing",
+    "url": "https://github.com/cypher-security-labs/hyperion-zero-vste",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
