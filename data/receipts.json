@@ -172,7 +172,8 @@
     "url": "https://dev.to/startupcafe/the-hidden-cost-of-free-tier-saas-stacks-when-traffic-spikes-35jh",
     "source": "devto_launches",
     "firstPeak": "2026-12-10",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50825231",
@@ -288,6 +289,14 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "devto:5232933",
+    "title": "Making an LLM quote its sources, and checking the quotes in 20 lines of Python",
+    "url": "https://dev.to/paulneumanndev/making-an-llm-quote-its-sources-and-checking-the-quotes-in-20-lines-of-python-41fg",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -340,6 +349,14 @@
     "firstPeak": "2026-12-10",
     "momentum": 89,
     "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "devto:5232912",
+    "title": "Full infrastructure behind working larkos",
+    "url": "https://dev.to/okerew/full-infrastructure-behind-working-larkos-5d0e",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
