@@ -73,7 +73,7 @@ Add a source: copy a block in `config/sources.js` and keep its shape. Needs a ke
 
 ## Dashboard
 
-Tabs: **Rising** (≥75) · **Fresh 24h** · **All** · **Breakouts** · **Hype check** ·
+Tabs: **Rising** (≥75) · **Fresh 24h** · **All** · **Everywhere now** · **Hype check** ·
 **News** · **Receipts**. Source filter chips (Show HN / Product Hunt / GitHub /
 dev.to) and a sort control (momentum / newest / most discussed) persist locally.
 Follow topics with a saved regex
