@@ -352,6 +352,24 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "devto:5233054",
+    "title": "The Crypto Risk Score Trap: Why a Wallet Can Look Clean and Still Deserve a Second Look",
+    "url": "https://dev.to/coinmarket_pro/the-crypto-risk-score-trap-why-a-wallet-can-look-clean-and-still-deserve-a-second-look-7ih",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 90,
+    "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "devto:5233050",
+    "title": "The Wallet Is Just an Address. The Transaction Graph Tells the Real Story.",
+    "url": "https://dev.to/coindesk_pro/the-wallet-is-just-an-address-the-transaction-graph-tells-the-real-story-2il",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 90,
+    "lastPeak": "2026-12-10"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -476,22 +494,6 @@
     "lastPeak": "2026-12-10"
   },
   {
-    "id": "devto:5233054",
-    "title": "The Crypto Risk Score Trap: Why a Wallet Can Look Clean and Still Deserve a Second Look",
-    "url": "https://dev.to/coinmarket_pro/the-crypto-risk-score-trap-why-a-wallet-can-look-clean-and-still-deserve-a-second-look-7ih",
-    "source": "devto_launches",
-    "firstPeak": "2026-12-10",
-    "momentum": 88
-  },
-  {
-    "id": "devto:5233050",
-    "title": "The Wallet Is Just an Address. The Transaction Graph Tells the Real Story.",
-    "url": "https://dev.to/coindesk_pro/the-wallet-is-just-an-address-the-transaction-graph-tells-the-real-story-2il",
-    "source": "devto_launches",
-    "firstPeak": "2026-12-10",
-    "momentum": 88
-  },
-  {
     "id": "devto:5233041",
     "title": "Your Crypto Arrived. But Should You Trust It?",
     "url": "https://dev.to/tronscan_pro/your-crypto-arrived-but-should-you-trust-it-4hmi",
@@ -506,6 +508,24 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-10",
     "momentum": 88
+  },
+  {
+    "id": "devto:5233064",
+    "title": "Evaluating Coding Agents on Security-Critical Software Migrations",
+    "url": "https://dev.to/quantiles-io/evaluating-coding-agents-on-security-critical-software-migrations-3cjf",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 88,
+    "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "devto:5233047",
+    "title": "How I wired Claude Code to localhost with splice-only AST diffs",
+    "url": "https://dev.to/ksrivarsan/how-i-wired-claude-code-to-localhost-with-splice-only-ast-diffs-59pk",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 88,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50825398",
@@ -759,22 +779,6 @@
     "firstPeak": "2026-12-10",
     "momentum": 85,
     "lastPeak": "2026-12-10"
-  },
-  {
-    "id": "devto:5233064",
-    "title": "Evaluating Coding Agents on Security-Critical Software Migrations",
-    "url": "https://dev.to/quantiles-io/evaluating-coding-agents-on-security-critical-software-migrations-3cjf",
-    "source": "devto_launches",
-    "firstPeak": "2026-12-10",
-    "momentum": 85
-  },
-  {
-    "id": "devto:5233047",
-    "title": "How I wired Claude Code to localhost with splice-only AST diffs",
-    "url": "https://dev.to/ksrivarsan/how-i-wired-claude-code-to-localhost-with-splice-only-ast-diffs-59pk",
-    "source": "devto_launches",
-    "firstPeak": "2026-12-10",
-    "momentum": 85
   },
   {
     "id": "devto:5233036",
