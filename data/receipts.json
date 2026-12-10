@@ -248,6 +248,14 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "devto:5233241",
+    "title": "Best Tools When Human Code Review Can't Keep Up with AI-Generated Code (2027)",
+    "url": "https://dev.to/satyamsahu671/best-tools-when-human-code-review-cant-keep-up-with-ai-generated-code-2027-270p",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -849,5 +857,13 @@
     "firstPeak": "2026-12-10",
     "momentum": 85,
     "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "hn:50840859",
+    "title": "What 490k people told Anthropic they want from AI",
+    "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-10",
+    "momentum": 85
   }
 ]
