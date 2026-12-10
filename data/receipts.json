@@ -6,7 +6,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-09",
     "momentum": 99,
-    "lastPeak": "2026-12-09"
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "gh:ritonchain/awesome-claude-trading",
@@ -15,7 +15,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-09",
     "momentum": 95,
-    "lastPeak": "2026-12-09"
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "gh:larpcity/larp",
@@ -24,7 +24,15 @@
     "source": "github_new",
     "firstPeak": "2026-12-09",
     "momentum": 94,
-    "lastPeak": "2026-12-09"
+    "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "gh:misakago/langcore-live2d-studio",
+    "title": "Misakago/langcore-live2d-studio — Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+    "url": "https://github.com/Misakago/langcore-live2d-studio",
+    "source": "github_new",
+    "firstPeak": "2026-12-10",
+    "momentum": 94
   },
   {
     "id": "gh:bunnymarcus/nano-banana-3-api",
@@ -33,7 +41,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-09",
     "momentum": 93,
-    "lastPeak": "2026-12-09"
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "gh:hkuds/game-anything",
@@ -42,7 +50,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-09",
     "momentum": 92,
-    "lastPeak": "2026-12-09"
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50825765",
@@ -60,7 +68,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-09",
     "momentum": 91,
-    "lastPeak": "2026-12-09"
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50826505",
@@ -86,6 +94,22 @@
     "url": "https://dev.to/alifar/google-brings-nano-banana-3-and-a-redesigned-image-workflow-to-gemini-3llb",
     "source": "devto_launches",
     "firstPeak": "2026-12-09",
+    "momentum": 91
+  },
+  {
+    "id": "gh:facebookresearch/universal-brain",
+    "title": "facebookresearch/universal-brain — Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+    "url": "https://github.com/facebookresearch/universal-brain",
+    "source": "github_new",
+    "firstPeak": "2026-12-10",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5227864",
+    "title": "Kotlin Power-Assert Plugin: Readable assert Failures With No Library (Tested on 2.5.0)",
+    "url": "https://dev.to/byteorbit/kotlin-power-assert-plugin-readable-assert-failures-with-no-library-tested-on-250-3ni",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
     "momentum": 91
   },
   {
@@ -130,7 +154,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-09",
     "momentum": 90,
-    "lastPeak": "2026-12-09"
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50830791",
@@ -146,7 +170,8 @@
     "url": "https://tutki.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-09",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50829555",
@@ -154,6 +179,23 @@
     "url": "https://nearauth.ai/continuous-authentication",
     "source": "hn_show",
     "firstPeak": "2026-12-09",
+    "momentum": 90,
+    "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "hn:50833056",
+    "title": "Show HN: Programmable Tooltip for Mac – Select text on any app and take action",
+    "url": "https://github.com/tanin47/programmable-tooltip",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 90
+  },
+  {
+    "id": "hn:50831784",
+    "title": "Show HN: Canaryfile. Post-quantum E2EE file sending",
+    "url": "https://canaryfile.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
     "momentum": 90
   },
   {
@@ -180,7 +222,8 @@
     "url": "https://twitter.com/i/trending/2130681329087906197",
     "source": "hn_front",
     "firstPeak": "2026-12-09",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50825833",
@@ -198,7 +241,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-09",
     "momentum": 88,
-    "lastPeak": "2026-12-09"
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "gh:shengshu-ai/vidu-s3",
@@ -216,7 +259,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-09",
     "momentum": 88,
-    "lastPeak": "2026-12-09"
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50829046",
@@ -224,6 +267,14 @@
     "url": "https://github.com/Stringsaeed/kudzu",
     "source": "hn_show",
     "firstPeak": "2026-12-09",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50832216",
+    "title": "Show HN: Batchplan – plan many robot arms at once, on GPUs without CUDA",
+    "url": "https://github.com/natsuku-lab/batchplan",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
     "momentum": 88
   },
   {
@@ -294,6 +345,23 @@
     "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
     "source": "hn_front",
     "firstPeak": "2026-12-09",
+    "momentum": 87,
+    "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "hn:50832616",
+    "title": "Show HN: A 2.4M lipsync model that runs in the browser",
+    "url": "https://research.callable.com.ai/lipsync/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 87
+  },
+  {
+    "id": "hn:50832583",
+    "title": "Show HN: A daily trivia game where rarer right answers score higher",
+    "url": "https://rarestdaily.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
     "momentum": 87
   },
   {
@@ -381,6 +449,15 @@
     "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
     "source": "hn_front",
     "firstPeak": "2026-12-09",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "hn:50831767",
+    "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
+    "url": "https://earthskip.com/?place=starbase&trace=hn",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 85
   }
 ]
