@@ -9,6 +9,14 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "gh:anomalyco/tear",
+    "title": "anomalyco/tear — Deterministic simulation and model-based testing. Verify your code.",
+    "url": "https://github.com/anomalyco/tear",
+    "source": "github_new",
+    "firstPeak": "2026-12-10",
+    "momentum": 99
+  },
+  {
     "id": "gh:51bodila/quant-trading-math",
     "title": "51bodila/quant-trading-math — The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
     "url": "https://github.com/51bodila/quant-trading-math",
@@ -382,6 +390,15 @@
     "momentum": 91
   },
   {
+    "id": "devto:5234167",
+    "title": "No, AI Didn’t Break HTTPS or RSA-2048 — Here’s What Actually Happened",
+    "url": "https://dev.to/netxspider/no-ai-didnt-break-https-or-rsa-2048-heres-what-actually-happened-3o23",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 91,
+    "lastPeak": "2026-12-10"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -708,14 +725,6 @@
     "firstPeak": "2026-12-10",
     "momentum": 90,
     "lastPeak": "2026-12-10"
-  },
-  {
-    "id": "devto:5234167",
-    "title": "No, AI Didn’t Break HTTPS or RSA-2048 — Here’s What Actually Happened",
-    "url": "https://dev.to/netxspider/no-ai-didnt-break-https-or-rsa-2048-heres-what-actually-happened-3o23",
-    "source": "devto_launches",
-    "firstPeak": "2026-12-10",
-    "momentum": 90
   },
   {
     "id": "hn:50822944",
