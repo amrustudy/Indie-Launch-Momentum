@@ -307,7 +307,8 @@
     "url": "https://dev.to/devharshtank/my-soldiers-push-forward-erwin-smiths-speech-in-the-age-of-ai-7e4",
     "source": "devto_launches",
     "firstPeak": "2026-12-10",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50825231",
@@ -534,6 +535,15 @@
     "title": "Not Every USDT Is Equal: The Hidden History Behind Your Crypto Wallet",
     "url": "https://dev.to/cointron/not-every-usdt-is-equal-the-hidden-history-behind-your-crypto-wallet-1gll",
     "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 90,
+    "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "hn:50842022",
+    "title": "Private equity is making pet care worse, vets and owners say",
+    "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+    "source": "hn_front",
     "firstPeak": "2026-12-10",
     "momentum": 90,
     "lastPeak": "2026-12-10"
@@ -815,15 +825,6 @@
     "title": "Bond — The AI manager for your work",
     "url": "https://www.producthunt.com/r/7YMQ3OX44BLXCB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
-    "firstPeak": "2026-12-10",
-    "momentum": 87,
-    "lastPeak": "2026-12-10"
-  },
-  {
-    "id": "hn:50842022",
-    "title": "Private equity is making pet care worse, vets and owners say",
-    "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
-    "source": "hn_front",
     "firstPeak": "2026-12-10",
     "momentum": 87,
     "lastPeak": "2026-12-10"
