@@ -343,7 +343,8 @@
     "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
     "source": "devto_launches",
     "firstPeak": "2026-12-10",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50825231",
@@ -652,7 +653,8 @@
     "url": "https://dev.to/ramdai_bista/claude-code-deleted-a-cloud-project-on-its-own-the-audit-log-said-the-human-did-it-3mhd",
     "source": "devto_launches",
     "firstPeak": "2026-12-10",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50822944",
@@ -1076,6 +1078,15 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "gh:qwenlm/qwen-svg",
+    "title": "QwenLM/Qwen-SVG — (no description)",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "source": "github_new",
+    "firstPeak": "2026-12-10",
+    "momentum": 86,
+    "lastPeak": "2026-12-10"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -1116,15 +1127,6 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-10",
     "momentum": 85
-  },
-  {
-    "id": "gh:qwenlm/qwen-svg",
-    "title": "QwenLM/Qwen-SVG — (no description)",
-    "url": "https://github.com/QwenLM/Qwen-SVG",
-    "source": "github_new",
-    "firstPeak": "2026-12-10",
-    "momentum": 85,
-    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50840859",
