@@ -453,6 +453,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5234559",
+    "title": "Your AI Fixed the Security Bug. But How Do You Know It's Actually Fixed?",
+    "url": "https://dev.to/zeroday_xyton/your-ai-fixed-the-security-bug-but-how-do-you-know-its-actually-fixed-4fe6",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -826,6 +834,14 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "devto:5234573",
+    "title": "Building Safer Events With People Tracking Tech",
+    "url": "https://dev.to/isadora_gift/building-safer-events-with-people-tracking-tech-49af",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -1196,6 +1212,33 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "hn:50845270",
+    "title": "Show HN: The Last Waltz, but in Chinese",
+    "url": "https://twitter.com/aaaronwill/status/2131095971203620966",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 87,
+    "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "hn:50845234",
+    "title": "Show HN: Hyperion-Zero VSTE – no_std Rust SHA-256 state sealing",
+    "url": "https://github.com/cypher-security-labs/hyperion-zero-vste",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 87,
+    "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "hn:50845482",
+    "title": "Show HN: PalmOS.css – a faithful CSS recreation of the Palm OS for web",
+    "url": "https://johnnywon.github.io/palmOS.css/duo/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 87,
+    "lastPeak": "2026-12-10"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -1326,32 +1369,6 @@
     "firstPeak": "2026-12-10",
     "momentum": 86,
     "lastPeak": "2026-12-10"
-  },
-  {
-    "id": "hn:50845270",
-    "title": "Show HN: The Last Waltz, but in Chinese",
-    "url": "https://twitter.com/aaaronwill/status/2131095971203620966",
-    "source": "hn_show",
-    "firstPeak": "2026-12-10",
-    "momentum": 86,
-    "lastPeak": "2026-12-10"
-  },
-  {
-    "id": "hn:50845234",
-    "title": "Show HN: Hyperion-Zero VSTE – no_std Rust SHA-256 state sealing",
-    "url": "https://github.com/cypher-security-labs/hyperion-zero-vste",
-    "source": "hn_show",
-    "firstPeak": "2026-12-10",
-    "momentum": 86,
-    "lastPeak": "2026-12-10"
-  },
-  {
-    "id": "hn:50845482",
-    "title": "Show HN: PalmOS.css – a faithful CSS recreation of the Palm OS for web",
-    "url": "https://johnnywon.github.io/palmOS.css/duo/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-10",
-    "momentum": 86
   },
   {
     "id": "hn:50831767",
