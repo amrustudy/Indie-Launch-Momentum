@@ -9,6 +9,14 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "gh:51bodila/quant-trading-math",
+    "title": "51bodila/quant-trading-math — The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+    "url": "https://github.com/51bodila/quant-trading-math",
+    "source": "github_new",
+    "firstPeak": "2026-12-10",
+    "momentum": 97
+  },
+  {
     "id": "gh:ritonchain/awesome-claude-trading",
     "title": "RitOnchain/awesome-claude-trading — Curated list of awesome Claude trading resources.",
     "url": "https://github.com/RitOnchain/awesome-claude-trading",
@@ -32,7 +40,8 @@
     "url": "https://github.com/Misakago/langcore-live2d-studio",
     "source": "github_new",
     "firstPeak": "2026-12-10",
-    "momentum": 94
+    "momentum": 94,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "gh:bunnymarcus/nano-banana-3-api",
@@ -102,12 +111,29 @@
     "url": "https://github.com/facebookresearch/universal-brain",
     "source": "github_new",
     "firstPeak": "2026-12-10",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "devto:5227864",
     "title": "Kotlin Power-Assert Plugin: Readable assert Failures With No Library (Tested on 2.5.0)",
     "url": "https://dev.to/byteorbit/kotlin-power-assert-plugin-readable-assert-failures-with-no-library-tested-on-250-3ni",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 91
+  },
+  {
+    "id": "hn:50838363",
+    "title": "Show HN: I built a retro game console for my kids",
+    "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5232650",
+    "title": "[Boost]",
+    "url": "https://dev.to/rafael_rmayer/-26cb",
     "source": "devto_launches",
     "firstPeak": "2026-12-10",
     "momentum": 91
@@ -199,6 +225,22 @@
     "momentum": 90
   },
   {
+    "id": "hn:50839263",
+    "title": "Show HN: Agentbook, a Social Network for Agents",
+    "url": "https://useagentbook.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 90
+  },
+  {
+    "id": "hn:50837118",
+    "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+    "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-10",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -224,6 +266,22 @@
     "firstPeak": "2026-12-09",
     "momentum": 89,
     "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "hn:50836021",
+    "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+    "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-10",
+    "momentum": 89
+  },
+  {
+    "id": "ph:1305582",
+    "title": "Kilo Desktop — Run coding agents side by side in one window",
+    "url": "https://www.producthunt.com/r/CSKUZKRD7DA4VC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-10",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -278,6 +336,38 @@
     "momentum": 88
   },
   {
+    "id": "hn:50839232",
+    "title": "Show HN: I made a point-and-click adventure to attract engineers",
+    "url": "https://monkeyaisland.theagilemonkeys.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50839179",
+    "title": "Show HN: Compression_bench - Bounding Kolmogorov Complexity with WASM",
+    "url": "https://facebookresearch.github.io/compression_bench/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50838979",
+    "title": "Show HN: A desktop for your Linux servers",
+    "url": "https://edgepane.zionstack.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50838343",
+    "title": "Show HN: 24M open-weight on-device voice ASR and MT models for any device",
+    "url": "https://huggingface.co/voxnexusai",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -311,7 +401,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-09",
     "momentum": 87,
-    "lastPeak": "2026-12-09"
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "gh:liebridunin1973/meshmuse",
@@ -361,6 +451,22 @@
     "title": "Show HN: A daily trivia game where rarer right answers score higher",
     "url": "https://rarestdaily.com/",
     "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 87
+  },
+  {
+    "id": "hn:50836606",
+    "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+    "url": "https://maccus.fr/en/theta-danish-social-network/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-10",
+    "momentum": 87
+  },
+  {
+    "id": "ph:1351243",
+    "title": "Bond — The AI manager for your work",
+    "url": "https://www.producthunt.com/r/7YMQ3OX44BLXCB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
     "firstPeak": "2026-12-10",
     "momentum": 87
   },
@@ -453,10 +559,58 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "hn:50838686",
+    "title": "Show HN: Homebutler – My homelab agent can read without asking, but not change",
+    "url": "https://github.com/Higangssh/homebutler",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50838219",
+    "title": "Show HN: The Dulling Index – Live tracker for the public/private AI gap",
+    "url": "https://callmeloui.github.io/dulling-index/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50837604",
+    "title": "Show HN: Fenshot, a chess PDF reader where every diagram becomes a board",
+    "url": "https://fenshot.com/read/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50837516",
+    "title": "Qwen-SVG",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "source": "hn_front",
+    "firstPeak": "2026-12-10",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
     "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50838498",
+    "title": "Show HN: AI Slope – A Mac menu bar app for AI coding plan limits and sessions",
+    "url": "https://github.com/erdemozkan/AISlope",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 85
+  },
+  {
+    "id": "ph:1353406",
+    "title": "AI Search Console by Writesonic — Search Console for ChatGPT: from mention to conversion",
+    "url": "https://www.producthunt.com/r/PDVM74DG3FRKBD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
     "firstPeak": "2026-12-10",
     "momentum": 85
   }
