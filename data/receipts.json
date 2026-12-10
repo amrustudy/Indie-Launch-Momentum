@@ -244,7 +244,8 @@
     "url": "https://dev.to/diya730/fine-tuning-vs-rag-on-a-135m-model-what-i-measured-and-why-retrieval-made-it-worse-4lmm",
     "source": "devto_launches",
     "firstPeak": "2026-12-10",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50825231",
@@ -399,6 +400,14 @@
     "id": "devto:5233106",
     "title": "Two Comments, Three Fixes: How Critics Made Vicquant's Proof Page Harder to Fool",
     "url": "https://dev.to/vicarioy/two-comments-three-fixes-how-critics-made-vicquants-proof-page-harder-to-fool-5cg4",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5233185",
+    "title": "Elon Musk: \"Los robots superinteligentes son la única salida al colapso de la deuda de EE. UU.\"",
+    "url": "https://dev.to/rriostrujillo/elon-musk-los-robots-superinteligentes-son-la-unica-salida-al-colapso-de-la-deuda-de-ee-uu-2f5p",
     "source": "devto_launches",
     "firstPeak": "2026-12-10",
     "momentum": 90
@@ -837,6 +846,7 @@
     "url": "https://github.com/QwenLM/Qwen-SVG",
     "source": "github_new",
     "firstPeak": "2026-12-10",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-10"
   }
 ]
