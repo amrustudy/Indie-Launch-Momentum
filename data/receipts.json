@@ -473,7 +473,8 @@
     "url": "https://dev.to/trontop/your-wallet-is-clean-but-what-about-the-money-entering-it-a-different-approach-to-crypto-aml-4kfh",
     "source": "devto_launches",
     "firstPeak": "2026-12-10",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "devto:5233564",
@@ -481,7 +482,8 @@
     "url": "https://dev.to/tronnewspro/your-smart-contract-is-secure-but-is-your-incoming-crypto-23el",
     "source": "devto_launches",
     "firstPeak": "2026-12-10",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "hn:50822944",
