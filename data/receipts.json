@@ -14,7 +14,8 @@
     "url": "https://github.com/anomalyco/tear",
     "source": "github_new",
     "firstPeak": "2026-12-10",
-    "momentum": 99
+    "momentum": 99,
+    "lastPeak": "2026-12-10"
   },
   {
     "id": "gh:51bodila/quant-trading-math",
@@ -399,6 +400,14 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "devto:5234205",
+    "title": "Retail Jobs for Students: Skills You Build and Duties to Expect",
+    "url": "https://dev.to/neeraj_singh_fa5f9097d308/retail-jobs-for-students-skills-you-build-and-duties-to-expect-53c3",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -725,6 +734,14 @@
     "firstPeak": "2026-12-10",
     "momentum": 90,
     "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "devto:5234201",
+    "title": "I built a Spotify Wrapped for Claude Code that shows up by itself every December",
+    "url": "https://dev.to/musfaa/i-built-a-spotify-wrapped-for-claude-code-that-shows-up-by-itself-every-december-ph2",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
