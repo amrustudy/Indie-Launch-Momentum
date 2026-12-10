@@ -83,7 +83,12 @@ are kept locally. Feature card leads with the top *launch*, not GitHub. Every
 card has a Share button (X intent, clipboard fallback). The footer **About**
 link opens a short viewer guide (how to read scores, data licence). Makers can
 submit a launch via GitHub Issues (`.github/ISSUE_TEMPLATE/submit_launch.yml`);
-listings are manually curated, never pay-to-play.
+listings are manually curated, never pay-to-play. Launch tools live at
+`/tools/` (PH day-end countdown + votes/hr calculator, Show HN checklist).
+Subscribe via the footer form (EmailOctopus, double opt-in off); the bot
+generates a weekly digest (`scripts/generate-digest.cjs`, Mondays 07:00 UTC
+workflow) — EmailOctopus itself has no campaign-send API, so sending is a
+short manual step in its dashboard (checklist in the workflow summary).
 Motion: first-paint entrance only, then instant re-renders; hover gated to
 fine pointers; reduced-motion keeps gentle opacity only.
 

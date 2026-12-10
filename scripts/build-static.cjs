@@ -51,6 +51,7 @@ function pageShell(opt) {
     + `<meta property="og:type" content="${esc(opt.ogType || "website")}">`
     + `<meta name="twitter:card" content="summary">`
     + `<link rel="canonical" href="${esc(opt.canonical)}">`
+    + `<script data-goatcounter="https://momentum.goatcounter.com/count" async src="//gc.zgo.at/count.js"><\/script>`
     + `<style>${CSS}</style></head><body>${opt.body}</body></html>\n`;
 }
 
@@ -147,6 +148,7 @@ function buildAll(opt) {
   const urls = [
     `<url><loc>${esc(siteUrl)}/</loc><lastmod>${esc(genDate)}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>`,
     `<url><loc>${esc(siteUrl)}/daily/</loc><lastmod>${esc(genDate)}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>`,
+    `<url><loc>${esc(siteUrl)}/tools/</loc><lastmod>${esc(genDate)}</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>`,
   ];
   dates.forEach((d) => urls.push(`<url><loc>${esc(siteUrl)}/daily/${esc(d)}.html</loc><lastmod>${esc(d)}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>`));
   slugs.forEach((s) => urls.push(`<url><loc>${esc(siteUrl)}/launch/${esc(s)}/</loc><lastmod>${esc(genDate)}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>`));

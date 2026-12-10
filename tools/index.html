@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launch tools — PH countdown &amp; votes/hr calculator, Show HN checklist | Indie Launch Momentum</title>
+<meta name="description" content="Free launch-day tools: Product Hunt day-end countdown and votes-per-hour needed calculator, plus a Show HN launch checklist.">
+<meta property="og:title" content="Launch tools — Indie Launch Momentum">
+<meta property="og:description" content="PH day-end countdown + votes/hr calculator and a Show HN checklist. Free, no login.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<script data-goatcounter="https://momentum.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style>
+  :root{--bg:#f7f7f5;--surface:#fff;--line:#e5e5e1;--text:#1c1917;--muted:#57534e;--accent:#d97706}
+  @media (prefers-color-scheme:dark){:root{--bg:#0a0e13;--surface:#121922;--line:#212b36;--text:#f1f5f9;--muted:#94a3b8;--accent:#f59e0b}}
+  body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.55;margin:0 auto;max-width:860px;padding:24px 20px 64px;background:var(--bg);color:var(--text)}
+  a{color:var(--accent)} h1{font-size:28px;letter-spacing:-.01em} h2{font-size:19px;margin-top:34px}
+  .card{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:18px 20px;margin:14px 0}
+  .big{font-size:34px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+  label{display:block;font-size:13px;font-weight:600;margin:10px 0 4px}
+  input[type=number]{width:180px;max-width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font-size:15px}
+  .check{display:flex;gap:10px;align-items:flex-start;margin:10px 0;font-size:15px}
+  .check input{margin-top:3px;width:17px;height:17px;accent-color:var(--accent)}
+  .meta{color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<p><a href="../">← Indie Launch Momentum</a></p>
+<h1>Launch tools</h1>
+<p>Free, no login. Two things makers actually need on launch day.</p>
+
+<section class="card" aria-label="Product Hunt countdown and calculator">
+  <h2 style="margin-top:0">Product Hunt day-end countdown</h2>
+  <p class="meta">Product Hunt rankings reset at midnight Pacific. Today ends in:</p>
+  <div class="big" id="countdown">--:--:--</div>
+  <p class="meta" id="countdownNote">Computing Pacific midnight…</p>
+
+  <h2>Votes/hour needed calculator</h2>
+  <label for="curVotes">Your current votes</label>
+  <input type="number" id="curVotes" min="0" step="1" value="120" inputmode="numeric">
+  <label for="targetVotes">Target votes by day-end</label>
+  <input type="number" id="targetVotes" min="0" step="1" value="300" inputmode="numeric">
+  <p id="paceOut" class="big" style="font-size:22px;margin-top:14px">—</p>
+  <p class="meta" id="paceNote">Enter your numbers — pace updates as the clock runs.</p>
+</section>
+
+<section class="card" aria-label="Show HN checklist">
+  <h2 style="margin-top:0">Show HN launch checklist</h2>
+  <div id="checklist">
+    <label class="check"><input type="checkbox" data-key="landing"> <span>Landing page loads fast on mobile (&lt;2s) and works without login</span></label>
+    <label class="check"><input type="checkbox" data-key="title"> <span>Title starts with “Show HN:” and says what it is, no hype words</span></label>
+    <label class="check"><input type="checkbox" data-key="posttime"> <span>Posted in a busy window (weekday mornings US time work well)</span></label>
+    <label class="check"><input type="checkbox" data-key="firstcomment"> <span>First comment ready: context, why you built it, what&rsquo;s next</span></label>
+    <label class="check"><input type="checkbox" data-key="replies"> <span>Free for the first hour to reply to every comment</span></label>
+    <label class="check"><input type="checkbox" data-key="demo"> <span>Live demo or screenshots visible without hunting</span></label>
+    <label class="check"><input type="checkbox" data-key="backup"> <span>Backup plan if the front page hits: status page / cache warm</span></label>
+  </div>
+  <p class="meta" id="checkProgress">0 of 7 done — progress is saved in this browser.</p>
+</section>
+
+<p class="meta">See what&rsquo;s climbing right now on the <a href="../">live board</a> · Data CC BY 4.0 with credit + link.</p>
+
+<script>
+(function () {
+  "use strict";
+  var TZ = "America/Los_Angeles";
+  function pad(n) { return String(n).padStart(2, "0"); }
+  function tzOffsetMs(instant) {
+    var o = {};
+    new Intl.DateTimeFormat("en-US", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false })
+      .formatToParts(new Date(instant)).forEach(function (p) { if (p.type !== "literal") o[p.type] = +p.value; });
+    return Date.UTC(o.year, o.month - 1, o.day, o.hour % 24, o.minute, o.second) - Math.floor(instant / 1000) * 1000;
+  }
+  /* Next Pacific midnight as a UTC instant (DST-correct, two-pass offset). */
+  function nextPtMidnight(nowMs) {
+    var parts = {};
+    new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" })
+      .formatToParts(new Date(nowMs)).forEach(function (p) { if (p.type === "year" || p.type === "month" || p.type === "day") parts[p.type] = +p.value; });
+    var wall = Date.UTC(parts.year, parts.month - 1, parts.day + 1);
+    var t = wall - tzOffsetMs(wall + 12 * 36e5);
+    return wall - tzOffsetMs(t);
+  }
+  var cd = document.getElementById("countdown");
+  var note = document.getElementById("countdownNote");
+  var paceOut = document.getElementById("paceOut");
+  var paceNote = document.getElementById("paceNote");
+  var curEl = document.getElementById("curVotes");
+  var tgtEl = document.getElementById("targetVotes");
+
+  function tick() {
+    var now = Date.now();
+    var end = nextPtMidnight(now);
+    var ms = Math.max(0, end - now);
+    var s = Math.floor(ms / 1000);
+    var h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+    cd.textContent = pad(h) + ":" + pad(m) + ":" + pad(sec);
+    var endDate = new Date(end).toLocaleString("en-US", { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" });
+    note.textContent = "Today on Product Hunt ends " + endDate + " (your local time: " + new Date(end).toLocaleTimeString() + ").";
+    var cur = parseFloat(curEl.value), tgt = parseFloat(tgtEl.value);
+    var hoursLeft = ms / 36e5;
+    if (!isNaN(cur) && !isNaN(tgt) && hoursLeft > 0) {
+      var need = Math.max(0, tgt - cur);
+      var pace = need / hoursLeft;
+      paceOut.textContent = need <= 0 ? "Target reached ✓" : pace.toFixed(1) + " votes/hr needed";
+      paceNote.textContent = need <= 0 ? " viry Done — now defend the pace." : (need + " votes to go over the next " + hoursLeft.toFixed(1) + " hours.");
+    } else {
+      paceOut.textContent = "—";
+      paceNote.textContent = "Enter your numbers — pace updates as the clock runs.";
+    }
+  }
+  [curEl, tgtEl].forEach(function (el) { el.addEventListener("input", tick); });
+  tick();
+  setInterval(tick, 1000);
+
+  /* checklist persistence */
+  var KEY = "ilm-tools-checklist-v1";
+  var saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { saved = {}; }
+  var boxes = Array.prototype.slice.call(document.querySelectorAll("#checklist input[type=checkbox]"));
+  function refreshProgress() {
+    var done = boxes.filter(function (b) { return b.checked; }).length;
+    document.getElementById("checkProgress").textContent = done + " of " + boxes.length + " done — progress is saved in this browser.";
+  }
+  boxes.forEach(function (b) {
+    b.checked = !!saved[b.dataset.key];
+    b.addEventListener("change", function () {
+      saved[b.dataset.key] = b.checked;
+      try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+      refreshProgress();
+    });
+  });
+  refreshProgress();
+})();
+</script>
+</body>
+</html>

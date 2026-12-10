@@ -104,4 +104,15 @@ const cleanJson = JSON.stringify(clean);
 assert.strictEqual(dirty.sources.length, 3, "input not mutated");
 console.log("ok sanitizePublic");
 
+// ownerFlag v2 (flag-only): new account + extreme velocity flags; others don't
+const newOwner = new Date(now - 2 * 864e5).toISOString();
+const oldOwner = new Date(now - 400 * 864e5).toISOString();
+const hotRepo = { stargazers_count: 900, created_at: new Date(now - 2 * 864e5).toISOString() };
+assert.strictEqual(core.ownerFlag(hotRepo, newOwner, now), "new-account:");
+assert.strictEqual(core.ownerFlag(hotRepo, oldOwner, now), null);
+assert.strictEqual(core.ownerFlag({ stargazers_count: 5, created_at: hotRepo.created_at }, newOwner, now), null, "slow new repo not flagged");
+assert.strictEqual(core.ownerFlag(hotRepo, null, now), null);
+assert.strictEqual(core.accountAgeDays(new Date(now - 864e5).toISOString(), now), 1);
+console.log("ok ownerFlag (guard v2)");
+
 console.log("ALL CORE TESTS PASSED");

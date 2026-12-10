@@ -1,0 +1,30 @@
+Indie Launch Momentum — weekly digest (2026-12-10)
+This week's biggest launch movers, ranked by momentum per hour.
+
+M90 Show HN: BoltOS kernel: an x86-64 hobby kernel
+   Momentum 90 (breakout) · 2 points · 2/hr · Loud, thin proof · Show HN
+   https://github.com/adriantips/boltkernel
+   Details: https://amrustudy.github.io/Indie-Launch-Momentum/launch/show-hn-boltos-kernel-an-x86-64-hobby-kernel-50830791/
+
+M90 Show HN: Tutki – LaTeX editor with sub-second compile and agentic support
+   Momentum 90 (breakout) · 4 points · 3/hr · 2 comments · Loud, thin proof · Show HN
+   https://tutki.app/
+   Details: https://amrustudy.github.io/Indie-Launch-Momentum/launch/show-hn-tutki-latex-editor-with-sub-second-compile-and-agent-50830378/
+
+M90 Show HN: NearAuth – Your phone being next to your laptop is the second factor
+   Momentum 90 (breakout) · 19 points · 8.3/hr · 17 comments · Loud, thin proof · Show HN
+   https://nearauth.ai/continuous-authentication
+   Details: https://amrustudy.github.io/Indie-Launch-Momentum/launch/show-hn-nearauth-your-phone-being-next-to-your-laptop-is-the-50829555/
+
+M90 The internet needs new locks. Don't let NSA pick them
+   Momentum 90 (breakout) · 641 points · 107.2/hr · 216 comments · Loud, thin proof · HN front page (traction)
+   https://soghoian.net/blog/internet-needs-new-locks/
+   Details: https://amrustudy.github.io/Indie-Launch-Momentum/launch/the-internet-needs-new-locks-don-t-let-nsa-pick-them-50826306/
+
+M89 Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say
+   Momentum 89 (rising) · 523 points · 94.6/hr · 242 comments · Loud, thin proof · HN front page (traction)
+   https://twitter.com/i/trending/2130681329087906197
+   Details: https://amrustudy.github.io/Indie-Launch-Momentum/launch/dario-amodei-approved-torrenting-5m-books-from-libgen-lawsui-50826766/
+
+Full board: https://amrustudy.github.io/Indie-Launch-Momentum/
+Data licensed CC BY 4.0 — reuse with credit + link.

@@ -298,6 +298,23 @@
     return out;
   }
 
+  /* Owner-age guard helpers (flag-only, Plan 3): new accounts driving
+     extreme velocity deserve a visible chip, never silent hiding. */
+  function accountAgeDays(createdAt, now) {
+    if (!createdAt) return null;
+    var t = Date.parse(createdAt);
+    if (Number.isNaN(t)) return null;
+    return Math.max(0, (now - t) / 864e5);
+  }
+  function ownerFlag(repo, ownerCreatedAt, now) {
+    if (!repo || !ownerCreatedAt) return null;
+    var age = accountAgeDays(ownerCreatedAt, now);
+    if (age == null) return null;
+    var starsPerDay = perDay(repo.stargazers_count, ageDaysOf(repo.created_at, now));
+    if (age < 7 && starsPerDay != null && starsPerDay >= 100) return "new-account:";
+    return null;
+  }
+
   var api = {
     BANDS: BANDS, band: band, percentile: percentile,
     ageDaysOf: ageDaysOf, ageHoursOf: ageHoursOf,
@@ -305,6 +322,7 @@
     followsMatch: followsMatch, crossRefsOf: crossRefsOf, ghSlugOfUrl: ghSlugOfUrl,
     hypeLabel: hypeLabel, applyHist: applyHist, build: build, mergeReceipts: mergeReceipts,
     githubQualityOk: githubQualityOk, sanitizePublic: sanitizePublic,
+    accountAgeDays: accountAgeDays, ownerFlag: ownerFlag,
     HIST_WRITE_MS: HIST_WRITE_MS, HIST_PACE_MS: HIST_PACE_MS, HIST_EXPIRE_MS: HIST_EXPIRE_MS,
   };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
