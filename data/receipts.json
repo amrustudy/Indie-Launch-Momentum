@@ -212,6 +212,15 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "devto:5233054",
+    "title": "The Crypto Risk Score Trap: Why a Wallet Can Look Clean and Still Deserve a Second Look",
+    "url": "https://dev.to/coinmarket_pro/the-crypto-risk-score-trap-why-a-wallet-can-look-clean-and-still-deserve-a-second-look-7ih",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 91,
+    "lastPeak": "2026-12-10"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -352,18 +361,18 @@
     "lastPeak": "2026-12-10"
   },
   {
-    "id": "devto:5233054",
-    "title": "The Crypto Risk Score Trap: Why a Wallet Can Look Clean and Still Deserve a Second Look",
-    "url": "https://dev.to/coinmarket_pro/the-crypto-risk-score-trap-why-a-wallet-can-look-clean-and-still-deserve-a-second-look-7ih",
+    "id": "devto:5233050",
+    "title": "The Wallet Is Just an Address. The Transaction Graph Tells the Real Story.",
+    "url": "https://dev.to/coindesk_pro/the-wallet-is-just-an-address-the-transaction-graph-tells-the-real-story-2il",
     "source": "devto_launches",
     "firstPeak": "2026-12-10",
     "momentum": 90,
     "lastPeak": "2026-12-10"
   },
   {
-    "id": "devto:5233050",
-    "title": "The Wallet Is Just an Address. The Transaction Graph Tells the Real Story.",
-    "url": "https://dev.to/coindesk_pro/the-wallet-is-just-an-address-the-transaction-graph-tells-the-real-story-2il",
+    "id": "devto:5233064",
+    "title": "Evaluating Coding Agents on Security-Critical Software Migrations",
+    "url": "https://dev.to/quantiles-io/evaluating-coding-agents-on-security-critical-software-migrations-3cjf",
     "source": "devto_launches",
     "firstPeak": "2026-12-10",
     "momentum": 90,
@@ -510,15 +519,6 @@
     "momentum": 88
   },
   {
-    "id": "devto:5233064",
-    "title": "Evaluating Coding Agents on Security-Critical Software Migrations",
-    "url": "https://dev.to/quantiles-io/evaluating-coding-agents-on-security-critical-software-migrations-3cjf",
-    "source": "devto_launches",
-    "firstPeak": "2026-12-10",
-    "momentum": 88,
-    "lastPeak": "2026-12-10"
-  },
-  {
     "id": "devto:5233047",
     "title": "How I wired Claude Code to localhost with splice-only AST diffs",
     "url": "https://dev.to/ksrivarsan/how-i-wired-claude-code-to-localhost-with-splice-only-ast-diffs-59pk",
@@ -526,6 +526,14 @@
     "firstPeak": "2026-12-10",
     "momentum": 88,
     "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "hn:50840728",
+    "title": "Show HN: ThatSum – Chrome extension to summarize videos in many supported sites",
+    "url": "https://chromewebstore.google.com/detail/thats-summarized/ndlhomomkpconffcilgmgpjehibmcnol",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
