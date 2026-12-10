@@ -588,12 +588,16 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-09T23:59:48.254Z","niche":"indie-l
   function renderBreakouts() {
     const items = DATA.breakouts && DATA.breakouts.length ? DATA.breakouts : DATA.raw.filter(i => i.crossSources && i.crossSources.length);
     const list = items.map((it, i) =>
-      '<li class="flex items-baseline gap-3 py-3.5 animate-fadeUp" style="animation-delay:' + Math.min(i, 14) * 30 + 'ms">'
+      '<li class="py-3.5 animate-fadeUp" style="animation-delay:' + Math.min(i, 14) * 30 + 'ms">'
+      + '<div class="flex items-baseline gap-2.5 sm:gap-3">'
       + '<span class="w-6 shrink-0 text-right font-mono text-[11px] tabular-nums text-[var(--muted)]/70">' + String(i + 1).padStart(2, "0") + "</span>"
-      + '<a href="' + esc(it.url) + '" target="_blank" rel="noopener" class="min-w-0 flex-1 text-[14px] font-medium leading-snug transition-colors hover:text-[var(--accent)]">' + esc(it.title) + "</a>"
-      + '<span class="shrink-0 ' + CHIP + ' text-[var(--muted)]">' + esc(it.sourceLabel || it.source) + "</span>"
-      + (it.crossSources ? '<span class="shrink-0 ' + CHIP + ' text-[var(--accent)]">+ ' + it.crossSources.length + " more source" + (it.crossSources.length > 1 ? "s" : "") + "</span>" : "")
-      + '<span class="shrink-0 font-mono text-[12px] font-bold tabular-nums">' + (it.momentum != null ? "M" + it.momentum : "") + "</span></li>").join("");
+      + '<a href="' + esc(it.url) + '" target="_blank" rel="noopener" class="min-w-0 flex-1 text-[14px] font-medium leading-snug break-words transition-colors hover:text-[var(--accent)]">' + esc(it.title) + "</a>"
+      + '<span class="hidden sm:inline-flex shrink-0 ' + CHIP + ' text-[var(--muted)]">' + esc(it.sourceLabel || it.source) + "</span>"
+      + '<span class="shrink-0 font-mono text-[12px] font-bold tabular-nums">' + (it.momentum != null ? "M" + it.momentum : "") + "</span></div>"
+      + '<div class="mt-1.5 flex flex-wrap items-center gap-1.5 pl-8 sm:hidden">'
+      + '<span class="' + CHIP + ' text-[var(--muted)]">' + esc(it.sourceLabel || it.source) + "</span>"
+      + (it.crossSources ? '<span class="' + CHIP + ' text-[var(--accent)]">+ ' + it.crossSources.length + " more source" + (it.crossSources.length > 1 ? "s" : "") + "</span>" : "")
+      + "</div></li>").join("");
     boardAlt.innerHTML = '<div class="animate-fadeUp rounded-2xl border border-[var(--line)] bg-[var(--surface)] px-5 py-2 sm:px-6"><p class="py-3 text-[12px] text-[var(--muted)]">Same product picked up on 2+ sources in 72h &mdash; exact-URL or GitHub-repo match. Nothing is boosted by sponsors.</p><ul class="divide-y divide-[var(--line)]">' + (list || '<li class="py-6 text-sm text-[var(--muted)]">Nothing cross-source yet &mdash; check back after the next 10-min run.</li>') + "</ul></div>";
   }
 
@@ -612,11 +616,15 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-09T23:59:48.254Z","niche":"indie-l
   function renderNews() {
     const rows = DATA.raw.filter(i => i.scored === false);
     const list = rows.map((it, i) =>
-      '<li class="flex items-baseline gap-3 py-3.5 animate-fadeUp" style="animation-delay:' + Math.min(i, 14) * 30 + 'ms">'
+      '<li class="py-3.5 animate-fadeUp" style="animation-delay:' + Math.min(i, 14) * 30 + 'ms">'
+      + '<div class="flex items-baseline gap-2.5 sm:gap-3">'
       + '<span class="w-6 shrink-0 text-right font-mono text-[11px] tabular-nums text-[var(--muted)]/70">' + String(i + 1).padStart(2, "0") + "</span>"
-      + '<a href="' + esc(it.url) + '" target="_blank" rel="noopener" class="min-w-0 flex-1 text-[14px] font-medium leading-snug transition-colors hover:text-[var(--accent)]">' + esc(it.title) + "</a>"
-      + '<span class="shrink-0 ' + CHIP + ' text-[var(--muted)]">' + esc(it.sourceLabel || it.source) + "</span>"
-      + '<span class="w-10 shrink-0 text-right font-mono text-[11px] tabular-nums text-[var(--muted)]">' + agoStr(ILM.ageDaysOf(it.publishedAt, Date.now())) + "</span></li>").join("");
+      + '<a href="' + esc(it.url) + '" target="_blank" rel="noopener" class="min-w-0 flex-1 text-[14px] font-medium leading-snug break-words transition-colors hover:text-[var(--accent)]">' + esc(it.title) + "</a>"
+      + '<span class="hidden sm:inline-flex shrink-0 ' + CHIP + ' text-[var(--muted)]">' + esc(it.sourceLabel || it.source) + "</span>"
+      + '<span class="w-10 shrink-0 text-right font-mono text-[11px] tabular-nums text-[var(--muted)]">' + agoStr(ILM.ageDaysOf(it.publishedAt, Date.now())) + "</span></div>"
+      + '<div class="mt-1.5 flex flex-wrap items-center gap-1.5 pl-8 sm:hidden">'
+      + '<span class="' + CHIP + ' text-[var(--muted)]">' + esc(it.sourceLabel || it.source) + "</span>"
+      + "</div></li>").join("");
     boardAlt.innerHTML = '<div class="animate-fadeUp rounded-2xl border border-[var(--line)] bg-[var(--surface)] px-5 py-2 sm:px-6">'
       + '<ul class="divide-y divide-[var(--line)]">' + (list || '<li class="py-6 text-sm text-[var(--muted)]">No coverage items yet.</li>') + "</ul></div>";
   }
