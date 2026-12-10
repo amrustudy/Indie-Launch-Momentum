@@ -1,10 +1,14 @@
 name: update-data
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    # Backstop only: GitHub drops most */10 slots (diagnosed 2026-12-10 —
+    # 0 of ~57 slots fired). The chain step below dispatches the next run;
+    # this sparse schedule revives a dead chain within 30 minutes.
+    - cron: "*/30 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: update-data
   cancel-in-progress: false
@@ -29,7 +33,27 @@ jobs:
         run: |
           git config user.name "momentum-bot"
           git config user.email "momentum-bot@users.noreply.github.com"
-          git add data feeds index.html sitemap.xml robots.txt daily launch
+          git add data feeds index.html sitemap.xml robots.txt daily launch digest
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "data refresh [skip ci]"
           git push
+      - name: Chain next run (10-min cadence)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # GitHub drops most */10 schedule slots, so each successful run
+          # dispatches the next one. Guard: only chain while the newest
+          # update-data run is fresh (< 25 min) and this run succeeded —
+          # a dead chain is revived by the */30 schedule backstop, and a
+          # manual disable (workflow toggled off) stops the chain for good.
+          # concurrency group serializes dispatches (no runaway loops).
+          sleep 90
+          LATEST=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/update.yml/runs?per_page=5" --jq '[.workflow_runs[] | select(.name=="update-data")] | first | .created_at')
+          if [ -z "$LATEST" ] || [ "$LATEST" = "null" ]; then echo "no prior runs found; not chaining"; exit 0; fi
+          NOW=$(date -u +%s)
+          THEN=$(date -u -d "$LATEST" +%s 2>/dev/null || date -u -j -f "%Y-%m-%dT%H:%M:%SZ" "$LATEST" +%s)
+          AGE=$((NOW - THEN))
+          echo "newest update-data run age: ${AGE}s (limit 1500s)"
+          if [ "$AGE" -gt 1500 ]; then echo "chain stale (age > 25m) - backstop schedule will revive"; exit 0; fi
+          gh workflow run update.yml --ref main
+          echo "chained next run"
