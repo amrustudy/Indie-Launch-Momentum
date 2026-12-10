@@ -450,6 +450,15 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "hn:50841026",
+    "title": "Gemini Transcribe 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-10",
+    "momentum": 90,
+    "lastPeak": "2026-12-10"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -603,15 +612,6 @@
     "title": "How I wired Claude Code to localhost with splice-only AST diffs",
     "url": "https://dev.to/ksrivarsan/how-i-wired-claude-code-to-localhost-with-splice-only-ast-diffs-59pk",
     "source": "devto_launches",
-    "firstPeak": "2026-12-10",
-    "momentum": 88,
-    "lastPeak": "2026-12-10"
-  },
-  {
-    "id": "hn:50841026",
-    "title": "Gemini Transcribe 1",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-    "source": "hn_front",
     "firstPeak": "2026-12-10",
     "momentum": 88,
     "lastPeak": "2026-12-10"
