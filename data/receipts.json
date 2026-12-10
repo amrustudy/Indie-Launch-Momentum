@@ -476,6 +476,38 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "devto:5233054",
+    "title": "The Crypto Risk Score Trap: Why a Wallet Can Look Clean and Still Deserve a Second Look",
+    "url": "https://dev.to/coinmarket_pro/the-crypto-risk-score-trap-why-a-wallet-can-look-clean-and-still-deserve-a-second-look-7ih",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5233050",
+    "title": "The Wallet Is Just an Address. The Transaction Graph Tells the Real Story.",
+    "url": "https://dev.to/coindesk_pro/the-wallet-is-just-an-address-the-transaction-graph-tells-the-real-story-2il",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5233041",
+    "title": "Your Crypto Arrived. But Should You Trust It?",
+    "url": "https://dev.to/tronscan_pro/your-crypto-arrived-but-should-you-trust-it-4hmi",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5233031",
+    "title": "The Blockchain Confirmed It. Your Compliance System Still Has Questions.",
+    "url": "https://dev.to/telegraph_news/the-blockchain-confirmed-it-your-compliance-system-still-has-questions-20d",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -727,5 +759,29 @@
     "firstPeak": "2026-12-10",
     "momentum": 85,
     "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "devto:5233064",
+    "title": "Evaluating Coding Agents on Security-Critical Software Migrations",
+    "url": "https://dev.to/quantiles-io/evaluating-coding-agents-on-security-critical-software-migrations-3cjf",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 85
+  },
+  {
+    "id": "devto:5233047",
+    "title": "How I wired Claude Code to localhost with splice-only AST diffs",
+    "url": "https://dev.to/ksrivarsan/how-i-wired-claude-code-to-localhost-with-splice-only-ast-diffs-59pk",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 85
+  },
+  {
+    "id": "devto:5233036",
+    "title": "Port 3000 already in use on Mac: how to find it and free it",
+    "url": "https://dev.to/tjthouhid/port-3000-already-in-use-on-mac-how-to-find-it-and-free-it-24ld",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-10",
+    "momentum": 85
   }
 ]
