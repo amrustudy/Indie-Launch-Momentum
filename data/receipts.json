@@ -477,6 +477,15 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "hn:50840872",
+    "title": "Show HN: An open database of 1,300 AI benchmarks for LLMs, agents and robots",
+    "url": "https://github.com/FrontierMiningLab/awesome-ai-benchmarks",
+    "source": "hn_show",
+    "firstPeak": "2026-12-10",
+    "momentum": 89,
+    "lastPeak": "2026-12-10"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -567,15 +576,6 @@
     "title": "How I wired Claude Code to localhost with splice-only AST diffs",
     "url": "https://dev.to/ksrivarsan/how-i-wired-claude-code-to-localhost-with-splice-only-ast-diffs-59pk",
     "source": "devto_launches",
-    "firstPeak": "2026-12-10",
-    "momentum": 88,
-    "lastPeak": "2026-12-10"
-  },
-  {
-    "id": "hn:50840872",
-    "title": "Show HN: An open database of 1,300 AI benchmarks for LLMs, agents and robots",
-    "url": "https://github.com/FrontierMiningLab/awesome-ai-benchmarks",
-    "source": "hn_show",
     "firstPeak": "2026-12-10",
     "momentum": 88,
     "lastPeak": "2026-12-10"
