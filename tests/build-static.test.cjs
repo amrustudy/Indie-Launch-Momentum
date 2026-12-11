@@ -33,4 +33,32 @@ assert.ok(daily.includes("/launch/bad-9/") || daily.includes("launch/"), "daily 
 assert.ok(daily.indexOf("Bad") < daily.indexOf("Second"), "daily sorted by momentum desc");
 console.log("ok renderDailyPage sorting");
 
+// dailySummary + enriched daily/index (Plan 11)
+const daySnap = {
+  generatedAt: "2026-12-10T23:50:00Z",
+  raw: [
+    { id: "hn:1", source: "hn_show", scoreMode: "engagement", scored: true, momentum: 95, band: "breakout", title: "Top One", url: "https://x.example", attention: 500, attentionUnit: "points", sourceLabel: "Show HN", verifiedTraction: true },
+    { id: "gh:1", source: "github_new", scoreMode: "velocity", scored: true, momentum: 80, band: "rising", title: "Repo Two", url: "https://github.com/a/b", attention: 900, attentionUnit: "stars", sourceLabel: "GitHub" },
+    { id: "rss:1", source: "rss_startups", scored: false, title: "News One", url: "https://n.example" },
+  ],
+  breakouts: [{ id: "hn:1" }],
+};
+const sum = bs.dailySummary(daySnap);
+assert.strictEqual(sum.tracked, 3);
+assert.strictEqual(sum.scored, 2);
+assert.strictEqual(sum.news, 1);
+assert.strictEqual(sum.breakouts, 1);
+assert.strictEqual(sum.verified, 1);
+assert.strictEqual(sum.top.id, "hn:1");
+const dayHtml = bs.renderDailyPage("2026-12-10", daySnap, { siteUrl: "https://example.com/site", dates: ["2026-12-10", "2026-12-09"] });
+assert.ok(dayHtml.includes("statgrid"), "day page stat strip");
+assert.ok(dayHtml.includes("Top One"), "day page top item");
+assert.ok(dayHtml.includes("dcard"), "day page mini-cards");
+assert.ok(dayHtml.includes("Older day"), "day nav present");
+assert.ok(dayHtml.includes("Indie Launch Momentum"), "site header present");
+const idxHtml = bs.renderDailyIndex(["2026-12-10"], { siteUrl: "https://example.com/site", summaries: [Object.assign({ date: "2026-12-10" }, sum)] });
+assert.ok(idxHtml.includes("Top One"), "index top launch");
+assert.ok(idxHtml.includes("3 tracked"), "index counts");
+console.log("ok dailySummary + daily pages");
+
 console.log("ALL BUILD-STATIC TESTS PASSED");

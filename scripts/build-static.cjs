@@ -34,11 +34,21 @@ function launchSlug(item) {
 
 function fmt(n) { return n >= 1000 ? (n / 1000).toFixed(1).replace(/\.0$/, "") + "k" : String(n); }
 
-const CSS = ":root{--bg:#f7f7f5;--surface:#fff;--line:#e5e5e1;--text:#1c1917;--muted:#57534e;--accent:#d97706}"
-  + "@media (prefers-color-scheme:dark){:root{--bg:#0a0e13;--surface:#121922;--line:#212b36;--text:#f1f5f9;--muted:#94a3b8;--accent:#f59e0b}}"
+const CSS = ":root{--bg:#f7f7f5;--surface:#fff;--surface2:#f1f1ee;--line:#e5e5e1;--text:#1c1917;--muted:#57534e;--accent:#d97706;--accent-soft:rgba(217,119,6,.10);--shadow:0 2px 6px rgba(28,25,23,.06),0 18px 44px -14px rgba(28,25,23,.18)}"
+  + "@media (prefers-color-scheme:dark){:root{--bg:#0a0e13;--surface:#121922;--surface2:#1a232e;--line:#212b36;--text:#f1f5f9;--muted:#94a3b8;--accent:#f59e0b;--accent-soft:rgba(245,158,11,.14);--shadow:0 2px 6px rgba(0,0,0,.4),0 18px 44px -14px rgba(0,0,0,.6)}}"
   + "body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.55;margin:0;background:var(--bg);color:var(--text)}"
-  + "a{color:var(--accent);transition:color .15s ease}a:hover{color:var(--text)}footer a{color:var(--muted)}footer a:hover{color:var(--accent)}footer a.lic{color:var(--muted)}footer a.lic:hover{color:var(--muted)}h1{font-size:26px;line-height:1.2;letter-spacing:-.01em}li{margin:.45em 0}"
-  + ".meta{color:var(--muted);font-size:.9em}";
+  + "a{color:var(--accent);transition:color .15s ease}a:hover{color:var(--text)}h1{font-size:26px;line-height:1.2;letter-spacing:-.01em}h2{font-size:19px}li{margin:.45em 0}"
+  + ".meta{color:var(--muted);font-size:.9em}.wrap{max-width:860px;margin:0 auto;padding:0 20px}"
+  + "header.site{position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(8px)}"
+  + ".bar{display:flex;align-items:center;gap:12px;height:60px}.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font-weight:700;font-size:15px}"
+  + ".mark{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff}"
+  + "nav.main{margin-left:auto;display:flex;gap:16px;font-size:13px}nav.main a{color:var(--muted);text-decoration:none}nav.main a:hover{color:var(--accent);text-decoration:underline}"
+  + "main{max-width:860px;margin:0 auto;padding:28px 20px 8px}"
+  + "footer.site{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 30px;font-size:13px;color:var(--muted)}"
+  + "footer.site a{color:var(--muted)}footer.site a:hover{color:var(--accent)}footer.site a.lic{color:var(--muted)}footer.site a.lic:hover{color:var(--muted)}"
+  + ".statgrid{display:flex;flex-wrap:wrap;gap:14px 26px;margin:16px 0}.statgrid .v{font-size:20px;font-weight:800;font-variant-numeric:tabular-nums}.statgrid .k{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}"
+  + ".dcard{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:14px 18px;margin:12px 0;transition:transform .15s ease,border-color .15s ease}.dcard:hover{transform:translateY(-2px);border-color:var(--accent);box-shadow:var(--shadow)}"
+  + "@media (prefers-reduced-motion:reduce){*{transition:none!important}}";
 
 function pageShell(opt) {
   const ogTitle = opt.ogTitle || opt.title;
@@ -133,23 +143,74 @@ function scoredOf(snapshot) {
     .slice().sort((a, b) => (b.momentum || 0) - (a.momentum || 0));
 }
 
+function dailySummary(snapshot) {
+  const raw = (snapshot && snapshot.raw) || [];
+  const scored = raw.filter((i) => i.scored !== false);
+  const sorted = scored.slice().sort((a, b) => (b.momentum || 0) - (a.momentum || 0));
+  return {
+    tracked: raw.length,
+    scored: scored.length,
+    news: raw.filter((i) => i.scored === false).length,
+    breakouts: ((snapshot && snapshot.breakouts) || []).length,
+    verified: scored.filter((i) => i.verifiedTraction).length,
+    top: sorted[0] || null,
+  };
+}
+
+function statStrip(sum) {
+  const cell = (k, v) => '<div><div class="v">' + esc(String(v)) + '</div><div class="k">' + esc(k) + "</div></div>";
+  return '<div class="statgrid">' + cell("Tracked", sum.tracked) + cell("Scored", sum.scored) + cell("News", sum.news) + cell("Breakouts", sum.breakouts) + cell("★ Verified", sum.verified) + "</div>";
+}
+
+function dayNav(dates, current) {
+  const i = dates.indexOf(current);
+  const prev = i >= 0 && i + 1 < dates.length ? dates[i + 1] : null;
+  const next = i > 0 ? dates[i - 1] : null;
+  const link = (d, label) => d ? '<a href="' + esc(d) + '.html">' + label + "</a>" : "<span class='meta'>" + label + "</span>";
+  return '<p style="display:flex;gap:16px;flex-wrap:wrap">' + link(next, "← Newer day") + link(prev, "Older day →") + "</p>";
+}
+
 function renderDailyPage(dateStr, snapshot, ctx) {
-  const items = scoredOf(snapshot).slice(0, 50);
-  const newsCount = ((snapshot && snapshot.raw) || []).filter((i) => i.scored === false).length;
-  const lis = items.map((it) => {
+  const sum = dailySummary(snapshot);
+  const items = scoredOf(snapshot).slice(0, 10);
+  const cards = items.map((it) => {
     const slug = launchSlug(it);
-    return `<li><a href="../launch/${esc(slug)}/">${esc(it.title)}</a> <span class="meta">— M${it.momentum} (${esc(it.band || "")}) · ${esc(it.sourceLabel || it.source || "")}${it.attention != null ? " · " + fmt(it.attention) + " " + esc(it.attentionUnit || "") : ""}</span></li>`;
+    const color = bandColor(it.band);
+    return '<div class="dcard"><div style="display:flex;gap:12px;align-items:flex-start">'
+      + '<span aria-hidden="true" style="margin-top:5px;width:10px;height:10px;border-radius:50%;background:' + color + ';flex:none"></span>'
+      + '<div style="min-width:0;flex:1"><a href="../launch/' + esc(slug) + '/" style="font-weight:600;font-size:15px;line-height:1.35">' + esc(it.title) + "</a>"
+      + '<p class="meta" style="margin:4px 0 0">M' + it.momentum + " · " + esc(it.band || "") + " · " + esc(it.sourceLabel || it.source || "") + (it.attention != null ? " · " + fmt(it.attention) + " " + esc(it.attentionUnit || "") : "") + (it.verifiedTraction ? " · ★ Verified Traction" : "") + "</p></div></div></div>";
   }).join("\n");
-  const body = `<p><a href="../">← Indie Launch Momentum</a> · <a href="./">Daily archive</a></p>`
-    + `<h1>Indie launches — ${esc(dateStr)}</h1>`
-    + `<p class="meta">Top movers snapshot · ${esc(String(snapshot.generatedAt || dateStr))} · ${newsCount} news items tracked</p>`
-    + `<ol>${lis || "<li>No scored items in this snapshot.</li>"}</ol>`;
+  const body = siteHeader(ctx)
+    + "<main>"
+    + '<p><a href="../">← Indie Launch Momentum</a> · <a href="./">Daily archive</a></p>'
+    + "<h1>Indie launches — " + esc(dateStr) + "</h1>"
+    + '<p class="meta">Top movers snapshot · ' + esc(String(snapshot.generatedAt || dateStr)) + "</p>"
+    + statStrip(sum)
+    + "<h2>Top 10 that day</h2>"
+    + (cards || '<p class="meta">No scored items in this snapshot.</p>')
+    + '<p class="meta">Full top-50 details live on each launch page above.</p>'
+    + (ctx.dates ? dayNav(ctx.dates, dateStr) : "")
+    + "</main>"
+    + siteFooter(ctx);
   return pageShell({ title: `Indie launches ${dateStr}`, ogDesc: `Top indie launches by momentum on ${dateStr} across Show HN, Product Hunt, GitHub and dev.to.`, canonical: `${ctx.siteUrl}/daily/${dateStr}.html`, body });
 }
 
 function renderDailyIndex(dates, ctx) {
-  const lis = dates.map((d) => `<li><a href="${esc(d)}.html">${esc(d)}</a></li>`).join("\n");
-  const body = `<p><a href="../">← Indie Launch Momentum</a></p><h1>Daily archive</h1><p class="meta">One snapshot per day, newest first.</p><ul>${lis || "<li>No snapshots yet.</li>"}</ul>`;
+  const cards = (ctx.summaries || []).map((s) => {
+    const top = s.top;
+    const topLine = top ? 'Top: <a href="../launch/' + esc(launchSlug(top)) + '/">' + esc(top.title) + "</a> <span class='meta'>(M" + top.momentum + ")</span>" : "<span class='meta'>No scored items</span>";
+    const weekday = (() => { try { return new Date(s.date + "T12:00:00Z").toLocaleDateString("en-US", { weekday: "long", timeZone: "UTC" }); } catch (e) { return ""; } })();
+    return '<div class="dcard"><p style="margin:0 0 4px"><a href="' + esc(s.date) + '.html" style="font-size:17px;font-weight:700">' + esc(s.date) + '</a> <span class="meta">' + esc(weekday) + "</span></p>"
+      + '<p style="margin:4px 0">' + topLine + "</p>"
+      + '<p class="meta" style="margin:0">' + s.tracked + " tracked · " + s.scored + " scored · " + s.breakouts + " breakouts · ★ " + s.verified + " verified</p></div>";
+  }).join("\n");
+  const body = siteHeader(ctx)
+    + "<main>"
+    + '<p><a href="../">← Indie Launch Momentum</a></p><h1>Daily archive</h1><p class="meta">One frozen board per day — what moved, newest first. Open a day for its top 10 and stats.</p>'
+    + (cards || '<p class="meta">No snapshots yet.</p>')
+    + "</main>"
+    + siteFooter(ctx);
   return pageShell({ title: "Daily archive", ogDesc: "Daily snapshots of indie launch momentum across Show HN, Product Hunt, GitHub and dev.to.", canonical: `${ctx.siteUrl}/daily/`, body });
 }
 
@@ -186,11 +247,14 @@ function buildAll(opt) {
     : [];
   const outDaily = path.join(root, "daily");
   fs.mkdirSync(outDaily, { recursive: true });
-  dates.forEach((d) => {
+  const summaries = dates.map((d) => {
     const snap = JSON.parse(fs.readFileSync(path.join(dailyDir, d + ".json"), "utf8"));
-    fs.writeFileSync(path.join(outDaily, d + ".html"), renderDailyPage(d, snap, { siteUrl }));
+    return { date: d, snap, sum: dailySummary(snap) };
   });
-  fs.writeFileSync(path.join(outDaily, "index.html"), renderDailyIndex(dates, { siteUrl }));
+  summaries.forEach(({ date: d, snap }) => {
+    fs.writeFileSync(path.join(outDaily, d + ".html"), renderDailyPage(d, snap, { siteUrl, dates }));
+  });
+  fs.writeFileSync(path.join(outDaily, "index.html"), renderDailyIndex(dates, { siteUrl, summaries: summaries.map((x) => Object.assign({ date: x.date }, x.sum)) }));
 
   // Sitemap: homepage + daily index/days + launch pages.
   const urls = [
@@ -212,4 +276,4 @@ if (require.main === module) {
   console.log(`[build-static] launches=${res.launches.length} dailies=${res.dailies.length} sitemapUrls=${res.sitemapUrls}`);
 }
 
-module.exports = { esc, slugify, launchSlug, fmt, pageShell, renderLaunchPage, renderDailyPage, renderDailyIndex, scoredOf, buildAll, DEFAULT_SITE_URL };
+module.exports = { esc, slugify, launchSlug, fmt, pageShell, renderLaunchPage, renderDailyPage, renderDailyIndex, dailySummary, statStrip, dayNav, siteHeader, siteFooter, bandColor, scoredOf, buildAll, DEFAULT_SITE_URL };

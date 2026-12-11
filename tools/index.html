@@ -3,66 +3,126 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Launch tools — PH countdown &amp; votes/hr calculator, Show HN checklist | Indie Launch Momentum</title>
-<meta name="description" content="Free launch-day tools: Product Hunt day-end countdown and votes-per-hour needed calculator, plus a Show HN launch checklist.">
+<title>Launch tools — PH countdown &amp; votes/hr calculator, Show HN checklist, momentum estimator | Indie Launch Momentum</title>
+<meta name="description" content="Free launch-day tools: Product Hunt day-end countdown and votes-per-hour calculator, Show HN checklist, and momentum estimators. No login.">
 <meta property="og:title" content="Launch tools — Indie Launch Momentum">
-<meta property="og:description" content="PH day-end countdown + votes/hr calculator and a Show HN checklist. Free, no login.">
+<meta property="og:description" content="PH countdown + calculator, Show HN checklist, and momentum estimators. Free, no login.">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
 <script data-goatcounter="https://momentum.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <style>
-  :root{--bg:#f7f7f5;--surface:#fff;--line:#e5e5e1;--text:#1c1917;--muted:#57534e;--accent:#d97706}
-  @media (prefers-color-scheme:dark){:root{--bg:#0a0e13;--surface:#121922;--line:#212b36;--text:#f1f5f9;--muted:#94a3b8;--accent:#f59e0b}}
-  body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.55;margin:0 auto;max-width:860px;padding:24px 20px 64px;background:var(--bg);color:var(--text)}
-  a{color:var(--accent);transition:color .15s ease} a:hover{color:var(--text)} h1{font-size:28px;letter-spacing:-.01em} h2{font-size:19px;margin-top:34px}
-  .card{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:18px 20px;margin:14px 0}
-  .big{font-size:34px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-  label{display:block;font-size:13px;font-weight:600;margin:10px 0 4px}
-  input[type=number]{width:180px;max-width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font-size:15px}
-  .check{display:flex;gap:10px;align-items:flex-start;margin:10px 0;font-size:15px}
+  :root{--bg:#f7f7f5;--surface:#fff;--surface2:#f1f1ee;--line:#e5e5e1;--text:#1c1917;--muted:#57534e;--accent:#d97706;--accent-soft:rgba(217,119,6,.10);--shadow:0 2px 6px rgba(28,25,23,.06),0 18px 44px -14px rgba(28,25,23,.18)}
+  @media (prefers-color-scheme:dark){:root{--bg:#0a0e13;--surface:#121922;--surface2:#1a232e;--line:#212b36;--text:#f1f5f9;--muted:#94a3b8;--accent:#f59e0b;--accent-soft:rgba(245,158,11,.14);--shadow:0 2px 6px rgba(0,0,0,.4),0 18px 44px -14px rgba(0,0,0,.6)}}
+  *{box-sizing:border-box}
+  body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.55;margin:0;background:var(--bg);color:var(--text)}
+  header.site{position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(8px)}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px}
+  .bar{display:flex;align-items:center;gap:12px;height:60px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font-weight:700;font-size:15px}
+  .mark{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff}
+  nav.main{margin-left:auto;display:flex;gap:16px;font-size:13px}
+  nav.main a{color:var(--muted);text-decoration:none;transition:color .15s ease} nav.main a:hover{color:var(--accent);text-decoration:underline}
+  main{max-width:860px;margin:0 auto;padding:28px 20px 8px}
+  a{color:var(--accent);transition:color .15s ease} a:hover{color:var(--text)}
+  h1{font-size:28px;letter-spacing:-.01em;margin:6px 0 4px} h2{font-size:19px;margin:0 0 8px}
+  .eyebrow{font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+  .card{border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:20px 22px;margin:16px 0}
+  .card:hover{box-shadow:var(--shadow)}
+  .big{font-size:38px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.02em;line-height:1}
+  label.f{display:block;font-size:13px;font-weight:600;margin:12px 0 4px}
+  input[type=number]{width:100%;max-width:340px;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--text);font-size:16px}
+  input[type=number]:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+  .bar-track{height:10px;border-radius:999px;background:var(--surface2);overflow:hidden;margin:14px 0 6px}
+  .bar-fill{height:100%;width:0%;background:linear-gradient(90deg,#f59e0b,#ef4444);border-radius:999px}
+  .check{display:flex;gap:10px;align-items:flex-start;margin:10px 0;font-size:15px;color:var(--muted)}
   .check input{margin-top:3px;width:17px;height:17px;accent-color:var(--accent)}
   .meta{color:var(--muted);font-size:13px}
+  .verdict{font-size:17px;font-weight:800;margin-top:12px}
+  footer.site{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 30px;font-size:13px;color:var(--muted)}
+  footer.site a{color:var(--muted)} footer.site a:hover{color:var(--accent)} footer.site a.lic{color:var(--muted)} footer.site a.lic:hover{color:var(--muted)}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<nav style="display:flex;align-items:center;gap:12px;margin-bottom:6px">
-  <a href="../" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font-weight:700;font-size:15px"><span aria-hidden="true" style="display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M13 2 4.5 13.5h6L11 22l8.5-11.5h-6L13 2Z"/></svg></span> Indie Launch Momentum</a>
-  <span style="margin-left:auto;font-size:13px"><a href="../">Board</a> · <a href="../about/">About</a> · <a href="../daily/">Daily archive</a></span>
-</nav>
-<p><a href="../">← Back to the board</a></p>
-<h1>Launch tools</h1>
-<p>Free, no login. Two things makers actually need on launch day.</p>
-
-<section class="card" aria-label="Product Hunt countdown and calculator">
-  <h2 style="margin-top:0">Product Hunt day-end countdown</h2>
-  <p class="meta">Product Hunt rankings reset at midnight Pacific. Today ends in:</p>
-  <div class="big" id="countdown">--:--:--</div>
-  <p class="meta" id="countdownNote">Computing Pacific midnight…</p>
-
-  <h2>Votes/hour needed calculator</h2>
-  <label for="curVotes">Your current votes</label>
-  <input type="number" id="curVotes" min="0" step="1" value="120" inputmode="numeric">
-  <label for="targetVotes">Target votes by day-end</label>
-  <input type="number" id="targetVotes" min="0" step="1" value="300" inputmode="numeric">
-  <p id="paceOut" class="big" style="font-size:22px;margin-top:14px">—</p>
-  <p class="meta" id="paceNote">Enter your numbers — pace updates as the clock runs.</p>
-</section>
-
-<section class="card" aria-label="Show HN checklist">
-  <h2 style="margin-top:0">Show HN launch checklist</h2>
-  <div id="checklist">
-    <label class="check"><input type="checkbox" data-key="landing"> <span>Landing page loads fast on mobile (&lt;2s) and works without login</span></label>
-    <label class="check"><input type="checkbox" data-key="title"> <span>Title starts with “Show HN:” and says what it is, no hype words</span></label>
-    <label class="check"><input type="checkbox" data-key="posttime"> <span>Posted in a busy window (weekday mornings US time work well)</span></label>
-    <label class="check"><input type="checkbox" data-key="firstcomment"> <span>First comment ready: context, why you built it, what&rsquo;s next</span></label>
-    <label class="check"><input type="checkbox" data-key="replies"> <span>Free for the first hour to reply to every comment</span></label>
-    <label class="check"><input type="checkbox" data-key="demo"> <span>Live demo or screenshots visible without hunting</span></label>
-    <label class="check"><input type="checkbox" data-key="backup"> <span>Backup plan if the front page hits: status page / cache warm</span></label>
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="../"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M13 2 4.5 13.5h6L11 22l8.5-11.5h-6L13 2Z"/></svg></span> Indie Launch Momentum</a>
+    <nav class="main" aria-label="Site">
+      <a href="../">Board</a>
+      <a href="../about/">About</a>
+      <a href="../daily/">Daily archive</a>
+      <a href="../feeds/rss.xml">RSS</a>
+    </nav>
   </div>
-  <p class="meta" id="checkProgress">0 of 7 done — progress is saved in this browser.</p>
-</section>
+</header>
 
-<p class="meta">See what&rsquo;s climbing right now on the <a href="../">live board</a> · Data CC BY 4.0 with credit + link.</p>
+<main>
+  <p class="eyebrow">Launch tools</p>
+  <h1>Launch-day helpers</h1>
+  <p class="meta" style="max-width:560px">Free, no login. Everything runs in your browser — your numbers never leave this page.</p>
+
+  <section class="card" aria-label="Product Hunt countdown and calculator">
+    <h2>Product Hunt day-end countdown</h2>
+    <p class="meta">Product Hunt rankings reset at midnight Pacific. Today ends in:</p>
+    <div class="big" id="countdown">--:--:--</div>
+    <div class="bar-track" aria-hidden="true"><div class="bar-fill" id="dayBar"></div></div>
+    <p class="meta" id="countdownNote">Computing Pacific midnight…</p>
+
+    <h2 style="margin-top:26px">Votes/hour needed calculator</h2>
+    <label class="f" for="curVotes">Your current votes</label>
+    <input type="number" id="curVotes" min="0" step="1" value="120" inputmode="numeric">
+    <label class="f" for="targetVotes">Target votes by day-end</label>
+    <input type="number" id="targetVotes" min="0" step="1" value="300" inputmode="numeric">
+    <p id="paceOut" class="verdict">—</p>
+    <p class="meta" id="paceNote">Enter your numbers — pace updates as the clock runs.</p>
+  </section>
+
+  <section class="card" aria-label="Am I rising estimator">
+    <h2>Am I rising? <span class="meta" style="font-weight:400">(momentum estimator)</span></h2>
+    <p class="meta">Rough guide using typical pace bands — your live board position depends on how the whole day compares. Enter to see which band your pace resembles.</p>
+    <label class="f" for="estVotes">Votes / points so far</label>
+    <input type="number" id="estVotes" min="0" step="1" value="180" inputmode="numeric">
+    <label class="f" for="estHours">Hours since launch</label>
+    <input type="number" id="estHours" min="0" step="0.5" value="4" inputmode="decimal">
+    <p id="estOut" class="verdict">—</p>
+    <p class="meta" id="estNote">Reference pace: &lt;5/hr quiet · 5–25/hr warming · 25–75/hr rising · 75+/hr breakout-level pace.</p>
+  </section>
+
+  <section class="card" aria-label="Hype vs proof checker">
+    <h2>Hype vs proof checker</h2>
+    <p class="meta">The same idea as our Hype check tab, as a calculator. Enter your launch pace and your repo&rsquo;s star pace:</p>
+    <label class="f" for="chkTalk">Launch pace (votes or points per hour)</label>
+    <input type="number" id="chkTalk" min="0" step="1" value="60" inputmode="numeric">
+    <label class="f" for="chkProof">GitHub pace (stars per day)</label>
+    <input type="number" id="chkProof" min="0" step="1" value="200" inputmode="numeric">
+    <p id="chkOut" class="verdict">—</p>
+    <p class="meta">Reference: talk 25+/hr and proof 100+/day ≈ our Rising thresholds. ★ Verified Traction needs both. Estimates only — the board uses live percentiles.</p>
+  </section>
+
+  <section class="card" aria-label="Show HN checklist">
+    <h2>Show HN launch checklist</h2>
+    <div id="checklist">
+      <label class="check"><input type="checkbox" data-key="landing"> <span>Landing page loads fast on mobile (&lt;2s) and works without login</span></label>
+      <label class="check"><input type="checkbox" data-key="title"> <span>Title starts with “Show HN:” and says what it is, no hype words</span></label>
+      <label class="check"><input type="checkbox" data-key="posttime"> <span>Posted in a busy window (weekday mornings US time work well)</span></label>
+      <label class="check"><input type="checkbox" data-key="firstcomment"> <span>First comment ready: context, why you built it, what&rsquo;s next</span></label>
+      <label class="check"><input type="checkbox" data-key="replies"> <span>Free for the first hour to reply to every comment</span></label>
+      <label class="check"><input type="checkbox" data-key="demo"> <span>Live demo or screenshots visible without hunting</span></label>
+      <label class="check"><input type="checkbox" data-key="backup"> <span>Backup plan if the front page hits: status page / cache warm</span></label>
+    </div>
+    <div class="bar-track" aria-hidden="true"><div class="bar-fill" id="checkBar"></div></div>
+    <p class="meta" id="checkProgress">0 of 7 done — progress is saved in this browser.</p>
+  </section>
+
+  <p class="meta">See what&rsquo;s climbing right now on the <a href="../">live board</a> · Data CC BY 4.0 with credit + link.</p>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p><a href="../">Board</a> · <a href="../about/">About</a> · <a href="../daily/">Daily archive</a> · <a href="../feeds/rss.xml">RSS</a> · code MIT · data <a class="lic" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Created with Love</p>
+    <p>Indie Launch Momentum&rsquo;s own data files are licensed under CC BY 4.0: you can reuse them, including commercially, if you credit Indie Launch Momentum with a link.</p>
+  </div>
+</footer>
 
 <script>
 (function () {
@@ -75,7 +135,14 @@
       .formatToParts(new Date(instant)).forEach(function (p) { if (p.type !== "literal") o[p.type] = +p.value; });
     return Date.UTC(o.year, o.month - 1, o.day, o.hour % 24, o.minute, o.second) - Math.floor(instant / 1000) * 1000;
   }
-  /* Next Pacific midnight as a UTC instant (DST-correct, two-pass offset). */
+  function ptDayStart(nowMs) {
+    var parts = {};
+    new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" })
+      .formatToParts(new Date(nowMs)).forEach(function (p) { if (p.type === "year" || p.type === "month" || p.type === "day") parts[p.type] = +p.value; });
+    var wall = Date.UTC(parts.year, parts.month - 1, parts.day);
+    var t = wall - tzOffsetMs(wall + 12 * 36e5);
+    return wall - tzOffsetMs(t);
+  }
   function nextPtMidnight(nowMs) {
     var parts = {};
     new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" })
@@ -86,6 +153,7 @@
   }
   var cd = document.getElementById("countdown");
   var note = document.getElementById("countdownNote");
+  var dayBar = document.getElementById("dayBar");
   var paceOut = document.getElementById("paceOut");
   var paceNote = document.getElementById("paceNote");
   var curEl = document.getElementById("curVotes");
@@ -94,10 +162,13 @@
   function tick() {
     var now = Date.now();
     var end = nextPtMidnight(now);
+    var start = ptDayStart(now);
     var ms = Math.max(0, end - now);
     var s = Math.floor(ms / 1000);
     var h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
     cd.textContent = pad(h) + ":" + pad(m) + ":" + pad(sec);
+    var pct = end > start ? Math.min(100, Math.max(0, ((now - start) / (end - start)) * 100)) : 0;
+    if (dayBar) dayBar.style.width = pct.toFixed(1) + "%";
     var endDate = new Date(end).toLocaleString("en-US", { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" });
     note.textContent = "Today on Product Hunt ends " + endDate + " (your local time: " + new Date(end).toLocaleTimeString() + ").";
     var cur = parseFloat(curEl.value), tgt = parseFloat(tgtEl.value);
@@ -106,7 +177,7 @@
       var need = Math.max(0, tgt - cur);
       var pace = need / hoursLeft;
       paceOut.textContent = need <= 0 ? "Target reached ✓" : pace.toFixed(1) + " votes/hr needed";
-      paceNote.textContent = need <= 0 ? " viry Done — now defend the pace." : (need + " votes to go over the next " + hoursLeft.toFixed(1) + " hours.");
+      paceNote.textContent = need <= 0 ? "Done — now defend the pace." : (need + " votes to go over the next " + hoursLeft.toFixed(1) + " hours.");
     } else {
       paceOut.textContent = "—";
       paceNote.textContent = "Enter your numbers — pace updates as the clock runs.";
@@ -116,7 +187,35 @@
   tick();
   setInterval(tick, 1000);
 
-  /* checklist persistence */
+  /* estimator + checker (reference pace bands — estimates, not live percentiles) */
+  var estVotes = document.getElementById("estVotes"), estHours = document.getElementById("estHours");
+  var estOut = document.getElementById("estOut"), estNote = document.getElementById("estNote");
+  var chkTalk = document.getElementById("chkTalk"), chkProof = document.getElementById("chkProof"), chkOut = document.getElementById("chkOut");
+  function num(el) { var v = parseFloat(el.value); return isNaN(v) || v < 0 ? 0 : v; }
+  function estBand(pace) { return pace >= 75 ? "Breakout-level pace" : pace >= 25 ? "Rising pace" : pace >= 5 ? "Warming pace" : "Quiet pace"; }
+  function runEst() {
+    var v = num(estVotes), hrs = Math.max(1, num(estHours));
+    var pace = v / hrs;
+    estOut.textContent = pace.toFixed(1) + "/hr — " + estBand(pace);
+    estNote.textContent = pace >= 75 ? "Breakout-level speed. Keep the replies coming — pace like this rarely lasts all day."
+      : pace >= 25 ? "Rising pace. A strong first day puts you in the board's fastest lane."
+      : pace >= 5 ? "Warming pace. Steady interest — a good comment thread can lift it."
+      : "Quiet so far. Not a verdict — many launches build slowly, then spike.";
+  }
+  function runChk() {
+    var talk = num(chkTalk), proof = num(chkProof);
+    var loud = talk >= 25, used = proof >= 100;
+    chkOut.textContent = (loud && used) ? "★ Both loud and used — Verified Traction territory"
+      : loud ? "Loud, thin proof"
+      : used ? "Used a lot, hardly talked about"
+      : "Neither yet — early days";
+    chkOut.style.color = (loud && used) ? "var(--accent)" : "var(--text)";
+  }
+  [estVotes, estHours].forEach(function (el) { el.addEventListener("input", runEst); });
+  [chkTalk, chkProof].forEach(function (el) { el.addEventListener("input", runChk); });
+  runEst(); runChk();
+
+  /* checklist persistence + progress bar */
   var KEY = "ilm-tools-checklist-v1";
   var saved = {};
   try { saved = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { saved = {}; }
@@ -124,6 +223,8 @@
   function refreshProgress() {
     var done = boxes.filter(function (b) { return b.checked; }).length;
     document.getElementById("checkProgress").textContent = done + " of " + boxes.length + " done — progress is saved in this browser.";
+    var bar = document.getElementById("checkBar");
+    if (bar) bar.style.width = (boxes.length ? (done / boxes.length) * 100 : 0) + "%";
   }
   boxes.forEach(function (b) {
     b.checked = !!saved[b.dataset.key];
