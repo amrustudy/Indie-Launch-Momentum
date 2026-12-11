@@ -1009,6 +1009,14 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "hn:50851615",
+    "title": "Show HN == Email Slop Spam",
+    "url": "https://blog.ext4.xyz/show-hn.html",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -1490,6 +1498,15 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "hn:50851368",
+    "title": "Show HN: Fast, free Windows file search with deleted-file recovery",
+    "url": "https://fileferret.net/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 88,
+    "lastPeak": "2026-12-11"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -1926,15 +1943,6 @@
     "id": "hn:50851403",
     "title": "Show HN: Irtex – Offline web log triage for AI-agent attacks and NemesIIS",
     "url": "https://github.com/xqtrai/irtex",
-    "source": "hn_show",
-    "firstPeak": "2026-12-11",
-    "momentum": 86,
-    "lastPeak": "2026-12-11"
-  },
-  {
-    "id": "hn:50851368",
-    "title": "Show HN: Fast, free Windows file search with deleted-file recovery",
-    "url": "https://fileferret.net/",
     "source": "hn_show",
     "firstPeak": "2026-12-11",
     "momentum": 86,
