@@ -1261,6 +1261,15 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "hn:50860304",
+    "title": "Show HN: China has 90 B300 Nvidia GPUs which were located using UUIDs",
+    "url": "https://github.com/ninjahawk/china-gpu-tracker",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 90,
+    "lastPeak": "2026-12-11"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -1536,15 +1545,6 @@
     "id": "hn:50857172",
     "title": "Show HN: HeadStart – Webcam head tracking for 100+ non-simulator games",
     "url": "https://headstart.decoupled.cam/announcement/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-11",
-    "momentum": 89,
-    "lastPeak": "2026-12-11"
-  },
-  {
-    "id": "hn:50860304",
-    "title": "Show HN: China has 90 B300 Nvidia GPUs which were located using UUIDs",
-    "url": "https://github.com/ninjahawk/china-gpu-tracker",
     "source": "hn_show",
     "firstPeak": "2026-12-11",
     "momentum": 89,
@@ -2072,6 +2072,23 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "hn:50860521",
+    "title": "Show HN: Baseline – one morning call from your Apple Watch's HRV, on-device",
+    "url": "https://apps.apple.com/us/app/baseline-hrv-recovery/id6782428201",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 87,
+    "lastPeak": "2026-12-11"
+  },
+  {
+    "id": "hn:50860933",
+    "title": "Show HN: Triarchal Democracy – open-source governance with a public record",
+    "url": "https://github.com/triarchal-democracy/triarchal-democracy",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -2412,15 +2429,6 @@
     "title": "IBM banning communications about HashiCorp incident",
     "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
     "source": "hn_front",
-    "firstPeak": "2026-12-11",
-    "momentum": 86,
-    "lastPeak": "2026-12-11"
-  },
-  {
-    "id": "hn:50860521",
-    "title": "Show HN: Baseline – one morning call from your Apple Watch's HRV, on-device",
-    "url": "https://apps.apple.com/us/app/baseline-hrv-recovery/id6782428201",
-    "source": "hn_show",
     "firstPeak": "2026-12-11",
     "momentum": 86,
     "lastPeak": "2026-12-11"
