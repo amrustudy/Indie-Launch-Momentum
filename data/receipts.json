@@ -1146,7 +1146,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-10",
     "momentum": 88,
-    "lastPeak": "2026-12-10"
+    "lastPeak": "2026-12-11"
   },
   {
     "id": "hn:50845270",
@@ -1165,6 +1165,15 @@
     "firstPeak": "2026-12-10",
     "momentum": 88,
     "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "gh:eltirera1986/tumblewick-sim",
+    "title": "eltirera1986/tumblewick-sim — Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and object destruction with connected chunks, a background bake queue and a cache manager that shows disk usage, finds stale caches and frees space.",
+    "url": "https://github.com/eltirera1986/tumblewick-sim",
+    "source": "github_new",
+    "firstPeak": "2026-12-11",
+    "momentum": 88,
+    "lastPeak": "2026-12-11"
   },
   {
     "id": "hn:50825398",
@@ -1299,13 +1308,12 @@
     "lastPeak": "2026-12-10"
   },
   {
-    "id": "gh:eltirera1986/tumblewick-sim",
-    "title": "eltirera1986/tumblewick-sim — Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and object destruction with connected chunks, a background bake queue and a cache manager that shows disk usage, finds stale caches and frees space.",
-    "url": "https://github.com/eltirera1986/tumblewick-sim",
+    "id": "gh:reutalmodil1979/clayvane-sculpt",
+    "title": "reutalmodil1979/clayvane-sculpt — Sculpt toolkit for Blender: a 36-preset brush library, Mask Studio, sculpt layers, dyntopo detail presets and one-click voxel remesh in one sidebar tab for faster, cleaner digital sculpting.",
+    "url": "https://github.com/reutalmodil1979/clayvane-sculpt",
     "source": "github_new",
     "firstPeak": "2026-12-11",
-    "momentum": 87,
-    "lastPeak": "2026-12-11"
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
