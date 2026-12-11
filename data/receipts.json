@@ -2337,6 +2337,38 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "hn:50859535",
+    "title": "Show HN: Trust me bro – a 60-second game with a stranger who might be lying",
+    "url": "https://trustissues.fun/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50859529",
+    "title": "Show HN: Guess three words to reveal a fact about today's date",
+    "url": "https://todayinthree.com/today",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50859515",
+    "title": "Show HN: Fudge Researcher – interviews you, then builds moodboards",
+    "url": "https://withfudge.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50859478",
+    "title": "Show HN: Plug – a coordination primitive for AI that adapts to you",
+    "url": "https://github.com/nikhilshinday/plug",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -2511,6 +2543,7 @@
     "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
     "source": "hn_front",
     "firstPeak": "2026-12-11",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-11"
   }
 ]
