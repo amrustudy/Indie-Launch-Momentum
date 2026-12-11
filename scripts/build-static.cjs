@@ -123,7 +123,7 @@ function buildAll(opt) {
   const slugs = [];
   scoredOf(latest).slice(0, 50).forEach((it) => {
     let slug = launchSlug(it);
-    if (seen.has(slug)) { let n = 2; while (seen.has(`${slug}-${n}`)) n++; slug = `${slug}-${n}`; }
+    if (seen.has(slug)) { const baseSlug = slug; let n = 2; while (seen.has(`${baseSlug}-${n}`)) n++; slug = `${baseSlug}-${n}`; }
     seen.set(slug, true);
     slugs.push(slug);
     const dir = path.join(launchDir, slug);

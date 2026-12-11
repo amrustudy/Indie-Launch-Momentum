@@ -610,16 +610,32 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-11T00:31:03.490Z","niche":"indie-l
   function renderHype() {
     const items = DATA.hype && DATA.hype.length ? DATA.hype : DATA.raw.filter(i => i.hype);
     const verified = items.filter(i => i.verifiedTraction);
-    const panel = '<div class="mb-4 rounded-2xl border p-4 sm:p-5" style="border-color:var(--accent);background:var(--accent-soft)">'
-      + '<p class="text-[11px] font-bold uppercase tracking-[0.16em]" style="color:var(--accent)">&#9733; Verified Traction — loud <em>and</em> used</p>'
-      + (verified.length
-        ? verified.map(it => {
-            const h = it.hype || {};
-            return '<div class="mt-3 flex flex-wrap items-baseline gap-x-3 gap-y-1"><a href="' + esc(it.url) + '" target="_blank" rel="noopener" class="text-[14px] font-semibold leading-snug transition-colors hover:text-[var(--accent)]">' + esc(it.title) + '</a>'
-              + '<span class="text-[12px] tabular-nums text-[var(--muted)]">Talk M' + (h.talk != null ? h.talk : "—") + (h.proof ? " · GitHub " + fmt(h.proof.ghStars) + " stars" + (h.proof.starsPerDay != null ? " (~" + fmt(h.proof.starsPerDay) + "/day)" : "") : "") + "</span></div>";
-          }).join("")
-        : '<p class="mt-2 text-[13px] text-[var(--muted)]">No launch is both loud and used right now — when buzz and GitHub proof agree, it will show up here first.</p>')
-      + "</div>";
+    const vCards = verified.map(it => {
+      const h = it.hype || {};
+      const b = it.band || ILM.band(it.momentum);
+      const receipt = (DATA.receipts || []).find(r => r.id === it.id);
+      const stat = (label, val) => '<div class="min-w-[86px]"><div class="text-[10px] font-semibold uppercase tracking-[0.12em] text-[var(--muted)]">' + label + '</div><div class="text-[13px] font-bold tabular-nums">' + val + "</div></div>";
+      return '<div class="band-' + b + ' mt-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] p-3.5 sm:p-4">'
+        + '<div class="flex items-start gap-3">'
+        + '<span class="mt-0.5 size-2.5 shrink-0 rounded-full" style="background:var(--band)" aria-hidden="true"></span>'
+        + '<div class="min-w-0 flex-1"><a href="' + esc(it.url) + '" target="_blank" rel="noopener" class="text-[14.5px] font-semibold leading-snug break-words transition-colors hover:text-[var(--accent)]">' + esc(it.title) + "</a>"
+        + '<p class="mt-0.5 text-[12px] text-[var(--muted)]">' + esc(it.sourceLabel || it.source) + (it.momentum != null ? " · M" + it.momentum + " · " + b : "") + "</p></div></div>"
+        + '<div class="mt-3 flex flex-wrap gap-x-5 gap-y-2 pl-[22px]">'
+        + stat("Talk", h.talk != null ? "M" + h.talk : "—")
+        + stat("Speed", it.velocityPerHour != null ? fmt(Math.round(it.velocityPerHour * 10) / 10) + "/hr" : "—")
+        + stat("GitHub", h.proof ? fmt(h.proof.ghStars) + " stars" : "—")
+        + stat("Proof pace", h.proof && h.proof.starsPerDay != null ? "~" + fmt(h.proof.starsPerDay) + "/day" : "—")
+        + (receipt ? stat("Receipt", esc(receipt.firstPeak)) : "")
+        + "</div></div>";
+    }).join("");
+    const panel = '<div class="mb-4 overflow-hidden rounded-2xl border" style="border-color:var(--accent)">'
+      + '<div class="flex flex-wrap items-baseline gap-x-3 gap-y-1 px-4 py-3 sm:px-5" style="background:linear-gradient(135deg,#f59e0b,#ef4444)">'
+      + '<p class="text-[12px] font-bold uppercase tracking-[0.16em] text-white">&#9733; Verified Traction — loud <em>and</em> used</p>'
+      + '<span class="text-[12px] font-semibold text-white/85">' + verified.length + (verified.length === 1 ? " launch" : " launches") + " verified right now</span></div>"
+      + '<div class="px-4 pb-4 sm:px-5" style="background:var(--accent-soft)">'
+      + (verified.length ? vCards : '<p class="pt-3 text-[13px] text-[var(--muted)]">No launch is both loud and used right now — when buzz and GitHub proof agree, it will show up here first.</p>')
+      + '<p class="mt-3 text-[12px] text-[var(--muted)]">Verified = buzz and GitHub proof both Rising+ for the same product. <a href="about/#howto" class="underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--text)] transition-colors">How verification works →</a></p>'
+      + "</div></div>";
     const list = items.map((it, i) => {
       const h = it.hype || {};
       return '<li class="py-4 animate-fadeUp" style="animation-delay:' + Math.min(i, 14) * 30 + 'ms">'

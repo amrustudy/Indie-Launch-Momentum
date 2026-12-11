@@ -1,5 +1,6 @@
 name: weekly-digest
-# Weekly digest: generates digest/latest.html from data/latest.json and
+# Weekly digest: builds static pages, generates digest/latest.html from
+# data/latest.json (links resolved against the fresh launch/ dirs), and
 # uploads it as a run artifact. EmailOctopus cannot create/send campaigns
 # via API, so sending is a manual dashboard step (see run summary checklist).
 on:
@@ -19,6 +20,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Build static pages first (so launch links resolve)
+        run: node scripts/build-static.cjs
       - name: Generate digest from latest board
         run: node scripts/generate-digest.cjs
       - name: Upload digest artifact

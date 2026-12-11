@@ -24,10 +24,29 @@ assert.strictEqual(d.dateStr, "2026-12-09");
 assert.ok(!d.html.includes("<b>Widget</b>"), "html escaped");
 assert.ok(d.html.includes("&lt;b&gt;Widget&lt;/b&gt;"), "escaped form present");
 assert.ok(d.html.includes("M95"), "momentum shown");
-assert.ok(d.html.includes("/launch/show-hn-big-hn-1/") || d.html.includes("/launch/"), "details link present");
+assert.ok(d.html.includes("/daily/"), "unresolved links fall back to daily (never 404)");
 assert.ok(d.text.includes("Show HN: Big"), "text version title");
-assert.ok(d.text.includes("Details: https://example.com/site/launch/"), "text details link");
+assert.ok(d.text.includes("CC BY 4.0"), "license line in text");
 assert.ok(d.html.includes("CC BY 4.0"), "license line");
-console.log("ok buildDigest render");
+assert.ok(d.html.includes("Indie Launch Momentum"), "header wordmark");
+assert.ok(d.html.includes("See the live board"), "footer CTA");
+console.log("ok buildDigest render (fallback links)");
+
+// resolveLaunchLinks: real dirs hit, missing dirs fall back, collisions suffix
+const collA = { id: "hn:1", title: "Same Title", url: "https://a.example", scoreMode: "engagement", momentum: 90, scored: true };
+const collB = { id: "hn:2", title: "Same Title 1", url: "https://b.example", scoreMode: "engagement", momentum: 89, scored: true };
+const baseA = bs.launchSlug(collA); // "same-title-1"; collB's own slug is "same-title-1-2" (no collision)
+const links = dg.resolveLaunchLinks([collA, collB], [baseA, bs.launchSlug(collB)], bs, "https://example.com/site");
+assert.strictEqual(links[collA.id].resolved, true);
+assert.strictEqual(links[collA.id].slug, baseA);
+assert.strictEqual(links[collB.id].resolved, true);
+assert.strictEqual(links[collB.id].slug, bs.launchSlug(collB));
+const bigSlug = bs.launchSlug(picked[0]);
+const bigLinks = dg.resolveLaunchLinks([picked[0]], [bigSlug], bs, "https://example.com/site");
+assert.strictEqual(bigLinks[picked[0].id].url, `https://example.com/site/launch/${bigSlug}/`);
+const miss = dg.resolveLaunchLinks([{ id: "hn:9", title: "Gone", url: "https://g.example" }], [], bs, "https://example.com/site");
+assert.strictEqual(miss["hn:9"].resolved, false);
+assert.ok(miss["hn:9"].url.endsWith("/daily/"), "missing slug falls back, never 404");
+console.log("ok resolveLaunchLinks");
 
 console.log("ALL DIGEST TESTS PASSED");
