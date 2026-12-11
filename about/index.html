@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About &amp; How To | Indie Launch Momentum</title>
-<meta name="description" content="What Indie Launch Momentum is, how to read the board, follow launches, and reuse the data under CC BY 4.0.">
+<meta name="description" content="What Indie Launch Momentum is, how momentum scoring and Verified Traction work, and how to use the board, receipts, daily archive, tools and digest.">
 <meta property="og:title" content="About — Indie Launch Momentum">
 <meta property="og:description" content="What&rsquo;s climbing on Show HN, Product Hunt, GitHub and dev.to right now — and how to use the board.">
 <meta property="og:type" content="website">
@@ -61,93 +61,107 @@
   </div>
 
   <section class="panel" id="panel-about" role="tabpanel" aria-labelledby="tab-about">
-    <h2>What you get here</h2>
+    <h2>What Indie Launch Momentum is</h2>
+    <p>A free, independent board for people who build and launch products. Every ten minutes it checks new launches on Show HN, Product Hunt, GitHub and dev.to, ranks them by how fast they are moving <em>right now</em>, and shows the strongest ones first — so you can spot what is rising hours before the daily leaderboards settle.</p>
+    <p>It is built for makers deciding what to try, founders watching their niche, and anyone curious about what independent builders are shipping today. There is no account, no paywall, and no sponsored ranking: every score comes from numbers the sources themselves publish.</p>
+
+    <h2>What you get</h2>
     <ul>
-      <li><strong>Early signals:</strong> launches ranked by momentum per hour, hours before daily leaderboards settle.</li>
-      <li><strong>Hype vs proof:</strong> launch-day votes and points shown next to real GitHub traction, so inflated buzz is easy to spot.</li>
-      <li><strong>Receipts:</strong> the moment a launch crosses into breakout territory is pinned with its date — claims stay checkable.</li>
-      <li><strong>Your topics only:</strong> follow what you care about and matching launches highlight instantly. No account, nothing to sign up for.</li>
+      <li><strong>Early signals:</strong> launches ranked by momentum per hour — votes, points and stars arriving right now, not lifetime totals.</li>
+      <li><strong>Hype vs proof:</strong> launch-day buzz shown next to real GitHub traction, so inflated numbers are easy to spot.</li>
+      <li><strong>★ Verified Traction:</strong> when buzz and GitHub proof are both strong for the same product, it earns a badge and a place in a dedicated panel.</li>
+      <li><strong>Receipts:</strong> the moment a launch crosses into breakout territory (momentum 85+) is pinned with its date — early-spot claims stay checkable.</li>
+      <li><strong>Daily archive &amp; launch pages:</strong> a frozen top-50 board for every day, and a shareable page for every top launch.</li>
+      <li><strong>Launch tools:</strong> a Product Hunt day-end countdown with a votes-per-hour calculator, plus a Show HN checklist.</li>
+      <li><strong>Stay in the loop:</strong> a weekly email digest of the top movers, or RSS refreshed every ten minutes.</li>
     </ul>
 
-    <h2>How to read the board</h2>
-    <p>Scores run 0–100 and are <em>relative to today</em>: 90+ is a breakout, 75+ rising, 50+ warming. A score answers “who is moving right now?” — not “who is biggest?” Product Hunt resets daily (midnight Pacific), so launch-day numbers move fast by design.</p>
+    <h2>How scoring works — the short version</h2>
+    <p>Every launch gets a score from 0 to 100 that is <em>relative to today</em>: 90 or higher is a breakout, 75 or higher is rising, 50 or higher is warming. A score answers &ldquo;who is moving right now?&rdquo; — not &ldquo;who is biggest?&rdquo; Product Hunt resets daily at midnight Pacific, so scores re-rank every day by design.</p>
+    <p>Two signals sit behind the headline score. <strong>Buzz</strong> is launch attention per hour (Product Hunt votes, Hacker News points, dev.to reactions). <strong>Proof</strong> is GitHub traction for the same product. When both are strong at once, the launch earns ★ Verified Traction — see the <a href="#howto" data-goto-howto>How To tab</a> for exactly how verification works and what it does not promise.</p>
 
     <h2>Using our data</h2>
     <p>Indie Launch Momentum&rsquo;s own data files are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>: you can reuse them, including commercially, if you credit Indie Launch Momentum with a link. Numbers are as reported by each source when checked; outbound links always go to the original source.</p>
 
     <h2>Get involved</h2>
-    <p>Subscribe via <a href="../feeds/rss.xml">RSS</a> or the email form on the <a href="../">board</a>, <a href="https://github.com/amrustudy/Indie-Launch-Momentum/issues/new?template=submit_launch.yml" target="_blank" rel="noopener">submit your launch</a>, or send feedback on GitHub. Maker? See how your launch is doing before the daily lists catch up.</p>
+    <p>Subscribe via <a href="../feeds/rss.xml">RSS</a> or the email form on the <a href="../">board</a>, <a href="https://github.com/amrustudy/Indie-Launch-Momentum/issues/new?template=submit_launch.yml" target="_blank" rel="noopener">submit your launch</a>, or send feedback on GitHub. Maker? Watch how your launch is doing before the daily lists catch up.</p>
   </section>
 
   <section class="panel" id="panel-howto" role="tabpanel" aria-labelledby="tab-howto" hidden>
-    <h2>The tabs <span class="meta">(under the stats on the board)</span></h2>
-    <p>Each tab re-filters the same board — the numbers never change, only what&rsquo;s shown:</p>
+    <h2>Start with &ldquo;Pick yours&rdquo;</h2>
+    <p>Above the board you&rsquo;ll see a <strong>Pick yours</strong> heading over seven tabs. Tabs never change the numbers — they only re-filter the same board. Pick the view that matches your question:</p>
     <ul>
-      <li><strong>Rising</strong> — momentum ≥75, today&rsquo;s escapees.</li>
-      <li><strong>Fresh 24h</strong> — launched in the last 24 hours.</li>
+      <li><strong>Rising</strong> — momentum 75 or higher: today&rsquo;s escapees. This is the default view.</li>
+      <li><strong>Fresh 24h</strong> — launched in the last 24 hours, newest energy first.</li>
       <li><strong>All</strong> — every scored launch, hottest first.</li>
-      <li><strong>Everywhere now</strong> — the same launch showing up on 2+ sources at once (see below).</li>
-      <li><strong>Hype check</strong> — talk vs. proof: e.g. a launch with 400 PH votes but only 12 GitHub stars reads <em>“Loud, thin proof”</em>; one with huge GitHub traction and little buzz reads <em>“Used a lot, hardly talked about.”</em> It&rsquo;s our lie detector for launch-day vote inflation.</li>
-      <li><strong>News</strong> — unscored coverage (TechCrunch, Lobsters, Mastodon) for context.</li>
-      <li><strong>Receipts</strong> — the “called it” log: when a launch first crosses momentum 85 its date is pinned forever, so early-spot claims stay checkable.</li>
+      <li><strong>Everywhere now</strong> — the same launch showing up on two or more sources at once (explained below).</li>
+      <li><strong>Hype check</strong> — launch buzz next to GitHub proof, plus a panel for launches where both are strong.</li>
+      <li><strong>News</strong> — unscored coverage from TechCrunch, Lobsters and Mastodon, grouped Today / Yesterday / Earlier.</li>
+      <li><strong>Receipts</strong> — the &ldquo;called it&rdquo; log of first breakout crossings (momentum 85+), last 30 days.</li>
     </ul>
+    <p>The line under the board title tells you what the current tab shows, and the strongest score today sits at the top-right. On phones the tabs scroll sideways — everything else simply stacks.</p>
 
     <h3>Breakout score vs. &ldquo;Everywhere now&rdquo;</h3>
-    <p>Two different signals use similar words &mdash; here&rsquo;s the difference:</p>
+    <p>Two different signals use similar words — here&rsquo;s the difference:</p>
     <ul>
-      <li><strong>Breakout (on a card):</strong> a launch whose momentum score is <strong>90 or higher</strong> &mdash; extremely hot today, even on a single source. Look for the red ring and the BREAKOUT badge.</li>
-      <li><strong>Everywhere now (the tab):</strong> the <strong>same launch showing up on 2+ sources at once</strong> &mdash; for example a Show HN post that also trends on GitHub, or a Product Hunt launch also discussed on Hacker News. These are launches escaping their home channel. Look for the <em>also on: 1 source</em> chip on the card.</li>
+      <li><strong>Breakout (on a card):</strong> a momentum score of <strong>90 or higher</strong> — extremely hot today, even on a single source. Look for the red ring and the BREAKOUT badge.</li>
+      <li><strong>Everywhere now (the tab):</strong> the <strong>same launch appearing on two or more sources at the same time</strong> — for example a Show HN post that also trends on GitHub, or a Product Hunt launch also discussed on Hacker News. These are launches escaping their home channel. Look for the <em>also on: 1 source</em> chip on the card.</li>
     </ul>
-    <p>A launch can be either, both, or neither &mdash; a modest-scoring launch can be everywhere, and a 95 can still live on just one site. We only flag matches we&rsquo;re confident about (same link, or the same GitHub repo), so the tab stays short on purpose: when it&rsquo;s empty, nothing has crossed over yet.</p>
+    <p>A launch can be either, both, or neither — a modest-scoring launch can be everywhere, and a 95 can still live on just one site. We only flag matches we&rsquo;re confident about (the same link, or the same GitHub repository), so the tab stays short on purpose: when it&rsquo;s empty, nothing has crossed over yet.</p>
 
     <h2>Filters, sort &amp; share</h2>
     <ul>
-      <li><strong>Source chips</strong> (All sources / Show HN / Product Hunt / GitHub / dev.to, with live counts) — show only one source&rsquo;s launches; your choice is remembered.</li>
-      <li><strong>Sort</strong> — Momentum (default), Newest, or Most discussed (by comment count).</li>
-      <li><strong>Share</strong> — the button on every card posts to X with momentum-prefilled text, or copies the launch link.</li>
+      <li><strong>Source chips</strong> (All sources / Show HN / Product Hunt / GitHub / dev.to, each with a live count) — show only one source&rsquo;s launches. Your choice is remembered for next time.</li>
+      <li><strong>Sort</strong> — by Momentum (default), Newest, or Most discussed (by comments).</li>
+      <li><strong>Share</strong> — the accent-tinted button with an arrow icon on every card posts to X with the momentum score prefilled, or copies the link.</li>
     </ul>
 
     <h2>Followed launches</h2>
-    <p>At the top-right of the board is the <strong>follow box</strong> (placeholder: <em>follow: waitlist|boilerplate</em>). Type keywords separated by <code>|</code> — for example <code>saas|invoice|chrome extension</code> — and every launch whose title or URL matches gets an amber ring and a <strong>followed</strong> chip, instantly as you type. It&rsquo;s saved only in your browser; clear the box to turn it off.</p>
-    <p>You&rsquo;ll also see small growth chips like <strong>▲7%/day</strong> — attention growth per day from our hourly readings (▲ growing, ▼ shrinking; young launches can show big percentages). Numbers like <strong>58.9/hr</strong> are the same idea absolute: votes/points per hour right now. And an <em>also on: 1 source</em> chip means this product also appeared on another source we track — it&rsquo;s also listed in the Everywhere now tab.</p>
-    <p><strong>While you were away:</strong> if followed launches gain momentum since your last visit, a banner under the hero lists them. Nothing matches? The banner correctly stays hidden.</p>
+    <p>At the top-right of the board is the <strong>follow box</strong>. Type keywords separated by <code>|</code> — for example <code>saas|invoice|chrome extension</code> — and every launch whose title or link matches gets an amber ring and a <strong>followed</strong> chip, instantly as you type. It&rsquo;s saved only in your browser; clear the box to turn it off.</p>
+    <p><strong>While you were away:</strong> if followed launches gain momentum since your last visit, a banner under the hero lists them. If nothing qualifies, the banner correctly stays hidden.</p>
 
     <h2>Reading a card — the chips</h2>
-    <p>Every launch card on Indie Launch Momentum carries small pill labels called chips. They always appear in the same order:</p>
+    <p>Every card carries small pill labels called chips, always in the same order:</p>
     <ul>
-      <li><strong>Source</strong> (dot + name, e.g. “Show HN”) — which platform this launch came from. Always shown.</li>
-      <li><strong>Attention + age</strong> (e.g. “412 votes · 7h”) — total votes / points / stars / reactions so far, and how old the launch is.</li>
-      <li><strong>Growth</strong> (e.g. “▲7%/day” green, “▼12%/day” red) — how fast that attention grew per day vs. our earlier hourly reading. Appears once we have a reading at least an hour old; young launches can show big percentages — that&rsquo;s normal.</li>
-      <li><strong>Since your visit</strong> (e.g. “▲3”) — momentum change since you last had this page open in this browser. No “/day” suffix; it&rsquo;s personal to you.</li>
-      <li><strong>Speed</strong> (e.g. “58.9/hr” or “~3.5k/day”) — how fast votes/points (or GitHub stars) are arriving right now.</li>
-      <li><strong>also on: 1 source</strong> — the same product was detected on another source too. It&rsquo;s also listed in the Everywhere now tab.</li>
-      <li><strong>Hype verdict</strong> (e.g. “Loud, thin proof”) — launch talk next to GitHub proof. Only shown when the comparison is meaningful.</li>
-      <li><strong>Comments</strong> (e.g. “96 comments”) — discussion size, when the source reports it.</li>
-      <li><strong>followed</strong> — matches your follow-box keywords (amber ring + this chip).</li>
-      <li><strong>Share</strong> (accent-tinted button with an arrow icon) — the one action chip: posts to X with the momentum score prefilled, or copies the link.</li>
+      <li><strong>Source</strong> — which platform this launch came from. Always shown.</li>
+      <li><strong>Attention + age</strong> (e.g. &ldquo;412 votes · 7h&rdquo;) — total votes, points, stars or reactions so far, and how old the launch is.</li>
+      <li><strong>Growth</strong> (e.g. &ldquo;▲7%/day&rdquo; in green, &ldquo;▼12%/day&rdquo; in red) — how fast attention grew per day compared with our earlier hourly reading. Appears once we have a reading at least an hour old; young launches can show large percentages — that&rsquo;s normal.</li>
+      <li><strong>Since your visit</strong> (e.g. &ldquo;▲3&rdquo;, no &ldquo;/day&rdquo;) — momentum change since you last had the page open in this browser. Personal to you.</li>
+      <li><strong>Speed</strong> (e.g. &ldquo;58.9/hr&rdquo; or &ldquo;~3.5k/day&rdquo;) — how fast votes, points or stars are arriving right now.</li>
+      <li><strong>★ Verified Traction</strong> — buzz and GitHub proof are both strong for this product right now (see below).</li>
+      <li><strong>also on: 1 source</strong> — the same product also appeared on another source we track; it&rsquo;s listed in Everywhere now too.</li>
+      <li><strong>Hype verdict</strong> (e.g. &ldquo;Loud, thin proof&rdquo;) — how launch talk compares with GitHub proof. Shown only when the comparison is meaningful.</li>
+      <li><strong>Comments</strong> — discussion size, when the source reports it.</li>
+      <li><strong>followed</strong> — matches your follow-box keywords.</li>
+      <li><strong>Share</strong> — the one action chip (accent-tinted, with an arrow icon): posts to X or copies the link.</li>
     </ul>
-    <p>The big ring on the left is the momentum score itself (0–100), and the word at the top-right of the card (BREAKOUT / RISING / WARMING / COOL) is its band — 90+ breakout, 75+ rising, 50+ warming.</p>
+    <p>The ring on the left is the momentum score (0–100); the word at the top-right of the card — BREAKOUT, RISING, WARMING or COOL — is its band: 90+ breakout, 75+ rising, 50+ warming.</p>
 
     <h3>How we verify &ldquo;Verified Traction&rdquo;</h3>
-    <p>A launch earns the <strong>★ Verified Traction</strong> badge only when <strong>both</strong> sides are strong at the same time: its launch buzz (Product Hunt votes, Hacker News points, dev.to reactions) <em>and</em> real GitHub traction (stars gained) both sit in the Rising band or higher, and the two clearly refer to the same product (same link, or the launch linking its GitHub repo). Scores are relative to today, so the badge can appear and disappear as momentum moves — it is a snapshot, not a permanent award.</p>
-    <p>Please read it with its limits in mind: GitHub stars are one kind of proof, not the only one. A polished product with no public repo can be genuinely used with zero stars, and stars alone never prove quality, safety, or that a product is right for you. The badge is never paid for, never edited by hand, and never an endorsement — it simply says &ldquo;buzz and proof currently agree.&rdquo; If we ever get a match wrong, <a href="https://github.com/amrustudy/Indie-Launch-Momentum/issues" target="_blank" rel="noopener">tell us on GitHub</a> and we&rsquo;ll fix it.</p>
+    <p>A launch earns the <strong>★ Verified Traction</strong> badge only when <strong>both</strong> sides are strong at the same time: its launch buzz (Product Hunt votes, Hacker News points, dev.to reactions) <em>and</em> GitHub traction (stars gained) both sit in the Rising band or higher, and the two clearly refer to the same product (same link, or the launch linking its GitHub repository). Scores are relative to today, so the badge can appear and disappear as momentum moves — it is a snapshot, not a permanent award.</p>
+    <p>Please read it with its limits in mind: GitHub stars are one kind of proof, not the only one. A polished product with no public repository can be genuinely used with zero stars, and stars alone never prove quality, safety, or that a product is right for you. The badge is never paid for, never edited by hand, and never an endorsement — it simply says &ldquo;buzz and proof currently agree.&rdquo; If we ever get a match wrong, <a href="https://github.com/amrustudy/Indie-Launch-Momentum/issues" target="_blank" rel="noopener">tell us on GitHub</a> and we&rsquo;ll fix it.</p>
+
+    <h2>Receipts &amp; News — going deeper</h2>
+    <p><strong>Receipts</strong> keeps the last 30 days. It opens with the 30 strongest crossings; press <strong>Load more</strong> for the next 30 at a time. After your first Load more, scrolling near the bottom reveals a floating <strong>↑ Top</strong> button — one tap returns you to the top of the list.</p>
+    <p><strong>News</strong> is context, never scored. Items are grouped <strong>Today / Yesterday / Earlier</strong>; each row links to the original article.</p>
 
     <h2>More on this site</h2>
     <ul>
-      <li><strong><a href="../daily/">Daily archive</a></strong> — a frozen top-50 page for every day.</li>
-      <li><strong>Per-launch pages</strong> — every top launch has its own page (momentum, proof, receipt date) — use “Details &amp; proof” from the digest email or share links.</li>
-      <li><strong><a href="../tools/">Launch tools</a></strong> — Product Hunt day-end countdown + votes/hour calculator, and a Show HN checklist.</li>
-      <li><strong>Subscribe</strong> — email form on the board (weekly digest) or <a href="../feeds/rss.xml">RSS</a> for the live top-30.</li>
+      <li><strong><a href="../daily/">Daily archive</a></strong> — a frozen top-50 board for every day.</li>
+      <li><strong>Per-launch pages</strong> — every top launch has its own page with momentum, proof, receipt date and a link to the source. Open one from its card&rsquo;s title, the digest&rsquo;s &ldquo;Details &amp; proof&rdquo; link, or shared links.</li>
+      <li><strong><a href="../tools/">Launch tools</a></strong> — the Product Hunt day-end countdown and votes-per-hour calculator, plus the Show HN checklist.</li>
+      <li><strong>Stay updated</strong> — the weekly email digest (form on the board; sample at <a href="../digest/latest.html">this week&rsquo;s digest</a>) or <a href="../feeds/rss.xml">RSS</a> refreshed every ten minutes.</li>
       <li><strong>Submit your launch</strong> — <a href="https://github.com/amrustudy/Indie-Launch-Momentum/issues/new?template=submit_launch.yml" target="_blank" rel="noopener">open an issue</a>; listings are curated and never pay-to-play.</li>
     </ul>
 
     <h2>Good to know</h2>
     <ul>
-      <li>Product Hunt resets at midnight Pacific — scores re-rank daily by design (they answer “who is moving today”, not “who is biggest”).</li>
+      <li>Product Hunt resets at midnight Pacific — scores re-rank daily by design. They answer &ldquo;who is moving today&rdquo;, not &ldquo;who is biggest&rdquo;.</li>
       <li>Numbers are as each source reported them when we checked; the outbound link is always the source of truth.</li>
-      <li>Data is <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> — reuse freely with credit + link.</li>
+      <li>Data is <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> — reuse freely with credit and a link.</li>
     </ul>
   </section>
+
 </main>
 
 <footer>
@@ -179,6 +193,15 @@
   });
   /* Deep link: /about/#howto opens the How To tab. */
   if (location.hash === "#howto") activate(document.getElementById("tab-howto"));
+  /* In-page cross-links into How To. */
+  document.querySelectorAll("[data-goto-howto]").forEach(function (el) {
+    el.addEventListener("click", function (e) {
+      e.preventDefault();
+      activate(document.getElementById("tab-howto"));
+      history.replaceState(null, "", "#howto");
+      document.getElementById("panel-howto").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
 })();
 </script>
 </body>
