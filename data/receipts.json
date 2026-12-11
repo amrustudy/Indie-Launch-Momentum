@@ -1542,6 +1542,15 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "hn:50860304",
+    "title": "Show HN: China has 90 B300 Nvidia GPUs which were located using UUIDs",
+    "url": "https://github.com/ninjahawk/china-gpu-tracker",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 89,
+    "lastPeak": "2026-12-11"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -1844,15 +1853,6 @@
     "id": "hn:50860131",
     "title": "Show HN: AntiGravity Unreal Studio– Headless UE5.9 and Blender Bpy Agent Harness",
     "url": "https://github.com/AGI-CEO/AntiGravity-Game-Dev",
-    "source": "hn_show",
-    "firstPeak": "2026-12-11",
-    "momentum": 88,
-    "lastPeak": "2026-12-11"
-  },
-  {
-    "id": "hn:50860304",
-    "title": "Show HN: China has 90 B300 Nvidia GPUs which were located using UUIDs",
-    "url": "https://github.com/ninjahawk/china-gpu-tracker",
     "source": "hn_show",
     "firstPeak": "2026-12-11",
     "momentum": 88,
