@@ -1923,6 +1923,22 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "hn:50851403",
+    "title": "Show HN: Irtex – Offline web log triage for AI-agent attacks and NemesIIS",
+    "url": "https://github.com/xqtrai/irtex",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50851368",
+    "title": "Show HN: Fast, free Windows file search with deleted-file recovery",
+    "url": "https://fileferret.net/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
