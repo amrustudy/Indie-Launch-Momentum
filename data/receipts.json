@@ -520,6 +520,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5235229",
+    "title": "How to Configure an Entire Discord Server from Claude or Cursor Using MCP",
+    "url": "https://dev.to/demondevx/how-to-configure-an-entire-discord-server-from-claude-or-cursor-using-mcp-5aba",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-11",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -1209,6 +1217,30 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "devto:5235223",
+    "title": "TIL: The Four-Piece Evidence Kit for GBase Database Anomaly Reporting",
+    "url": "https://dev.to/mmllllzcn/til-the-four-piece-evidence-kit-for-gbase-database-anomaly-reporting-11oa",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-11",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5235216",
+    "title": "TIL: Understanding sqlhosts Entries and DBSERVERNAME in GBase Database",
+    "url": "https://dev.to/mmllllzcn/til-understanding-sqlhosts-entries-and-dbservername-in-gbase-database-k33",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-11",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5235204",
+    "title": "TIL: onstat Needs No Connection, but SMI Does | GBase Database",
+    "url": "https://dev.to/mmllllzcn/til-onstat-needs-no-connection-but-smi-does-gbase-database-2h2c",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-11",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -1534,6 +1566,24 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "hn:50847218",
+    "title": "Show HN: Dittoly – Orchestrate anything, Approved by people",
+    "url": "https://github.com/SudoDevStudio/dittoly",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 86,
+    "lastPeak": "2026-12-11"
+  },
+  {
+    "id": "hn:50847096",
+    "title": "Show HN: Lean 4 formalization of the Ashkenazi Ketubah and Tanaim",
+    "url": "https://github.com/matanyall/lean-ketubah",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 86,
+    "lastPeak": "2026-12-11"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -1624,21 +1674,5 @@
     "firstPeak": "2026-12-10",
     "momentum": 85,
     "lastPeak": "2026-12-10"
-  },
-  {
-    "id": "hn:50847218",
-    "title": "Show HN: Dittoly – Orchestrate anything, Approved by people",
-    "url": "https://github.com/SudoDevStudio/dittoly",
-    "source": "hn_show",
-    "firstPeak": "2026-12-11",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50847096",
-    "title": "Show HN: Lean 4 formalization of the Ashkenazi Ketubah and Tanaim",
-    "url": "https://github.com/matanyall/lean-ketubah",
-    "source": "hn_show",
-    "firstPeak": "2026-12-11",
-    "momentum": 85
   }
 ]
