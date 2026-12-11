@@ -2274,6 +2274,59 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "hn:50859029",
+    "title": "Show HN: I audited 100 top domains' robots.txt and /llms.txt (CSV, script)",
+    "url": "https://www.nitroserp.com/blog/ai-crawler-robots-txt-llms-txt-adoption-study-2026",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 86,
+    "lastPeak": "2026-12-11"
+  },
+  {
+    "id": "hn:50859011",
+    "title": "Show HN: Dossier – An open platform for sharing agent artifacts",
+    "url": "https://github.com/ohseeeye/dossier",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 86,
+    "lastPeak": "2026-12-11"
+  },
+  {
+    "id": "hn:50858868",
+    "title": "Show HN: The author of a 1993 DOS game let me make an official sequel",
+    "url": "https://redhook.specr.net",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 86,
+    "lastPeak": "2026-12-11"
+  },
+  {
+    "id": "hn:50858767",
+    "title": "Show HN: 3D Interactive Guide to Dithering",
+    "url": "https://devonperoutky.com/dithering/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 86,
+    "lastPeak": "2026-12-11"
+  },
+  {
+    "id": "hn:50858578",
+    "title": "Show HN: Built a hand drawn octopus desktop pet",
+    "url": "https://www.hiokipi.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 86,
+    "lastPeak": "2026-12-11"
+  },
+  {
+    "id": "hn:50856761",
+    "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+    "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-11",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -2441,45 +2494,5 @@
     "firstPeak": "2026-12-11",
     "momentum": 85,
     "lastPeak": "2026-12-11"
-  },
-  {
-    "id": "hn:50859029",
-    "title": "Show HN: I audited 100 top domains' robots.txt and /llms.txt (CSV, script)",
-    "url": "https://www.nitroserp.com/blog/ai-crawler-robots-txt-llms-txt-adoption-study-2026",
-    "source": "hn_show",
-    "firstPeak": "2026-12-11",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50859011",
-    "title": "Show HN: Dossier – An open platform for sharing agent artifacts",
-    "url": "https://github.com/ohseeeye/dossier",
-    "source": "hn_show",
-    "firstPeak": "2026-12-11",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50858868",
-    "title": "Show HN: The author of a 1993 DOS game let me make an official sequel",
-    "url": "https://redhook.specr.net",
-    "source": "hn_show",
-    "firstPeak": "2026-12-11",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50858767",
-    "title": "Show HN: 3D Interactive Guide to Dithering",
-    "url": "https://devonperoutky.com/dithering/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-11",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50858578",
-    "title": "Show HN: Built a hand drawn octopus desktop pet",
-    "url": "https://www.hiokipi.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-11",
-    "momentum": 85
   }
 ]
