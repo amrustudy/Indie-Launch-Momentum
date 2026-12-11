@@ -937,6 +937,15 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "hn:50849359",
+    "title": "Show HN: Mirabase – Dropbox for Agents is now open source",
+    "url": "https://github.com/mirabase/mirabase",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 90,
+    "lastPeak": "2026-12-11"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -1555,15 +1564,8 @@
     "url": "https://github.com/Misakago/langcore-live2d-studio",
     "source": "hn_show",
     "firstPeak": "2026-12-11",
-    "momentum": 87
-  },
-  {
-    "id": "hn:50849359",
-    "title": "Show HN: Mirabase – Dropbox for Agents is now open source",
-    "url": "https://github.com/mirabase/mirabase",
-    "source": "hn_show",
-    "firstPeak": "2026-12-11",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-11"
   },
   {
     "id": "hn:50825217",
