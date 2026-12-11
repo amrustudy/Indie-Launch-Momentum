@@ -81,6 +81,15 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "gh:ritonchain/awesome-free-ai-apis",
+    "title": "RitOnchain/awesome-free-ai-apis — Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+    "source": "github_new",
+    "firstPeak": "2026-12-11",
+    "momentum": 92,
+    "lastPeak": "2026-12-11"
+  },
+  {
     "id": "hn:50825765",
     "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
     "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
@@ -550,15 +559,6 @@
     "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
     "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
     "source": "hn_front",
-    "firstPeak": "2026-12-11",
-    "momentum": 91,
-    "lastPeak": "2026-12-11"
-  },
-  {
-    "id": "gh:ritonchain/awesome-free-ai-apis",
-    "title": "RitOnchain/awesome-free-ai-apis — Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-    "source": "github_new",
     "firstPeak": "2026-12-11",
     "momentum": 91,
     "lastPeak": "2026-12-11"
@@ -1090,6 +1090,33 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "hn:50853546",
+    "title": "Show HN: I scored 12k stays near national parks for dark skies and quiet",
+    "url": "https://unplugstays.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 90,
+    "lastPeak": "2026-12-11"
+  },
+  {
+    "id": "hn:50853475",
+    "title": "Show HN: CardFromAll – No-signup group greeting cards for remote teams",
+    "url": "https://cardfromall.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 90,
+    "lastPeak": "2026-12-11"
+  },
+  {
+    "id": "hn:50853468",
+    "title": "Show HN: Read YouTube lectures as articles, illustrated with the right images",
+    "url": "https://ytdistill.hrideshmg.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 90,
+    "lastPeak": "2026-12-11"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -1329,33 +1356,6 @@
     "id": "hn:50852009",
     "title": "Show HN: Binos – A SQL GUI for SQLite",
     "url": "https://binos.enzom.dev",
-    "source": "hn_show",
-    "firstPeak": "2026-12-11",
-    "momentum": 89,
-    "lastPeak": "2026-12-11"
-  },
-  {
-    "id": "hn:50853546",
-    "title": "Show HN: I scored 12k stays near national parks for dark skies and quiet",
-    "url": "https://unplugstays.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-11",
-    "momentum": 89,
-    "lastPeak": "2026-12-11"
-  },
-  {
-    "id": "hn:50853475",
-    "title": "Show HN: CardFromAll – No-signup group greeting cards for remote teams",
-    "url": "https://cardfromall.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-11",
-    "momentum": 89,
-    "lastPeak": "2026-12-11"
-  },
-  {
-    "id": "hn:50853468",
-    "title": "Show HN: Read YouTube lectures as articles, illustrated with the right images",
-    "url": "https://ytdistill.hrideshmg.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-11",
     "momentum": 89,
