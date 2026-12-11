@@ -23,7 +23,7 @@
     "url": "https://github.com/51bodila/all-uncensored-ai",
     "source": "github_new",
     "firstPeak": "2026-12-10",
-    "momentum": 98,
+    "momentum": 99,
     "lastPeak": "2026-12-11"
   },
   {
@@ -868,6 +868,14 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "hn:50847033",
+    "title": "Show HN: Krewbot – Open-source Muse alternative that runs on your Mac",
+    "url": "https://github.com/krewbot-organization/LocalMuse",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -1480,7 +1488,8 @@
     "url": "https://birdspeech.mitpit.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-11",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-11"
   },
   {
     "id": "hn:50846433",
@@ -1494,6 +1503,14 @@
     "id": "gh:orkeveli1976/thicketry-scatter",
     "title": "orkeveli1976/thicketry-scatter — Scatter brush add-on for Blender: paint grass, flowers, rocks and trees across any surface with a Geometry Nodes powered brush, density masks by slope, height and trail, layer presets and one-click bake to real geometry.",
     "url": "https://github.com/orkeveli1976/thicketry-scatter",
+    "source": "github_new",
+    "firstPeak": "2026-12-11",
+    "momentum": 86
+  },
+  {
+    "id": "gh:rehihyne1982/cowlick-hair",
+    "title": "rehihyne1982/cowlick-hair — Hair and fur grooming add-on for Blender: apply 48 hairstyle and fur presets, comb hair guides, add clumping and flyaways, and finish with a ready Principled Hair shader and color presets.",
+    "url": "https://github.com/rehihyne1982/cowlick-hair",
     "source": "github_new",
     "firstPeak": "2026-12-11",
     "momentum": 86
