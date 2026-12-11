@@ -1391,6 +1391,15 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "hn:50849374",
+    "title": "Show HN: Zero-SDK WebGL2 Live2D Studio – 47-layer rig, ARKit 52, MCP driver",
+    "url": "https://github.com/Misakago/langcore-live2d-studio",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 88,
+    "lastPeak": "2026-12-11"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -1553,15 +1562,6 @@
     "id": "hn:50847903",
     "title": "Show HN: Browser MMORPG on Go and SQLite, 2 vCPU / 2GB RAM (90k player-hours)",
     "url": "https://modakmmo.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-11",
-    "momentum": 87,
-    "lastPeak": "2026-12-11"
-  },
-  {
-    "id": "hn:50849374",
-    "title": "Show HN: Zero-SDK WebGL2 Live2D Studio – 47-layer rig, ARKit 52, MCP driver",
-    "url": "https://github.com/Misakago/langcore-live2d-studio",
     "source": "hn_show",
     "firstPeak": "2026-12-11",
     "momentum": 87,
