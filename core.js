@@ -340,6 +340,15 @@
     }
   }
 
+  /* Receipts pagination (Plan 9): pure slicing math for the UI pager. */
+  var RECEIPTS_PAGE = 30;
+  function paginateReceipts(receipts, shown) {
+    var list = Array.isArray(receipts) ? receipts : [];
+    var total = list.length;
+    var n = Math.max(0, Math.min(shown == null ? RECEIPTS_PAGE : shown, total));
+    return { items: list.slice(0, n), shown: n, total: total, hasMore: n < total };
+  }
+
   var api = {
     BANDS: BANDS, band: band, percentile: percentile,
     ageDaysOf: ageDaysOf, ageHoursOf: ageHoursOf,
@@ -348,6 +357,7 @@
     hypeLabel: hypeLabel, applyHist: applyHist, build: build, mergeReceipts: mergeReceipts,
     githubQualityOk: githubQualityOk, sanitizePublic: sanitizePublic,
     pruneReceipts: pruneReceipts, RECEIPT_WINDOW_MS: RECEIPT_WINDOW_MS,
+    paginateReceipts: paginateReceipts, RECEIPTS_PAGE: RECEIPTS_PAGE,
     accountAgeDays: accountAgeDays, ownerFlag: ownerFlag, safeHttpUrl: safeHttpUrl,
     HIST_WRITE_MS: HIST_WRITE_MS, HIST_PACE_MS: HIST_PACE_MS, HIST_EXPIRE_MS: HIST_EXPIRE_MS,
   };

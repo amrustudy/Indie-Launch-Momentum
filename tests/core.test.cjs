@@ -157,4 +157,18 @@ assert.strictEqual(core.safeHttpUrl("not a url", "/daily/"), "/daily/");
 assert.strictEqual(core.safeHttpUrl("  https://example.com/spaced  ", "/daily/"), "https://example.com/spaced");
 console.log("ok safeHttpUrl");
 
+// paginateReceipts (Plan 9): 30/page slicing, clamping, exhaustion
+const many = Array.from({ length: 206 }, (_, i) => ({ id: "r" + i }));
+assert.strictEqual(core.RECEIPTS_PAGE, 30);
+let pg = core.paginateReceipts(many, 30);
+assert.strictEqual(pg.items.length, 30); assert.strictEqual(pg.hasMore, true); assert.strictEqual(pg.total, 206);
+pg = core.paginateReceipts(many, 60);
+assert.strictEqual(pg.items.length, 60); assert.strictEqual(pg.items[59].id, "r59");
+pg = core.paginateReceipts(many, 9999);
+assert.strictEqual(pg.items.length, 206); assert.strictEqual(pg.hasMore, false, "clamped at total");
+pg = core.paginateReceipts(many.slice(0, 12), 30);
+assert.strictEqual(pg.hasMore, false, "short list exhausts immediately");
+assert.strictEqual(core.paginateReceipts(null, 30).total, 0);
+console.log("ok paginateReceipts");
+
 console.log("ALL CORE TESTS PASSED");
