@@ -1743,6 +1743,15 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "hn:50843521",
+    "title": "Attention really is all you need",
+    "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+    "source": "hn_front",
+    "firstPeak": "2026-12-11",
+    "momentum": 86,
+    "lastPeak": "2026-12-11"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -1839,15 +1848,6 @@
     "title": "Show HN: GoshCoder bring your own agent and get it supervised",
     "url": "https://github.com/goshitsarch-eng/GoshCoder",
     "source": "hn_show",
-    "firstPeak": "2026-12-11",
-    "momentum": 85,
-    "lastPeak": "2026-12-11"
-  },
-  {
-    "id": "hn:50843521",
-    "title": "Attention really is all you need",
-    "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-    "source": "hn_front",
     "firstPeak": "2026-12-11",
     "momentum": 85,
     "lastPeak": "2026-12-11"
