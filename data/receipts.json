@@ -1769,6 +1769,14 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "hn:50857431",
+    "title": "GPT-6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-11",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
