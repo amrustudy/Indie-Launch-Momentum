@@ -1584,6 +1584,14 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "gh:lipszuperna1977/quadloom-retopo",
+    "title": "lipszuperna1977/quadloom-retopo — Quadloom Retopo is a Blender add-on for retopology: quad remeshing, poly strips, surface snapping, LOD generation and mesh cleanup in one 3D Viewport panel. Turn a heavy sculpt into a clean, game-ready quad mesh with good edge flow.",
+    "url": "https://github.com/lipszuperna1977/quadloom-retopo",
+    "source": "github_new",
+    "firstPeak": "2026-12-11",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
