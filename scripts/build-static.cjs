@@ -79,18 +79,20 @@ function agoHuman(iso) {
 }
 const LOGO_SVG = '<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 2 4.5 13.5h6L11 22l8.5-11.5h-6L13 2Z"/></svg>';
 function siteHeader(ctx) {
-  return '<header style="position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line);background:var(--bg)"><div style="max-width:860px;margin:0 auto;padding:0 20px;height:60px;display:flex;align-items:center;gap:12px">'
-    + '<a href="../../" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font-weight:700;font-size:15px"><span aria-hidden="true" style="display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff">' + LOGO_SVG + '</span> Indie Launch Momentum</a>'
-    + '<nav style="margin-left:auto;display:flex;gap:16px;font-size:13px">'
-    + '<a href="../../" style="color:var(--muted);text-decoration:none">Board</a>'
-    + '<a href="../../tools/" style="color:var(--muted);text-decoration:none">Tools</a>'
-    + '<a href="../../daily/" style="color:var(--muted);text-decoration:none">Daily archive</a>'
-    + '<a href="../../feeds/rss.xml" style="color:var(--muted);text-decoration:none">RSS</a>'
+  const b = (ctx && ctx.base) || "../../";
+  return '<header class="site"><div class="wrap bar">'
+    + '<a class="logo" href="' + b + '"><span class="mark" aria-hidden="true">' + LOGO_SVG + '</span> Indie Launch Momentum</a>'
+    + '<nav class="main" aria-label="Site">'
+    + '<a href="' + b + '">Board</a>'
+    + '<a href="' + b + 'tools/">Tools</a>'
+    + '<a href="' + b + 'daily/">Daily archive</a>'
+    + '<a href="' + b + 'feeds/rss.xml">RSS</a>'
     + "</nav></div></header>";
 }
 function siteFooter(ctx) {
-  return '<footer style="border-top:1px solid var(--line);margin-top:44px;padding:22px 0 30px;font-size:13px;color:var(--muted)"><div style="max-width:860px;margin:0 auto;padding:0 20px">'
-    + '<p><a href="../../about/">About</a> · <a href="../../tools/">Tools</a> · <a href="../../daily/">Daily archive</a> · <a href="../../feeds/rss.xml">RSS</a> · code MIT · data <a class="lic" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Created with Love</p>'
+  const b = (ctx && ctx.base) || "../../";
+  return '<footer class="site"><div class="wrap">'
+    + '<p><a href="' + b + 'about/">About</a> · <a href="' + b + 'tools/">Tools</a> · <a href="' + b + 'daily/">Daily archive</a> · <a href="' + b + 'feeds/rss.xml">RSS</a> · code MIT · data <a class="lic" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Created with Love</p>'
     + '<p>Indie Launch Momentum&rsquo;s own data files are licensed under CC BY 4.0: you can reuse them, including commercially, if you credit Indie Launch Momentum with a link.</p>'
     + '<p class="meta">Snapshot ' + esc(ctx.generatedAt || "") + " · Numbers as reported by each source when checked.</p>"
     + "</div></footer>";
@@ -183,7 +185,7 @@ function renderDailyPage(dateStr, snapshot, ctx) {
   }).join("\n");
   const body = siteHeader(ctx)
     + "<main>"
-    + '<p><a href="../">← Indie Launch Momentum</a> · <a href="./">Daily archive</a></p>'
+    + '<p class="eyebrow">Daily archive</p>'
     + "<h1>Indie launches — " + esc(dateStr) + "</h1>"
     + '<p class="meta">Top movers snapshot · ' + esc(String(snapshot.generatedAt || dateStr)) + "</p>"
     + statStrip(sum)
@@ -207,7 +209,7 @@ function renderDailyIndex(dates, ctx) {
   }).join("\n");
   const body = siteHeader(ctx)
     + "<main>"
-    + '<p><a href="../">← Indie Launch Momentum</a></p><h1>Daily archive</h1><p class="meta">One frozen board per day — what moved, newest first. Open a day for its top 10 and stats.</p>'
+    + '<p class="eyebrow">Archive</p><h1>Daily archive</h1><p class="meta">One frozen board per day — what moved, newest first. Open a day for its top 10 and stats.</p>'
     + (cards || '<p class="meta">No snapshots yet.</p>')
     + "</main>"
     + siteFooter(ctx);
@@ -237,7 +239,7 @@ function buildAll(opt) {
     slugs.push(slug);
     const dir = path.join(launchDir, slug);
     fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(path.join(dir, "index.html"), renderLaunchPage(it, { siteUrl, slug, receiptsById, generatedAt }));
+    fs.writeFileSync(path.join(dir, "index.html"), renderLaunchPage(it, { siteUrl, slug, receiptsById, generatedAt, base: "../../" }));
   });
 
   // Daily pages from snapshots.
@@ -252,9 +254,9 @@ function buildAll(opt) {
     return { date: d, snap, sum: dailySummary(snap) };
   });
   summaries.forEach(({ date: d, snap }) => {
-    fs.writeFileSync(path.join(outDaily, d + ".html"), renderDailyPage(d, snap, { siteUrl, dates }));
+    fs.writeFileSync(path.join(outDaily, d + ".html"), renderDailyPage(d, snap, { siteUrl, dates, base: "../" }));
   });
-  fs.writeFileSync(path.join(outDaily, "index.html"), renderDailyIndex(dates, { siteUrl, summaries: summaries.map((x) => Object.assign({ date: x.date }, x.sum)) }));
+  fs.writeFileSync(path.join(outDaily, "index.html"), renderDailyIndex(dates, { siteUrl, base: "../", summaries: summaries.map((x) => Object.assign({ date: x.date }, x.sum)) }));
 
   // Sitemap: homepage + daily index/days + launch pages.
   const urls = [
