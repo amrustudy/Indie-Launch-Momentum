@@ -38,11 +38,11 @@ jobs:
           {
             echo "## Weekly digest ready"
             echo ""
-            echo "Artifact \`digest/\` contains latest.html (paste into EmailOctopus campaign editor) + latest.txt."
+            echo "Artifact \`digest/\` contains email.html (paste into EmailOctopus campaign editor), latest.html (framed web sample), + latest.txt."
             echo ""
             echo "Send checklist:"
             echo "1. EmailOctopus -> Campaigns -> Create campaign"
-            echo "2. Switch to HTML editor, paste digest/latest.html"
+            echo "2. Switch to HTML editor, paste digest/email.html (NOT latest.html — that is the framed web sample)"
             echo "3. Send to this week's list (or schedule Monday 07:00 in the dashboard)"
             echo "4. After sending, this run's artifact stays as the archive copy"
             if [ -n "$EO_LIST_ID" ]; then echo ""; echo "List ID configured: $EO_LIST_ID"; else echo ""; echo "EMAILOCTOPUS_LIST_ID variable not set (optional health checks skipped)"; fi

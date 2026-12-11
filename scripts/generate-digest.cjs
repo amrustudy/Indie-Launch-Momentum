@@ -127,14 +127,73 @@ function renderDigestText(items, ctx) {
   return `Indie Launch Momentum — weekly digest (${ctx.dateStr})\nThis week's biggest launch movers, ranked by momentum per hour.\nBuzz is shown next to GitHub traction; both strong earns ★ Verified Traction.\n\n${lines.join("\n\n")}\n\nFull board: ${ctx.siteUrl}/\nDaily archive: ${ctx.siteUrl}/daily/\nLaunch tools: ${ctx.siteUrl}/tools/\n${LICENSE_LINE}\nYou're receiving this from Indie Launch Momentum's weekly digest.\n`;
 }
 
+/* Framed WEB sample page (Plan 12): site header (Board only) + intro +
+   mail mockup (From/Subject/Date/sources) around the email body +
+   caption-only footer. The email body itself (renderDigestHtml) stays
+   paste-clean for EmailOctopus — mockup chrome never enters real mail. */
+function digestSubject(items) {
+  const top = (items || [])[0];
+  return top ? `This week’s biggest launches — M${top.momentum} leads` : "This week’s biggest launches";
+}
+
+function renderSamplePage(emailHtml, items, ctx) {
+  const subject = digestSubject(items);
+  const when = (() => {
+    try { return new Date(ctx.generatedAt || ctx.dateStr).toLocaleString("en-US", { weekday: "long", month: "long", day: "numeric", hour: "numeric", minute: "2-digit" }); }
+    catch (e) { return ctx.dateStr; }
+  })();
+  const bodyInner = String(emailHtml).replace(/^<!doctype html>\n<html><head><meta charset="utf-8"><style>a:hover\{color:#f59e0b!important\}<\/style><\/head><body[^>]*>/i, "").replace(/<\/body><\/html>\s*$/i, "");
+  const head = '<header class="site"><div class="wrap bar">'
+    + '<a class="logo" href="../"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M13 2 4.5 13.5h6L11 22l8.5-11.5h-6L13 2Z"/></svg></span> Indie Launch Momentum</a>'
+    + '<nav class="main" aria-label="Site"><a href="../">Board</a></nav>'
+    + "</div></header>";
+  const intro = '<main><p class="eyebrow">Weekly digest sample</p>'
+    + "<h1>Here&rsquo;s what you&rsquo;ll get in every weekly digest.</h1>"
+    + '<p class="meta" style="max-width:620px">This is a real sample of the Monday email — the week&rsquo;s five fastest-moving indie launches, ranked by momentum per hour, with buzz shown next to GitHub proof. Subscribe on the <a href="../">board</a> to get it in your inbox.</p>'
+    + '<div style="border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:22px 0;background:var(--surface)">'
+    + '<div style="padding:16px 20px;border-bottom:1px solid var(--line);background:var(--surface2)">'
+    + '<p style="margin:0;font-size:13px;color:var(--muted)"><strong style="color:var(--text)">From:</strong> Indie Launch Momentum</p>'
+    + '<p style="margin:4px 0 0;font-size:15px;font-weight:700;color:var(--text)"><span style="color:var(--muted);font-weight:600">Subject:</span> ' + esc(subject) + "</p>"
+    + '<p style="margin:4px 0 0;font-size:12px;color:var(--muted)">' + esc(when) + " · Sources: Show HN · Product Hunt · GitHub · dev.to · One email, every Monday</p>"
+    + "</div>"
+    + '<div style="padding:8px 4px 4px">' + bodyInner + "</div>"
+    + "</div></main>";
+  const foot = '<footer class="site"><div class="wrap">'
+    + '<p>code MIT · data <a class="lic" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Created with Love</p>'
+    + "<p>" + esc(LICENSE_LINE) + "</p>"
+    + "</div></footer>";
+  const css = ":root{--bg:#f7f7f5;--surface:#fff;--surface2:#f1f1ee;--line:#e5e5e1;--text:#1c1917;--muted:#57534e;--accent:#d97706;--accent-soft:rgba(217,119,6,.10)}"
+    + "@media (prefers-color-scheme:dark){:root{--bg:#0a0e13;--surface:#121922;--surface2:#1a232e;--line:#212b36;--text:#f1f5f9;--muted:#94a3b8;--accent:#f59e0b;--accent-soft:rgba(245,158,11,.14)}}"
+    + "*{box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.55;margin:0;background:var(--bg);color:var(--text)}"
+    + "header.site{position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(8px)}"
+    + ".wrap{max-width:860px;margin:0 auto;padding:0 20px}.bar{display:flex;align-items:center;gap:12px;height:60px}"
+    + ".logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font-weight:700;font-size:15px}"
+    + ".mark{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff}"
+    + "nav.main{margin-left:auto;display:flex;gap:16px;font-size:13px}nav.main a{color:var(--muted);text-decoration:none}nav.main a:hover{color:var(--accent);text-decoration:underline}"
+    + "main{max-width:860px;margin:0 auto;padding:28px 20px 8px}h1{font-size:27px;letter-spacing:-.01em;margin:6px 0 8px}"
+    + ".eyebrow{font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}"
+    + ".meta{color:var(--muted);font-size:13.5px;line-height:1.6}a{color:var(--accent)}"
+    + "footer.site{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 30px;font-size:13px;color:var(--muted)}footer.site a{color:var(--muted)}footer.site a:hover{color:var(--accent)}footer.site a.lic{color:var(--muted)}footer.site a.lic:hover{color:var(--muted)}"
+    + "@media (prefers-color-scheme:dark){a{color:var(--accent)}}";
+  return "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+    + "<title>Weekly digest sample | Indie Launch Momentum</title>"
+    + '<meta name="description" content="A sample of the Indie Launch Momentum weekly digest — the week&rsquo;s five fastest-moving indie launches.">'
+    + '<meta property="og:title" content="Weekly digest sample — Indie Launch Momentum">'
+    + '<meta property="og:type" content="website"><meta name="twitter:card" content="summary">'
+    + '<link rel="canonical" href="' + esc(ctx.siteUrl) + '/digest/latest.html">'
+    + '<script data-goatcounter="https://momentum.goatcounter.com/count" async src="//gc.zgo.at/count.js"><\/script>'
+    + "<style>" + css + "</style></head><body>" + head + intro + foot + "</body></html>\n";
+}
+
 function buildDigest(snapshot, opt) {
   opt = opt || {};
   const siteUrl = String(opt.siteUrl || process.env.SITE_URL || DEFAULT_SITE_URL).replace(/\/+$/, "");
   const dateStr = (snapshot.generatedAt || new Date().toISOString()).slice(0, 10);
   const items = pickDigestItems(snapshot, opt.n || 5);
   const links = resolveLaunchLinks(items, opt.existingSlugs || [], opt.bs || null, siteUrl);
-  const ctx = { siteUrl, dateStr, bs: opt.bs || null, links };
-  return { items, dateStr, siteUrl, links, html: renderDigestHtml(items, ctx), text: renderDigestText(items, ctx) };
+  const ctx = { siteUrl, dateStr, bs: opt.bs || null, links, generatedAt: snapshot.generatedAt || dateStr };
+  const emailHtml = renderDigestHtml(items, ctx);
+  return { items, dateStr, siteUrl, links, subject: digestSubject(items), html: emailHtml, sampleHtml: renderSamplePage(emailHtml, items, ctx), text: renderDigestText(items, ctx) };
 }
 
 function listLaunchDirs(root) {
@@ -154,15 +213,16 @@ if (require.main === module) {
   const d = buildDigest(snapshot, { bs, existingSlugs });
   const dir = path.join(root, "digest");
   fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, "latest.html"), d.html);
+  fs.writeFileSync(path.join(dir, "latest.html"), d.sampleHtml);
+  fs.writeFileSync(path.join(dir, "email.html"), d.html);
   fs.writeFileSync(path.join(dir, "latest.txt"), d.text);
-  fs.writeFileSync(path.join(dir, `${d.dateStr}.html`), d.html);
+  fs.writeFileSync(path.join(dir, `${d.dateStr}.html`), d.sampleHtml);
   fs.writeFileSync(path.join(dir, `${d.dateStr}.txt`), d.text);
-  console.log(`[digest] date=${d.dateStr} items=${d.items.length} launchDirs=${existingSlugs.length} -> digest/latest.html (+txt, dated copy)`);
+  console.log(`[digest] date=${d.dateStr} items=${d.items.length} launchDirs=${existingSlugs.length} -> digest/latest.html (sample) + email.html (paste-in) (+txt)`);
   d.items.forEach((it, i) => {
     const l = d.links[it.id];
     console.log(`  ${i + 1}. M${it.momentum} ${String(it.title).slice(0, 60)} -> ${l && l.resolved ? "launch/" + l.slug : "FALLBACK /daily/"}`);
   });
 }
 
-module.exports = { esc, fmt, pickDigestItems, statLine, resolveLaunchLinks, renderDigestHtml, renderDigestText, buildDigest, listLaunchDirs, LICENSE_LINE, DEFAULT_SITE_URL };
+module.exports = { esc, fmt, pickDigestItems, statLine, resolveLaunchLinks, renderDigestHtml, renderDigestText, renderSamplePage, digestSubject, buildDigest, listLaunchDirs, LICENSE_LINE, DEFAULT_SITE_URL };

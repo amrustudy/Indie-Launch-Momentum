@@ -49,4 +49,15 @@ assert.strictEqual(miss["hn:9"].resolved, false);
 assert.ok(miss["hn:9"].url.endsWith("/daily/"), "missing slug falls back, never 404");
 console.log("ok resolveLaunchLinks");
 
+// sample vs email split (Plan 12): framed page carries mockup chrome, email body never does
+assert.ok(d.sampleHtml.includes("what you"), "sample heading present");
+assert.ok(d.sampleHtml.includes("From:</strong> Indie Launch Momentum"), "display-name-only From line");
+assert.ok(d.sampleHtml.includes("Subject"), "subject label in sample");
+assert.ok(d.subject.includes("M95"), "subject from top item");
+assert.ok(!d.html.includes("From:</strong>"), "email body has no mockup chrome");
+assert.ok(d.sampleHtml.includes("Created with Love"), "caption footer in sample");
+assert.ok(d.sampleHtml.includes('href="../"'), "board-only header link");
+assert.ok(!d.sampleHtml.includes('href="../tools/"'), "sample header has no tools link");
+console.log("ok sample/email split");
+
 console.log("ALL DIGEST TESTS PASSED");
