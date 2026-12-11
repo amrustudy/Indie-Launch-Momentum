@@ -1045,6 +1045,15 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "hn:50852005",
+    "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "source": "hn_front",
+    "firstPeak": "2026-12-11",
+    "momentum": 90,
+    "lastPeak": "2026-12-11"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -1560,14 +1569,6 @@
     "firstPeak": "2026-12-11",
     "momentum": 88,
     "lastPeak": "2026-12-11"
-  },
-  {
-    "id": "hn:50852005",
-    "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
-    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-    "source": "hn_front",
-    "firstPeak": "2026-12-11",
-    "momentum": 88
   },
   {
     "id": "hn:50825398",
