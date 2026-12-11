@@ -1928,12 +1928,22 @@
     "url": "https://github.com/xqtrai/irtex",
     "source": "hn_show",
     "firstPeak": "2026-12-11",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-11"
   },
   {
     "id": "hn:50851368",
     "title": "Show HN: Fast, free Windows file search with deleted-file recovery",
     "url": "https://fileferret.net/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 86,
+    "lastPeak": "2026-12-11"
+  },
+  {
+    "id": "hn:50851492",
+    "title": "Show HN: Xolve a fused execution engine underneath multiple JVM data frameworks",
+    "url": "https://github.com/paulk-asert/xolve",
     "source": "hn_show",
     "firstPeak": "2026-12-11",
     "momentum": 86
