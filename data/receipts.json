@@ -1050,6 +1050,39 @@
     "momentum": 89
   },
   {
+    "id": "gh:eltirera1986/tumblewick-sim",
+    "title": "eltirera1986/tumblewick-sim — Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and object destruction with connected chunks, a background bake queue and a cache manager that shows disk usage, finds stale caches and frees space.",
+    "url": "https://github.com/eltirera1986/tumblewick-sim",
+    "source": "github_new",
+    "firstPeak": "2026-12-11",
+    "momentum": 89,
+    "lastPeak": "2026-12-11"
+  },
+  {
+    "id": "devto:5235400",
+    "title": " The Costs an Industrial Display Datasheet Doesn't Show You",
+    "url": "https://dev.to/stone_module/the-costs-an-industrial-display-datasheet-doesnt-show-you-5bbg",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-11",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5235398",
+    "title": "Checksums for normal people: how to tell if a download was tampered with",
+    "url": "https://dev.to/team-spotube/checksums-for-normal-people-how-to-tell-if-a-download-was-tampered-with-82j",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-11",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5235364",
+    "title": "I gave an AI $10,000 (testnet) for 8 months. Every strategy failed validation — here's the post-mortem",
+    "url": "https://dev.to/01_a125211d8c3da3fdcfd/i-gave-an-ai-10000-testnet-for-8-months-every-strategy-failed-validation-heres-the-5f6n",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-11",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -1206,15 +1239,6 @@
     "firstPeak": "2026-12-10",
     "momentum": 88,
     "lastPeak": "2026-12-10"
-  },
-  {
-    "id": "gh:eltirera1986/tumblewick-sim",
-    "title": "eltirera1986/tumblewick-sim — Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and object destruction with connected chunks, a background bake queue and a cache manager that shows disk usage, finds stale caches and frees space.",
-    "url": "https://github.com/eltirera1986/tumblewick-sim",
-    "source": "github_new",
-    "firstPeak": "2026-12-11",
-    "momentum": 88,
-    "lastPeak": "2026-12-11"
   },
   {
     "id": "devto:5235223",
