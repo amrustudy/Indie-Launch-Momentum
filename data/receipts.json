@@ -1573,7 +1573,8 @@
     "url": "https://onepard.com",
     "source": "hn_show",
     "firstPeak": "2026-12-11",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-11"
   },
   {
     "id": "hn:50825217",
