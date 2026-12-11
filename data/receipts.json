@@ -1180,6 +1180,15 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "hn:50855796",
+    "title": "Show HN: Allhands.fun – casual games for remote team breaks (no signup)",
+    "url": "https://www.allhands.fun/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 90,
+    "lastPeak": "2026-12-11"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -1441,14 +1450,6 @@
     "firstPeak": "2026-12-11",
     "momentum": 89,
     "lastPeak": "2026-12-11"
-  },
-  {
-    "id": "hn:50855796",
-    "title": "Show HN: Allhands.fun – casual games for remote team breaks (no signup)",
-    "url": "https://www.allhands.fun/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-11",
-    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -1909,6 +1910,15 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "hn:50855390",
+    "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+    "url": "https://twitter.com/jcenters/status/2131159012800626885",
+    "source": "hn_front",
+    "firstPeak": "2026-12-11",
+    "momentum": 87,
+    "lastPeak": "2026-12-11"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -2343,10 +2353,10 @@
     "lastPeak": "2026-12-11"
   },
   {
-    "id": "hn:50855390",
-    "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-    "url": "https://twitter.com/jcenters/status/2131159012800626885",
-    "source": "hn_front",
+    "id": "ph:1355028",
+    "title": "Claude Duet — Proactive AI agent for work",
+    "url": "https://www.producthunt.com/r/VCVVGHYYKJ5L4S?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
     "firstPeak": "2026-12-11",
     "momentum": 85
   }
