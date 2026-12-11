@@ -6,7 +6,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-09",
     "momentum": 99,
-    "lastPeak": "2026-12-10"
+    "lastPeak": "2026-12-11"
   },
   {
     "id": "gh:anomalyco/tear",
@@ -15,7 +15,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-10",
     "momentum": 99,
-    "lastPeak": "2026-12-10"
+    "lastPeak": "2026-12-11"
   },
   {
     "id": "gh:51bodila/all-uncensored-ai",
@@ -24,7 +24,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-10",
     "momentum": 98,
-    "lastPeak": "2026-12-10"
+    "lastPeak": "2026-12-11"
   },
   {
     "id": "gh:51bodila/quant-trading-math",
@@ -33,7 +33,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-10",
     "momentum": 97,
-    "lastPeak": "2026-12-10"
+    "lastPeak": "2026-12-11"
   },
   {
     "id": "gh:ritonchain/awesome-claude-trading",
@@ -42,7 +42,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-09",
     "momentum": 95,
-    "lastPeak": "2026-12-10"
+    "lastPeak": "2026-12-11"
   },
   {
     "id": "gh:larpcity/larp",
@@ -51,7 +51,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-09",
     "momentum": 94,
-    "lastPeak": "2026-12-10"
+    "lastPeak": "2026-12-11"
   },
   {
     "id": "gh:misakago/langcore-live2d-studio",
@@ -60,7 +60,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-10",
     "momentum": 94,
-    "lastPeak": "2026-12-10"
+    "lastPeak": "2026-12-11"
   },
   {
     "id": "gh:bunnymarcus/nano-banana-3-api",
@@ -78,7 +78,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-09",
     "momentum": 92,
-    "lastPeak": "2026-12-10"
+    "lastPeak": "2026-12-11"
   },
   {
     "id": "hn:50825765",
@@ -96,7 +96,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-09",
     "momentum": 91,
-    "lastPeak": "2026-12-10"
+    "lastPeak": "2026-12-11"
   },
   {
     "id": "hn:50826505",
@@ -131,7 +131,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-10",
     "momentum": 91,
-    "lastPeak": "2026-12-10"
+    "lastPeak": "2026-12-11"
   },
   {
     "id": "devto:5227864",
@@ -902,7 +902,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-10",
     "momentum": 89,
-    "lastPeak": "2026-12-10"
+    "lastPeak": "2026-12-11"
   },
   {
     "id": "hn:50839179",
@@ -983,6 +983,30 @@
     "firstPeak": "2026-12-10",
     "momentum": 89,
     "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "devto:5234893",
+    "title": "Mitigating Fire, Compliance, and Liability Risks in Custom Portable Wooden Server Enclosures",
+    "url": "https://dev.to/elenbit/mitigating-fire-compliance-and-liability-risks-in-custom-portable-wooden-server-enclosures-glc",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-11",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5234877",
+    "title": "Talos Linux Community Rebuilds Trust After Yardi Acquisition Disrupts Sidero Labs Governance and Pricing",
+    "url": "https://dev.to/alitron/talos-linux-community-rebuilds-trust-after-yardi-acquisition-disrupts-sidero-labs-governance-and-49mo",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-11",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5234874",
+    "title": "750 URLs, 726 ending in .html and 24 in a slash: what my own sitemap says about URL design",
+    "url": "https://dev.to/autocatsol/750-urls-726-ending-in-html-and-24-in-a-slash-what-my-own-sitemap-says-about-url-design-32h0",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-11",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -1245,7 +1269,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-10",
     "momentum": 87,
-    "lastPeak": "2026-12-10"
+    "lastPeak": "2026-12-11"
   },
   {
     "id": "hn:50843043",
@@ -1395,7 +1419,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-10",
     "momentum": 86,
-    "lastPeak": "2026-12-10"
+    "lastPeak": "2026-12-11"
   },
   {
     "id": "hn:50842679",
@@ -1423,6 +1447,14 @@
     "firstPeak": "2026-12-10",
     "momentum": 86,
     "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "gh:eltirera1986/tumblewick-sim",
+    "title": "eltirera1986/tumblewick-sim — Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and object destruction with connected chunks, a background bake queue and a cache manager that shows disk usage, finds stale caches and frees space.",
+    "url": "https://github.com/eltirera1986/tumblewick-sim",
+    "source": "github_new",
+    "firstPeak": "2026-12-11",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
