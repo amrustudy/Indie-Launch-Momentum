@@ -1299,6 +1299,15 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "gh:eltirera1986/tumblewick-sim",
+    "title": "eltirera1986/tumblewick-sim — Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and object destruction with connected chunks, a background bake queue and a cache manager that shows disk usage, finds stale caches and frees space.",
+    "url": "https://github.com/eltirera1986/tumblewick-sim",
+    "source": "github_new",
+    "firstPeak": "2026-12-11",
+    "momentum": 87,
+    "lastPeak": "2026-12-11"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -1445,15 +1454,6 @@
     "url": "https://backclip.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-10",
-    "momentum": 86,
-    "lastPeak": "2026-12-11"
-  },
-  {
-    "id": "gh:eltirera1986/tumblewick-sim",
-    "title": "eltirera1986/tumblewick-sim — Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and object destruction with connected chunks, a background bake queue and a cache manager that shows disk usage, finds stale caches and frees space.",
-    "url": "https://github.com/eltirera1986/tumblewick-sim",
-    "source": "github_new",
-    "firstPeak": "2026-12-11",
     "momentum": 86,
     "lastPeak": "2026-12-11"
   },
