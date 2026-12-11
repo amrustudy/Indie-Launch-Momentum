@@ -487,6 +487,14 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "devto:5235054",
+    "title": "26.5% profit margin, on one overview page",
+    "url": "https://dev.to/thienkrik/265-profit-margin-on-one-overview-page-2o31",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-11",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -1313,7 +1321,8 @@
     "url": "https://github.com/reutalmodil1979/clayvane-sculpt",
     "source": "github_new",
     "firstPeak": "2026-12-11",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-11"
   },
   {
     "id": "hn:50825217",
@@ -1464,6 +1473,30 @@
     "firstPeak": "2026-12-10",
     "momentum": 86,
     "lastPeak": "2026-12-11"
+  },
+  {
+    "id": "hn:50846670",
+    "title": "Show HN: Speech to Bird Song Converter",
+    "url": "https://birdspeech.mitpit.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50846433",
+    "title": "Show HN: Llmutils – Unix Coreutils for LLMs in Rust",
+    "url": "https://github.com/Fohlen/llmutils",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 86
+  },
+  {
+    "id": "gh:orkeveli1976/thicketry-scatter",
+    "title": "orkeveli1976/thicketry-scatter — Scatter brush add-on for Blender: paint grass, flowers, rocks and trees across any surface with a Geometry Nodes powered brush, density masks by slope, height and trail, layer presets and one-click bake to real geometry.",
+    "url": "https://github.com/orkeveli1976/thicketry-scatter",
+    "source": "github_new",
+    "firstPeak": "2026-12-11",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
