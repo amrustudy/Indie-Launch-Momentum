@@ -60,4 +60,9 @@ assert.ok(d.sampleHtml.includes('href="../"'), "board-only header link");
 assert.ok(!d.sampleHtml.includes('href="../tools/"'), "sample header has no tools link");
 console.log("ok sample/email split");
 
+// new-tab behaviour (Plan 12 follow-up): mail-body links open new tabs; heading pinned dark
+assert.ok(d.html.includes('target="_blank" rel="noopener"'), "mail links open in new tabs");
+assert.ok(d.html.includes("color:#1c1917\">This week"), "digest heading pinned to dark ink");
+assert.ok(d.sampleHtml.includes('href="../">Board'), "sample header Board link stays same-tab (no target)");
+
 console.log("ALL DIGEST TESTS PASSED");

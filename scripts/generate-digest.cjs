@@ -86,27 +86,27 @@ function renderDigestHtml(items, ctx) {
       + `<td width="44" valign="top"><div style="width:34px;height:34px;border-radius:50%;background:${bandColor(it.band)};color:#fff;font-weight:800;font-size:15px;text-align:center;line-height:34px">${i + 1}</div></td>`
       + `<td valign="top">`
       + `<div style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#d97706;font-weight:700">${esc(it.band || "")} · ${esc(it.momentum != null ? "M" + it.momentum : "")}${verified}</div>`
-      + `<div style="font-size:17px;font-weight:700;line-height:1.35;margin:4px 0"><a href="${esc(safeUrl(it.url, href))}" style="color:#1c1917;text-decoration:none">${esc(it.title)}</a></div>`
+      + `<div style="font-size:17px;font-weight:700;line-height:1.35;margin:4px 0"><a href="${esc(safeUrl(it.url, href))}" target="_blank" rel="noopener" style="color:#1c1917;text-decoration:none">${esc(it.title)}</a></div>`
       + `<div style="font-size:13px;color:#57534e">${esc(stats)} · ${esc(it.sourceLabel || it.source || "")}</div>`
-      + `<div style="font-size:13px;margin-top:4px"><a href="${esc(href)}" style="color:#b45309">${detailLabel}</a></div>`
+      + `<div style="font-size:13px;margin-top:4px"><a href="${esc(href)}" target="_blank" rel="noopener" style="color:#b45309">${detailLabel}</a></div>`
       + `</td></tr></table></td></tr>`;
   }).join("\n");
   const head = `<tr><td style="padding-bottom:6px;border-bottom:3px solid #f59e0b">`
     + `<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>`
     + `<td width="52" valign="middle"><div style="width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff;text-align:center;line-height:44px"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true" style="vertical-align:middle"><path d="M13 2 4.5 13.5h6L11 22l8.5-11.5h-6L13 2Z"/></svg></div></td>`
     + `<td valign="middle"><div style="font-size:19px;font-weight:800;color:#1c1917">Indie Launch Momentum</div><div style="font-size:12px;color:#57534e">Weekly digest · ${esc(ctx.dateStr)}</div></td>`
-    + `<td align="right" valign="middle"><a href="${esc(ctx.siteUrl)}/" style="font-size:13px;color:#b45309;font-weight:600;text-decoration:none">Live board →</a></td>`
+    + `<td align="right" valign="middle"><a href="${esc(ctx.siteUrl)}/" target="_blank" rel="noopener" style="font-size:13px;color:#b45309;font-weight:600;text-decoration:none">Live board →</a></td>`
     + `</tr></table></td></tr>`
-    + `<tr><td style="padding:16px 0 4px"><h1 style="font-size:24px;line-height:1.2;margin:0 0 8px">This week&rsquo;s biggest launch movers</h1>`
+    + `<tr><td style="padding:16px 0 4px"><h1 style="font-size:24px;line-height:1.2;margin:0 0 8px;color:#1c1917">This week&rsquo;s biggest launch movers</h1>`
     + `<p style="font-size:14px;line-height:1.55;color:#44403c;margin:0">The fastest-moving indie launches this week, ranked by momentum per hour across Show HN, Product Hunt, GitHub and dev.to — buzz shown next to GitHub proof.</p>`
     + `<p style="font-size:13px;color:#57534e;margin:6px 0 0">Top movers:</p></td></tr>`;
   const foot = `<tr><td style="padding-top:20px">`
     + `<div style="background:#fff7ed;border:1px solid #fed7aa;border-radius:14px;padding:18px 20px">`
     + `<div style="font-size:15px;font-weight:700;color:#1c1917">Keep watching the climb</div>`
     + `<p style="font-size:13px;line-height:1.55;color:#57534e;margin:6px 0 10px">The board refreshes every 10 minutes with new launches, momentum scores, and dated receipts the moment anything breaks out.</p>`
-    + `<a href="${esc(ctx.siteUrl)}/" style="display:inline-block;background:#d97706;color:#fff;font-size:13px;font-weight:700;text-decoration:none;border-radius:10px;padding:10px 18px">See the live board</a> `
-    + `<a href="${esc(ctx.siteUrl)}/daily/" style="display:inline-block;background:#ffffff;color:#b45309;border:1px solid #fed7aa;font-size:13px;font-weight:700;text-decoration:none;border-radius:10px;padding:10px 18px">Daily archive</a> `
-    + `<a href="${esc(ctx.siteUrl)}/tools/" style="display:inline-block;background:#ffffff;color:#b45309;border:1px solid #fed7aa;font-size:13px;font-weight:700;text-decoration:none;border-radius:10px;padding:10px 18px">Launch tools</a>`
+    + `<a href="${esc(ctx.siteUrl)}/" target="_blank" rel="noopener" style="display:inline-block;background:#d97706;color:#fff;font-size:13px;font-weight:700;text-decoration:none;border-radius:10px;padding:10px 18px">See the live board</a> `
+    + `<a href="${esc(ctx.siteUrl)}/daily/" target="_blank" rel="noopener" style="display:inline-block;background:#ffffff;color:#b45309;border:1px solid #fed7aa;font-size:13px;font-weight:700;text-decoration:none;border-radius:10px;padding:10px 18px">Daily archive</a> `
+    + `<a href="${esc(ctx.siteUrl)}/tools/" target="_blank" rel="noopener" style="display:inline-block;background:#ffffff;color:#b45309;border:1px solid #fed7aa;font-size:13px;font-weight:700;text-decoration:none;border-radius:10px;padding:10px 18px">Launch tools</a>`
     + `</div>`
     + `<p style="font-size:12px;line-height:1.55;color:#78716c;margin:16px 0 0">${esc(LICENSE_LINE)}</p>`
     + `<p style="font-size:12px;color:#78716c;margin:6px 0 0">You&rsquo;re receiving this from Indie Launch Momentum&rsquo;s weekly digest. Unsubscribe anytime via the link in this email&rsquo;s footer.</p>`
