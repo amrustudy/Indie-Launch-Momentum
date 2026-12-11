@@ -111,7 +111,7 @@ function renderDigestHtml(items, ctx) {
     + `<p style="font-size:12px;line-height:1.55;color:#78716c;margin:16px 0 0">${esc(LICENSE_LINE)}</p>`
     + `<p style="font-size:12px;color:#78716c;margin:6px 0 0">You&rsquo;re receiving this from Indie Launch Momentum&rsquo;s weekly digest. Unsubscribe anytime via the link in this email&rsquo;s footer.</p>`
     + `</td></tr>`;
-  return "<!doctype html>\n<html><head><meta charset=\"utf-8\"></head><body style=\"font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#f7f7f5;color:#1c1917;margin:0;padding:24px 12px\">"
+  return "<!doctype html>\n<html><head><meta charset=\"utf-8\"><style>a:hover{color:#f59e0b!important}</style></head><body style=\"font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#f7f7f5;color:#1c1917;margin:0;padding:24px 12px\">"
     + `<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center"><table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border-radius:16px;padding:28px 24px">`
     + head + rows + foot
     + `</table></td></tr></table></body></html>\n`;

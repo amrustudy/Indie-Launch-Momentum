@@ -37,7 +37,7 @@ function fmt(n) { return n >= 1000 ? (n / 1000).toFixed(1).replace(/\.0$/, "") +
 const CSS = ":root{--bg:#f7f7f5;--surface:#fff;--line:#e5e5e1;--text:#1c1917;--muted:#57534e;--accent:#d97706}"
   + "@media (prefers-color-scheme:dark){:root{--bg:#0a0e13;--surface:#121922;--line:#212b36;--text:#f1f5f9;--muted:#94a3b8;--accent:#f59e0b}}"
   + "body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.55;margin:0;background:var(--bg);color:var(--text)}"
-  + "a{color:var(--accent)}h1{font-size:26px;line-height:1.2;letter-spacing:-.01em}li{margin:.45em 0}"
+  + "a{color:var(--accent);transition:color .15s ease}a:hover{color:var(--text)}footer a{color:var(--muted)}footer a:hover{color:var(--accent)}footer a.lic{color:var(--muted)}footer a.lic:hover{color:var(--muted)}h1{font-size:26px;line-height:1.2;letter-spacing:-.01em}li{margin:.45em 0}"
   + ".meta{color:var(--muted);font-size:.9em}";
 
 function pageShell(opt) {
@@ -80,7 +80,7 @@ function siteHeader(ctx) {
 }
 function siteFooter(ctx) {
   return '<footer style="border-top:1px solid var(--line);margin-top:44px;padding:22px 0 30px;font-size:13px;color:var(--muted)"><div style="max-width:860px;margin:0 auto;padding:0 20px">'
-    + '<p><a href="../../about/">About</a> · <a href="../../tools/">Tools</a> · <a href="../../daily/">Daily archive</a> · <a href="../../feeds/rss.xml">RSS</a> · code MIT · data <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Created with Love</p>'
+    + '<p><a href="../../about/">About</a> · <a href="../../tools/">Tools</a> · <a href="../../daily/">Daily archive</a> · <a href="../../feeds/rss.xml">RSS</a> · code MIT · data <a class="lic" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Created with Love</p>'
     + '<p>Indie Launch Momentum&rsquo;s own data files are licensed under CC BY 4.0: you can reuse them, including commercially, if you credit Indie Launch Momentum with a link.</p>'
     + '<p class="meta">Snapshot ' + esc(ctx.generatedAt || "") + " · Numbers as reported by each source when checked.</p>"
     + "</div></footer>";

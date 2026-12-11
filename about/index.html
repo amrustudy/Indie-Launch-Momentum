@@ -21,11 +21,12 @@
   .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font-weight:700;font-size:15px}
   .mark{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff}
   nav.main{margin-left:auto;display:flex;gap:16px;font-size:13px}
-  nav.main a{color:var(--muted);text-decoration:none} nav.main a:hover{color:var(--text);text-decoration:underline}
+  nav.main a{color:var(--muted);text-decoration:none;transition:color .15s ease} nav.main a:hover{color:var(--accent);text-decoration:underline}
   main{max-width:860px;margin:0 auto;padding:28px 20px 8px}
   h1{font-size:28px;letter-spacing:-.01em;margin:6px 0 4px}
   h2{font-size:19px;margin:28px 0 6px} h3{font-size:16px;margin:20px 0 4px}
-  p,li{color:var(--muted)} strong{color:var(--text)} a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+  p,li{color:var(--muted)} strong{color:var(--text)} a{color:var(--accent);text-decoration:underline;text-underline-offset:2px;transition:color .15s ease}
+  footer a{color:var(--muted)} footer a:hover{color:var(--accent)} footer a.lic{color:var(--muted)} footer a.lic:hover{color:var(--muted)}
   .eyebrow{font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
   .tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:22px 0 4px;overflow-x:auto}
   .tabs button{appearance:none;border:0;background:none;padding:10px 14px;font-size:14px;font-weight:600;color:var(--muted);cursor:pointer;border-radius:10px 10px 0 0;white-space:nowrap}
@@ -151,7 +152,7 @@
 
 <footer>
   <div class="wrap">
-    <p><a href="../">Board</a> · <a href="../tools/">Tools</a> · <a href="../daily/">Daily archive</a> · <a href="../feeds/rss.xml">RSS</a> · code MIT · data <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Created with Love</p>
+    <p><a href="../">Board</a> · <a href="../tools/">Tools</a> · <a href="../daily/">Daily archive</a> · <a href="../feeds/rss.xml">RSS</a> · code MIT · data <a class="lic" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Created with Love</p>
     <p>Indie Launch Momentum&rsquo;s own data files are licensed under CC BY 4.0: you can reuse them, including commercially, if you credit Indie Launch Momentum with a link.</p>
   </div>
 </footer>
