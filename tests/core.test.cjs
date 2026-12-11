@@ -144,4 +144,17 @@ assert.strictEqual(vtById["gh:demo/both"].verifiedTraction, undefined, "proof re
 assert.ok(!vtById["hn:v2"].verifiedTraction, "loud-only not badged");
 console.log("ok verifiedTraction");
 
+// safeHttpUrl (Plan 6): only absolute http(s) passes; everything else falls back
+assert.strictEqual(core.safeHttpUrl("https://example.com/x?a=1", "/daily/"), "https://example.com/x?a=1");
+assert.strictEqual(core.safeHttpUrl("http://example.com", "/daily/"), "http://example.com");
+assert.strictEqual(core.safeHttpUrl(null, "/daily/"), "/daily/");
+assert.strictEqual(core.safeHttpUrl("", "/daily/"), "/daily/");
+assert.strictEqual(core.safeHttpUrl(undefined, "#board"), "#board");
+assert.strictEqual(core.safeHttpUrl("/relative/path", "/daily/"), "/daily/");
+assert.strictEqual(core.safeHttpUrl("javascript:alert(1)", "/daily/"), "/daily/");
+assert.strictEqual(core.safeHttpUrl("ftp://example.com/f", "/daily/"), "/daily/");
+assert.strictEqual(core.safeHttpUrl("not a url", "/daily/"), "/daily/");
+assert.strictEqual(core.safeHttpUrl("  https://example.com/spaced  ", "/daily/"), "https://example.com/spaced");
+console.log("ok safeHttpUrl");
+
 console.log("ALL CORE TESTS PASSED");

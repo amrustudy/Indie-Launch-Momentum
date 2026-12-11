@@ -453,7 +453,7 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-11T01:01:08.956Z","niche":"indie-l
       + '<span class="absolute right-3.5 top-3.5 rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider" style="background:var(--band-soft);color:var(--band)">' + (it.momentum != null ? ILM.band(it.momentum) : "news") + "</span>"
       + '<div class="flex items-start gap-3.5 pr-24">'
       + (it.momentum != null ? ringBlock(it, false) : '<div class="grid size-14 shrink-0 place-items-center rounded-xl border border-[var(--line)] text-[var(--muted)]"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="size-5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg></div>')
-      + '<a href="' + esc(it.url) + '" target="_blank" rel="noopener" class="line-clamp-2 text-[14.5px] font-semibold leading-snug tracking-[-0.01em] transition-colors hover:text-[var(--accent)]">' + esc(it.title) + "</a>"
+      + '<a href="' + esc(ILM.safeHttpUrl ? ILM.safeHttpUrl(it.url, "daily/") : (it.url || "daily/")) + '" target="_blank" rel="noopener" class="line-clamp-2 text-[14.5px] font-semibold leading-snug tracking-[-0.01em] transition-colors hover:text-[var(--accent)]">' + esc(it.title) + "</a>"
       + "</div>"
       + '<div class="mt-3 flex flex-wrap items-center gap-1.5">' + chips(it, false, dVisit != null ? deltaChip(dVisit, true) : "")
       + (followed ? '<span class="' + CHIP + ' text-[var(--accent)]">followed</span>' : "") + "</div>"
@@ -600,7 +600,7 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-11T01:01:08.956Z","niche":"indie-l
       return '<li class="py-3.5 animate-fadeUp" style="animation-delay:' + Math.min(i, 14) * 30 + 'ms">'
         + '<div class="flex items-start gap-2.5 sm:gap-3"><span class="mt-0.5 w-6 shrink-0 text-right font-mono text-[11px] tabular-nums text-[var(--muted)]/70">' + String(i + 1).padStart(2, "0") + "</span>"
         + '<span class="band-' + b + ' mt-1.5 size-2 shrink-0 rounded-full" style="background:var(--band)" aria-hidden="true"></span>'
-        + '<a href="' + esc(it.url) + '" target="_blank" rel="noopener" class="min-w-0 flex-1 text-[14px] font-medium leading-snug break-words transition-colors hover:text-[var(--accent)]">' + esc(it.title) + "</a>"
+        + '<a href="' + esc(ILM.safeHttpUrl ? ILM.safeHttpUrl(it.url, "daily/") : (it.url || "daily/")) + '" target="_blank" rel="noopener" class="min-w-0 flex-1 text-[14px] font-medium leading-snug break-words transition-colors hover:text-[var(--accent)]">' + esc(it.title) + "</a>"
         + score + "</div>"
         + '<div class="mt-1.5 flex flex-wrap items-center gap-1.5 pl-9">' + pairChips + (more ? " " + more : "") + "</div></li>";
     }).join("");
@@ -618,7 +618,7 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-11T01:01:08.956Z","niche":"indie-l
       return '<div class="band-' + b + ' mt-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] p-3.5 sm:p-4">'
         + '<div class="flex items-start gap-3">'
         + '<span class="mt-0.5 size-2.5 shrink-0 rounded-full" style="background:var(--band)" aria-hidden="true"></span>'
-        + '<div class="min-w-0 flex-1"><a href="' + esc(it.url) + '" target="_blank" rel="noopener" class="text-[14.5px] font-semibold leading-snug break-words transition-colors hover:text-[var(--accent)]">' + esc(it.title) + "</a>"
+        + '<div class="min-w-0 flex-1"><a href="' + esc(ILM.safeHttpUrl ? ILM.safeHttpUrl(it.url, "daily/") : (it.url || "daily/")) + '" target="_blank" rel="noopener" class="text-[14.5px] font-semibold leading-snug break-words transition-colors hover:text-[var(--accent)]">' + esc(it.title) + "</a>"
         + '<p class="mt-0.5 text-[12px] text-[var(--muted)]">' + esc(it.sourceLabel || it.source) + (it.momentum != null ? " · M" + it.momentum + " · " + b : "") + "</p></div></div>"
         + '<div class="mt-3 flex flex-wrap gap-x-5 gap-y-2 pl-[22px]">'
         + stat("Talk", h.talk != null ? "M" + h.talk : "—")
@@ -639,7 +639,7 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-11T01:01:08.956Z","niche":"indie-l
     const list = items.map((it, i) => {
       const h = it.hype || {};
       return '<li class="py-4 animate-fadeUp" style="animation-delay:' + Math.min(i, 14) * 30 + 'ms">'
-      + '<div class="flex flex-wrap items-baseline gap-x-3 gap-y-1"><a href="' + esc(it.url) + '" target="_blank" rel="noopener" class="text-[14px] font-semibold leading-snug transition-colors hover:text-[var(--accent)]">' + esc(it.title) + "</a>"
+      + '<div class="flex flex-wrap items-baseline gap-x-3 gap-y-1"><a href="' + esc(ILM.safeHttpUrl ? ILM.safeHttpUrl(it.url, "daily/") : (it.url || "daily/")) + '" target="_blank" rel="noopener" class="text-[14px] font-semibold leading-snug transition-colors hover:text-[var(--accent)]">' + esc(it.title) + "</a>"
       + '<span class="rounded-full px-2 py-0.5 text-[11px] font-semibold" style="background:var(--accent-soft);color:var(--accent)">' + esc(h.label || "") + "</span></div>"
       + '<p class="mt-1 text-[12px] text-[var(--muted)]">Talk: ' + (h.talk != null ? "M" + h.talk + " momentum" : "not in talk sources") + " &middot; Real use (GitHub): " + (h.proof ? fmt(h.proof.ghStars) + " stars" + (h.proof.starsPerDay != null ? " &middot; ~" + fmt(h.proof.starsPerDay) + "/day" : "") : (h.use != null ? "M" + h.use : "&mdash;")) + "</p></li>";
     }).join("");
@@ -673,7 +673,7 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-11T01:01:08.956Z","niche":"indie-l
         return '<li class="py-3.5 animate-fadeUp" style="animation-delay:' + Math.min(i, 14) * 30 + 'ms">'
           + '<div class="flex items-baseline gap-2.5 sm:gap-3">'
           + '<span class="w-6 shrink-0 text-right font-mono text-[11px] tabular-nums text-[var(--muted)]/70">' + String(i + 1).padStart(2, "0") + "</span>"
-          + '<a href="' + esc(it.url) + '" target="_blank" rel="noopener" class="min-w-0 flex-1 leading-snug break-words transition-colors hover:text-[var(--accent)] ' + (first ? "text-[15px] font-semibold" : "text-[14px] font-medium") + '">' + esc(it.title) + "</a>"
+          + '<a href="' + esc(ILM.safeHttpUrl ? ILM.safeHttpUrl(it.url, "daily/") : (it.url || "daily/")) + '" target="_blank" rel="noopener" class="min-w-0 flex-1 leading-snug break-words transition-colors hover:text-[var(--accent)] ' + (first ? "text-[15px] font-semibold" : "text-[14px] font-medium") + '">' + esc(it.title) + "</a>"
           + '<span class="hidden sm:inline-flex shrink-0 ' + CHIP + ' text-[var(--muted)]">' + esc(it.sourceLabel || it.source) + "</span>"
           + '<span class="w-10 shrink-0 text-right font-mono text-[11px] tabular-nums text-[var(--muted)]">' + agoStr(ILM.ageDaysOf(it.publishedAt, Date.now())) + "</span></div>"
           + '<div class="mt-1.5 flex flex-wrap items-center gap-1.5 pl-8 sm:hidden">'
@@ -739,7 +739,7 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-11T01:01:08.956Z","niche":"indie-l
     if (!awayItems.length) return;
     const top = awayItems.slice(0, 3);
     const extra = awayItems.length > top.length ? " +" + (awayItems.length - top.length) + " more" : "";
-    const links = top.map(it => '<a href="' + esc(it.url) + '" target="_blank" rel="noopener" class="underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--accent)] transition-colors">' + esc(it.title) + "</a>").join(" · ");
+    const links = top.map(it => '<a href="' + esc(ILM.safeHttpUrl ? ILM.safeHttpUrl(it.url, "daily/") : (it.url || "daily/")) + '" target="_blank" rel="noopener" class="underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--accent)] transition-colors">' + esc(it.title) + "</a>").join(" · ");
     el.innerHTML = '<div class="flex flex-wrap items-baseline gap-x-3 gap-y-1 rounded-xl border px-4 py-3 text-[13px]" style="border-color:var(--accent);background:var(--accent-soft)">'
       + '<span class="font-semibold" style="color:var(--accent)">Since your last visit:</span>'
       + '<span class="text-[var(--muted)]">' + links + extra + '</span>'

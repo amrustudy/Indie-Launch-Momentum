@@ -324,6 +324,22 @@
     return null;
   }
 
+  /* Outbound URL safety (Plan 6): only absolute http(s) URLs pass;
+     null/empty/relative/script URLs fall back to a same-site target.
+     Rule adopted from user: never emit random/placeholder links. */
+  function safeHttpUrl(url, fallback) {
+    if (!url || typeof url !== "string") return fallback || "#";
+    var u = url.trim();
+    if (!/^https?:\/\//i.test(u)) return fallback || "#";
+    try {
+      var parsed = new URL(u);
+      if (parsed.protocol !== "http:" && parsed.protocol !== "https:") return fallback || "#";
+      return u;
+    } catch (e) {
+      return fallback || "#";
+    }
+  }
+
   var api = {
     BANDS: BANDS, band: band, percentile: percentile,
     ageDaysOf: ageDaysOf, ageHoursOf: ageHoursOf,
@@ -332,7 +348,7 @@
     hypeLabel: hypeLabel, applyHist: applyHist, build: build, mergeReceipts: mergeReceipts,
     githubQualityOk: githubQualityOk, sanitizePublic: sanitizePublic,
     pruneReceipts: pruneReceipts, RECEIPT_WINDOW_MS: RECEIPT_WINDOW_MS,
-    accountAgeDays: accountAgeDays, ownerFlag: ownerFlag,
+    accountAgeDays: accountAgeDays, ownerFlag: ownerFlag, safeHttpUrl: safeHttpUrl,
     HIST_WRITE_MS: HIST_WRITE_MS, HIST_PACE_MS: HIST_PACE_MS, HIST_EXPIRE_MS: HIST_EXPIRE_MS,
   };
   if (typeof module !== "undefined" && module.exports) module.exports = api;

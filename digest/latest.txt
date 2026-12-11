@@ -1,29 +1,29 @@
-Indie Launch Momentum — weekly digest (2026-12-10)
+Indie Launch Momentum — weekly digest (2026-12-11)
 This week's biggest launch movers, ranked by momentum per hour.
 Buzz is shown next to GitHub traction; both strong earns ★ Verified Traction.
 
+M90 Show HN: Krewbot – Open-source Muse alternative that runs on your Mac
+   Momentum 90 (breakout) · 2 points · 2/hr · Loud, thin proof · Show HN
+   https://github.com/krewbot-organization/LocalMuse
+   Details: https://amrustudy.github.io/Indie-Launch-Momentum/launch/show-hn-krewbot-open-source-muse-alternative-that-runs-on-yo-50847033/
+
 M90 Show HN: I built a desktop app for creating and exporting color systems
-   Momentum 90 (breakout) · 5 points · 5/hr · Loud, thin proof · Show HN
+   Momentum 90 (breakout) · 7 points · 5.2/hr · 1 comments · Loud, thin proof · Show HN
    https://colorschemer.com/app
    Details: https://amrustudy.github.io/Indie-Launch-Momentum/launch/show-hn-i-built-a-desktop-app-for-creating-and-exporting-col-50846278/
 
-M89 Show HN: pistograph - Design and 3D print a pyramid relief
-   Momentum 89 (rising) · 10 points · 1/hr · 5 comments · Loud, thin proof · Show HN
-   https://pistograph.com
-   Details: https://amrustudy.github.io/Indie-Launch-Momentum/launch/show-hn-pistograph-design-and-3d-print-a-pyramid-relief-50843268/
-
 M89 Show HN: Cekura – Benchmarking emotional intelligence in voice AI
-   Momentum 89 (rising) · 44 points · 6.4/hr · 31 comments · Loud, thin proof · Show HN
+   Momentum 89 (rising) · 44 points · 5.5/hr · 31 comments · Loud, thin proof · Show HN
    https://news.ycombinator.com/item?id=50840628
    Details: https://amrustudy.github.io/Indie-Launch-Momentum/launch/show-hn-cekura-benchmarking-emotional-intelligence-in-voice-50840628/
 
 M89 Worst Car Rental Ever
-   Momentum 89 (rising) · 504 points · 70.7/hr · 260 comments · Loud, thin proof · HN front page (traction)
+   Momentum 89 (rising) · 542 points · 106.1/hr · 303 comments · Loud, thin proof · HN front page (traction)
    http://blog.rongarret.info/2026/12/worst-car-rental-ever.html
    Details: https://amrustudy.github.io/Indie-Launch-Momentum/launch/worst-car-rental-ever-50843242/
 
 M88 Show HN: Sigmita – An ML-based market research terminal
-   Momentum 88 (rising) · 2 points · 2/hr · Loud, thin proof · Show HN
+   Momentum 88 (rising) · 2 points · 1.3/hr · Loud, thin proof · Show HN
    https://sigmita.com/
    Details: https://amrustudy.github.io/Indie-Launch-Momentum/launch/show-hn-sigmita-an-ml-based-market-research-terminal-50846153/
 
