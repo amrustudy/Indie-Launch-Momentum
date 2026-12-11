@@ -1724,6 +1724,14 @@
     "lastPeak": "2026-12-11"
   },
   {
+    "id": "hn:50856501",
+    "title": "Show HN: Get OpenAI's Patented Scrolling",
+    "url": "https://kylestanfield.com/gpt-scroll/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
