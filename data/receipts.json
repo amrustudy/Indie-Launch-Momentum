@@ -1023,7 +1023,8 @@
     "url": "https://www.producthunt.com/r/KW7LJOPS65CTLO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-11",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-11"
   },
   {
     "id": "hn:50822944",
@@ -1520,6 +1521,23 @@
     "title": "Nico — AI desktop buddy. Share your screen, talk about anything.",
     "url": "https://www.producthunt.com/r/63KX5EEVCLFJSL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
+    "firstPeak": "2026-12-11",
+    "momentum": 88,
+    "lastPeak": "2026-12-11"
+  },
+  {
+    "id": "hn:50851744",
+    "title": "Show HN: Suvereo, a self-hosted framework for AI agents built on Django",
+    "url": "https://github.com/upsidelab/suvereo",
+    "source": "hn_show",
+    "firstPeak": "2026-12-11",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50851704",
+    "title": "Show HN: Worktree-compose – give each Git worktree its own Docker Compose stack",
+    "url": "https://github.com/mostafasudo/worktree-compose",
+    "source": "hn_show",
     "firstPeak": "2026-12-11",
     "momentum": 88
   },
