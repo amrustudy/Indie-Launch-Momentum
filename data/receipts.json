@@ -811,6 +811,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5249779",
+    "title": "How to Download from Baidu Without an Account in 2027: Free (without paying) and Paid Methods",
+    "url": "https://dev.to/lunanana_e274ead051/how-to-download-from-baidu-without-an-account-in-2027-free-without-paying-and-paid-methods-1lgj",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -1778,6 +1786,15 @@
     "momentum": 90
   },
   {
+    "id": "hn:50868134",
+    "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+    "url": "https://github.com/tuct/alpstuga-esphome",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 90,
+    "lastPeak": "2026-12-12"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -2198,15 +2215,6 @@
     "id": "hn:50867856",
     "title": "Show HN: Free address autocomplete for checkout forms",
     "url": "https://formhint.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-12",
-    "momentum": 89,
-    "lastPeak": "2026-12-12"
-  },
-  {
-    "id": "hn:50868134",
-    "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-    "url": "https://github.com/tuct/alpstuga-esphome",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
     "momentum": 89,
@@ -3466,6 +3474,15 @@
     "id": "hn:50868222",
     "title": "Show HN: Endurance Fuel Database",
     "url": "https://theinstant.cc/fuel",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 86,
+    "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50868442",
+    "title": "Show HN: OiaPeda, a tiny junkbox on your home WiFi",
+    "url": "https://github.com/victorcarrico/oiapeda",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
     "momentum": 86
