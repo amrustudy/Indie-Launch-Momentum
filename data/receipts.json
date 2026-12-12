@@ -3605,5 +3605,13 @@
     "firstPeak": "2026-12-12",
     "momentum": 85,
     "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50867211",
+    "title": "A critical Home Assistant bug",
+    "url": "https://lwn.net/Articles/1113166/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-12",
+    "momentum": 85
   }
 ]
