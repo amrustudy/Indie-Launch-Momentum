@@ -99,6 +99,14 @@
     "lastPeak": "2026-12-12"
   },
   {
+    "id": "gh:anomalyco/blood",
+    "title": "anomalyco/blood — A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+    "url": "https://github.com/anomalyco/blood",
+    "source": "github_new",
+    "firstPeak": "2026-12-12",
+    "momentum": 92
+  },
+  {
     "id": "hn:50825765",
     "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
     "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
@@ -1501,6 +1509,14 @@
     "lastPeak": "2026-12-12"
   },
   {
+    "id": "ph:1355076",
+    "title": "Weaver — Your proactive AI agent for email and message",
+    "url": "https://www.producthunt.com/r/5BC4D4HWG2S6MS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-12",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -1795,6 +1811,24 @@
     "title": "Show HN: Muslim Launcher – An Android launcher built around prayer and intention",
     "url": "https://github.com/SadaqahCode/muslim-launcher",
     "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 89,
+    "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50864469",
+    "title": "Show HN: Wantmade – Describe clothes and have them made for you",
+    "url": "https://www.wantmade.ai",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 89,
+    "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50863065",
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "source": "hn_front",
     "firstPeak": "2026-12-12",
     "momentum": 89,
     "lastPeak": "2026-12-12"
@@ -2198,13 +2232,12 @@
     "lastPeak": "2026-12-12"
   },
   {
-    "id": "hn:50864469",
-    "title": "Show HN: Wantmade – Describe clothes and have them made for you",
-    "url": "https://www.wantmade.ai",
-    "source": "hn_show",
+    "id": "ph:1345447",
+    "title": "horin — a minimalistic, fast, native calendar for macOS",
+    "url": "https://www.producthunt.com/r/MVW37WOUEUEA4K?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
     "firstPeak": "2026-12-12",
-    "momentum": 88,
-    "lastPeak": "2026-12-12"
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
@@ -2433,15 +2466,6 @@
     "title": "Show HN: I Found Shareholder Records Exposed on Corporate Sites",
     "url": "https://jatin-dot-py.medium.com/how-i-found-millions-of-shareholder-records-exposed-on-corporate-websites-7022e461dbd8",
     "source": "hn_show",
-    "firstPeak": "2026-12-12",
-    "momentum": 87,
-    "lastPeak": "2026-12-12"
-  },
-  {
-    "id": "hn:50863065",
-    "title": "Search smuggling: AI rigs its research to prove its point",
-    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-    "source": "hn_front",
     "firstPeak": "2026-12-12",
     "momentum": 87,
     "lastPeak": "2026-12-12"
@@ -2859,6 +2883,15 @@
     "title": "Show HN: Brevier – a Rust browser for read (no webview, no CSS, no JS)",
     "url": "https://brevier.bizibah.com/",
     "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 86,
+    "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "ph:1297079",
+    "title": "Tabifai — AI builds and repairs your web scrapers",
+    "url": "https://www.producthunt.com/r/JZKXBLCI3YNSHS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
     "firstPeak": "2026-12-12",
     "momentum": 86
   },
