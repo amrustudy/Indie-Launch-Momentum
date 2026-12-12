@@ -2030,7 +2030,8 @@
     "url": "https://wallduel.com/play/",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-12"
   },
   {
     "id": "hn:50825398",
@@ -2253,6 +2254,14 @@
     "firstPeak": "2026-12-11",
     "momentum": 87,
     "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50863119",
+    "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+    "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
