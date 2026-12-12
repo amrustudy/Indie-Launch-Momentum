@@ -868,6 +868,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:50870018",
+    "title": "I found re-used images in Alzheimer's papers",
+    "url": "https://science.caseyhandmer.com/alzheimers/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-12",
+    "momentum": 91,
+    "lastPeak": "2026-12-12"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -2322,15 +2331,6 @@
     "lastPeak": "2026-12-12"
   },
   {
-    "id": "hn:50870018",
-    "title": "I found re-used images in Alzheimer's papers",
-    "url": "https://science.caseyhandmer.com/alzheimers/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-12",
-    "momentum": 89,
-    "lastPeak": "2026-12-12"
-  },
-  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -3662,6 +3662,14 @@
     "lastPeak": "2026-12-12"
   },
   {
+    "id": "hn:50870156",
+    "title": "Show HN: ClangNotch – macOS notch monitor and security guard for coding agents",
+    "url": "https://github.com/Clang-error/clangnotch",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -3933,5 +3941,13 @@
     "firstPeak": "2026-12-12",
     "momentum": 85,
     "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50870048",
+    "title": "Show HN: Wardmap – see which cloud roles one stolen GitHub credential can reach",
+    "url": "https://github.com/Breaktroughf1/wardmap",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 85
   }
 ]
