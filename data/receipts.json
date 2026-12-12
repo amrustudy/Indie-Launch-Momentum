@@ -1986,6 +1986,30 @@
     "momentum": 89
   },
   {
+    "id": "devto:5249033",
+    "title": "I Built Three Reinforcement Learning Agents. The “Improved” Ones Lost.",
+    "url": "https://dev.to/pmpdilshan/i-built-three-reinforcement-learning-agents-the-improved-ones-lost-afg",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5249018",
+    "title": "Painting an Android launcher's Home screen from memory: one shared app scan, seeded StateFlows, and an icon cache that hands out copies",
+    "url": "https://dev.to/tryreclaim/painting-an-android-launchers-home-screen-from-memory-one-shared-app-scan-seeded-stateflows-and-46on",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5248971",
+    "title": "AGENTS.md? No, thank you. Just use linter!",
+    "url": "https://dev.to/mennanov/agentsmd-no-thank-you-just-use-linter-29cc",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
