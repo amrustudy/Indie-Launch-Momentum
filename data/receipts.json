@@ -1987,6 +1987,15 @@
     "url": "https://cleanjobdata.com",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
+    "momentum": 88,
+    "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50862998",
+    "title": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds",
+    "url": "https://www.signalandnoise.email/projects/geb-astra/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
     "momentum": 88
   },
   {
