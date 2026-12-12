@@ -786,6 +786,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5249600",
+    "title": "From Chatbot to AI Agent: How Agents Take Actions",
+    "url": "https://dev.to/janmejaisingh/from-chatbot-to-ai-agent-how-agents-take-actions-h2k",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -1728,6 +1736,23 @@
     "lastPeak": "2026-12-12"
   },
   {
+    "id": "hn:50867338",
+    "title": "Show HN: Astra 6.3 adapted Ted Chiang's \"Understand\" into an 11-minute film",
+    "url": "https://twitter.com/AComeau15/status/2131796877485957583",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 90,
+    "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50867875",
+    "title": "OpenAI proves the abc conjecture [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "source": "hn_front",
+    "firstPeak": "2026-12-12",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -2140,15 +2165,6 @@
     "title": "The path to AI FDE #48: Chunking basics",
     "url": "https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-48-chunking-basics-13hg",
     "source": "devto_launches",
-    "firstPeak": "2026-12-12",
-    "momentum": 89,
-    "lastPeak": "2026-12-12"
-  },
-  {
-    "id": "hn:50867338",
-    "title": "Show HN: Astra 6.3 adapted Ted Chiang's \"Understand\" into an 11-minute film",
-    "url": "https://twitter.com/AComeau15/status/2131796877485957583",
-    "source": "hn_show",
     "firstPeak": "2026-12-12",
     "momentum": 89,
     "lastPeak": "2026-12-12"
@@ -2651,6 +2667,24 @@
     "id": "hn:50866957",
     "title": "Show HN: I left AI agents running for 15 days to build a video codec",
     "url": "https://cribbinsb.github.io/nanocodec/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 88,
+    "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50867856",
+    "title": "Show HN: Free address autocomplete for checkout forms",
+    "url": "https://formhint.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 88,
+    "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50867797",
+    "title": "Show HN: A terminal-native prediction-market game, written in Rust with ratatui",
+    "url": "https://gitlab.com/snipedbywifi/trawminal",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
     "momentum": 88,
@@ -3386,6 +3420,15 @@
     "lastPeak": "2026-12-12"
   },
   {
+    "id": "hn:50867774",
+    "title": "Show HN: Personal AI acne coach you can talk to that finds possible root causes",
+    "url": "https://www.oracompanion.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 86,
+    "lastPeak": "2026-12-12"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -3640,29 +3683,5 @@
     "firstPeak": "2026-12-12",
     "momentum": 85,
     "lastPeak": "2026-12-12"
-  },
-  {
-    "id": "hn:50867856",
-    "title": "Show HN: Free address autocomplete for checkout forms",
-    "url": "https://formhint.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-12",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50867797",
-    "title": "Show HN: A terminal-native prediction-market game, written in Rust with ratatui",
-    "url": "https://gitlab.com/snipedbywifi/trawminal",
-    "source": "hn_show",
-    "firstPeak": "2026-12-12",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50867774",
-    "title": "Show HN: Personal AI acne coach you can talk to that finds possible root causes",
-    "url": "https://www.oracompanion.com",
-    "source": "hn_show",
-    "firstPeak": "2026-12-12",
-    "momentum": 85
   }
 ]
