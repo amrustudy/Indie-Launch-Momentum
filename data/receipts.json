@@ -653,6 +653,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5245128",
+    "title": "Beyond POJO: Rethinking Java Object Modeling in the Age of AI",
+    "url": "https://dev.to/hannyu/beyond-pojo-rethinking-java-object-modeling-in-the-age-of-ai-4bl",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -1972,6 +1980,14 @@
     "firstPeak": "2026-12-12",
     "momentum": 88,
     "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50862948",
+    "title": "Show HN: CleanJobData – Deduplicated job postings from 30 ATS boards",
+    "url": "https://cleanjobdata.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
