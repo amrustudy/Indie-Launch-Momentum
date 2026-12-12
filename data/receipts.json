@@ -2194,7 +2194,8 @@
     "url": "https://github.com/plainprince/pwb",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-12"
   },
   {
     "id": "hn:50825398",
@@ -2798,6 +2799,22 @@
     "firstPeak": "2026-12-12",
     "momentum": 86,
     "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50864469",
+    "title": "Show HN: Wantmade – Describe clothes and have them made for you",
+    "url": "https://www.wantmade.ai",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50864458",
+    "title": "Show HN: I Found Shareholder Records Exposed on Corporate Sites",
+    "url": "https://jatin-dot-py.medium.com/how-i-found-millions-of-shareholder-records-exposed-on-corporate-websites-7022e461dbd8",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
