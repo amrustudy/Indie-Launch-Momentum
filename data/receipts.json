@@ -778,6 +778,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5249469",
+    "title": "Your AI Agent Recovered From Failure. Did It Recover the Correct State?",
+    "url": "https://dev.to/katul1512/your-ai-agent-recovered-from-failure-did-it-recover-the-correct-state-pop",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -1701,6 +1709,14 @@
     "firstPeak": "2026-12-12",
     "momentum": 90,
     "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "devto:5249484",
+    "title": "Copilot CLI Weekly: The Permission Model Grows Up",
+    "url": "https://dev.to/htekdev/copilot-cli-weekly-the-permission-model-grows-up-45fb",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -3321,7 +3337,8 @@
     "url": "https://github.com/tanishenigma/yankr",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-12"
   },
   {
     "id": "hn:50867338",
@@ -3329,7 +3346,8 @@
     "url": "https://twitter.com/AComeau15/status/2131796877485957583",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-12"
   },
   {
     "id": "hn:50867274",
@@ -3337,7 +3355,8 @@
     "url": "https://apps.apple.com/us/app/lontra-chores-for-couples/id6820539291",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-12"
   },
   {
     "id": "hn:50867200",
@@ -3345,7 +3364,8 @@
     "url": "https://trybinny.com",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-12"
   },
   {
     "id": "hn:50831767",
