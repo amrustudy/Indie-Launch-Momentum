@@ -677,6 +677,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5245606",
+    "title": "I built a local CLI that races Claude, Codex, and Gemini in isolated git worktrees",
+    "url": "https://dev.to/demondevx/i-built-a-local-cli-that-races-claude-codex-and-gemini-in-isolated-git-worktrees-b1",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -1382,6 +1390,23 @@
     "lastPeak": "2026-12-12"
   },
   {
+    "id": "hn:50863119",
+    "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+    "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 90,
+    "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "devto:5245584",
+    "title": "Hi DEV 👋 I'm Ajit, a web developer from Pune",
+    "url": "https://dev.to/ajit_sahane/hi-dev-im-ajit-a-web-developer-from-pune-1c3n",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -1661,6 +1686,15 @@
     "firstPeak": "2026-12-11",
     "momentum": 89,
     "lastPeak": "2026-12-11"
+  },
+  {
+    "id": "hn:50863054",
+    "title": "Show HN: Wall Duel – a walls-and-pawns strategy game, Swift compiled to WASM",
+    "url": "https://wallduel.com/play/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 89,
+    "lastPeak": "2026-12-12"
   },
   {
     "id": "hn:50825833",
@@ -2019,24 +2053,6 @@
     "id": "hn:50863025",
     "title": "Show HN: Herdict – Daily 7-question crowd-guessing slider game",
     "url": "https://herdict-game.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-12",
-    "momentum": 88,
-    "lastPeak": "2026-12-12"
-  },
-  {
-    "id": "hn:50863054",
-    "title": "Show HN: Wall Duel – a walls-and-pawns strategy game, Swift compiled to WASM",
-    "url": "https://wallduel.com/play/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-12",
-    "momentum": 88,
-    "lastPeak": "2026-12-12"
-  },
-  {
-    "id": "hn:50863119",
-    "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
-    "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
     "momentum": 88,
