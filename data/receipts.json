@@ -1795,6 +1795,22 @@
     "lastPeak": "2026-12-12"
   },
   {
+    "id": "devto:5249906",
+    "title": "Nearly Lost 40 Turns of Design Prompts — Claude Desktop's Dec 14/17 Deadlines, 3 Copy-Paste \"Install as App\" Ideas & Taming Fable 5.2's $26.54 Bill",
+    "url": "https://dev.to/boqiangclaudeu/nearly-lost-40-turns-of-design-prompts-claude-desktops-dec-1417-deadlines-3-copy-paste-450",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5249773",
+    "title": "Why We Added Computer Control for Linux (Wayland/X11)",
+    "url": "https://dev.to/waximabbax/why-we-added-computer-control-for-linux-waylandx11-4ag7",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -2733,6 +2749,24 @@
     "lastPeak": "2026-12-12"
   },
   {
+    "id": "hn:50868222",
+    "title": "Show HN: Endurance Fuel Database",
+    "url": "https://theinstant.cc/fuel",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 88,
+    "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50868442",
+    "title": "Show HN: OiaPeda, a tiny junkbox on your home WiFi",
+    "url": "https://github.com/victorcarrico/oiapeda",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 88,
+    "lastPeak": "2026-12-12"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -3471,24 +3505,6 @@
     "lastPeak": "2026-12-12"
   },
   {
-    "id": "hn:50868222",
-    "title": "Show HN: Endurance Fuel Database",
-    "url": "https://theinstant.cc/fuel",
-    "source": "hn_show",
-    "firstPeak": "2026-12-12",
-    "momentum": 86,
-    "lastPeak": "2026-12-12"
-  },
-  {
-    "id": "hn:50868442",
-    "title": "Show HN: OiaPeda, a tiny junkbox on your home WiFi",
-    "url": "https://github.com/victorcarrico/oiapeda",
-    "source": "hn_show",
-    "firstPeak": "2026-12-12",
-    "momentum": 86,
-    "lastPeak": "2026-12-12"
-  },
-  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -3748,6 +3764,22 @@
     "id": "hn:50867755",
     "title": "Show HN: Hacker News Power Tools",
     "url": "https://veeragoni.github.io/hackernews-powertools/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50868292",
+    "title": "Show HN: Supacsv, the fastest CSV parser for JavaScript/Python",
+    "url": "https://github.com/CyrusNuevoDia/supacsv",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50868209",
+    "title": "Show HN: API-shadow – replay real traffic to prove a rewritten API didn't change",
+    "url": "https://github.com/Mehdi-charfi/api-shadow",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
     "momentum": 85
