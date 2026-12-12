@@ -72,6 +72,15 @@
     "lastPeak": "2026-12-12"
   },
   {
+    "id": "gh:anomalyco/blood",
+    "title": "anomalyco/blood — A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+    "url": "https://github.com/anomalyco/blood",
+    "source": "github_new",
+    "firstPeak": "2026-12-12",
+    "momentum": 94,
+    "lastPeak": "2026-12-12"
+  },
+  {
     "id": "gh:bunnymarcus/nano-banana-3-api",
     "title": "bunnymarcus/nano-banana-3-api — 🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
     "url": "https://github.com/bunnymarcus/nano-banana-3-api",
@@ -79,15 +88,6 @@
     "firstPeak": "2026-12-09",
     "momentum": 93,
     "lastPeak": "2026-12-10"
-  },
-  {
-    "id": "gh:anomalyco/blood",
-    "title": "anomalyco/blood — A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-    "url": "https://github.com/anomalyco/blood",
-    "source": "github_new",
-    "firstPeak": "2026-12-12",
-    "momentum": 93,
-    "lastPeak": "2026-12-12"
   },
   {
     "id": "gh:hkuds/game-anything",
