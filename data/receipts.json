@@ -1440,6 +1440,22 @@
     "momentum": 90
   },
   {
+    "id": "devto:5245954",
+    "title": "How to Replace Text Inside an Image Without Recreating It",
+    "url": "https://dev.to/founderat_omelix/how-to-replace-text-inside-an-image-without-recreating-it-4bnn",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5245953",
+    "title": "Building a Self-Hosted Private Static Sharing Gateway on Cloudflare Workers (with 100% Test Coverage)",
+    "url": "https://dev.to/minorcell/building-a-self-hosted-private-static-sharing-gateway-on-cloudflare-workers-with-100-test-18bn",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
