@@ -1586,6 +1586,15 @@
     "momentum": 90
   },
   {
+    "id": "hn:50865651",
+    "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+    "url": "https://github.com/Azzurriii/egron",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 90,
+    "lastPeak": "2026-12-12"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -1912,13 +1921,28 @@
     "lastPeak": "2026-12-12"
   },
   {
-    "id": "hn:50865651",
-    "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
-    "url": "https://github.com/Azzurriii/egron",
-    "source": "hn_show",
+    "id": "devto:5248449",
+    "title": "I Built a Wallet Checker Because My Exchange Froze My USDT for 11 Days",
+    "url": "https://dev.to/coinwebcrypto/i-built-a-wallet-checker-because-my-exchange-froze-my-usdt-for-11-days-35h9",
+    "source": "devto_launches",
     "firstPeak": "2026-12-12",
-    "momentum": 89,
-    "lastPeak": "2026-12-12"
+    "momentum": 89
+  },
+  {
+    "id": "devto:5248440",
+    "title": "The Unsexy Truth About Your Crypto Portfolio: It Might Be Radioactive (And Why Saylor Just Dropped $2M+ to Fix It)",
+    "url": "https://dev.to/cryptolady/the-unsexy-truth-about-your-crypto-portfolio-it-might-be-radioactive-and-why-saylor-just-dropped-5di",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5248433",
+    "title": "The Wallet Is Not the Whole Story: How to Investigate Risk in TRON Transactions",
+    "url": "https://dev.to/cointron/the-wallet-is-not-the-whole-story-how-to-investigate-risk-in-tron-transactions-510m",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -2357,6 +2381,14 @@
     "id": "devto:5248385",
     "title": "Seedance 2.5 Flash: the cheapest way to run the 2.5 family",
     "url": "https://dev.to/chet103cc/seedance-25-flash-the-cheapest-way-to-run-the-25-family-433b",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5248432",
+    "title": "How Long Does It Really Take to Find a Developer Job?",
+    "url": "https://dev.to/shivam_e4e7992c2aaa237191/how-long-does-it-really-take-to-find-a-developer-job-352n",
     "source": "devto_launches",
     "firstPeak": "2026-12-12",
     "momentum": 88
@@ -3017,6 +3049,14 @@
     "firstPeak": "2026-12-12",
     "momentum": 86,
     "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50865902",
+    "title": "Show HN: Agent-hardware – Virtual peripherals for AI agents",
+    "url": "https://github.com/gkurt/agent-hardware",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
