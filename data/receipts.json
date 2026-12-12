@@ -766,7 +766,8 @@
     "url": "https://dev.to/hamza_kebir_3a70cac2620d1/building-mini-notebooklm-a-complete-academic-rag-application-with-web-mobile-gemini-chromadb-2hac",
     "source": "devto_launches",
     "firstPeak": "2026-12-12",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-12"
   },
   {
     "id": "hn:50825231",
@@ -1685,6 +1686,14 @@
     "momentum": 90
   },
   {
+    "id": "hn:50867299",
+    "title": "Show HN: Loop, a Kubernetes-native agentic offensive framework",
+    "url": "https://github.com/r3drun3/loop",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -2089,7 +2098,8 @@
     "url": "https://dev.to/irfanul_rahman_20c60b2647/motoconfig-an-interactive-3d-motorcycle-customization-platform-54l",
     "source": "devto_launches",
     "firstPeak": "2026-12-12",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-12"
   },
   {
     "id": "devto:5249322",
@@ -2097,7 +2107,8 @@
     "url": "https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-48-chunking-basics-13hg",
     "source": "devto_launches",
     "firstPeak": "2026-12-12",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-12"
   },
   {
     "id": "hn:50825833",
@@ -2592,6 +2603,14 @@
     "firstPeak": "2026-12-12",
     "momentum": 88,
     "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50866957",
+    "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+    "url": "https://cribbinsb.github.io/nanocodec/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
