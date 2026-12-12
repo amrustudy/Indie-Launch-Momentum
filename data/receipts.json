@@ -661,6 +661,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5245232",
+    "title": "Debugging ZUGFeRD: check the XML, PDF/A container, and totals separately",
+    "url": "https://dev.to/eliud_munyala_87614abb122/debugging-zugferd-check-the-xml-pdfa-container-and-totals-separately-4gnp",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -1996,7 +2004,8 @@
     "url": "https://www.signalandnoise.email/projects/geb-astra/",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-12"
   },
   {
     "id": "hn:50825398",
@@ -2219,6 +2228,14 @@
     "firstPeak": "2026-12-11",
     "momentum": 87,
     "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50863025",
+    "title": "Show HN: Herdict – Daily 7-question crowd-guessing slider game",
+    "url": "https://herdict-game.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
