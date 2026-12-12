@@ -824,7 +824,8 @@
     "url": "https://github.com/ch-bas/rocketbox-threejs",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-12"
   },
   {
     "id": "hn:50825231",
@@ -1824,7 +1825,8 @@
     "url": "https://www.kennelbench.pet/",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-12"
   },
   {
     "id": "hn:50822944",
@@ -3050,6 +3052,14 @@
     "lastPeak": "2026-12-12"
   },
   {
+    "id": "hn:50867581",
+    "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+    "source": "hn_front",
+    "firstPeak": "2026-12-12",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -3530,6 +3540,15 @@
     "lastPeak": "2026-12-12"
   },
   {
+    "id": "hn:50868292",
+    "title": "Show HN: Supacsv, the fastest CSV parser for JavaScript/Python",
+    "url": "https://github.com/CyrusNuevoDia/supacsv",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 86,
+    "lastPeak": "2026-12-12"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -3784,14 +3803,6 @@
     "firstPeak": "2026-12-12",
     "momentum": 85,
     "lastPeak": "2026-12-12"
-  },
-  {
-    "id": "hn:50868292",
-    "title": "Show HN: Supacsv, the fastest CSV parser for JavaScript/Python",
-    "url": "https://github.com/CyrusNuevoDia/supacsv",
-    "source": "hn_show",
-    "firstPeak": "2026-12-12",
-    "momentum": 85
   },
   {
     "id": "hn:50868209",
