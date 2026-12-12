@@ -745,6 +745,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5248917",
+    "title": "Multi-Tenant Data: Designing Isolation Beyond the `tenant_id` Column",
+    "url": "https://dev.to/azez-code/multi-tenant-data-designing-isolation-beyond-the-tenantid-column-5clm",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -1606,6 +1614,14 @@
     "id": "devto:5248694",
     "title": "Nano Banana 3 vs official pricing: the per-tier maths",
     "url": "https://dev.to/chet103cc/nano-banana-3-vs-official-pricing-the-per-tier-maths-1b02",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5248920",
+    "title": "Discovering your Potential and Growing beyond your Comfort Zone in Tech.",
+    "url": "https://dev.to/prudence_tamaraebi_11f2fb/discovering-your-potential-and-growing-beyond-your-comfort-zone-in-tech-5akm",
     "source": "devto_launches",
     "firstPeak": "2026-12-12",
     "momentum": 90
@@ -2668,6 +2684,23 @@
     "lastPeak": "2026-12-12"
   },
   {
+    "id": "hn:50866470",
+    "title": "Show HN: SomeReading – Letterboxd for open-web writers",
+    "url": "https://somereading.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 87,
+    "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50866499",
+    "title": "Show HN: Degrader, Hear your MP3s on cassette, vinyl or radio in the browser",
+    "url": "https://degrader.site/mp3",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -3119,14 +3152,6 @@
     "firstPeak": "2026-12-12",
     "momentum": 86,
     "lastPeak": "2026-12-12"
-  },
-  {
-    "id": "hn:50866470",
-    "title": "Show HN: SomeReading – Letterboxd for open-web writers",
-    "url": "https://somereading.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-12",
-    "momentum": 86
   },
   {
     "id": "hn:50831767",
