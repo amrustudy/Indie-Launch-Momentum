@@ -1373,6 +1373,15 @@
     "lastPeak": "2026-12-12"
   },
   {
+    "id": "hn:50862998",
+    "title": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds",
+    "url": "https://www.signalandnoise.email/projects/geb-astra/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 90,
+    "lastPeak": "2026-12-12"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -2007,15 +2016,6 @@
     "lastPeak": "2026-12-12"
   },
   {
-    "id": "hn:50862998",
-    "title": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds",
-    "url": "https://www.signalandnoise.email/projects/geb-astra/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-12",
-    "momentum": 88,
-    "lastPeak": "2026-12-12"
-  },
-  {
     "id": "hn:50863025",
     "title": "Show HN: Herdict – Daily 7-question crowd-guessing slider game",
     "url": "https://herdict-game.com/",
@@ -2028,6 +2028,15 @@
     "id": "hn:50863054",
     "title": "Show HN: Wall Duel – a walls-and-pawns strategy game, Swift compiled to WASM",
     "url": "https://wallduel.com/play/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 88,
+    "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50863119",
+    "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+    "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
     "momentum": 88,
@@ -2252,15 +2261,6 @@
     "url": "https://apps.apple.com/us/app/baseline-hrv-recovery/id6782428201",
     "source": "hn_show",
     "firstPeak": "2026-12-11",
-    "momentum": 87,
-    "lastPeak": "2026-12-12"
-  },
-  {
-    "id": "hn:50863119",
-    "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
-    "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
-    "source": "hn_show",
-    "firstPeak": "2026-12-12",
     "momentum": 87,
     "lastPeak": "2026-12-12"
   },
