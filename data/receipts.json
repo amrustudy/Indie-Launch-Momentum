@@ -852,6 +852,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5250561",
+    "title": "DocuMind: a PDF Q&A app with verifiable citations (FastAPI, LangChain, Gemini, RAGAS, React and Expo)",
+    "url": "https://dev.to/aassabhiba/documind-a-pdf-qa-app-with-verifiable-citations-fastapi-langchain-gemini-ragas-react-and-48m0",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -3101,6 +3109,14 @@
     "firstPeak": "2026-12-12",
     "momentum": 87,
     "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50870018",
+    "title": "I found re-used images in Alzheimer's papers",
+    "url": "https://science.caseyhandmer.com/alzheimers/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-12",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
