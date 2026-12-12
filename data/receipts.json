@@ -95,7 +95,8 @@
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
     "source": "github_new",
     "firstPeak": "2026-12-12",
-    "momentum": 92
+    "momentum": 92,
+    "lastPeak": "2026-12-12"
   },
   {
     "id": "hn:50825765",
@@ -1418,6 +1419,22 @@
     "id": "devto:5245584",
     "title": "Hi DEV 👋 I'm Ajit, a web developer from Pune",
     "url": "https://dev.to/ajit_sahane/hi-dev-im-ajit-a-web-developer-from-pune-1c3n",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5245839",
+    "title": "How Artificial Intelligence Will Transform Cybersecurity and Make the Digital World Safer",
+    "url": "https://dev.to/thecyberboi/how-artificial-intelligence-will-transform-cybersecurity-and-make-the-digital-world-safer-54i8",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5245071",
+    "title": "What stays running after I delete a DigitalOcean autoscale pool",
+    "url": "https://dev.to/alexgeorgiev17/what-stays-running-after-i-delete-a-digitalocean-autoscale-pool-4hnk",
     "source": "devto_launches",
     "firstPeak": "2026-12-12",
     "momentum": 90
