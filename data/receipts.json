@@ -702,6 +702,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5246210",
+    "title": "Marble Skill Taxonomy: a prerequisite graph of what children learn",
+    "url": "https://dev.to/alexr/marble-skill-taxonomy-a-prerequisite-graph-of-what-children-learn-122i",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -1456,6 +1464,15 @@
     "momentum": 90
   },
   {
+    "id": "hn:50863491",
+    "title": "Humans Have Rights. Machines Do Not",
+    "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+    "source": "hn_front",
+    "firstPeak": "2026-12-12",
+    "momentum": 90,
+    "lastPeak": "2026-12-12"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -1750,15 +1767,6 @@
     "title": "Show HN: Muslim Launcher – An Android launcher built around prayer and intention",
     "url": "https://github.com/SadaqahCode/muslim-launcher",
     "source": "hn_show",
-    "firstPeak": "2026-12-12",
-    "momentum": 89,
-    "lastPeak": "2026-12-12"
-  },
-  {
-    "id": "hn:50863491",
-    "title": "Humans Have Rights. Machines Do Not",
-    "url": "https://spectrum.ieee.org/human-vs-machine-rights",
-    "source": "hn_front",
     "firstPeak": "2026-12-12",
     "momentum": 89,
     "lastPeak": "2026-12-12"
@@ -2131,7 +2139,8 @@
     "url": "https://flymilkbear.com/mcp/",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-12"
   },
   {
     "id": "hn:50863745",
@@ -2139,7 +2148,8 @@
     "url": "https://app.tinyfloor.com/lobby",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-12"
   },
   {
     "id": "hn:50825398",
