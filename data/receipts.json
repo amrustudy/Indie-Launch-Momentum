@@ -1965,6 +1965,14 @@
     "lastPeak": "2026-12-12"
   },
   {
+    "id": "hn:50862820",
+    "title": "Show HN: Tomato Player: open-source HTML5 video player, skins, plugins, HLS/DASH",
+    "url": "https://playlikeboy.github.io/tomato-player/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
