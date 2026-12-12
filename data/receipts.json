@@ -90,6 +90,14 @@
     "lastPeak": "2026-12-12"
   },
   {
+    "id": "gh:51bodila/awesome-chatgpt-trading",
+    "title": "51bodila/awesome-chatgpt-trading — (no description)",
+    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+    "source": "github_new",
+    "firstPeak": "2026-12-12",
+    "momentum": 92
+  },
+  {
     "id": "hn:50825765",
     "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
     "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
@@ -680,6 +688,14 @@
     "id": "devto:5245606",
     "title": "I built a local CLI that races Claude, Codex, and Gemini in isolated git worktrees",
     "url": "https://dev.to/demondevx/i-built-a-local-cli-that-races-claude-codex-and-gemini-in-isolated-git-worktrees-b1",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5245814",
+    "title": "Job search",
+    "url": "https://dev.to/ashwini_anand_0583de1928c/job-search-2h73",
     "source": "devto_launches",
     "firstPeak": "2026-12-12",
     "momentum": 91
