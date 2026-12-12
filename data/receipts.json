@@ -1270,6 +1270,14 @@
     "lastPeak": "2026-12-12"
   },
   {
+    "id": "hn:50861210",
+    "title": "Show HN: Generate vanity age hybrid ML-KEM-768 and X25519 encryption keys",
+    "url": "https://github.com/AlexanderYastrebov/age-vanity-keygen",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -1873,7 +1881,8 @@
     "url": "https://lab.bangsaenai.com",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-12"
   },
   {
     "id": "hn:50825398",
