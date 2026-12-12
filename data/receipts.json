@@ -1755,6 +1755,15 @@
     "lastPeak": "2026-12-12"
   },
   {
+    "id": "hn:50863491",
+    "title": "Humans Have Rights. Machines Do Not",
+    "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+    "source": "hn_front",
+    "firstPeak": "2026-12-12",
+    "momentum": 89,
+    "lastPeak": "2026-12-12"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -2115,14 +2124,6 @@
     "firstPeak": "2026-12-12",
     "momentum": 88,
     "lastPeak": "2026-12-12"
-  },
-  {
-    "id": "hn:50863491",
-    "title": "Humans Have Rights. Machines Do Not",
-    "url": "https://spectrum.ieee.org/human-vs-machine-rights",
-    "source": "hn_front",
-    "firstPeak": "2026-12-12",
-    "momentum": 88
   },
   {
     "id": "hn:50825398",
