@@ -669,6 +669,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5245292",
+    "title": "Muslim Launcher Is Now Available on Google Play",
+    "url": "https://dev.to/cas8398/muslim-launcher-is-now-available-on-google-play-52in",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -2008,6 +2016,23 @@
     "lastPeak": "2026-12-12"
   },
   {
+    "id": "hn:50863025",
+    "title": "Show HN: Herdict – Daily 7-question crowd-guessing slider game",
+    "url": "https://herdict-game.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 88,
+    "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50863054",
+    "title": "Show HN: Wall Duel – a walls-and-pawns strategy game, Swift compiled to WASM",
+    "url": "https://wallduel.com/play/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -2228,14 +2253,6 @@
     "firstPeak": "2026-12-11",
     "momentum": 87,
     "lastPeak": "2026-12-12"
-  },
-  {
-    "id": "hn:50863025",
-    "title": "Show HN: Herdict – Daily 7-question crowd-guessing slider game",
-    "url": "https://herdict-game.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-12",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
