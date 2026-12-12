@@ -819,6 +819,14 @@
     "momentum": 91
   },
   {
+    "id": "hn:50868786",
+    "title": "Show HN: Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js",
+    "url": "https://github.com/ch-bas/rocketbox-threejs",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -1811,6 +1819,14 @@
     "momentum": 90
   },
   {
+    "id": "hn:50868825",
+    "title": "Show HN: Kennelbench – Which language is the most token-efficient for CRUD apps?",
+    "url": "https://www.kennelbench.pet/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -2761,6 +2777,15 @@
     "id": "hn:50868442",
     "title": "Show HN: OiaPeda, a tiny junkbox on your home WiFi",
     "url": "https://github.com/victorcarrico/oiapeda",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 88,
+    "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50867755",
+    "title": "Show HN: Hacker News Power Tools",
+    "url": "https://veeragoni.github.io/hackernews-powertools/",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
     "momentum": 88,
@@ -3759,14 +3784,6 @@
     "firstPeak": "2026-12-12",
     "momentum": 85,
     "lastPeak": "2026-12-12"
-  },
-  {
-    "id": "hn:50867755",
-    "title": "Show HN: Hacker News Power Tools",
-    "url": "https://veeragoni.github.io/hackernews-powertools/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-12",
-    "momentum": 85
   },
   {
     "id": "hn:50868292",
