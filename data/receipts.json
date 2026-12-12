@@ -2273,6 +2273,15 @@
     "lastPeak": "2026-12-12"
   },
   {
+    "id": "hn:50867581",
+    "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+    "source": "hn_front",
+    "firstPeak": "2026-12-12",
+    "momentum": 89,
+    "lastPeak": "2026-12-12"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -2794,21 +2803,13 @@
     "lastPeak": "2026-12-12"
   },
   {
-    "id": "hn:50867581",
-    "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-    "source": "hn_front",
-    "firstPeak": "2026-12-12",
-    "momentum": 88,
-    "lastPeak": "2026-12-12"
-  },
-  {
     "id": "hn:50869183",
     "title": "Show HN: Hubris – Like Obsidian, but with free realtime collaboration",
     "url": "https://hubris.live/",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-12"
   },
   {
     "id": "hn:50825398",
@@ -3567,6 +3568,24 @@
     "lastPeak": "2026-12-12"
   },
   {
+    "id": "hn:50868943",
+    "title": "Show HN: Stageflow a multistage agent workflow harness",
+    "url": "https://github.com/tejasghutukade/stageflow",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 86,
+    "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50868898",
+    "title": "Show HN: Web-o-Tonic – MicroTonic VST drum machine ported to the web",
+    "url": "https://webotonic.surge.sh/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 86,
+    "lastPeak": "2026-12-12"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -3826,22 +3845,6 @@
     "id": "hn:50868209",
     "title": "Show HN: API-shadow – replay real traffic to prove a rewritten API didn't change",
     "url": "https://github.com/Mehdi-charfi/api-shadow",
-    "source": "hn_show",
-    "firstPeak": "2026-12-12",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50868943",
-    "title": "Show HN: Stageflow a multistage agent workflow harness",
-    "url": "https://github.com/tejasghutukade/stageflow",
-    "source": "hn_show",
-    "firstPeak": "2026-12-12",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50868898",
-    "title": "Show HN: Web-o-Tonic – MicroTonic VST drum machine ported to the web",
-    "url": "https://webotonic.surge.sh/",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
     "momentum": 85
