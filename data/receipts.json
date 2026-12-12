@@ -45,6 +45,15 @@
     "lastPeak": "2026-12-12"
   },
   {
+    "id": "gh:anomalyco/blood",
+    "title": "anomalyco/blood — A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+    "url": "https://github.com/anomalyco/blood",
+    "source": "github_new",
+    "firstPeak": "2026-12-12",
+    "momentum": 95,
+    "lastPeak": "2026-12-12"
+  },
+  {
     "id": "gh:larpcity/larp",
     "title": "larpcity/larp — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
     "url": "https://github.com/larpcity/larp",
@@ -68,15 +77,6 @@
     "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
     "source": "github_new",
     "firstPeak": "2026-12-11",
-    "momentum": 94,
-    "lastPeak": "2026-12-12"
-  },
-  {
-    "id": "gh:anomalyco/blood",
-    "title": "anomalyco/blood — A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-    "url": "https://github.com/anomalyco/blood",
-    "source": "github_new",
-    "firstPeak": "2026-12-12",
     "momentum": 94,
     "lastPeak": "2026-12-12"
   },
@@ -748,6 +748,14 @@
     "id": "devto:5248917",
     "title": "Multi-Tenant Data: Designing Isolation Beyond the `tenant_id` Column",
     "url": "https://dev.to/azez-code/multi-tenant-data-designing-isolation-beyond-the-tenantid-column-5clm",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-12",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5249094",
+    "title": "106 stars in 24 days: nine skills for dev.to",
+    "url": "https://dev.to/naheel0/106-stars-in-24-days-nine-skills-for-devto-2lf",
     "source": "devto_launches",
     "firstPeak": "2026-12-12",
     "momentum": 91
@@ -2491,7 +2499,8 @@
     "url": "https://github.com/rithvik-708/turbo.cpp",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-12"
   },
   {
     "id": "hn:50825398",
@@ -2741,6 +2750,14 @@
     "firstPeak": "2026-12-12",
     "momentum": 87,
     "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50866660",
+    "title": "Show HN: AOC Day One in MS Word",
+    "url": "https://twitter.com/AngadBasandrai/status/2131781548546588934",
+    "source": "hn_show",
+    "firstPeak": "2026-12-12",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
