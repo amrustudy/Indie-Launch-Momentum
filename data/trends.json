@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T15:21:22.106Z",
+  "generatedAt": "2026-12-13T15:31:21.531Z",
   "github": [
     {
       "id": "gh:tiann/idroid",
@@ -14,11 +14,11 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 11114,
-      "forks": 1197,
+      "stars": 11129,
+      "forks": 1200,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 2708.7,
+      "starsPerDay": 2707.8,
       "trendScore": 95.1,
       "scoreParts": {
         "velocity": 100,
@@ -45,11 +45,11 @@
         "rust",
         "step"
       ],
-      "stars": 22519,
-      "forks": 1752,
+      "stars": 22550,
+      "forks": 1753,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2069.1,
+      "starsPerDay": 2070.6,
       "trendScore": 94.3,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -67,11 +67,11 @@
       "url": "https://github.com/larpcity/larp",
       "language": "HLSL",
       "topics": [],
-      "stars": 16647,
-      "forks": 2636,
+      "stars": 16648,
+      "forks": 2638,
       "createdAt": "2026-12-05T11:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 2036.3,
+      "starsPerDay": 2034.7,
       "trendScore": 93.6,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -89,15 +89,15 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 7300,
-      "forks": 732,
+      "stars": 7327,
+      "forks": 734,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1080.5,
-      "trendScore": 84.5,
+      "starsPerDay": 1083.4,
+      "trendScore": 85.1,
       "scoreParts": {
         "velocity": 91.83673469387756,
-        "stars": 79.59183673469387,
+        "stars": 81.63265306122449,
         "forks": 75.51020408163265,
         "recency": 83.6734693877551
       }
@@ -125,11 +125,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 6090,
-      "forks": 621,
+      "stars": 6092,
+      "forks": 622,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 2060.6,
+      "starsPerDay": 2056.4,
       "trendScore": 82.4,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -158,11 +158,11 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 6900,
-      "forks": 656,
+      "stars": 6904,
+      "forks": 659,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 929.6,
+      "starsPerDay": 929.2,
       "trendScore": 79.8,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -180,11 +180,11 @@
       "url": "https://github.com/nvdriver/nvdriver",
       "language": "Rust",
       "topics": [],
-      "stars": 8503,
+      "stars": 8504,
       "forks": 1067,
       "createdAt": "2026-11-27T20:42:34Z",
       "newAccountFlag": null,
-      "starsPerDay": 539,
+      "starsPerDay": 538.8,
       "trendScore": 77.4,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -227,7 +227,7 @@
       "forks": 1404,
       "createdAt": "2026-11-16T12:10:36Z",
       "newAccountFlag": null,
-      "starsPerDay": 607.1,
+      "starsPerDay": 606.9,
       "trendScore": 75,
       "scoreParts": {
         "velocity": 79.59183673469387,
@@ -245,11 +245,11 @@
       "url": "https://github.com/mxhm11cr/WSM",
       "language": "C++",
       "topics": [],
-      "stars": 7284,
+      "stars": 7286,
       "forks": 469,
       "createdAt": "2026-12-02T08:36:55Z",
       "newAccountFlag": null,
-      "starsPerDay": 645.7,
+      "starsPerDay": 645.5,
       "trendScore": 74.6,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -278,7 +278,7 @@
       "forks": 833,
       "createdAt": "2026-12-09T22:03:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 1001.1,
+      "starsPerDay": 999.2,
       "trendScore": 72.7,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -662,6 +662,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-13T15:21:22.106Z",
+  "githubFetchedAt": "2026-12-13T15:31:21.531Z",
   "huggingfaceFetchedAt": "2026-12-13T14:41:12.599Z"
 }
