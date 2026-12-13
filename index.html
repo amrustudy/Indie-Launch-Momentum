@@ -319,9 +319,12 @@
         <div class="max-w-xl">
           <p class="text-[13.5px] leading-relaxed text-[var(--text)]">One email with the week&rsquo;s top movers. Unsubscribe anytime.</p>
           <p class="mt-1.5 text-[12px] text-[var(--muted)]">Prefer RSS? <a class="underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--text)]" href="feeds/rss.xml">Subscribe via RSS</a> — same top launches, refreshed every 10 minutes. See this week&rsquo;s sample digest →</p>
+          <p class="mt-2"><button type="button" id="eoAlready" class="text-[12px] text-[var(--muted)] underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--text)] transition-colors cursor-pointer">Already subscribed? Don&rsquo;t show again</button></p>
         </div>
-        <div class="eo-form w-full max-w-sm sm:w-[340px]">
-          <script async src="https://eocampaign1.com/form/ae54f63c-f428-11f1-9de3-e739d649e433.js" data-form="ae54f63c-f428-11f1-9de3-e739d649e433"></script>
+        <div class="eo-form w-full max-w-sm sm:w-[340px]" id="eoFormWrap"></div>
+        <div id="eoSubscribed" class="hidden w-full max-w-sm sm:w-[340px]">
+          <p class="text-[13.5px] leading-relaxed text-[var(--text)]"><span class="font-semibold">You&rsquo;re subscribed ✓</span> — the weekly digest lands in your inbox every Monday. Unsubscribe anytime via the link in any email.</p>
+          <p class="mt-2"><button type="button" id="eoReset" class="text-[12px] text-[var(--muted)] underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--text)] transition-colors cursor-pointer">Use a different email</button></p>
         </div>
       </div>
       <div class="mt-4 flex justify-end">
@@ -332,6 +335,86 @@
     </div>
   </div>
 </section>
+
+<script>
+/* EmailOctopus popup suppression for subscribers.
+   The EO embed is a 10s modal with a 1-day cookie set on show; it never
+   records a successful signup, so subscribers saw it again next day.
+   On EO's own form.success event (or the "Already subscribed" button) we
+   remember the signup locally (timestamp only, never the email address)
+   and stretch EO's cookie to 365 days. Later visits skip loading the EO
+   script entirely. Per-browser only — a new device/incognito still gets
+   the popup. Non-subscribers keep EO's daily cadence unchanged. */
+(function () {
+  "use strict";
+  var FORM_ID = "ae54f63c-f428-11f1-9de3-e739d649e433";
+  var EO_COOKIE = "eoForm_" + FORM_ID;
+  var SUB_KEY = "ilm-subscribed";
+  var SUB_COOKIE = "ilm-subscribed";
+  var DAYS = 365;
+
+  function expires(days) {
+    var d = new Date();
+    d.setTime(d.getTime() + days * 24 * 60 * 60 * 1000);
+    return d.toUTCString();
+  }
+  function setCookie(name, val, days) {
+    try { document.cookie = name + "=" + val + ";expires=" + expires(days) + ";domain=" + location.hostname + ";path=/"; } catch (e) {}
+  }
+  function clearCookie(name) {
+    try { document.cookie = name + "=;expires=Thu, 01 Jan 1970 00:00:00 GMT;domain=" + location.hostname + ";path=/"; } catch (e) {}
+  }
+  function cookieVal(name) {
+    var parts = document.cookie.split("; ");
+    for (var i = 0; i < parts.length; i++) {
+      var j = parts[i].indexOf("=");
+      if (j > 0 && parts[i].slice(0, j) === name) return parts[i].slice(j + 1);
+    }
+    return "";
+  }
+  function isSubscribed() {
+    try { if (localStorage.getItem(SUB_KEY)) return true; } catch (e) {}
+    return cookieVal(SUB_COOKIE) === "1";
+  }
+
+  var wrap = document.getElementById("eoFormWrap");
+  var alreadyBtn = document.getElementById("eoAlready");
+  var doneBox = document.getElementById("eoSubscribed");
+  var resetBtn = document.getElementById("eoReset");
+
+  function showSubscribed() {
+    if (wrap) wrap.classList.add("hidden");
+    if (alreadyBtn) alreadyBtn.classList.add("hidden");
+    if (doneBox) doneBox.classList.remove("hidden");
+  }
+  function markSubscribed() {
+    try { localStorage.setItem(SUB_KEY, new Date().toISOString()); } catch (e) {}
+    setCookie(SUB_COOKIE, "1", DAYS);
+    setCookie(EO_COOKIE, "true", DAYS);
+    showSubscribed();
+  }
+  function clearSubscribed() {
+    try { localStorage.removeItem(SUB_KEY); } catch (e) {}
+    clearCookie(SUB_COOKIE);
+    clearCookie(EO_COOKIE);
+    location.reload();
+  }
+
+  if (isSubscribed()) {
+    showSubscribed();
+  } else if (wrap) {
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://eocampaign1.com/form/" + FORM_ID + ".js";
+    s.setAttribute("data-form", FORM_ID);
+    wrap.appendChild(s);
+  }
+
+  document.addEventListener("emailoctopus:form.success", markSubscribed);
+  if (alreadyBtn) alreadyBtn.addEventListener("click", markSubscribed);
+  if (resetBtn) resetBtn.addEventListener("click", clearSubscribed);
+})();
+</script>
 
 <button id="jumpTopBtn" type="button" aria-label="Jump to top of Receipts" aria-hidden="true" class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 rounded-full px-4 py-2.5 text-[13px] font-bold text-white shadow-lg cursor-pointer" style="background:linear-gradient(135deg,#f59e0b,#ef4444);opacity:0;visibility:hidden;transition:opacity 180ms ease,transform 120ms ease">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" class="size-4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19V5m0 0-6 6m6-6 6 6"/></svg>
