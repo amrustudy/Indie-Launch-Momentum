@@ -2054,6 +2054,22 @@
     "momentum": 90
   },
   {
+    "id": "devto:5251930",
+    "title": "Huawei Ascend Passes One Million Shipments as Kimi, DeepSeek and MiniMax Move Workloads Onto Chinese Chips",
+    "url": "https://dev.to/976905690/huawei-ascend-passes-one-million-shipments-as-kimi-deepseek-and-minimax-move-workloads-onto-56a2",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5251928",
+    "title": "I built an offline PDF app for Windows: 106 tools, 70 free, files never leave your PC",
+    "url": "https://dev.to/bhavin-allinonetools/i-built-an-offline-pdf-app-for-windows-106-tools-70-free-files-never-leave-your-pc-1joj",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -3166,6 +3182,15 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "gh:ace-music/ace-music-v1-flash",
+    "title": "ACE-Music/ACE-Music-V1-Flash — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "source": "github_new",
+    "firstPeak": "2026-12-12",
+    "momentum": 88,
+    "lastPeak": "2026-12-13"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -3449,15 +3474,6 @@
     "firstPeak": "2026-12-12",
     "momentum": 87,
     "lastPeak": "2026-12-12"
-  },
-  {
-    "id": "gh:ace-music/ace-music-v1-flash",
-    "title": "ACE-Music/ACE-Music-V1-Flash — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-    "source": "github_new",
-    "firstPeak": "2026-12-12",
-    "momentum": 87,
-    "lastPeak": "2026-12-13"
   },
   {
     "id": "hn:50871923",
