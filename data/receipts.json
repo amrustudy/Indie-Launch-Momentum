@@ -2580,6 +2580,15 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "hn:50878382",
+    "title": "Show HN: Open-source CAD for AI agents, generates assembly instruction videos",
+    "url": "https://workpiece.dev/blog/three-machines-in-an-evening",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 90,
+    "lastPeak": "2026-12-13"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -3231,6 +3240,15 @@
     "title": "Apple's password reset is offline with error 503",
     "url": "https://iforgot.apple.com/",
     "source": "hn_front",
+    "firstPeak": "2026-12-13",
+    "momentum": 89,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50877922",
+    "title": "Show HN: Half-Life 2 and Episodes running smooth on low-power ARM64 devices",
+    "url": "https://dedicatedtosoftware.com/ports/half-life-2/",
+    "source": "hn_show",
     "firstPeak": "2026-12-13",
     "momentum": 89,
     "lastPeak": "2026-12-13"
@@ -4312,6 +4330,15 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "hn:50877887",
+    "title": "Show HN: AI Character Swap",
+    "url": "https://aicharacterswap.org",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 87,
+    "lastPeak": "2026-12-13"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -4980,24 +5007,6 @@
     "lastPeak": "2026-12-13"
   },
   {
-    "id": "hn:50877922",
-    "title": "Show HN: Half-Life 2 and Episodes running smooth on low-power ARM64 devices",
-    "url": "https://dedicatedtosoftware.com/ports/half-life-2/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 86,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50877887",
-    "title": "Show HN: AI Character Swap",
-    "url": "https://aicharacterswap.org",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 86,
-    "lastPeak": "2026-12-13"
-  },
-  {
     "id": "hn:50877881",
     "title": "Show HN: sqldiffer – Compare Databases and Generate Diffs",
     "url": "https://github.com/sumeetchhetri/sqldiffer",
@@ -5019,14 +5028,6 @@
     "id": "hn:50877708",
     "title": "Show HN: Rex-gnome – unofficial GNOME client for Rex terminal multiplexer",
     "url": "https://grikomsn.github.io/rex-gnome/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 86
-  },
-  {
-    "id": "hn:50878382",
-    "title": "Show HN: Open-source CAD for AI agents, generates assembly instruction videos",
-    "url": "https://workpiece.dev/blog/three-machines-in-an-evening",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
     "momentum": 86
