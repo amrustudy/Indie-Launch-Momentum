@@ -27,6 +27,8 @@ jobs:
         run: node scripts/update-data.cjs
       - name: Build static daily/launch pages
         run: node scripts/build-static.cjs
+      - name: Regenerate digest sample (recent snapshot, Plan 13)
+        run: node scripts/generate-digest.cjs sample
       - name: Bake single-file snapshot
         run: node scripts/embed-snapshot.cjs
       - name: Commit data [skip ci]

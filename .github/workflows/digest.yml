@@ -1,12 +1,24 @@
 name: weekly-digest
-# Weekly digest: builds static pages, generates digest/latest.html from
-# data/latest.json (links resolved against the fresh launch/ dirs), and
-# uploads it as a run artifact. EmailOctopus cannot create/send campaigns
-# via API, so sending is a manual dashboard step (see run summary checklist).
+# Email digests (EmailOctopus manual-send, Plan 13): Daily Morning Mail
+# Tue-Sun 07:00 UTC (today's current top-5 at 7am) and Weekly Recap
+# Mondays 07:00 UTC (last Mon-Sun, ranked by peak momentum; replaces the
+# daily mail that day). Generates digest/email.html + latest.txt for the
+# mode and uploads digest/ as a run artifact. EmailOctopus cannot
+# create/send campaigns via API, so sending is a manual dashboard step
+# (see run summary checklist). Mail artifacts are never committed; the
+# 10-min update-data bot owns only the web sample (digest/latest.html).
+# GitHub cron day-of-week: 1=Mon ... 6=Sat, 0/7=Sun.
 on:
   schedule:
-    - cron: "0 7 * * 1"  # Mondays 07:00 UTC
+    - cron: "0 7 * * 2-7"  # Daily morning mail Tue-Sun 07:00 UTC
+    - cron: "0 7 * * 1"    # Weekly recap Mondays 07:00 UTC
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "Digest mode to generate"
+        type: choice
+        options: [weekly, daily]
+        default: weekly
 permissions:
   contents: read
 concurrency:
@@ -20,14 +32,29 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Build static pages first (so launch links resolve)
+      - name: Resolve digest mode (schedule vs manual input)
+        env:
+          INPUT_MODE: ${{ inputs.mode }}
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ -n "$INPUT_MODE" ]; then
+            MODE="$INPUT_MODE"
+          elif [ "$EVENT_SCHEDULE" = "0 7 * * 1" ]; then
+            MODE="weekly"
+          else
+            MODE="daily"
+          fi
+          echo "MODE=$MODE" >> "$GITHUB_ENV"
+          echo "digest mode: $MODE"
+      - name: Build static pages first (daily/launch links resolve)
         run: node scripts/build-static.cjs
-      - name: Generate digest from latest board
-        run: node scripts/generate-digest.cjs
+      - name: Generate digest
+        run: node scripts/generate-digest.cjs "$MODE"
       - name: Upload digest artifact
         uses: actions/upload-artifact@v4
         with:
-          name: digest-${{ github.run_id }}
+          name: digest-${{ env.MODE }}-${{ github.run_id }}
           path: digest/
           if-no-files-found: error
       - name: Manual-send checklist (EmailOctopus)
@@ -36,14 +63,19 @@ jobs:
           EO_LIST_ID: ${{ vars.EMAILOCTOPUS_LIST_ID }}
         run: |
           {
-            echo "## Weekly digest ready"
+            echo "## $MODE digest ready"
             echo ""
-            echo "Artifact \`digest/\` contains email.html (paste into EmailOctopus campaign editor), latest.html (framed web sample), + latest.txt."
+            if [ "$MODE" = "weekly" ]; then
+              echo "Weekly Recap (last Mon-Sun, ranked by peak momentum; Details links point at each item's peak-day daily page): paste digest/email.html."
+            else
+              echo "Daily Morning Mail (today's top-5 as of 07:00 UTC; Details links point at today's daily page): paste digest/email.html."
+            fi
+            echo "Artifact \`digest/\` contains email.html (paste into EmailOctopus campaign editor), latest.html (framed web sample preview), + latest.txt."
             echo ""
             echo "Send checklist:"
             echo "1. EmailOctopus -> Campaigns -> Create campaign"
-            echo "2. Switch to HTML editor, paste digest/email.html (NOT latest.html — that is the framed web sample)"
-            echo "3. Send to this week's list (or schedule Monday 07:00 in the dashboard)"
+            echo "2. Switch to HTML editor, paste digest/email.html (NOT latest.html - that is the framed web sample)"
+            echo "3. Send to this week's list (or schedule in the dashboard)"
             echo "4. After sending, this run's artifact stays as the archive copy"
             if [ -n "$EO_LIST_ID" ]; then echo ""; echo "List ID configured: $EO_LIST_ID"; else echo ""; echo "EMAILOCTOPUS_LIST_ID variable not set (optional health checks skipped)"; fi
             if [ -n "$EO_API_KEY" ]; then echo "EMAILOCTOPUS_API_KEY secret present (bot health/report checks enabled)"; else echo "EMAILOCTOPUS_API_KEY secret not set (digest generation still works)"; fi
