@@ -2630,7 +2630,8 @@
     "url": "https://github.com/Subsidy2032/Mythra",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-13"
   },
   {
     "id": "hn:50822944",
@@ -4015,6 +4016,14 @@
     "firstPeak": "2026-12-13",
     "momentum": 88,
     "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50879674",
+    "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+    "url": "https://www.air.security/blog-posts/ai-hulud",
+    "source": "hn_front",
+    "firstPeak": "2026-12-13",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
