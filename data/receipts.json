@@ -1962,6 +1962,22 @@
     "momentum": 90
   },
   {
+    "id": "devto:5251649",
+    "title": "Lorem ipsum is not random Latin, and that is why it still works",
+    "url": "https://dev.to/mkaamir/lorem-ipsum-is-not-random-latin-and-that-is-why-it-still-works-3i83",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5251643",
+    "title": "Turning Binary Search into a Daily Word Puzzle with Next.js",
+    "url": "https://dev.to/minjian_chen_ba711a7f6516/turning-binary-search-into-a-daily-word-puzzle-with-nextjs-40gc",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -3866,6 +3882,14 @@
     "firstPeak": "2026-12-12",
     "momentum": 86,
     "lastPeak": "2026-12-12"
+  },
+  {
+    "id": "hn:50871918",
+    "title": "Show HN: Black Box Protocol – signed, recheckable tests for EU identity software",
+    "url": "https://github.com/blackbox-protocol/blackbox-protocol",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
