@@ -1315,7 +1315,8 @@
     "url": "https://spotruntime.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-13"
   },
   {
     "id": "hn:50825231",
@@ -3276,7 +3277,8 @@
     "url": "https://prisonerpuzzles.com/switch",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-13"
   },
   {
     "id": "hn:50825833",
