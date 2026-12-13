@@ -1293,6 +1293,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5255786",
+    "title": "Hi everyone I'm khalifa Hassan Idris by name and I'm new here.",
+    "url": "https://dev.to/khalifah101/hi-everyone-im-khalifa-hassan-idris-by-name-and-im-new-here-46f8",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -3219,6 +3227,15 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "hn:50875702",
+    "title": "Apple's password reset is offline with error 503",
+    "url": "https://iforgot.apple.com/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-13",
+    "momentum": 89,
+    "lastPeak": "2026-12-13"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -4286,9 +4303,9 @@
     "lastPeak": "2026-12-13"
   },
   {
-    "id": "hn:50875702",
-    "title": "Apple's password reset is offline with error 503",
-    "url": "https://iforgot.apple.com/",
+    "id": "hn:50876644",
+    "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+    "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
     "source": "hn_front",
     "firstPeak": "2026-12-13",
     "momentum": 87,
@@ -4963,13 +4980,44 @@
     "lastPeak": "2026-12-13"
   },
   {
-    "id": "hn:50876644",
-    "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-    "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-    "source": "hn_front",
+    "id": "hn:50877922",
+    "title": "Show HN: Half-Life 2 and Episodes running smooth on low-power ARM64 devices",
+    "url": "https://dedicatedtosoftware.com/ports/half-life-2/",
+    "source": "hn_show",
     "firstPeak": "2026-12-13",
-    "momentum": 86,
-    "lastPeak": "2026-12-13"
+    "momentum": 86
+  },
+  {
+    "id": "hn:50877887",
+    "title": "Show HN: AI Character Swap",
+    "url": "https://aicharacterswap.org",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50877881",
+    "title": "Show HN: sqldiffer – Compare Databases and Generate Diffs",
+    "url": "https://github.com/sumeetchhetri/sqldiffer",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50877784",
+    "title": "Show HN: wperfk – Revived the wonderful wrk/wrk2 HTTP benchmarking tools",
+    "url": "https://github.com/sumeetchhetri/wperfk",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50877708",
+    "title": "Show HN: Rex-gnome – unofficial GNOME client for Rex terminal multiplexer",
+    "url": "https://grikomsn.github.io/rex-gnome/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
@@ -5308,6 +5356,7 @@
     "url": "https://github.com/sproutboat/sproutd",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-13"
   }
 ]
