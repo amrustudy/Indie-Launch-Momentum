@@ -922,6 +922,15 @@
     "url": "https://dev.to/kinti/accessibility-engine-benchmark-7-engines-against-209-w3c-cases-published-1nk9",
     "source": "devto_launches",
     "firstPeak": "2026-12-13",
+    "momentum": 91,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "devto:5251537",
+    "title": "Strata vs llama.cpp on 8GB VRAM: Qwen4 Speed Test",
+    "url": "https://dev.to/lowvramlab_official/strata-vs-llamacpp-on-8gb-vram-qwen4-speed-test-2880",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
     "momentum": 91
   },
   {
