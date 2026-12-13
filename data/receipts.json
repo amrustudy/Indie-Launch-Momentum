@@ -1328,6 +1328,15 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "hn:50879890",
+    "title": "Show HN: Mythra – AI Production Studio",
+    "url": "https://github.com/Subsidy2032/Mythra",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 91,
+    "lastPeak": "2026-12-13"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -2628,15 +2637,6 @@
     "id": "hn:50879781",
     "title": "Show HN: Doom – 4-point affine-square key recovery and Mobius torus OPRF repair",
     "url": "https://github.com/ZortexHQ/doom-repair-proof",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 90,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50879890",
-    "title": "Show HN: Mythra – AI Production Studio",
-    "url": "https://github.com/Subsidy2032/Mythra",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
     "momentum": 90,
@@ -5105,6 +5105,46 @@
     "momentum": 86
   },
   {
+    "id": "hn:50880252",
+    "title": "Show HN: Learning what's new in Postgres 19 by playing PGSimCity Night Shift",
+    "url": "https://nikolays.github.io/PGSimCity-NightShift/?pg19",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50879983",
+    "title": "Show HN: Graphball – a puzzle game where the graph you type is the track",
+    "url": "https://graphball.github.io/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50879917",
+    "title": "Show HN: Don't just test your .NET code. Prove it with DotNET Prove",
+    "url": "https://github.com/OnurGumus/DotNetProve",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50879844",
+    "title": "Show HN: Codeview – Explore codebases by following calls instead of files",
+    "url": "https://github.com/AbakahAlexander/codeview",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50879822",
+    "title": "Show HN: AI-Orchestrator",
+    "url": "https://github.com/cilesizemre/ai-orchestrator",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -5443,5 +5483,13 @@
     "firstPeak": "2026-12-13",
     "momentum": 85,
     "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50879762",
+    "title": "Google Fi adds Verizon as a second 5G network",
+    "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-13",
+    "momentum": 85
   }
 ]
