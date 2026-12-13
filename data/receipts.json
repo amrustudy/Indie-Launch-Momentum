@@ -3391,7 +3391,8 @@
     "url": "https://sharednight.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-13"
   },
   {
     "id": "hn:50874301",
@@ -3399,7 +3400,8 @@
     "url": "https://news.ycombinator.com/item?id=50874301",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-13"
   },
   {
     "id": "hn:50874266",
@@ -3407,7 +3409,8 @@
     "url": "https://news.ycombinator.com/item?id=50874266",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-13"
   },
   {
     "id": "hn:50825398",
@@ -4316,6 +4319,30 @@
     "firstPeak": "2026-12-13",
     "momentum": 86,
     "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50874379",
+    "title": "Show HN: AI Council – Code graph and file-anchored knowledge for coding agents",
+    "url": "https://github.com/ai-council-io/ai-council",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50874310",
+    "title": "Show HN: NUPM – package manager with a daemon fast path and one-line installers",
+    "url": "https://github.com/Invarisum/Novium-Universal-Package-Manager",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50874292",
+    "title": "Show HN: A TUI for live-coding music with Strudel",
+    "url": "https://github.com/mlang/strudel.cc",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
