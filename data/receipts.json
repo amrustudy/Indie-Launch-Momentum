@@ -2704,6 +2704,24 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "hn:50880762",
+    "title": "Show HN: MyDay · like a step counter, but for your time (Mac, iPhone, on-device)",
+    "url": "https://github.com/Ghaith-Ayadi/myday-app",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 90,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50881026",
+    "title": "Show HN: Seedfarer – a 3D globe of how crops from the Americas spread",
+    "url": "https://claude.ai/artifact/4JmXSm8Cbwfmy4X5rr6H3B",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 90,
+    "lastPeak": "2026-12-13"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -3381,24 +3399,6 @@
     "id": "hn:50880252",
     "title": "Show HN: Learning what's new in Postgres 19 by playing PGSimCity Night Shift",
     "url": "https://nikolays.github.io/PGSimCity-NightShift/?pg19",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 89,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50880762",
-    "title": "Show HN: MyDay · like a step counter, but for your time (Mac, iPhone, on-device)",
-    "url": "https://github.com/Ghaith-Ayadi/myday-app",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 89,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50881026",
-    "title": "Show HN: Seedfarer – a 3D globe of how crops from the Americas spread",
-    "url": "https://claude.ai/artifact/4JmXSm8Cbwfmy4X5rr6H3B",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
     "momentum": 89,
@@ -5611,5 +5611,13 @@
     "firstPeak": "2026-12-13",
     "momentum": 85,
     "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50881400",
+    "title": "Show HN: Cadarn – A Modern Alternative to Meetup",
+    "url": "https://cadarn.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 85
   }
 ]
