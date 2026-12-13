@@ -2706,6 +2706,33 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "hn:50873850",
+    "title": "Show HN: Burn in test – full-screen colour fields, no verdict on purpose",
+    "url": "https://monitortest.cc/burn-in-test",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 89,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50873876",
+    "title": "Show HN: AstraviX – Our new landing page is live",
+    "url": "https://astravix.xyz",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 89,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50873946",
+    "title": "Show HN: Hiveit – Self-hosted product analytics (Docker, pg and ClickHouse)",
+    "url": "https://github.com/siddsarkar/hiveit",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 89,
+    "lastPeak": "2026-12-13"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -3317,36 +3344,9 @@
     "lastPeak": "2026-12-13"
   },
   {
-    "id": "hn:50873850",
-    "title": "Show HN: Burn in test – full-screen colour fields, no verdict on purpose",
-    "url": "https://monitortest.cc/burn-in-test",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 88,
-    "lastPeak": "2026-12-13"
-  },
-  {
     "id": "hn:50873708",
     "title": "Show HN: FOSS Interactive PiP, Animated background, window utility for win 10/11",
     "url": "https://github.com/DarkLian/WinScreen",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 88,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50873876",
-    "title": "Show HN: AstraviX – Our new landing page is live",
-    "url": "https://astravix.xyz",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 88,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50873946",
-    "title": "Show HN: Hiveit – Self-hosted product analytics (Docker, pg and ClickHouse)",
-    "url": "https://github.com/siddsarkar/hiveit",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
     "momentum": 88,
