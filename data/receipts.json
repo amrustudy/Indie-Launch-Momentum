@@ -3520,6 +3520,24 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "hn:50873120",
+    "title": "Show HN: WanMint – plan 45s AI video shots and compare per-second API costs",
+    "url": "https://wanmint.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 87,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50873131",
+    "title": "Show HN: Four – a 60s anime horror short, every frame made by Python in Blender",
+    "url": "https://github.com/apoorvdarshan/compilm/tree/main/films/four",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 87,
+    "lastPeak": "2026-12-13"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -4069,23 +4087,6 @@
     "firstPeak": "2026-12-13",
     "momentum": 86,
     "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50873120",
-    "title": "Show HN: WanMint – plan 45s AI video shots and compare per-second API costs",
-    "url": "https://wanmint.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 86,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50873131",
-    "title": "Show HN: Four – a 60s anime horror short, every frame made by Python in Blender",
-    "url": "https://github.com/apoorvdarshan/compilm/tree/main/films/four",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 86
   },
   {
     "id": "hn:50831767",
