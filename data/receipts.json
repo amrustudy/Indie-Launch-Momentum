@@ -1102,6 +1102,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5253899",
+    "title": "How a Windows file explorer opens System32 in 12 ms",
+    "url": "https://dev.to/shadijhade/how-a-windows-file-explorer-opens-system32-in-12-ms-4icc",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -2226,6 +2234,15 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-13",
     "momentum": 90
+  },
+  {
+    "id": "hn:50874601",
+    "title": "Show HN: OpenNN – a C++ neural network library benchmarked against PyTorch",
+    "url": "https://github.com/Artelnics/opennn",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 90,
+    "lastPeak": "2026-12-13"
   },
   {
     "id": "hn:50822944",
@@ -3465,15 +3482,6 @@
     "id": "hn:50874379",
     "title": "Show HN: AI Council – Code graph and file-anchored knowledge for coding agents",
     "url": "https://github.com/ai-council-io/ai-council",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 88,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50874601",
-    "title": "Show HN: OpenNN – a C++ neural network library benchmarked against PyTorch",
-    "url": "https://github.com/Artelnics/opennn",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
     "momentum": 88,
