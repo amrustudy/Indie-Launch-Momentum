@@ -993,6 +993,14 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "devto:5252894",
+    "title": "What SonarQube Taught Me About Writing Better Code",
+    "url": "https://dev.to/shivani_ravikumar/what-sonarqube-taught-me-about-writing-better-code-2jde",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -3595,6 +3603,14 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "hn:50873078",
+    "title": "Memory safe C and C++, checked at compile time",
+    "url": "https://safe-c-project.github.io/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-13",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -4415,6 +4431,22 @@
     "url": "https://github.com/Breaktroughf1/wardmap",
     "source": "hn_show",
     "firstPeak": "2026-12-12",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50873321",
+    "title": "Show HN: Elliue, a private money journal for iPhone, no account or bank login",
+    "url": "https://apps.apple.com/us/app/elliue-expense-diary/id6827190922",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50873303",
+    "title": "Show HN: Temper v0.1.0 – Reliable, scalable and flexible software factory",
+    "url": "https://fabrig.ai",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
     "momentum": 85
   }
 ]
