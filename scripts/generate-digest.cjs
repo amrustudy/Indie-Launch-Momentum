@@ -9,8 +9,9 @@
              Daily Morning Mail. Links point at the frozen daily page
              (/daily/<gen-date>.html) so sent mail never 404s. Writes
              email.html + latest.txt (paste into EO campaign editor).
-     weekly  Last-week recap for the Monday 07:00 Weekly Digest: peak
-             momentum per item across the previous Mon–Sun daily boards
+     weekly  Last-week recap for the Monday 07:00 Weekly Digest: Plan 14
+             engine (top-2 per day by DayScore, WeekScore ranking,
+             appearance badges) over the previous Mon–Sun daily boards
              (data/daily/*.json), links at each item's peak-date daily
              page. Writes email.html + latest.txt + dated archive.
    No sending happens here (EO v2 API has no campaign-send endpoint).
@@ -104,8 +105,9 @@ function statLine(it) {
   if (it.extra && it.extra.comments) bits.push(fmt(it.extra.comments) + " comments");
   if (it.crossSources && it.crossSources.length) bits.push("also on: " + it.crossSources.join(", "));
   if (it.hype && it.hype.label) bits.push(it.hype.label);
-  if (it.peakDate) bits.push("peaked " + it.peakDate);
-  if (it.daysPresent > 1) bits.push(it.daysPresent + " days that week");
+  if (it.weekBadge) bits.push(it.weekBadge.name + " · top 2 on " + it.daysTop2 + " days");
+  else if (it.peakDate) bits.push("peaked " + it.peakDate);
+  if (it.daysPresent > 1 && !it.daysTop2) bits.push(it.daysPresent + " days that week");
   return bits.join(" · ");
 }
 
@@ -274,7 +276,9 @@ function buildDigest(snapshot, opt) {
   if (mode === "weekly") {
     window = weekWindowFor(dateStr);
     weekLabel = fmtDayRange(window.startDate, window.endDate);
-    items = pickWeeklyRecap(opt.dailySnapshots || [], window.startDate, window.endDate, opt.n || 5);
+    items = (opt.bs && opt.bs.aggregateWeek)
+      ? opt.bs.aggregateWeek(opt.dailySnapshots || [], window.startDate, window.endDate).entries.slice(0, opt.n || 5)
+      : pickWeeklyRecap(opt.dailySnapshots || [], window.startDate, window.endDate, opt.n || 5);
     links = {};
     items.forEach((it) => {
       links[it.id] = { url: `${siteUrl}/daily/${it.peakDate}.html`, slug: null, resolved: true, date: it.peakDate };

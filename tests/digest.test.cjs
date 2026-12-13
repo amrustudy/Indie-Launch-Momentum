@@ -110,6 +110,12 @@ assert.ok(wk.html.includes("Last week"), "weekly heading");
 assert.ok(wk.subject.includes("M93"), "weekly subject from peak");
 assert.ok(wk.text.includes("weekly recap"), "weekly text title");
 assert.ok(d.sampleHtml.includes("Digest sample preview"), "sample preview eyebrow");
+// Plan 14: with bs present, weekly mode uses aggregateWeek (top-2/day + badges)
+const wk2 = dg.buildDigest(snap, { bs, siteUrl: "https://example.com/site", mode: "weekly", asOf: "2026-12-14", dailySnapshots: weekSnaps });
+assert.strictEqual(wk2.items[0].id, "hn:a", "shared engine keeps wk order on Plan 13 fixtures");
+assert.strictEqual(wk2.items[0].weekBadge.name, "Rising Repeat", "3 top-2 days badge");
+assert.ok(wk2.html.includes("Rising Repeat"), "badge shown in email stats");
+assert.ok(wk2.html.includes("top 2 on 3 days"), "appearance count in email stats");
 console.log("ok daily/weekly durable links");
 
 console.log("ALL DIGEST TESTS PASSED");

@@ -86,13 +86,14 @@ function siteHeader(ctx) {
     + '<a href="' + b + '">Board</a>'
     + '<a href="' + b + 'tools/">Tools</a>'
     + '<a href="' + b + 'daily/">Daily archive</a>'
+    + '<a href="' + b + 'history/">History</a>'
     + '<a href="' + b + 'feeds/rss.xml">RSS</a>'
     + "</nav></div></header>";
 }
 function siteFooter(ctx) {
   const b = (ctx && ctx.base) || "../../";
   return '<footer class="site"><div class="wrap">'
-    + '<p><a href="' + b + 'about/">About</a> · <a href="' + b + 'tools/">Tools</a> · <a href="' + b + 'daily/">Daily archive</a> · <a href="' + b + 'feeds/rss.xml">RSS</a> · code MIT · data <a class="lic" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Created with Love</p>'
+    + '<p><a href="' + b + 'about/">About</a> · <a href="' + b + 'tools/">Tools</a> · <a href="' + b + 'daily/">Daily archive</a> · <a href="' + b + 'history/">History</a> · <a href="' + b + 'feeds/rss.xml">RSS</a> · code MIT · data <a class="lic" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Created with Love</p>'
     + '<p>Indie Launch Momentum&rsquo;s own data files are licensed under CC BY 4.0: you can reuse them, including commercially, if you credit Indie Launch Momentum with a link.</p>'
     + '<p class="meta">Snapshot ' + esc(ctx.generatedAt || "") + " · Numbers as reported by each source when checked.</p>"
     + "</div></footer>";
@@ -216,6 +217,279 @@ function renderDailyIndex(dates, ctx) {
   return pageShell({ title: "Daily archive", ogDesc: "Daily snapshots of indie launch momentum across Show HN, Product Hunt, GitHub and dev.to.", canonical: `${ctx.siteUrl}/daily/`, body });
 }
 
+/* ---- Plan 14 History engine: weekly recaps + monthly winners ---- */
+
+function percentileOf(values, v) {
+  if (!values.length) return 50;
+  let less = 0;
+  let equal = 0;
+  values.forEach((x) => { if (x < v) less++; else if (x === v) equal++; });
+  return 100 * (less + equal / 2) / values.length;
+}
+
+function velocityOf(it) {
+  if (it.velocityPerHour != null) return it.velocityPerHour;
+  if (it.perDay != null) return it.perDay / 24;
+  if (it.attention != null && it.ageHours) return it.attention / it.ageHours;
+  return null;
+}
+
+/* Per-day winner ranking over engagement items. DayScore (published on
+   /history/): 40% momentum + 30% within-day velocity percentile +
+   20% GitHub proof (hype.use, absent = neutral 50) +
+   10% cross-source corroboration (40 + 30 per extra source, cap 100). */
+function dayScores(snapshot) {
+  const pool = ((snapshot && snapshot.raw) || []).filter((i) => i.scored !== false && i.momentum != null && i.scoreMode === "engagement");
+  const velocities = pool.map(velocityOf).filter((v) => v != null);
+  return pool.map((it) => {
+    const vel = velocityOf(it);
+    const velocity = vel == null ? 50 : percentileOf(velocities, vel);
+    const proof = it.hype && it.hype.use != null ? it.hype.use : 50;
+    const corroboration = Math.min(100, 40 + 30 * ((it.crossSources || []).length));
+    const dayScore = 0.4 * it.momentum + 0.3 * velocity + 0.2 * proof + 0.1 * corroboration;
+    return Object.assign({}, it, { dayScore, scoreParts: { momentum: it.momentum, velocity, proof, corroboration } });
+  }).sort((a, b) => (b.dayScore - a.dayScore) || (b.momentum - a.momentum) || (b.scoreParts.velocity - a.scoreParts.velocity) || String(a.id).localeCompare(String(b.id)));
+}
+
+function addDays(dateStr, n) {
+  const d = new Date(String(dateStr).slice(0, 10) + "T12:00:00Z");
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+}
+
+function mondayOf(dateStr) {
+  const d = new Date(String(dateStr).slice(0, 10) + "T12:00:00Z");
+  d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7));
+  return d.toISOString().slice(0, 10);
+}
+
+function fmtDay(dateStr) {
+  try { return new Date(String(dateStr).slice(0, 10) + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" }); } catch (e) { return String(dateStr); }
+}
+
+const WEEK_BADGES = { 7: "Everyday Legend", 6: "Nearly Unstoppable", 5: "Week Regular", 4: "Strong Contender", 3: "Rising Repeat", 2: "Double Feature" };
+function weekBadge(daysTop2) {
+  return WEEK_BADGES[daysTop2] ? { days: daysTop2, name: WEEK_BADGES[daysTop2] } : null;
+}
+
+const MONTH_PODIUM_BADGES = ["Bolt of the Month", "Spark of the Month", "Flash of the Month"];
+
+/* Week aggregation: top-2 per day deduped; WeekScore = sum of DayScores
+   on days placed top-2. Badge tiers by days-in-top-2 (see WEEK_BADGES). */
+function aggregateWeek(snapshots, startDate, endDate) {
+  const inWin = (snapshots || []).filter((s) => {
+    const d = s.date || String(s.generatedAt || "").slice(0, 10);
+    return d >= startDate && d <= endDate;
+  }).sort((a, b) => String(a.date || a.generatedAt).localeCompare(String(b.date || b.generatedAt)));
+  const byId = new Map();
+  const days = [];
+  inWin.forEach((s) => {
+    const date = s.date || String(s.generatedAt || "").slice(0, 10);
+    const winners = dayScores(s).slice(0, 2);
+    days.push({ date, winners });
+    winners.forEach((it) => {
+      let e = byId.get(it.id);
+      if (!e) {
+        e = { best: it, peakDate: date, peakDayScore: it.dayScore, weekScore: 0, top2Dates: [] };
+        byId.set(it.id, e);
+      }
+      e.weekScore += it.dayScore;
+      e.top2Dates.push(date);
+      if (it.dayScore > e.peakDayScore) {
+        e.peakDayScore = it.dayScore;
+        e.best = it;
+        e.peakDate = date;
+      }
+    });
+  });
+  const entries = [...byId.values()].map((e) => Object.assign({}, e.best, {
+    weekScore: Math.round(e.weekScore * 10) / 10,
+    peakDayScore: Math.round(e.peakDayScore * 10) / 10,
+    daysTop2: e.top2Dates.length,
+    daysPresent: e.top2Dates.length,
+    top2Dates: e.top2Dates.slice(),
+    peakDate: e.peakDate,
+    weekBadge: weekBadge(e.top2Dates.length),
+  })).sort((a, b) => (b.weekScore - a.weekScore) || (b.peakDayScore - a.peakDayScore) || String(a.id).localeCompare(String(b.id)));
+  return { startDate, endDate, daysCovered: days.length, complete: days.length >= 7, days, entries };
+}
+
+/* Month aggregation: daily #1 per date present; MonthScore = peak
+   DayScore + 0.3 x sum of DayScores on other days present.
+   Podium badges: Bolt / Spark / Flash of the Month. */
+function aggregateMonth(snapshots, yearMonth) {
+  const inMonth = (snapshots || []).filter((s) => String(s.date || s.generatedAt || "").slice(0, 7) === yearMonth)
+    .sort((a, b) => String(a.date || a.generatedAt).localeCompare(String(b.date || b.generatedAt)));
+  const byId = new Map();
+  const days = [];
+  inMonth.forEach((s) => {
+    const date = s.date || String(s.generatedAt || "").slice(0, 10);
+    const ranked = dayScores(s);
+    if (ranked.length) days.push({ date, winner: ranked[0] });
+    ranked.forEach((it) => {
+      let e = byId.get(it.id);
+      if (!e) {
+        e = { best: it, peakDate: date, peakDayScore: it.dayScore, sum: 0, days: new Set(), winDays: [] };
+        byId.set(it.id, e);
+      }
+      e.sum += it.dayScore;
+      e.days.add(date);
+      if (it.dayScore > e.peakDayScore) {
+        e.peakDayScore = it.dayScore;
+        e.best = it;
+        e.peakDate = date;
+      }
+      if (ranked.length && ranked[0].id === it.id) e.winDays.push(date);
+    });
+  });
+  const entries = [...byId.values()].map((e) => Object.assign({}, e.best, {
+    peakDate: e.peakDate,
+    peakDayScore: Math.round(e.peakDayScore * 10) / 10,
+    monthScore: Math.round((e.peakDayScore + 0.3 * (e.sum - e.peakDayScore)) * 10) / 10,
+    daysPresent: e.days.size,
+    winDays: e.winDays.slice(),
+    wonDays: e.winDays.length,
+  })).sort((a, b) => (b.monthScore - a.monthScore) || (b.peakDayScore - a.peakDayScore) || String(a.id).localeCompare(String(b.id)));
+  const podium = entries.slice(0, 3).map((e, i) => Object.assign({}, e, { place: i + 1, monthBadge: MONTH_PODIUM_BADGES[i] }));
+  const y = Number(yearMonth.slice(0, 4));
+  const m = Number(yearMonth.slice(5, 7));
+  const dim = new Date(Date.UTC(y, m, 0)).getUTCDate();
+  return { yearMonth, daysCovered: days.length, daysInMonth: dim, complete: days.length >= dim, days, entries, podium };
+}
+
+function badgeChip(text, bg, fg) {
+  return '<span style="display:inline-block;background:' + bg + ';color:' + fg + ';font-size:11px;font-weight:700;border-radius:999px;padding:2px 9px">' + esc(text) + "</span>";
+}
+
+function weekBadgeChip(entry) {
+  if (!entry.weekBadge) return "";
+  const styles = {
+    7: ["linear-gradient(135deg,#f59e0b,#ef4444)", "#fff"],
+    6: ["#b45309", "#fff"],
+    5: ["#d97706", "#fff"],
+    4: ["var(--accent-soft)", "var(--text)"],
+    3: ["var(--surface2)", "var(--text)"],
+    2: ["var(--surface2)", "var(--muted)"],
+  };
+  const st = styles[entry.daysTop2] || styles[2];
+  return badgeChip(entry.weekBadge.name + " · " + entry.daysTop2 + "/7 days", st[0], st[1]);
+}
+
+function monthBadgeChip(entry) {
+  const styles = [
+    ["linear-gradient(135deg,#f59e0b,#ef4444)", "#fff"],
+    ["#94a3b8", "#fff"],
+    ["#b45309", "#fff"],
+  ];
+  const st = styles[(entry.place || 1) - 1] || styles[2];
+  return badgeChip(entry.place + " · " + entry.monthBadge, st[0], st[1]);
+}
+
+function historyEntryRow(it, metaLine, badgeHtml, dailyDate, base) {
+  const src = core.safeHttpUrl(it.url, "");
+  const color = bandColor(it.band);
+  const title = src
+    ? '<a href="' + esc(src) + '" target="_blank" rel="noopener" style="font-weight:600;font-size:15px;line-height:1.35">' + esc(it.title) + "</a>"
+    : '<span style="font-weight:600;font-size:15px;line-height:1.35">' + esc(it.title) + "</span>";
+  return '<div class="dcard"><div style="display:flex;gap:12px;align-items:flex-start">'
+    + '<span aria-hidden="true" style="margin-top:5px;width:10px;height:10px;border-radius:50%;background:' + color + ';flex:none"></span>'
+    + '<div style="min-width:0;flex:1">' + title
+    + (badgeHtml ? '<p style="margin:6px 0 0">' + badgeHtml + "</p>" : "")
+    + '<p class="meta" style="margin:4px 0 0">' + metaLine + "</p>"
+    + '<p style="margin:6px 0 0"><a href="' + esc(base) + "daily/" + esc(dailyDate) + '.html">Daily board that day →</a></p>'
+    + "</div></div></div>";
+}
+
+function historyStatsLine(it) {
+  return "M" + it.momentum + " · " + esc(it.band || "") + " · " + esc(it.sourceLabel || it.source || "")
+    + (it.attention != null ? " · " + fmt(it.attention) + " " + esc(it.attentionUnit || "") : "")
+    + (it.verifiedTraction ? " · ★ Verified Traction" : "");
+}
+
+function renderHistoryWeek(agg, ctx) {
+  const base = ctx.base || "../../";
+  const cards = agg.entries.map((it, i) => historyEntryRow(it,
+    "#" + (i + 1) + " · Week score " + it.weekScore + " · peak " + esc(it.peakDate) + " (M" + it.momentum + ") · " + esc(it.sourceLabel || it.source || ""),
+    weekBadgeChip(it), it.peakDate, base)).join("\n");
+  const dayRows = agg.days.map((d) => {
+    const titles = d.winners.map((w) => esc(w.title) + ' <span class="meta">(score ' + Math.round(w.dayScore * 10) / 10 + ")</span>").join("<br>");
+    return '<div class="dcard"><p style="margin:0 0 4px"><a href="' + esc(base) + "daily/" + esc(d.date) + '.html" style="font-weight:700">' + esc(d.date) + "</a></p><p style=\"margin:0\">" + (titles || '<span class="meta">No scored engagement items</span>') + "</p></div>";
+  }).join("\n");
+  const status = agg.complete ? "Completed week" : "In progress — " + agg.daysCovered + " of 7 days have boards so far; badges provisional";
+  const body = siteHeader(ctx)
+    + "<main>"
+    + '<p class="eyebrow">History · Weekly recap</p>'
+    + "<h1>Week of " + esc(fmtDay(agg.startDate)) + " – " + esc(fmtDay(agg.endDate)) + "</h1>"
+    + '<p class="meta">' + esc(status) + " · Ranked by WeekScore — the sum of daily scores on days an item placed in the day's top 2. Badges reward showing up again and again.</p>"
+    + (cards || '<p class="meta">No weekly winners yet for this week.</p>')
+    + "<h2>Day by day — top 2 each day</h2>"
+    + (dayRows || '<p class="meta">No daily boards in this week yet.</p>')
+    + '<p class="meta">How winners are picked: see <a href="' + esc(base) + 'history/">History</a>. Daily scores combine momentum, velocity, GitHub proof and cross-source presence (weights on that page). Boards are end-of-day snapshots.</p>'
+    + "</main>"
+    + siteFooter(ctx);
+  return pageShell({ title: `Weekly recap ${agg.startDate}`, ogDesc: `Top indie launch movers for the week of ${agg.startDate} to ${agg.endDate}, ranked by sustained daily scores.`, canonical: `${ctx.siteUrl}/history/week/${agg.startDate}.html`, body });
+}
+
+function renderHistoryMonth(agg, ctx) {
+  const base = ctx.base || "../../";
+  const byId = new Map(agg.entries.map((e) => [e.id, e]));
+  const podiumCards = agg.podium.map((it) => historyEntryRow(it,
+    "#" + it.place + " · Month score " + it.monthScore + " · peak " + esc(it.peakDate) + " (M" + it.momentum + ") · won " + it.wonDays + (it.wonDays === 1 ? " day" : " days"),
+    monthBadgeChip(it), it.peakDate, base)).join("\n");
+  const dayRows = agg.days.map((d) => {
+    const w = d.winner;
+    const entry = byId.get(w.id);
+    const wonChip = entry && entry.wonDays > 1 ? " " + badgeChip("Won " + entry.wonDays + " days", "var(--accent-soft)", "var(--text)") : "";
+    const src = core.safeHttpUrl(w.url, "");
+    const title = src ? '<a href="' + esc(src) + '" target="_blank" rel="noopener" style="font-weight:600">' + esc(w.title) + "</a>" : esc(w.title);
+    return '<div class="dcard"><p style="margin:0 0 4px"><a href="' + esc(base) + "daily/" + esc(d.date) + '.html" style="font-weight:700">' + esc(d.date) + "</a>" + wonChip + '</p><p style="margin:0">' + title + ' <span class="meta">· Day score ' + Math.round(w.dayScore * 10) / 10 + " · M" + w.momentum + " · " + esc(w.sourceLabel || w.source || "") + "</span></p></div>";
+  }).join("\n");
+  const status = agg.complete ? "Completed month" : "In progress — " + agg.daysCovered + " of " + agg.daysInMonth + " days so far; podium provisional";
+  const body = siteHeader(ctx)
+    + "<main>"
+    + '<p class="eyebrow">History · Monthly winners</p>'
+    + "<h1>" + esc(agg.yearMonth) + " — month in launches</h1>"
+    + '<p class="meta">' + esc(status) + " · One daily winner per day; the month podium is ranked by MonthScore — peak daily score plus sustained presence across the month.</p>"
+    + "<h2>Podium</h2>"
+    + (podiumCards || '<p class="meta">No monthly podium yet.</p>')
+    + "<h2>Daily winners</h2>"
+    + (dayRows || '<p class="meta">No daily boards in this month yet.</p>')
+    + '<p class="meta">How winners are picked: see <a href="' + esc(base) + 'history/">History</a>. Daily scores combine momentum, velocity, GitHub proof and cross-source presence (weights on that page). Boards are end-of-day snapshots.</p>'
+    + "</main>"
+    + siteFooter(ctx);
+  return pageShell({ title: `Monthly winners ${agg.yearMonth}`, ogDesc: `Daily winners and the top indie launches of ${agg.yearMonth} by sustained momentum.`, canonical: `${ctx.siteUrl}/history/month/${agg.yearMonth}.html`, body });
+}
+
+function renderHistoryIndex(weeks, months, ctx) {
+  const base = ctx.base || "../";
+  const latestWeek = weeks[0];
+  const latestMonth = months[0];
+  const weekTop = latestWeek && latestWeek.entries.length
+    ? latestWeek.entries.slice(0, 3).map((it) => historyEntryRow(it, "Week score " + it.weekScore + " · peak " + esc(it.peakDate), weekBadgeChip(it), it.peakDate, base)).join("\n")
+    : '<p class="meta">No completed week yet.</p>';
+  const monthPodium = latestMonth && latestMonth.podium.length
+    ? latestMonth.podium.map((it) => historyEntryRow(it, "Month score " + it.monthScore + " · peak " + esc(it.peakDate), monthBadgeChip(it), it.peakDate, base)).join("\n")
+    : '<p class="meta">No completed month yet.</p>';
+  const weekLinks = weeks.map((w) => '<div class="dcard"><p style="margin:0"><a href="week/' + esc(w.startDate) + '.html" style="font-size:16px;font-weight:700">Week of ' + esc(fmtDay(w.startDate)) + " – " + esc(fmtDay(w.endDate)) + '</a> <span class="meta">' + (w.complete ? "completed" : "in progress · " + w.daysCovered + "/7 days") + "</span></p></div>").join("\n");
+  const monthLinks = months.map((m) => '<div class="dcard"><p style="margin:0"><a href="month/' + esc(m.yearMonth) + '.html" style="font-size:16px;font-weight:700">' + esc(m.yearMonth) + '</a> <span class="meta">' + (m.complete ? "completed" : "in progress · " + m.daysCovered + "/" + m.daysInMonth + " days") + "</span></p></div>").join("\n");
+  const body = siteHeader(ctx)
+    + "<main>"
+    + '<p class="eyebrow">History</p>'
+    + "<h1>Last week &amp; last month, recapped.</h1>"
+    + '<p class="meta">Who actually kept moving — daily winners rolled up into weekly and monthly honours, from the same frozen daily boards as the <a href="' + esc(base) + 'daily/">Daily archive</a>.</p>'
+    + "<h2>Latest week</h2>" + weekTop
+    + (latestWeek ? '<p><a href="week/' + esc(latestWeek.startDate) + '.html">Full week recap →</a></p>' : "")
+    + "<h2>Latest month — podium</h2>" + monthPodium
+    + (latestMonth ? '<p><a href="month/' + esc(latestMonth.yearMonth) + '.html">Full month page →</a></p>' : "")
+    + "<h2>How winners are picked</h2>"
+    + '<p class="meta" style="line-height:1.7">Every day, each scored launch gets a <strong>daily score</strong> out of 100: <strong>40%</strong> momentum (points/votes/reactions per hour vs that day&rsquo;s launches), <strong>30%</strong> velocity percentile (absolute pace that day), <strong>20%</strong> GitHub proof (stars where the same product is found on GitHub; launches without a GitHub match get a neutral 50, disclosed here rather than hidden), <strong>10%</strong> cross-source presence (also on Show HN / Product Hunt / dev.to / GitHub). Weekly honours go to the <strong>top 2 of each day</strong>; an item&rsquo;s WeekScore sums its daily scores on those days, and badges reward repeat appearances (2–7 days). Monthly honours start from each day&rsquo;s #1; the podium (Bolt / Spark / Flash of the Month) ranks by peak daily score plus sustained presence. Only launches people talked about (Show HN, Product Hunt, dev.to) can win days — GitHub stars count as proof, not buzz. Daily boards are end-of-day snapshots, so “peak” means best end-of-day standing that day.</p>'
+    + "<h2>Archive — weeks</h2>" + (weekLinks || '<p class="meta">No weeks yet.</p>')
+    + "<h2>Archive — months</h2>" + (monthLinks || '<p class="meta">No months yet.</p>')
+    + "</main>"
+    + siteFooter(ctx);
+  return pageShell({ title: "History — weekly & monthly top movers", ogDesc: "Weekly recaps and monthly winners of Indie Launch Momentum, ranked by sustained daily momentum scores.", canonical: `${ctx.siteUrl}/history/`, body });
+}
+
 function buildAll(opt) {
   opt = opt || {};
   const root = opt.root || path.join(__dirname, "..");
@@ -258,6 +532,20 @@ function buildAll(opt) {
   });
   fs.writeFileSync(path.join(outDaily, "index.html"), renderDailyIndex(dates, { siteUrl, base: "../", summaries: summaries.map((x) => Object.assign({ date: x.date }, x.sum)) }));
 
+  // History pages (Plan 14): weekly recaps + monthly winners from frozen daily boards.
+  const snaps = summaries.map(({ date, snap }) => ({ date, generatedAt: snap.generatedAt, raw: snap.raw || [] }));
+  const weekMondays = [...new Set(snaps.map((s) => mondayOf(s.date)))].sort().reverse();
+  const weeks = weekMondays.map((monday) => aggregateWeek(snaps, monday, addDays(monday, 6)));
+  const monthKeys = [...new Set(snaps.map((s) => s.date.slice(0, 7)))].sort().reverse();
+  const months = monthKeys.map((ym) => aggregateMonth(snaps, ym));
+  const outWeek = path.join(root, "history", "week");
+  const outMonth = path.join(root, "history", "month");
+  fs.mkdirSync(outWeek, { recursive: true });
+  fs.mkdirSync(outMonth, { recursive: true });
+  weeks.forEach((agg) => fs.writeFileSync(path.join(outWeek, agg.startDate + ".html"), renderHistoryWeek(agg, { siteUrl, base: "../../", generatedAt })));
+  months.forEach((agg) => fs.writeFileSync(path.join(outMonth, agg.yearMonth + ".html"), renderHistoryMonth(agg, { siteUrl, base: "../../", generatedAt })));
+  fs.writeFileSync(path.join(root, "history", "index.html"), renderHistoryIndex(weeks, months, { siteUrl, base: "../", generatedAt }));
+
   // Sitemap: homepage + daily index/days + launch pages.
   const urls = [
     `<url><loc>${esc(siteUrl)}/</loc><lastmod>${esc(genDate)}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>`,
@@ -266,16 +554,19 @@ function buildAll(opt) {
     `<url><loc>${esc(siteUrl)}/about/</loc><lastmod>${esc(genDate)}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`,
   ];
   dates.forEach((d) => urls.push(`<url><loc>${esc(siteUrl)}/daily/${esc(d)}.html</loc><lastmod>${esc(d)}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>`));
+  urls.push(`<url><loc>${esc(siteUrl)}/history/</loc><lastmod>${esc(genDate)}</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>`);
+  weeks.forEach((agg) => urls.push(`<url><loc>${esc(siteUrl)}/history/week/${esc(agg.startDate)}.html</loc><lastmod>${esc(agg.endDate)}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>`));
+  months.forEach((agg) => urls.push(`<url><loc>${esc(siteUrl)}/history/month/${esc(agg.yearMonth)}.html</loc><lastmod>${esc(agg.days.length ? agg.days[agg.days.length - 1].date : genDate)}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>`));
   slugs.forEach((s) => urls.push(`<url><loc>${esc(siteUrl)}/launch/${esc(s)}/</loc><lastmod>${esc(genDate)}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>`));
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`;
   fs.writeFileSync(path.join(root, "sitemap.xml"), sitemap);
 
-  return { launches: slugs, dailies: dates, sitemapUrls: urls.length, generatedAt };
+  return { launches: slugs, dailies: dates, histories: weeks.length + months.length, sitemapUrls: urls.length, generatedAt };
 }
 
 if (require.main === module) {
   const res = buildAll({});
-  console.log(`[build-static] launches=${res.launches.length} dailies=${res.dailies.length} sitemapUrls=${res.sitemapUrls}`);
+  console.log(`[build-static] launches=${res.launches.length} dailies=${res.dailies.length} histories=${res.histories} sitemapUrls=${res.sitemapUrls}`);
 }
 
-module.exports = { esc, slugify, launchSlug, fmt, pageShell, renderLaunchPage, renderDailyPage, renderDailyIndex, dailySummary, statStrip, dayNav, siteHeader, siteFooter, bandColor, scoredOf, buildAll, DEFAULT_SITE_URL };
+module.exports = { esc, slugify, launchSlug, fmt, pageShell, renderLaunchPage, renderDailyPage, renderDailyIndex, dailySummary, statStrip, dayNav, siteHeader, siteFooter, bandColor, scoredOf, buildAll, DEFAULT_SITE_URL, percentileOf, velocityOf, dayScores, mondayOf, addDays, fmtDay, WEEK_BADGES, weekBadge, MONTH_PODIUM_BADGES, aggregateWeek, aggregateMonth, renderHistoryWeek, renderHistoryMonth, renderHistoryIndex };
