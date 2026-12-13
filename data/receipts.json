@@ -968,6 +968,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5252648",
+    "title": "How to Export a Remote MySQL Database via SSH Without Installing Anything (And Leave Zero Footprint)",
+    "url": "https://dev.to/tahsin000/how-to-export-a-remote-mysql-database-via-ssh-without-installing-anything-and-leave-zero-footprint-494d",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -2604,6 +2612,22 @@
     "firstPeak": "2026-12-13",
     "momentum": 89,
     "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "devto:5252616",
+    "title": "AI Copilots at Work: 56% Faster, 19% Slower — Both Studies Are Right",
+    "url": "https://dev.to/iictp/ai-copilots-at-work-56-faster-19-slower-both-studies-are-right-h1e",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5252576",
+    "title": "I audited the AI configs (CLAUDE.md, AGENTS.md, .mcp.json) of 7 major open-source repos",
+    "url": "https://dev.to/nisarg1212/i-audited-the-ai-configs-claudemd-agentsmd-mcpjson-of-7-major-open-source-repos-20le",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
