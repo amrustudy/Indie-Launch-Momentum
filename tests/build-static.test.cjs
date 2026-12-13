@@ -79,7 +79,7 @@ assert.ok(trendsHtml.includes("https://opengraph.githubassets.com/1/owner/repo")
 assert.ok(trendsHtml.includes("TrendScore") && trendsHtml.includes(">65<"), "trend score tile on GitHub card (details box)");
 assert.ok(!trendsHtml.includes("top:10px;right:10px"), "no TrendScore badge overlaid on image");
 assert.ok(trendsHtml.includes(">78<"), "HF TrendScore rounded to integer tile");
-assert.ok(trendsHtml.includes("2,330") && !trendsHtml.includes("2329.6"), "HF trending raw value rounded integer, no decimals");
+assert.ok(trendsHtml.includes(">2,330<") && !trendsHtml.includes(">2329.6<"), "HF trending tile rounded integer, no decimals displayed");
 assert.ok(trendsHtml.includes("Opened") && trendsHtml.includes("Dec 10"), "GitHub opened-date tile");
 assert.ok(trendsHtml.includes("Released") && trendsHtml.includes("Dec 3"), "HF released-date tile");
 assert.ok(trendsHtml.includes("#fbbf24"), "rank-1 gold ring rendered");
@@ -90,7 +90,10 @@ assert.strictEqual(new Set([bs.trendRing(1), bs.trendRing(2), bs.trendRing(3), b
 assert.ok(trendsHtml.includes("New account — verify stars"), "owner-age flag chip shown");
 assert.ok(trendsHtml.includes("A &lt;b&gt;trending&lt;/b&gt; repo") && !trendsHtml.includes("<b>trending</b>"), "description escaped");
 assert.ok(trendsHtml.includes("View on Hugging Face"), "HF CTA present");
-assert.ok(!trendsHtml.includes("license:apache-2.0"), "internal HF tags filtered from chips");
+assert.strictEqual((trendsHtml.match(/data-share-kind=/g) || []).length, 2, "share button on each card");
+assert.ok(trendsHtml.includes('id="trends-data"'), "embedded trends JSON for share buttons");
+assert.ok(trendsHtml.includes("assets/trends-share.js"), "share script included");
+assert.ok(!trendsHtml.includes(">license:apache-2.0<"), "internal HF tags filtered from chips");
 assert.ok(trendsHtml.includes("How TrendScore works"), "formula published");
 assert.ok(trendsHtml.includes('href="../recap/"'), "generated header links Recap");
 console.log("ok renderTrendsPage");

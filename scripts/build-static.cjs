@@ -587,7 +587,8 @@ function trendCardGh(it, rank, base) {
   ];
   if (it.createdAt) tilePairs.push(["Opened", fmtDay(it.createdAt)]);
   const tiles = trendTiles(tilePairs);
-  const cta = '<a href="' + esc(src) + '" target="_blank" rel="noopener" style="display:inline-block;background:var(--accent);color:#fff;font-weight:700;font-size:13px;text-decoration:none;border-radius:10px;padding:8px 14px">View on GitHub ↗</a>';
+  const cta = '<a href="' + esc(src) + '" target="_blank" rel="noopener" style="display:inline-block;background:var(--accent);color:#fff;font-weight:700;font-size:13px;text-decoration:none;border-radius:10px;padding:8px 14px">View on GitHub ↗</a>'
+    + ' <button type="button" class="trshare" data-share-kind="github" data-share-index="' + (rank - 1) + '" style="background:transparent;color:var(--text);border:1px solid var(--line);font-weight:700;font-size:13px;border-radius:10px;padding:8px 14px;cursor:pointer;margin-left:8px">Share card</button>';
   return trendCardShell(rank, imageHtml, esc(it.language || "GitHub") + flag, title, desc, trendChips((it.topics || []).slice(0, 3)), tiles, cta);
 }
 
@@ -611,7 +612,8 @@ function trendCardHf(it, rank, base) {
   ];
   if (it.createdAt) tilePairs.push(["Released", fmtDay(it.createdAt)]);
   const tiles = trendTiles(tilePairs);
-  const cta = '<a href="' + esc(src) + '" target="_blank" rel="noopener" style="display:inline-block;background:var(--accent);color:#fff;font-weight:700;font-size:13px;text-decoration:none;border-radius:10px;padding:8px 14px">View on Hugging Face ↗</a>';
+  const cta = '<a href="' + esc(src) + '" target="_blank" rel="noopener" style="display:inline-block;background:var(--accent);color:#fff;font-weight:700;font-size:13px;text-decoration:none;border-radius:10px;padding:8px 14px">View on Hugging Face ↗</a>'
+    + ' <button type="button" class="trshare" data-share-kind="huggingface" data-share-index="' + (rank - 1) + '" style="background:transparent;color:var(--text);border:1px solid var(--line);font-weight:700;font-size:13px;border-radius:10px;padding:8px 14px;cursor:pointer;margin-left:8px">Share card</button>';
   return trendCardShell(rank, imageHtml, esc(it.library || "Hugging Face"), title, desc, trendChips((it.tags || []).filter((t) => !skipTag(t)).slice(0, 3)), tiles, cta);
 }
 
@@ -623,6 +625,7 @@ function renderTrendsPage(trends, ctx) {
   const ghCards = gh.length ? '<div style="' + gridStyle + '">' + gh.map((it, i) => trendCardGh(it, i + 1, base)).join("\n") + "</div>" : '<p class="meta">No GitHub trending items right now — the next refresh lands within the hour.</p>';
   const hfCards = hf.length ? '<div style="' + gridStyle + '">' + hf.map((it, i) => trendCardHf(it, i + 1, base)).join("\n") + "</div>" : '<p class="meta">No Hugging Face trending items right now — the next refresh lands within the hour.</p>';
   const updated = [trends.githubFetchedAt ? "GitHub refreshed " + trends.githubFetchedAt : null, trends.huggingfaceFetchedAt ? "Hugging Face refreshed " + trends.huggingfaceFetchedAt : null].filter(Boolean).join(" · ");
+  const trendsJson = '<script type="application/json" id="trends-data">' + JSON.stringify({ github: gh, huggingface: hf }).replace(/</g, String.fromCharCode(92) + "u003c") + "<\/script>";
   const tabScript = `<script>
 (function () {
   "use strict";
@@ -660,7 +663,9 @@ function renderTrendsPage(trends, ctx) {
     + '<section id="panel-huggingface" role="tabpanel" aria-labelledby="tab-huggingface" hidden>' + hfCards + "</section>"
     + "<h2>How TrendScore works</h2>"
     + '<p class="meta" style="line-height:1.7"><strong>GitHub</strong> (repos created in the last 30 days, 100+ stars, quality-filtered): <strong>40%</strong> stars-per-day velocity percentile, <strong>30%</strong> total stars, <strong>15%</strong> forks, <strong>15%</strong> recency — all percentiles within the candidate pool. Brand-new accounts driving extreme velocity get a visible flag, never silent hiding. <strong>Hugging Face</strong> (top 50 by the Hub&rsquo;s own trending rank): <strong>40%</strong> trending score, <strong>25%</strong> downloads, <strong>20%</strong> likes, <strong>15%</strong> like-rate (likes ÷ downloads). Only the top 10 per platform are shown.</p>'
+    + trendsJson
     + tabScript
+    + '<script src="' + esc(base) + 'assets/trends-share.js" defer></script>'
     + "</main>"
     + siteFooter(ctx);
   return pageShell({ title: "Trending — GitHub & Hugging Face", ogDesc: "The top GitHub repos and Hugging Face models right now, re-ranked by Indie Launch Momentum's TrendScore.", canonical: `${ctx.siteUrl}/trends/`, body });
