@@ -1370,6 +1370,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:50881620",
+    "title": "Show HN: Rust Rootless Linux Sandbox with Landlock,Seccomp,Smoltcp Tap,Zygote",
+    "url": "https://github.com/Shura5860/rust-sandbox",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 91,
+    "lastPeak": "2026-12-13"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -2724,15 +2733,6 @@
     "id": "hn:50881026",
     "title": "Show HN: Seedfarer – a 3D globe of how crops from the Americas spread",
     "url": "https://claude.ai/artifact/4JmXSm8Cbwfmy4X5rr6H3B",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 90,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50881620",
-    "title": "Show HN: Rust Rootless Linux Sandbox with Landlock,Seccomp,Smoltcp Tap,Zygote",
-    "url": "https://github.com/Shura5860/rust-sandbox",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
     "momentum": 90,
@@ -5299,6 +5299,30 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "hn:50882252",
+    "title": "Show HN: GlassNotch – A Dynamic Island for the MacBook Notch",
+    "url": "https://glassnotch.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50882239",
+    "title": "Show HN: A live miniature of JFK airport with real planes",
+    "url": "https://orbitnight.com/airport/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50880412",
+    "title": "Global Azure Outage",
+    "url": "https://azure.status.microsoft/en-us/status",
+    "source": "hn_front",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -5653,6 +5677,7 @@
     "url": "https://github.com/petergpt/cpp-3d-styles",
     "source": "github_new",
     "firstPeak": "2026-12-13",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-13"
   }
 ]
