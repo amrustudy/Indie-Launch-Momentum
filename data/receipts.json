@@ -2588,6 +2588,15 @@
     "momentum": 89
   },
   {
+    "id": "gh:ace-music/ace-music-v1-flash",
+    "title": "ACE-Music/ACE-Music-V1-Flash — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "source": "github_new",
+    "firstPeak": "2026-12-12",
+    "momentum": 89,
+    "lastPeak": "2026-12-13"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -3186,15 +3195,6 @@
     "url": "https://runlight.sh/",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
-    "momentum": 88,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "gh:ace-music/ace-music-v1-flash",
-    "title": "ACE-Music/ACE-Music-V1-Flash — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-    "source": "github_new",
-    "firstPeak": "2026-12-12",
     "momentum": 88,
     "lastPeak": "2026-12-13"
   },
@@ -4040,7 +4040,8 @@
     "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
     "source": "hn_front",
     "firstPeak": "2026-12-13",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-13"
   },
   {
     "id": "hn:50831767",
