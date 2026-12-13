@@ -385,36 +385,66 @@ function monthBadgeChip(entry) {
   return badgeChip(entry.place + " · " + entry.monthBadge, st[0], st[1]);
 }
 
-function historyEntryRow(it, metaLine, badgeHtml, dailyDate, base) {
-  const src = core.safeHttpUrl(it.url, "");
-  const color = bandColor(it.band);
-  const title = src
-    ? '<a href="' + esc(src) + '" target="_blank" rel="noopener" style="font-weight:600;font-size:15px;line-height:1.35">' + esc(it.title) + "</a>"
-    : '<span style="font-weight:600;font-size:15px;line-height:1.35">' + esc(it.title) + "</span>";
-  return '<div class="dcard"><div style="display:flex;gap:12px;align-items:flex-start">'
-    + '<span aria-hidden="true" style="margin-top:5px;width:10px;height:10px;border-radius:50%;background:' + color + ';flex:none"></span>'
-    + '<div style="min-width:0;flex:1">' + title
-    + (badgeHtml ? '<p style="margin:6px 0 0">' + badgeHtml + "</p>" : "")
-    + '<p class="meta" style="margin:4px 0 0">' + metaLine + "</p>"
-    + '<p style="margin:6px 0 0"><a href="' + esc(base) + "daily/" + esc(dailyDate) + '.html">Daily board that day →</a></p>'
-    + "</div></div></div>";
+function rankMedallion(num, ring, featured) {
+  const size = featured ? 64 : 56;
+  return '<div aria-hidden="true" style="flex:none;width:' + size + 'px;height:' + size + 'px;border-radius:50%;border:5px solid ' + ring + ';display:grid;place-items:center;font-weight:800;font-size:' + (featured ? 22 : 19) + 'px;font-variant-numeric:tabular-nums">' + esc(String(num)) + "</div>";
 }
 
-function historyStatsLine(it) {
-  return "M" + it.momentum + " · " + esc(it.band || "") + " · " + esc(it.sourceLabel || it.source || "")
-    + (it.attention != null ? " · " + fmt(it.attention) + " " + esc(it.attentionUnit || "") : "")
-    + (it.verifiedTraction ? " · ★ Verified Traction" : "");
+function weekTiles(it) {
+  return [
+    ["Momentum", "M" + it.momentum + " · " + (it.band || "")],
+    ["Week score", it.weekScore],
+    ["Peak day", it.peakDate],
+    ["Top-2 days", it.daysTop2 + "/7"],
+    it.attention != null ? ["Attention", fmt(it.attention) + " " + (it.attentionUnit || "")] : null,
+  ].filter(Boolean);
+}
+
+function monthTiles(it) {
+  return [
+    ["Momentum", "M" + it.momentum + " · " + (it.band || "")],
+    ["Month score", it.monthScore],
+    ["Peak day", it.peakDate],
+    ["Won days", it.wonDays],
+    ["Days present", it.daysPresent],
+    it.attention != null ? ["Attention", fmt(it.attention) + " " + (it.attentionUnit || "")] : null,
+  ].filter(Boolean);
+}
+
+/* Rich history card (Plan 14 follow-up): rank medallion, eyebrow, title +
+   badge, detail tiles (launch-page pattern), accent CTA to the frozen
+   daily board. Podium variant via opts.featured + opts.place. */
+function historyCard(it, opts) {
+  opts = opts || {};
+  const src = core.safeHttpUrl(it.url, "");
+  const color = bandColor(it.band);
+  const titleSize = opts.featured ? 17 : 15;
+  const title = src
+    ? '<a href="' + esc(src) + '" target="_blank" rel="noopener" style="font-weight:600;font-size:' + titleSize + 'px;line-height:1.35">' + esc(it.title) + "</a>"
+    : '<span style="font-weight:600;font-size:' + titleSize + 'px;line-height:1.35">' + esc(it.title) + "</span>";
+  const ring = opts.place === 1 ? "#f59e0b" : opts.place === 2 ? "#94a3b8" : opts.place === 3 ? "#b45309" : color;
+  const eyebrow = esc((it.band || "").toUpperCase()) + " · " + esc(it.sourceLabel || it.source || "") + (it.verifiedTraction ? " · ★ Verified Traction" : "");
+  const tiles = (opts.tiles || []).filter((t) => t[1] != null && t[1] !== "").map((t) =>
+    '<div style="min-width:108px"><div style="font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">' + esc(t[0]) + '</div><div style="font-size:14px;font-weight:600">' + esc(String(t[1])) + "</div></div>").join("");
+  const dailyHref = esc(opts.base || "../../") + "daily/" + esc(opts.dailyDate || "") + ".html";
+  return '<div class="dcard" style="padding:' + (opts.featured ? "20px 22px" : "18px 20px") + '"><div style="display:flex;gap:16px;align-items:flex-start">'
+    + rankMedallion(opts.rank != null ? opts.rank : "—", ring, opts.featured)
+    + '<div style="min-width:0;flex:1">'
+    + '<p style="margin:0;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:' + color + '">' + eyebrow + "</p>"
+    + '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:4px"><span style="flex:1;min-width:180px">' + title + "</span>" + (opts.badgeHtml || "") + "</div>"
+    + (tiles ? '<div style="display:flex;flex-wrap:wrap;gap:14px 22px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)">' + tiles + "</div>" : "")
+    + '<p style="margin:14px 0 0"><a href="' + dailyHref + '" style="display:inline-block;background:var(--accent);color:#fff;font-weight:700;font-size:13px;text-decoration:none;border-radius:10px;padding:8px 14px">Daily board that day →</a></p>'
+    + "</div></div></div>";
 }
 
 function renderHistoryWeek(agg, ctx) {
   const base = ctx.base || "../../";
-  const cards = agg.entries.map((it, i) => historyEntryRow(it,
-    "#" + (i + 1) + " · Week score " + it.weekScore + " · peak " + esc(it.peakDate) + " (M" + it.momentum + ") · " + esc(it.sourceLabel || it.source || ""),
-    weekBadgeChip(it), it.peakDate, base)).join("\n");
-  const dayRows = agg.days.map((d) => {
-    const titles = d.winners.map((w) => esc(w.title) + ' <span class="meta">(score ' + Math.round(w.dayScore * 10) / 10 + ")</span>").join("<br>");
-    return '<div class="dcard"><p style="margin:0 0 4px"><a href="' + esc(base) + "daily/" + esc(d.date) + '.html" style="font-weight:700">' + esc(d.date) + "</a></p><p style=\"margin:0\">" + (titles || '<span class="meta">No scored engagement items</span>') + "</p></div>";
+  const cards = agg.entries.map((it, i) => historyCard(it, { rank: i + 1, badgeHtml: weekBadgeChip(it), tiles: weekTiles(it), dailyDate: it.peakDate, base })).join("\n");
+  const dayCards = agg.days.map((d) => {
+    const titles = d.winners.map((w) => '<div style="font-weight:600;line-height:1.4">' + esc(w.title) + ' <span class="meta">(score ' + Math.round(w.dayScore * 10) / 10 + ")</span></div>").join("");
+    return '<div class="dcard" style="margin:0"><p style="margin:0 0 6px"><a href="' + esc(base) + "daily/" + esc(d.date) + '.html" style="font-weight:700">' + esc(d.date) + "</a></p>" + (titles || '<span class="meta">No scored engagement items</span>') + "</div>";
   }).join("\n");
+  const dayRows = dayCards ? '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px">' + dayCards + "</div>" : "";
   const status = agg.complete ? "Completed week" : "In progress — " + agg.daysCovered + " of 7 days have boards so far; badges provisional";
   const body = siteHeader(ctx)
     + "<main>"
@@ -433,17 +463,16 @@ function renderHistoryWeek(agg, ctx) {
 function renderHistoryMonth(agg, ctx) {
   const base = ctx.base || "../../";
   const byId = new Map(agg.entries.map((e) => [e.id, e]));
-  const podiumCards = agg.podium.map((it) => historyEntryRow(it,
-    "#" + it.place + " · Month score " + it.monthScore + " · peak " + esc(it.peakDate) + " (M" + it.momentum + ") · won " + it.wonDays + (it.wonDays === 1 ? " day" : " days"),
-    monthBadgeChip(it), it.peakDate, base)).join("\n");
-  const dayRows = agg.days.map((d) => {
+  const podiumCards = agg.podium.map((it) => historyCard(it, { rank: it.place, place: it.place, featured: true, badgeHtml: monthBadgeChip(it), tiles: monthTiles(it), dailyDate: it.peakDate, base })).join("\n");
+  const dayCards = agg.days.map((d) => {
     const w = d.winner;
     const entry = byId.get(w.id);
     const wonChip = entry && entry.wonDays > 1 ? " " + badgeChip("Won " + entry.wonDays + " days", "var(--accent-soft)", "var(--text)") : "";
     const src = core.safeHttpUrl(w.url, "");
     const title = src ? '<a href="' + esc(src) + '" target="_blank" rel="noopener" style="font-weight:600">' + esc(w.title) + "</a>" : esc(w.title);
-    return '<div class="dcard"><p style="margin:0 0 4px"><a href="' + esc(base) + "daily/" + esc(d.date) + '.html" style="font-weight:700">' + esc(d.date) + "</a>" + wonChip + '</p><p style="margin:0">' + title + ' <span class="meta">· Day score ' + Math.round(w.dayScore * 10) / 10 + " · M" + w.momentum + " · " + esc(w.sourceLabel || w.source || "") + "</span></p></div>";
+    return '<div class="dcard" style="margin:0"><p style="margin:0 0 4px"><a href="' + esc(base) + "daily/" + esc(d.date) + '.html" style="font-weight:700">' + esc(d.date) + "</a>" + wonChip + '</p><p style="margin:0">' + title + ' <span class="meta">· Day score ' + Math.round(w.dayScore * 10) / 10 + " · M" + w.momentum + " · " + esc(w.sourceLabel || w.source || "") + "</span></p></div>";
   }).join("\n");
+  const dayRows = dayCards ? '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px">' + dayCards + "</div>" : "";
   const status = agg.complete ? "Completed month" : "In progress — " + agg.daysCovered + " of " + agg.daysInMonth + " days so far; podium provisional";
   const body = siteHeader(ctx)
     + "<main>"
@@ -465,13 +494,21 @@ function renderHistoryIndex(weeks, months, ctx) {
   const latestWeek = weeks[0];
   const latestMonth = months[0];
   const weekTop = latestWeek && latestWeek.entries.length
-    ? latestWeek.entries.slice(0, 3).map((it) => historyEntryRow(it, "Week score " + it.weekScore + " · peak " + esc(it.peakDate), weekBadgeChip(it), it.peakDate, base)).join("\n")
+    ? latestWeek.entries.slice(0, 3).map((it, i) => historyCard(it, { rank: i + 1, badgeHtml: weekBadgeChip(it), tiles: weekTiles(it), dailyDate: it.peakDate, base })).join("\n")
     : '<p class="meta">No completed week yet.</p>';
   const monthPodium = latestMonth && latestMonth.podium.length
-    ? latestMonth.podium.map((it) => historyEntryRow(it, "Month score " + it.monthScore + " · peak " + esc(it.peakDate), monthBadgeChip(it), it.peakDate, base)).join("\n")
+    ? latestMonth.podium.map((it) => historyCard(it, { rank: it.place, place: it.place, featured: true, badgeHtml: monthBadgeChip(it), tiles: monthTiles(it), dailyDate: it.peakDate, base })).join("\n")
     : '<p class="meta">No completed month yet.</p>';
-  const weekLinks = weeks.map((w) => '<div class="dcard"><p style="margin:0"><a href="week/' + esc(w.startDate) + '.html" style="font-size:16px;font-weight:700">Week of ' + esc(fmtDay(w.startDate)) + " – " + esc(fmtDay(w.endDate)) + '</a> <span class="meta">' + (w.complete ? "completed" : "in progress · " + w.daysCovered + "/7 days") + "</span></p></div>").join("\n");
-  const monthLinks = months.map((m) => '<div class="dcard"><p style="margin:0"><a href="month/' + esc(m.yearMonth) + '.html" style="font-size:16px;font-weight:700">' + esc(m.yearMonth) + '</a> <span class="meta">' + (m.complete ? "completed" : "in progress · " + m.daysCovered + "/" + m.daysInMonth + " days") + "</span></p></div>").join("\n");
+  const weekLinks = weeks.map((w) => {
+    const top = w.entries[0];
+    const topLine = top ? '<p style="margin:6px 0 0;font-weight:600">' + esc(top.title) + " " + weekBadgeChip(top) + "</p>" : "";
+    return '<div class="dcard"><p style="margin:0"><a href="week/' + esc(w.startDate) + '.html" style="font-size:16px;font-weight:700">Week of ' + esc(fmtDay(w.startDate)) + " – " + esc(fmtDay(w.endDate)) + '</a> <span class="meta">' + (w.complete ? "completed" : "in progress · " + w.daysCovered + "/7 days") + "</span></p>" + topLine + "</div>";
+  }).join("\n");
+  const monthLinks = months.map((m) => {
+    const top = m.podium[0];
+    const topLine = top ? '<p style="margin:6px 0 0;font-weight:600">' + esc(top.title) + " " + monthBadgeChip(top) + "</p>" : "";
+    return '<div class="dcard"><p style="margin:0"><a href="month/' + esc(m.yearMonth) + '.html" style="font-size:16px;font-weight:700">' + esc(m.yearMonth) + '</a> <span class="meta">' + (m.complete ? "completed" : "in progress · " + m.daysCovered + "/" + m.daysInMonth + " days") + "</span></p>" + topLine + "</div>";
+  }).join("\n");
   const body = siteHeader(ctx)
     + "<main>"
     + '<p class="eyebrow">History</p>'

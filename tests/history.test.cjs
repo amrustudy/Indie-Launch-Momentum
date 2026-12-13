@@ -92,6 +92,10 @@ const weekHtml = bs.renderHistoryWeek(aggW, { siteUrl: "https://example.com/site
 assert.ok(weekHtml.includes("Everyday Legend"), "week badge rendered");
 assert.ok(weekHtml.includes("../../daily/2026-12-07.html"), "week links to frozen daily page");
 assert.ok(!weekHtml.includes("/launch/"), "history never links ephemeral launch pages");
+assert.ok(weekHtml.includes("Week score"), "detail tiles rendered on cards");
+assert.ok(weekHtml.includes("Top-2 days"), "days tile rendered on cards");
+assert.ok(weekHtml.includes("Daily board that day"), "card CTA rendered");
+assert.ok(weekHtml.includes("minmax(260px,1fr)"), "day-by-day mini-card grid rendered");
 const monthHtml = bs.renderHistoryMonth(aggM, { siteUrl: "https://example.com/site", base: "../../" });
 assert.ok(monthHtml.includes("Bolt of the Month"), "month podium badge rendered");
 assert.ok(monthHtml.includes("Won 3 days"), "daily-winner repeat chip");
