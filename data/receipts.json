@@ -1234,6 +1234,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:50876654",
+    "title": "Show HN: Emuly, a free Android emulator that runs in your GitHub Codespace",
+    "url": "https://emuly.xyz",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 91,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "devto:5252864",
+    "title": "How do I handle state failures in AWS Step Functions lakehouse loads?",
+    "url": "https://dev.to/aniketsoni/how-do-i-handle-state-failures-in-aws-step-functions-lakehouse-loads-4m1h",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -2468,6 +2485,33 @@
     "momentum": 90
   },
   {
+    "id": "hn:50876783",
+    "title": "Show HN: Carillon, a 35B model split across CPU-only machines",
+    "url": "https://github.com/lucapersichini/carillon",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 90,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50876802",
+    "title": "First Steps on a New Server",
+    "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-13",
+    "momentum": 90,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50877124",
+    "title": "Show HN: Technomachina – A techno music generator running in the browser",
+    "url": "https://technomachina.surge.sh/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 90,
+    "lastPeak": "2026-12-13"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -3109,24 +3153,6 @@
     "id": "hn:50876522",
     "title": "Show HN: NousViz, an open-source BI tool you can self-host",
     "url": "https://nousviz.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 89,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50876654",
-    "title": "Show HN: Emuly, a free Android emulator that runs in your GitHub Codespace",
-    "url": "https://emuly.xyz",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 89,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50876783",
-    "title": "Show HN: Carillon, a 35B model split across CPU-only machines",
-    "url": "https://github.com/lucapersichini/carillon",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
     "momentum": 89,
@@ -3843,14 +3869,6 @@
     "lastPeak": "2026-12-13"
   },
   {
-    "id": "hn:50876802",
-    "title": "First Steps on a New Server",
-    "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-13",
-    "momentum": 88
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -4206,14 +4224,6 @@
     "firstPeak": "2026-12-13",
     "momentum": 87,
     "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50877124",
-    "title": "Show HN: Technomachina – A techno music generator running in the browser",
-    "url": "https://technomachina.surge.sh/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -4879,6 +4889,22 @@
     "title": "Apple's password reset is offline with error 503",
     "url": "https://iforgot.apple.com/",
     "source": "hn_front",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50877294",
+    "title": "Show HN: A collection of niche art styles for design agents",
+    "url": "https://internetaesthetics.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50877184",
+    "title": "Show HN: Prismio, a systems language with no GC, free() or lifetime annotations",
+    "url": "https://prismio.org",
+    "source": "hn_show",
     "firstPeak": "2026-12-13",
     "momentum": 86
   },
