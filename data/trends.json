@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:21:03.603Z",
+  "generatedAt": "2026-12-13T13:31:03.028Z",
   "github": [
     {
       "id": "gh:tiann/idroid",
@@ -14,11 +14,11 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 10961,
-      "forks": 1184,
+      "stars": 10968,
+      "forks": 1185,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 2726.9,
+      "starsPerDay": 2724,
       "trendScore": 95.1,
       "scoreParts": {
         "velocity": 100,
@@ -36,11 +36,11 @@
       "url": "https://github.com/larpcity/larp",
       "language": "HLSL",
       "topics": [],
-      "stars": 16605,
-      "forks": 2634,
+      "stars": 16607,
+      "forks": 2635,
       "createdAt": "2026-12-05T11:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 2052.2,
+      "starsPerDay": 2050.6,
       "trendScore": 94.4,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -67,17 +67,39 @@
         "rust",
         "step"
       ],
-      "stars": 22120,
-      "forks": 1721,
+      "stars": 22159,
+      "forks": 1723,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2048.2,
+      "starsPerDay": 2050.4,
       "trendScore": 92.3,
       "scoreParts": {
         "velocity": 93.87755102040816,
         "stars": 100,
         "forks": 93.87755102040816,
         "recency": 71.42857142857143
+      }
+    },
+    {
+      "id": "gh:skuza-oss/vodka",
+      "name": "skuza-oss/vodka",
+      "owner": "skuza-oss",
+      "repo": "vodka",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "url": "https://github.com/skuza-oss/vodka",
+      "language": "HLSL",
+      "topics": [],
+      "stars": 7073,
+      "forks": 714,
+      "createdAt": "2026-12-06T21:12:44Z",
+      "newAccountFlag": null,
+      "starsPerDay": 1058.9,
+      "trendScore": 83.3,
+      "scoreParts": {
+        "velocity": 91.83673469387756,
+        "stars": 75.51020408163265,
+        "forks": 75.51020408163265,
+        "recency": 83.6734693877551
       }
     },
     {
@@ -103,39 +125,17 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 6059,
+      "stars": 6062,
       "forks": 619,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 2109.7,
+      "starsPerDay": 2105.7,
       "trendScore": 83.3,
       "scoreParts": {
         "velocity": 97.95918367346938,
         "stars": 63.26530612244898,
         "forks": 67.3469387755102,
         "recency": 100
-      }
-    },
-    {
-      "id": "gh:skuza-oss/vodka",
-      "name": "skuza-oss/vodka",
-      "owner": "skuza-oss",
-      "repo": "vodka",
-      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "url": "https://github.com/skuza-oss/vodka",
-      "language": "HLSL",
-      "topics": [],
-      "stars": 7051,
-      "forks": 712,
-      "createdAt": "2026-12-06T21:12:44Z",
-      "newAccountFlag": null,
-      "starsPerDay": 1056.7,
-      "trendScore": 83,
-      "scoreParts": {
-        "velocity": 91.83673469387756,
-        "stars": 75.51020408163265,
-        "forks": 73.46938775510205,
-        "recency": 83.6734693877551
       }
     },
     {
@@ -158,11 +158,11 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 6832,
-      "forks": 647,
+      "stars": 6840,
+      "forks": 649,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 930.9,
+      "starsPerDay": 931.1,
       "trendScore": 79.8,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -184,7 +184,7 @@
       "forks": 1061,
       "createdAt": "2026-11-27T20:42:34Z",
       "newAccountFlag": null,
-      "starsPerDay": 540,
+      "starsPerDay": 539.8,
       "trendScore": 77.4,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -206,7 +206,7 @@
       "forks": 469,
       "createdAt": "2026-12-02T08:36:55Z",
       "newAccountFlag": null,
-      "starsPerDay": 649.4,
+      "starsPerDay": 648.9,
       "trendScore": 75.2,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -249,7 +249,7 @@
       "forks": 1402,
       "createdAt": "2026-11-16T12:10:36Z",
       "newAccountFlag": null,
-      "starsPerDay": 607.9,
+      "starsPerDay": 607.8,
       "trendScore": 74.2,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -274,11 +274,11 @@
         "quant-interview",
         "quantitative-finance"
       ],
-      "stars": 3712,
+      "stars": 3714,
       "forks": 831,
       "createdAt": "2026-12-09T22:03:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 1020.5,
+      "starsPerDay": 1019.1,
       "trendScore": 72.7,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -662,6 +662,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-13T13:21:03.603Z",
+  "githubFetchedAt": "2026-12-13T13:31:03.028Z",
   "huggingfaceFetchedAt": "2026-12-13T12:40:53.721Z"
 }
