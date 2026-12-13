@@ -2554,6 +2554,24 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "hn:50877474",
+    "title": "Show HN: An app and website that tell you what sports game to watch and why",
+    "url": "https://www.thelineup.is/tonight",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 90,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50877572",
+    "title": "Show HN: DuckIR – Making DuckDB 100× faster for vector search",
+    "url": "https://github.com/cwida/DuckIR",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 90,
+    "lastPeak": "2026-12-13"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -3195,24 +3213,6 @@
     "id": "hn:50876522",
     "title": "Show HN: NousViz, an open-source BI tool you can self-host",
     "url": "https://nousviz.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 89,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50877474",
-    "title": "Show HN: An app and website that tell you what sports game to watch and why",
-    "url": "https://www.thelineup.is/tonight",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 89,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50877572",
-    "title": "Show HN: DuckIR – Making DuckDB 100× faster for vector search",
-    "url": "https://github.com/cwida/DuckIR",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
     "momentum": 89,
@@ -4963,6 +4963,15 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "hn:50876644",
+    "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+    "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-13",
+    "momentum": 86,
+    "lastPeak": "2026-12-13"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -5298,14 +5307,6 @@
     "title": "Show HN: Sproutd – run Workers apps on your own server compiled to native code",
     "url": "https://github.com/sproutboat/sproutd",
     "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50876644",
-    "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-    "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-    "source": "hn_front",
     "firstPeak": "2026-12-13",
     "momentum": 85
   }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:11:28.932Z",
+  "generatedAt": "2026-12-13T16:21:28.925Z",
   "github": [
     {
       "id": "gh:tiann/idroid",
@@ -14,11 +14,11 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 11178,
-      "forks": 1208,
+      "stars": 11187,
+      "forks": 1210,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 2701.4,
+      "starsPerDay": 2699,
       "trendScore": 95.1,
       "scoreParts": {
         "velocity": 100,
@@ -45,11 +45,11 @@
         "rust",
         "step"
       ],
-      "stars": 22659,
-      "forks": 1762,
+      "stars": 22682,
+      "forks": 1764,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2075.3,
+      "starsPerDay": 2076.1,
       "trendScore": 94.3,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -67,11 +67,11 @@
       "url": "https://github.com/larpcity/larp",
       "language": "HLSL",
       "topics": [],
-      "stars": 16658,
+      "stars": 16660,
       "forks": 2640,
       "createdAt": "2026-12-05T11:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 2029,
+      "starsPerDay": 2027.6,
       "trendScore": 93.6,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -89,11 +89,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 7394,
-      "forks": 740,
+      "stars": 7411,
+      "forks": 741,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1088.8,
+      "starsPerDay": 1090.2,
       "trendScore": 85.1,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -125,11 +125,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 6104,
+      "stars": 6107,
       "forks": 623,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 2041.3,
+      "starsPerDay": 2037.5,
       "trendScore": 82.4,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -159,10 +159,10 @@
         "rl-environment"
       ],
       "stars": 6921,
-      "forks": 659,
+      "forks": 661,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 928.1,
+      "starsPerDay": 927.2,
       "trendScore": 79.8,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -180,11 +180,11 @@
       "url": "https://github.com/nvdriver/nvdriver",
       "language": "Rust",
       "topics": [],
-      "stars": 8511,
-      "forks": 1067,
+      "stars": 8513,
+      "forks": 1068,
       "createdAt": "2026-11-27T20:42:34Z",
       "newAccountFlag": null,
-      "starsPerDay": 538.3,
+      "starsPerDay": 538.2,
       "trendScore": 77.4,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -223,11 +223,11 @@
         "rust",
         "typescript"
       ],
-      "stars": 16478,
+      "stars": 16479,
       "forks": 1404,
       "createdAt": "2026-11-16T12:10:36Z",
       "newAccountFlag": null,
-      "starsPerDay": 606.5,
+      "starsPerDay": 606.4,
       "trendScore": 75,
       "scoreParts": {
         "velocity": 79.59183673469387,
@@ -249,7 +249,7 @@
       "forks": 469,
       "createdAt": "2026-12-02T08:36:55Z",
       "newAccountFlag": null,
-      "starsPerDay": 644.2,
+      "starsPerDay": 643.8,
       "trendScore": 74.6,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -274,11 +274,11 @@
         "quant-interview",
         "quantitative-finance"
       ],
-      "stars": 3734,
+      "stars": 3737,
       "forks": 833,
       "createdAt": "2026-12-09T22:03:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 994.2,
+      "starsPerDay": 993.2,
       "trendScore": 72.7,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -662,6 +662,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-13T16:11:28.932Z",
+  "githubFetchedAt": "2026-12-13T16:21:28.925Z",
   "huggingfaceFetchedAt": "2026-12-13T15:41:21.862Z"
 }
