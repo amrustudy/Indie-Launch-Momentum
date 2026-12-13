@@ -943,6 +943,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:50872399",
+    "title": "Show HN: Local Git hook for active code review (Help needed)",
+    "url": "https://afonsopaiva.github.io/kanko/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 91,
+    "lastPeak": "2026-12-13"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -1988,15 +1997,6 @@
     "lastPeak": "2026-12-13"
   },
   {
-    "id": "hn:50872399",
-    "title": "Show HN: Local Git hook for active code review (Help needed)",
-    "url": "https://afonsopaiva.github.io/kanko/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 90,
-    "lastPeak": "2026-12-13"
-  },
-  {
     "id": "hn:50872528",
     "title": "Show HN: Interactive 3D Engine for Learning",
     "url": "https://gmnz.xyz/motorlab/",
@@ -2009,6 +2009,22 @@
     "id": "devto:5251752",
     "title": "Cheapest Seedance 2.x by resolution: 1 credit to 43, explained",
     "url": "https://dev.to/chet103cc/cheapest-seedance-2x-by-resolution-1-credit-to-43-explained-31hk",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5251833",
+    "title": "Seven references and 10,000 characters: Nano Banana 3's edit budget",
+    "url": "https://dev.to/chet103cc/seven-references-and-10000-characters-nano-banana-3s-edit-budget-26k7",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5251826",
+    "title": "Nano Banana 3 vs Nano Banana 2.1: what changed, what to use",
+    "url": "https://dev.to/chet103cc/nano-banana-3-vs-nano-banana-21-what-changed-what-to-use-3m6o",
     "source": "devto_launches",
     "firstPeak": "2026-12-13",
     "momentum": 90
@@ -3959,7 +3975,8 @@
     "url": "https://github.com/itsolutions-global/it-solutions-suite",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-13"
   },
   {
     "id": "hn:50831767",
