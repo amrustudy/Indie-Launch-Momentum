@@ -1967,13 +1967,23 @@
     "url": "https://dev.to/mkaamir/lorem-ipsum-is-not-random-latin-and-that-is-why-it-still-works-3i83",
     "source": "devto_launches",
     "firstPeak": "2026-12-13",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-13"
   },
   {
     "id": "devto:5251643",
     "title": "Turning Binary Search into a Daily Word Puzzle with Next.js",
     "url": "https://dev.to/minjian_chen_ba711a7f6516/turning-binary-search-into-a-daily-word-puzzle-with-nextjs-40gc",
     "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 90,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50872399",
+    "title": "Show HN: Local Git hook for active code review (Help needed)",
+    "url": "https://afonsopaiva.github.io/kanko/",
+    "source": "hn_show",
     "firstPeak": "2026-12-13",
     "momentum": 90
   },
@@ -3375,6 +3385,14 @@
     "firstPeak": "2026-12-13",
     "momentum": 87,
     "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50872416",
+    "title": "Show HN: A US lottery tax and lump-sum vs. annuity calculator",
+    "url": "https://lotterytax.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
