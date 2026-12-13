@@ -1168,6 +1168,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:50875777",
+    "title": "Show HN: Asciiverse, a home for terminal games old and new",
+    "url": "https://asciiverse.sh/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 91,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "devto:5254740",
+    "title": "Two Claude Code Skills Came Back at 19,999 Characters. What Got Cut?",
+    "url": "https://dev.to/hishamkaram/two-claude-code-skills-came-back-at-19999-characters-what-got-cut-3hf8",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -2369,20 +2386,13 @@
     "lastPeak": "2026-12-13"
   },
   {
-    "id": "hn:50875777",
-    "title": "Show HN: Asciiverse, a home for terminal games old and new",
-    "url": "https://asciiverse.sh/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 90
-  },
-  {
     "id": "hn:50875705",
     "title": "Show HN: Can a 15yr old compete against vibecoding giants",
     "url": "https://www.lunaar.online/",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-13"
   },
   {
     "id": "hn:50822944",
@@ -2992,6 +3002,14 @@
     "title": "# What Makes a CLI Feel Reliable? Lessons From Building Omnix CLI v0.2.1",
     "url": "https://dev.to/bibek200619/-what-makes-a-cli-feel-reliable-lessons-from-building-omnix-cli-v021-55kp",
     "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 89
+  },
+  {
+    "id": "hn:50875948",
+    "title": "Show HN: Forkrail, Open-source Vercel alternative for hosting websites",
+    "url": "https://www.forkrail.com/",
+    "source": "hn_show",
     "firstPeak": "2026-12-13",
     "momentum": 89
   },
@@ -4657,6 +4675,14 @@
     "firstPeak": "2026-12-13",
     "momentum": 86,
     "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50872798",
+    "title": "Ask HN: What are you optimistic about?",
+    "url": "https://news.ycombinator.com/item?id=50872798",
+    "source": "hn_front",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
