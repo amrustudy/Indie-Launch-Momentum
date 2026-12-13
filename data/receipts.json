@@ -2309,6 +2309,14 @@
     "momentum": 90
   },
   {
+    "id": "ph:1309269",
+    "title": "SoftSync — The all-in-one AI CRM for growth",
+    "url": "https://www.producthunt.com/r/4ALD6HSBNBJBPD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-13",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -3594,6 +3602,14 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "ph:1357281",
+    "title": "CabinCRM — A simple CRM that lives on your Mac. Pay once",
+    "url": "https://www.producthunt.com/r/RMLJDFWSMK5I54?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-13",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -4550,6 +4566,23 @@
     "id": "hn:50875313",
     "title": "Show HN: Fast C++20 Prometheus client, Boost.Asio integration",
     "url": "https://github.com/vsoulgard/boost-prometheus",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50875389",
+    "title": "Show HN: I built a fast, distraction-free LingQ alternative Rust and Python NLP",
+    "url": "https://shumok.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50875388",
+    "title": "Show HN: Financial Sentiment – small MIT-licensed model for financial text tone",
+    "url": "https://github.com/arsentev-ai/finbert-alternative-financial-sentiment",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
     "momentum": 86
