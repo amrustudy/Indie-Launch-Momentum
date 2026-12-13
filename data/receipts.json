@@ -1052,6 +1052,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5253485",
+    "title": "Trajectories VS Datasets. And Why Your Model Needs Both.",
+    "url": "https://dev.to/sumama-jameel/trajectories-vs-datasets-and-why-your-model-needs-both-223p",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -3376,6 +3384,30 @@
     "firstPeak": "2026-12-13",
     "momentum": 88,
     "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50874331",
+    "title": "Show HN: A sleep-sound player where the noise colours are generated live",
+    "url": "https://sharednight.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50874301",
+    "title": "Show HN: LeetVari – Open-source Verilog online judge with Go and Yosys sandboxes",
+    "url": "https://news.ycombinator.com/item?id=50874301",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50874266",
+    "title": "Show HN: Cornell Notes from YouTube Videos",
+    "url": "https://news.ycombinator.com/item?id=50874266",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
