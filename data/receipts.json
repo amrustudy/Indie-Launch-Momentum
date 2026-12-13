@@ -4411,6 +4411,41 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "hn:50880252",
+    "title": "Show HN: Learning what's new in Postgres 19 by playing PGSimCity Night Shift",
+    "url": "https://nikolays.github.io/PGSimCity-NightShift/?pg19",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 87,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50879983",
+    "title": "Show HN: Graphball – a puzzle game where the graph you type is the track",
+    "url": "https://graphball.github.io/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 87,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50879762",
+    "title": "Google Fi adds Verizon as a second 5G network",
+    "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-13",
+    "momentum": 87,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50880463",
+    "title": "Show HN: Historic California maps in 3D relief",
+    "url": "https://californiareliefmaps.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -5105,28 +5140,13 @@
     "momentum": 86
   },
   {
-    "id": "hn:50880252",
-    "title": "Show HN: Learning what's new in Postgres 19 by playing PGSimCity Night Shift",
-    "url": "https://nikolays.github.io/PGSimCity-NightShift/?pg19",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 86
-  },
-  {
-    "id": "hn:50879983",
-    "title": "Show HN: Graphball – a puzzle game where the graph you type is the track",
-    "url": "https://graphball.github.io/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 86
-  },
-  {
     "id": "hn:50879917",
     "title": "Show HN: Don't just test your .NET code. Prove it with DotNET Prove",
     "url": "https://github.com/OnurGumus/DotNetProve",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-13"
   },
   {
     "id": "hn:50879844",
@@ -5134,7 +5154,8 @@
     "url": "https://github.com/AbakahAlexander/codeview",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-13"
   },
   {
     "id": "hn:50879822",
@@ -5483,13 +5504,5 @@
     "firstPeak": "2026-12-13",
     "momentum": 85,
     "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50879762",
-    "title": "Google Fi adds Verizon as a second 5G network",
-    "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-13",
-    "momentum": 85
   }
 ]
