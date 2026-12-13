@@ -1218,6 +1218,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5255177",
+    "title": "PHP Is Back in the Top 10. So Much for Being Dead.",
+    "url": "https://dev.to/wild_devs_net/php-is-back-in-the-top-10-so-much-for-being-dead-1nkp",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -4780,6 +4788,30 @@
     "firstPeak": "2026-12-13",
     "momentum": 86,
     "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50876783",
+    "title": "Show HN: Carillon, a 35B model split across CPU-only machines",
+    "url": "https://github.com/lucapersichini/carillon",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50876542",
+    "title": "Show HN: Binos – A SQL GUI for remote SQLite databases",
+    "url": "https://binos.enzom.dev",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50876522",
+    "title": "Show HN: NousViz, an open-source BI tool you can self-host",
+    "url": "https://nousviz.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
