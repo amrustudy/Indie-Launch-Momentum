@@ -4604,7 +4604,8 @@
     "url": "https://github.com/arsentev-ai/finbert-alternative-financial-sentiment",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-13"
   },
   {
     "id": "ph:1348803",
@@ -4612,7 +4613,8 @@
     "url": "https://www.producthunt.com/r/ZWAL2HBVP5AJPB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-13",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-13"
   },
   {
     "id": "hn:50831767",
@@ -4920,5 +4922,29 @@
     "firstPeak": "2026-12-13",
     "momentum": 85,
     "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50875525",
+    "title": "Show HN: Cybercenter, a sci-fi terminal dashboard with live data",
+    "url": "https://github.com/masterhej/cybercenter",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50875494",
+    "title": "Show HN: The Library – a visual way to explore Wikipedia articles",
+    "url": "https://playground.fredrivett.com/library",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50875479",
+    "title": "Show HN: I turned 142 pages of AI vendors' prompting docs into per-model rules",
+    "url": "https://thepromptbuilder.ai/try",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 85
   }
 ]
