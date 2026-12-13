@@ -1301,6 +1301,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:50878382",
+    "title": "Show HN: Open-source CAD for AI agents, generates assembly instruction videos",
+    "url": "https://workpiece.dev/blog/three-machines-in-an-evening",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 91,
+    "lastPeak": "2026-12-13"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -2574,15 +2583,6 @@
     "id": "hn:50877572",
     "title": "Show HN: DuckIR – Making DuckDB 100× faster for vector search",
     "url": "https://github.com/cwida/DuckIR",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 90,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50878382",
-    "title": "Show HN: Open-source CAD for AI agents, generates assembly instruction videos",
-    "url": "https://workpiece.dev/blog/three-machines-in-an-evening",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
     "momentum": 90,
