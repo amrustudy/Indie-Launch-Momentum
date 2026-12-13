@@ -1310,6 +1310,14 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "hn:50879140",
+    "title": "Show HN: Spot runtime – Predict interruption probabilities for spot instances",
+    "url": "https://spotruntime.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -3261,6 +3269,14 @@
     "firstPeak": "2026-12-13",
     "momentum": 89,
     "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50878678",
+    "title": "Show HN: The classic 100 prisoners and a lightbulb puzzle made playable",
+    "url": "https://prisonerpuzzles.com/switch",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
