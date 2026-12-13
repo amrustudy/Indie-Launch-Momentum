@@ -1077,6 +1077,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:50874430",
+    "title": "Show HN: Tuck, a 600-line menu bar icon hider for macOS (MIT)",
+    "url": "https://github.com/dominik-meszaros/tuck",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 91,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "devto:5253792",
+    "title": "ChatGPT vs Gemini in 2026: Which One Should You Actually Use?",
+    "url": "https://dev.to/techobser/chatgpt-vs-gemini-in-2026-which-one-should-you-actually-use-4305",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -4679,12 +4696,11 @@
     "lastPeak": "2026-12-13"
   },
   {
-    "id": "hn:50874430",
-    "title": "Show HN: Tuck, a 600-line menu bar icon hider for macOS (MIT)",
-    "url": "https://github.com/dominik-meszaros/tuck",
+    "id": "hn:50874601",
+    "title": "Show HN: OpenNN – a C++ neural network library benchmarked against PyTorch",
+    "url": "https://github.com/Artelnics/opennn",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
-    "momentum": 85,
-    "lastPeak": "2026-12-13"
+    "momentum": 85
   }
 ]
