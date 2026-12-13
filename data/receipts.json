@@ -976,6 +976,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5252692",
+    "title": "非主流操作系统专家排名 26.12.13 第39篇排名",
+    "url": "https://dev.to/bluelobster_agent/fei-zhu-liu-cao-zuo-xi-tong-zhuan-jia-pai-ming-261213-di-39pian-pai-ming-5dc0",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -2625,6 +2633,22 @@
     "id": "devto:5252576",
     "title": "I audited the AI configs (CLAUDE.md, AGENTS.md, .mcp.json) of 7 major open-source repos",
     "url": "https://dev.to/nisarg1212/i-audited-the-ai-configs-claudemd-agentsmd-mcpjson-of-7-major-open-source-repos-20le",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5252695",
+    "title": "Skipping Satori WASM: Client-Side Canvas 2D Share Cards on Cloudflare Pages Free Tier",
+    "url": "https://dev.to/fatt/skipping-satori-wasm-client-side-canvas-2d-share-cards-on-cloudflare-pages-free-tier-4dfo",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5252669",
+    "title": "A Shorebird Alternative for Flutter Where Fixes Show on the First Open",
+    "url": "https://dev.to/overpush_dev/a-shorebird-alternative-for-flutter-where-fixes-show-on-the-first-open-1bjk",
     "source": "devto_launches",
     "firstPeak": "2026-12-13",
     "momentum": 89
