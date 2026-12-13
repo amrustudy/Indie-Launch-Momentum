@@ -4023,7 +4023,8 @@
     "url": "https://www.air.security/blog-posts/ai-hulud",
     "source": "hn_front",
     "firstPeak": "2026-12-13",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-13"
   },
   {
     "id": "hn:50825398",
@@ -4399,6 +4400,14 @@
     "firstPeak": "2026-12-13",
     "momentum": 87,
     "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50879862",
+    "title": "AI is writing the equivalent of the public internet every 15 days",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "source": "hn_front",
+    "firstPeak": "2026-12-13",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
