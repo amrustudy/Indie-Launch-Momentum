@@ -1210,6 +1210,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5255065",
+    "title": "Designing a comment replies system with infinite nesting in MongoDB (for Axion)",
+    "url": "https://dev.to/startupcafe/designing-a-comment-replies-system-with-infinite-nesting-in-mongodb-for-axion-3h80",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -2418,6 +2426,14 @@
     "firstPeak": "2026-12-13",
     "momentum": 90,
     "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "devto:5255058",
+    "title": "I built a local Go firewall to stop Claude Code from nuking repos or burning $200 overnight.",
+    "url": "https://dev.to/sam_devvv/i-built-a-local-go-firewall-to-stop-claude-code-from-nuking-repos-or-burning-200-overnight-246k",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -3737,6 +3753,23 @@
     "url": "https://openportal.org/",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
+    "momentum": 88,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50876446",
+    "title": "Show HN: Pay-as-you-go browser studio for Wan 4.0 (45s video, native audio)",
+    "url": "https://happy-wan4.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50876390",
+    "title": "Show HN: I built a fake $10M bank and asked AI agents to rob it",
+    "url": "https://play.agentflit.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
     "momentum": 88
   },
   {
@@ -4074,6 +4107,15 @@
     "title": "Show HN: Unfollower checker that reads Instagram's own data export, no login",
     "url": "https://whounfollowed.co",
     "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 87,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50874752",
+    "title": "Disappearing White Christmas",
+    "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+    "source": "hn_front",
     "firstPeak": "2026-12-13",
     "momentum": 87,
     "lastPeak": "2026-12-13"
@@ -4736,14 +4778,6 @@
     "firstPeak": "2026-12-13",
     "momentum": 86,
     "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50874752",
-    "title": "Disappearing White Christmas",
-    "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-13",
-    "momentum": 86
   },
   {
     "id": "hn:50831767",
