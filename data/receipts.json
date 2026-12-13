@@ -4484,12 +4484,54 @@
     "url": "https://github.com/abhijeeth12/igotchu",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-13"
   },
   {
     "id": "hn:50873585",
     "title": "Show HN: OpenBAO vault with DPoP for coding agents",
     "url": "https://vibealloy.app",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 85,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50873850",
+    "title": "Show HN: Burn in test – full-screen colour fields, no verdict on purpose",
+    "url": "https://monitortest.cc/burn-in-test",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50873708",
+    "title": "Show HN: FOSS Interactive PiP, Animated background, window utility for win 10/11",
+    "url": "https://github.com/DarkLian/WinScreen",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50873662",
+    "title": "Show HN: The Linked System – AI agents that only learn from work they can prove",
+    "url": "https://aioceanblue.com/agentproof/linked-system/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50873660",
+    "title": "Show HN: I rebuilt Haikou Bay in true-scale WebGL2 3D (Blender and Three.js)",
+    "url": "https://haikou.leiping.dev/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50873654",
+    "title": "Show HN: Draw a system design, then run simulated traffic through it",
+    "url": "https://growasengineers.com/system-design/topic/high-level-design",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
     "momentum": 85
