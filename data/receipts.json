@@ -2365,7 +2365,8 @@
     "url": "https://chromewebstore.google.com/detail/animated-avatar-for-linke/laidoffaabcipjcloapddebnleahecbf",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-13"
   },
   {
     "id": "hn:50822944",
@@ -4638,7 +4639,8 @@
     "url": "https://www.producthunt.com/r/RPIRDCLLFZVU5D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-13",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-13"
   },
   {
     "id": "hn:50831767",
