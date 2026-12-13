@@ -1119,6 +1119,14 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "devto:5252441",
+    "title": "Keeping health check noise out of a Caddy access log",
+    "url": "https://dev.to/alexgeorgiev17/keeping-health-check-noise-out-of-a-caddy-access-log-3hp0",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -2256,6 +2264,14 @@
     "id": "devto:5253988",
     "title": "Show DEV: I built an open-source Next.js 15 directory starter powered by a single Google Sheet (MIT)",
     "url": "https://dev.to/snauzkd/show-dev-i-built-an-open-source-nextjs-15-directory-starter-powered-by-a-single-google-sheet-mit-4idc",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5254043",
+    "title": "Abstraction as an API for Vulnerability (Part 46): The Participation Test — One Question to Check Your Mindset",
+    "url": "https://dev.to/professorjs/abstraction-as-an-api-for-vulnerability-part-46-the-participation-test-one-question-to-check-4a75",
     "source": "devto_launches",
     "firstPeak": "2026-12-13",
     "momentum": 90
@@ -3502,6 +3518,22 @@
     "firstPeak": "2026-12-13",
     "momentum": 88,
     "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50874971",
+    "title": "Show HN: Canary, CLI/MCP with Market Features for Interactive Brokers",
+    "url": "https://github.com/osauer/canary",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50874946",
+    "title": "Show HN: I made a visual Browser because I got sick of tabs",
+    "url": "https://canvasbrowser.io",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
