@@ -2697,6 +2697,15 @@
     "momentum": 89
   },
   {
+    "id": "hn:50873131",
+    "title": "Show HN: Four – a 60s anime horror short, every frame made by Python in Blender",
+    "url": "https://github.com/apoorvdarshan/compilm/tree/main/films/four",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 89,
+    "lastPeak": "2026-12-13"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -3302,15 +3311,6 @@
     "id": "hn:50873120",
     "title": "Show HN: WanMint – plan 45s AI video shots and compare per-second API costs",
     "url": "https://wanmint.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 88,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50873131",
-    "title": "Show HN: Four – a 60s anime horror short, every frame made by Python in Blender",
-    "url": "https://github.com/apoorvdarshan/compilm/tree/main/films/four",
     "source": "hn_show",
     "firstPeak": "2026-12-13",
     "momentum": 88,
@@ -4198,6 +4198,68 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "hn:50873850",
+    "title": "Show HN: Burn in test – full-screen colour fields, no verdict on purpose",
+    "url": "https://monitortest.cc/burn-in-test",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50873708",
+    "title": "Show HN: FOSS Interactive PiP, Animated background, window utility for win 10/11",
+    "url": "https://github.com/DarkLian/WinScreen",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50873662",
+    "title": "Show HN: The Linked System – AI agents that only learn from work they can prove",
+    "url": "https://aioceanblue.com/agentproof/linked-system/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50873660",
+    "title": "Show HN: I rebuilt Haikou Bay in true-scale WebGL2 3D (Blender and Three.js)",
+    "url": "https://haikou.leiping.dev/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50873654",
+    "title": "Show HN: Draw a system design, then run simulated traffic through it",
+    "url": "https://growasengineers.com/system-design/topic/high-level-design",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50873876",
+    "title": "Show HN: AstraviX – Our new landing page is live",
+    "url": "https://astravix.xyz",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86,
+    "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "hn:50873946",
+    "title": "Show HN: Hiveit – Self-hosted product analytics (Docker, pg and ClickHouse)",
+    "url": "https://github.com/siddsarkar/hiveit",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -4503,58 +4565,5 @@
     "firstPeak": "2026-12-13",
     "momentum": 85,
     "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50873850",
-    "title": "Show HN: Burn in test – full-screen colour fields, no verdict on purpose",
-    "url": "https://monitortest.cc/burn-in-test",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 85,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50873708",
-    "title": "Show HN: FOSS Interactive PiP, Animated background, window utility for win 10/11",
-    "url": "https://github.com/DarkLian/WinScreen",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 85,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50873662",
-    "title": "Show HN: The Linked System – AI agents that only learn from work they can prove",
-    "url": "https://aioceanblue.com/agentproof/linked-system/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 85,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50873660",
-    "title": "Show HN: I rebuilt Haikou Bay in true-scale WebGL2 3D (Blender and Three.js)",
-    "url": "https://haikou.leiping.dev/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 85,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50873654",
-    "title": "Show HN: Draw a system design, then run simulated traffic through it",
-    "url": "https://growasengineers.com/system-design/topic/high-level-design",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 85,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50873876",
-    "title": "Show HN: AstraviX – Our new landing page is live",
-    "url": "https://astravix.xyz",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 85
   }
 ]
