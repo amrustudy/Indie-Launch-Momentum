@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:32:19.453Z",
+  "generatedAt": "2026-12-13T21:42:22.444Z",
   "github": [
     {
       "id": "gh:tiann/idroid",
@@ -14,11 +14,11 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 11416,
+      "stars": 11420,
       "forks": 1239,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 2617.9,
+      "starsPerDay": 2614.7,
       "trendScore": 95.7,
       "scoreParts": {
         "velocity": 100,
@@ -45,11 +45,11 @@
         "rust",
         "step"
       ],
-      "stars": 23213,
-      "forks": 1807,
+      "stars": 23234,
+      "forks": 1809,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2083.5,
+      "starsPerDay": 2084.1,
       "trendScore": 94.6,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -67,11 +67,11 @@
       "url": "https://github.com/larpcity/larp",
       "language": "HLSL",
       "topics": [],
-      "stars": 16714,
+      "stars": 16718,
       "forks": 2647,
       "createdAt": "2026-12-05T11:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 1982.1,
+      "starsPerDay": 1980.9,
       "trendScore": 94.4,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -89,11 +89,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 7924,
-      "forks": 805,
+      "stars": 7943,
+      "forks": 806,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1129.8,
+      "starsPerDay": 1131.4,
       "trendScore": 85.7,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -125,11 +125,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 6177,
+      "stars": 6178,
       "forks": 628,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1922.4,
+      "starsPerDay": 1918.6,
       "trendScore": 81.6,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -162,7 +162,7 @@
       "forks": 664,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 910.9,
+      "starsPerDay": 910.1,
       "trendScore": 79.8,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -184,7 +184,7 @@
       "forks": 1074,
       "createdAt": "2026-11-27T20:42:34Z",
       "newAccountFlag": null,
-      "starsPerDay": 534.8,
+      "starsPerDay": 534.5,
       "trendScore": 77.4,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -223,7 +223,7 @@
         "rust",
         "typescript"
       ],
-      "stars": 16523,
+      "stars": 16525,
       "forks": 1409,
       "createdAt": "2026-11-16T12:10:36Z",
       "newAccountFlag": null,
@@ -249,7 +249,7 @@
       "forks": 470,
       "createdAt": "2026-12-02T08:36:55Z",
       "newAccountFlag": null,
-      "starsPerDay": 633.8,
+      "starsPerDay": 633.4,
       "trendScore": 74,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -278,7 +278,7 @@
       "forks": 837,
       "createdAt": "2026-12-09T22:03:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 947.3,
+      "starsPerDay": 945.7,
       "trendScore": 72,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -306,15 +306,15 @@
         "endpoints_compatible",
         "region:us"
       ],
-      "likes": 9214,
+      "likes": 9228,
       "downloads": 290818,
-      "trendingScore": 2198,
+      "trendingScore": 2191,
       "createdAt": "2026-12-03T02:45:46.000Z",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "trendScore": 85.1,
+      "trendScore": 85.6,
       "scoreParts": {
         "trending": 100,
-        "downloads": 65.3061224489796,
+        "downloads": 67.3469387755102,
         "likes": 97.95918367346938,
         "likeRate": 61.224489795918366
       }
@@ -339,9 +339,9 @@
         "region:us",
         "conversational"
       ],
-      "likes": 3712,
+      "likes": 3728,
       "downloads": 28462711,
-      "trendingScore": 1058,
+      "trendingScore": 1057,
       "createdAt": "2026-12-03T04:11:31.000Z",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "trendScore": 81.2,
@@ -374,9 +374,9 @@
         "license:apache-2.0",
         "region:us"
       ],
-      "likes": 3426,
+      "likes": 3435,
       "downloads": 10046735,
-      "trendingScore": 1004.4999999999999,
+      "trendingScore": 1001.6999999999999,
       "createdAt": "2026-12-04T06:23:33.000Z",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "trendScore": 80.4,
@@ -411,9 +411,9 @@
         "license:apache-2.0",
         "region:us"
       ],
-      "likes": 2035,
+      "likes": 2043,
       "downloads": 4099129,
-      "trendingScore": 1107,
+      "trendingScore": 1096,
       "createdAt": "2026-12-05T18:27:15.000Z",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "trendScore": 80.3,
@@ -462,9 +462,9 @@
         "license:other",
         "region:us"
       ],
-      "likes": 15449,
+      "likes": 15459,
       "downloads": 3179986,
-      "trendingScore": 290,
+      "trendingScore": 294,
       "createdAt": "2026-07-23T07:55:24.000Z",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "trendScore": 77.9,
@@ -494,9 +494,9 @@
         "license:mit",
         "region:us"
       ],
-      "likes": 3231,
+      "likes": 3234,
       "downloads": 40463,
-      "trendingScore": 438,
+      "trendingScore": 433,
       "createdAt": "2026-11-25T03:40:42.000Z",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "trendScore": 71.6,
@@ -529,9 +529,9 @@
         "diffusers:Ideogram46Pipeline",
         "region:us"
       ],
-      "likes": 987,
+      "likes": 998,
       "downloads": 6432,
-      "trendingScore": 750,
+      "trendingScore": 753,
       "createdAt": "2026-12-01T19:10:20.000Z",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "trendScore": 68.9,
@@ -540,6 +540,43 @@
         "downloads": 22.448979591836736,
         "likes": 65.3061224489796,
         "likeRate": 89.79591836734694
+      }
+    },
+    {
+      "id": "hf:nanbeige/nanbeige4.3-3b",
+      "name": "Nanbeige/Nanbeige4.3-3B",
+      "author": "Nanbeige",
+      "model": "Nanbeige4.3-3B",
+      "pipeline": "text-generation",
+      "library": "transformers",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "nanbeige",
+        "text-generation",
+        "llm",
+        "agent",
+        "conversational",
+        "custom_code",
+        "en",
+        "zh",
+        "base_model:Nanbeige/Nanbeige4.2-3B",
+        "base_model:finetune:Nanbeige/Nanbeige4.2-3B",
+        "license:apache-2.0",
+        "eval-results",
+        "region:us"
+      ],
+      "likes": 1318,
+      "downloads": 10420,
+      "trendingScore": 572,
+      "createdAt": "2026-12-08T01:40:01.000Z",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "trendScore": 68.8,
+      "scoreParts": {
+        "trending": 87.75510204081633,
+        "downloads": 24.489795918367346,
+        "likes": 73.46938775510205,
+        "likeRate": 85.71428571428571
       }
     },
     {
@@ -567,9 +604,9 @@
         "mxfp4",
         "region:us"
       ],
-      "likes": 3116,
+      "likes": 3120,
       "downloads": 51784,
-      "trendingScore": 281,
+      "trendingScore": 274,
       "createdAt": "2026-11-23T19:59:25.000Z",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "trendScore": 68.6,
@@ -578,43 +615,6 @@
         "downloads": 51.02040816326531,
         "likes": 81.63265306122449,
         "likeRate": 67.3469387755102
-      }
-    },
-    {
-      "id": "hf:nanbeige/nanbeige4.3-3b",
-      "name": "Nanbeige/Nanbeige4.3-3B",
-      "author": "Nanbeige",
-      "model": "Nanbeige4.3-3B",
-      "pipeline": "text-generation",
-      "library": "transformers",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "nanbeige",
-        "text-generation",
-        "llm",
-        "agent",
-        "conversational",
-        "custom_code",
-        "en",
-        "zh",
-        "base_model:Nanbeige/Nanbeige4.2-3B",
-        "base_model:finetune:Nanbeige/Nanbeige4.2-3B",
-        "license:apache-2.0",
-        "eval-results",
-        "region:us"
-      ],
-      "likes": 1300,
-      "downloads": 10420,
-      "trendingScore": 571,
-      "createdAt": "2026-12-08T01:40:01.000Z",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "trendScore": 68.4,
-      "scoreParts": {
-        "trending": 87.75510204081633,
-        "downloads": 24.489795918367346,
-        "likes": 71.42857142857143,
-        "likeRate": 85.71428571428571
       }
     },
     {
@@ -653,9 +653,9 @@
         "endpoints_compatible",
         "region:us"
       ],
-      "likes": 944,
+      "likes": 952,
       "downloads": 26424,
-      "trendingScore": 637,
+      "trendingScore": 638,
       "createdAt": "2026-12-04T16:26:20.000Z",
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "trendScore": 67.3,
@@ -667,6 +667,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-13T21:32:19.453Z",
-  "huggingfaceFetchedAt": "2026-12-13T20:42:06.736Z"
+  "githubFetchedAt": "2026-12-13T21:42:22.444Z",
+  "huggingfaceFetchedAt": "2026-12-13T21:42:22.444Z"
 }
