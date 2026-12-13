@@ -1362,6 +1362,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5257115",
+    "title": "ARES-1 Outpost",
+    "url": "https://dev.to/mithun_av_4c8a26200ac7622/ares-1-outpost-1k9d",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-13",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -4526,6 +4534,15 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "hn:50881770",
+    "title": "Show HN: Website is running on a phone cluster",
+    "url": "http://mobilecaprover.com:8080/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-13",
+    "momentum": 87,
+    "lastPeak": "2026-12-13"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -5282,15 +5299,6 @@
     "lastPeak": "2026-12-13"
   },
   {
-    "id": "hn:50881770",
-    "title": "Show HN: Website is running on a phone cluster",
-    "url": "http://mobilecaprover.com:8080/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-13",
-    "momentum": 86,
-    "lastPeak": "2026-12-13"
-  },
-  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -5638,5 +5646,13 @@
     "firstPeak": "2026-12-13",
     "momentum": 85,
     "lastPeak": "2026-12-13"
+  },
+  {
+    "id": "gh:petergpt/cpp-3d-styles",
+    "title": "petergpt/cpp-3d-styles — Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+    "url": "https://github.com/petergpt/cpp-3d-styles",
+    "source": "github_new",
+    "firstPeak": "2026-12-13",
+    "momentum": 85
   }
 ]
