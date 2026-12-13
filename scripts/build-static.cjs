@@ -84,16 +84,15 @@ function siteHeader(ctx) {
     + '<a class="logo" href="' + b + '"><span class="mark" aria-hidden="true">' + LOGO_SVG + '</span> Indie Launch Momentum</a>'
     + '<nav class="main" aria-label="Site">'
     + '<a href="' + b + '">Board</a>'
-    + '<a href="' + b + 'tools/">Tools</a>'
-    + '<a href="' + b + 'daily/">Daily archive</a>'
-    + '<a href="' + b + 'history/">History</a>'
+    + '<a href="' + b + 'about/">About</a>'
+    + '<a href="' + b + 'recap/">Recap</a>'
     + '<a href="' + b + 'feeds/rss.xml">RSS</a>'
     + "</nav></div></header>";
 }
 function siteFooter(ctx) {
   const b = (ctx && ctx.base) || "../../";
   return '<footer class="site"><div class="wrap">'
-    + '<p><a href="' + b + 'about/">About</a> · <a href="' + b + 'tools/">Tools</a> · <a href="' + b + 'daily/">Daily archive</a> · <a href="' + b + 'history/">History</a> · <a href="' + b + 'feeds/rss.xml">RSS</a> · code MIT · data <a class="lic" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Created with Love</p>'
+    + '<p><a href="' + b + 'about/">About</a> · <a href="' + b + 'tools/">Tools</a> · <a href="' + b + 'daily/">Daily archive</a> · <a href="' + b + 'recap/">Recap</a> · <a href="' + b + 'feeds/rss.xml">RSS</a> · code MIT · data <a class="lic" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Created with Love</p>'
     + '<p>Indie Launch Momentum&rsquo;s own data files are licensed under CC BY 4.0: you can reuse them, including commercially, if you credit Indie Launch Momentum with a link.</p>'
     + '<p class="meta">Snapshot ' + esc(ctx.generatedAt || "") + " · Numbers as reported by each source when checked.</p>"
     + "</div></footer>";
@@ -235,7 +234,7 @@ function velocityOf(it) {
 }
 
 /* Per-day winner ranking over engagement items. DayScore (published on
-   /history/): 40% momentum + 30% within-day velocity percentile +
+   /recap/): 40% momentum + 30% within-day velocity percentile +
    20% GitHub proof (hype.use, absent = neutral 50) +
    10% cross-source corroboration (40 + 30 per extra source, cap 100). */
 function dayScores(snapshot) {
@@ -448,16 +447,16 @@ function renderHistoryWeek(agg, ctx) {
   const status = agg.complete ? "Completed week" : "In progress — " + agg.daysCovered + " of 7 days have boards so far; badges provisional";
   const body = siteHeader(ctx)
     + "<main>"
-    + '<p class="eyebrow">History · Weekly recap</p>'
+    + '<p class="eyebrow">Recap · Weekly</p>'
     + "<h1>Week of " + esc(fmtDay(agg.startDate)) + " – " + esc(fmtDay(agg.endDate)) + "</h1>"
     + '<p class="meta">' + esc(status) + " · Ranked by WeekScore — the sum of daily scores on days an item placed in the day's top 2. Badges reward showing up again and again.</p>"
     + (cards || '<p class="meta">No weekly winners yet for this week.</p>')
     + "<h2>Day by day — top 2 each day</h2>"
     + (dayRows || '<p class="meta">No daily boards in this week yet.</p>')
-    + '<p class="meta">How winners are picked: see <a href="' + esc(base) + 'history/">History</a>. Daily scores combine momentum, velocity, GitHub proof and cross-source presence (weights on that page). Boards are end-of-day snapshots.</p>'
+    + '<p class="meta">How winners are picked: see <a href="' + esc(base) + 'recap/">Recap</a>. Daily scores combine momentum, velocity, GitHub proof and cross-source presence (weights on that page). Boards are end-of-day snapshots.</p>'
     + "</main>"
     + siteFooter(ctx);
-  return pageShell({ title: `Weekly recap ${agg.startDate}`, ogDesc: `Top indie launch movers for the week of ${agg.startDate} to ${agg.endDate}, ranked by sustained daily scores.`, canonical: `${ctx.siteUrl}/history/week/${agg.startDate}.html`, body });
+  return pageShell({ title: `Weekly recap ${agg.startDate}`, ogDesc: `Top indie launch movers for the week of ${agg.startDate} to ${agg.endDate}, ranked by sustained daily scores.`, canonical: `${ctx.siteUrl}/recap/week/${agg.startDate}.html`, body });
 }
 
 function renderHistoryMonth(agg, ctx) {
@@ -476,17 +475,17 @@ function renderHistoryMonth(agg, ctx) {
   const status = agg.complete ? "Completed month" : "In progress — " + agg.daysCovered + " of " + agg.daysInMonth + " days so far; podium provisional";
   const body = siteHeader(ctx)
     + "<main>"
-    + '<p class="eyebrow">History · Monthly winners</p>'
+    + '<p class="eyebrow">Recap · Monthly winners</p>'
     + "<h1>" + esc(agg.yearMonth) + " — month in launches</h1>"
     + '<p class="meta">' + esc(status) + " · One daily winner per day; the month podium is ranked by MonthScore — peak daily score plus sustained presence across the month.</p>"
     + "<h2>Podium</h2>"
     + (podiumCards || '<p class="meta">No monthly podium yet.</p>')
     + "<h2>Daily winners</h2>"
     + (dayRows || '<p class="meta">No daily boards in this month yet.</p>')
-    + '<p class="meta">How winners are picked: see <a href="' + esc(base) + 'history/">History</a>. Daily scores combine momentum, velocity, GitHub proof and cross-source presence (weights on that page). Boards are end-of-day snapshots.</p>'
+    + '<p class="meta">How winners are picked: see <a href="' + esc(base) + 'recap/">Recap</a>. Daily scores combine momentum, velocity, GitHub proof and cross-source presence (weights on that page). Boards are end-of-day snapshots.</p>'
     + "</main>"
     + siteFooter(ctx);
-  return pageShell({ title: `Monthly winners ${agg.yearMonth}`, ogDesc: `Daily winners and the top indie launches of ${agg.yearMonth} by sustained momentum.`, canonical: `${ctx.siteUrl}/history/month/${agg.yearMonth}.html`, body });
+  return pageShell({ title: `Monthly winners ${agg.yearMonth}`, ogDesc: `Daily winners and the top indie launches of ${agg.yearMonth} by sustained momentum.`, canonical: `${ctx.siteUrl}/recap/month/${agg.yearMonth}.html`, body });
 }
 
 function renderHistoryIndex(weeks, months, ctx) {
@@ -511,7 +510,7 @@ function renderHistoryIndex(weeks, months, ctx) {
   }).join("\n");
   const body = siteHeader(ctx)
     + "<main>"
-    + '<p class="eyebrow">History</p>'
+    + '<p class="eyebrow">Recap</p>'
     + "<h1>Last week &amp; last month, recapped.</h1>"
     + '<p class="meta">Who actually kept moving — daily winners rolled up into weekly and monthly honours, from the same frozen daily boards as the <a href="' + esc(base) + 'daily/">Daily archive</a>.</p>'
     + "<h2>Latest week</h2>" + weekTop
@@ -524,7 +523,7 @@ function renderHistoryIndex(weeks, months, ctx) {
     + "<h2>Archive — months</h2>" + (monthLinks || '<p class="meta">No months yet.</p>')
     + "</main>"
     + siteFooter(ctx);
-  return pageShell({ title: "History — weekly & monthly top movers", ogDesc: "Weekly recaps and monthly winners of Indie Launch Momentum, ranked by sustained daily momentum scores.", canonical: `${ctx.siteUrl}/history/`, body });
+  return pageShell({ title: "Recap — weekly & monthly top movers", ogDesc: "Weekly recaps and monthly winners of Indie Launch Momentum, ranked by sustained daily momentum scores.", canonical: `${ctx.siteUrl}/recap/`, body });
 }
 
 function buildAll(opt) {
@@ -569,19 +568,19 @@ function buildAll(opt) {
   });
   fs.writeFileSync(path.join(outDaily, "index.html"), renderDailyIndex(dates, { siteUrl, base: "../", summaries: summaries.map((x) => Object.assign({ date: x.date }, x.sum)) }));
 
-  // History pages (Plan 14): weekly recaps + monthly winners from frozen daily boards.
+  // Recap pages (Plan 14, renamed from History 2026-12-13): weekly recaps + monthly winners from frozen daily boards.
   const snaps = summaries.map(({ date, snap }) => ({ date, generatedAt: snap.generatedAt, raw: snap.raw || [] }));
   const weekMondays = [...new Set(snaps.map((s) => mondayOf(s.date)))].sort().reverse();
   const weeks = weekMondays.map((monday) => aggregateWeek(snaps, monday, addDays(monday, 6)));
   const monthKeys = [...new Set(snaps.map((s) => s.date.slice(0, 7)))].sort().reverse();
   const months = monthKeys.map((ym) => aggregateMonth(snaps, ym));
-  const outWeek = path.join(root, "history", "week");
-  const outMonth = path.join(root, "history", "month");
+  const outWeek = path.join(root, "recap", "week");
+  const outMonth = path.join(root, "recap", "month");
   fs.mkdirSync(outWeek, { recursive: true });
   fs.mkdirSync(outMonth, { recursive: true });
   weeks.forEach((agg) => fs.writeFileSync(path.join(outWeek, agg.startDate + ".html"), renderHistoryWeek(agg, { siteUrl, base: "../../", generatedAt })));
   months.forEach((agg) => fs.writeFileSync(path.join(outMonth, agg.yearMonth + ".html"), renderHistoryMonth(agg, { siteUrl, base: "../../", generatedAt })));
-  fs.writeFileSync(path.join(root, "history", "index.html"), renderHistoryIndex(weeks, months, { siteUrl, base: "../", generatedAt }));
+  fs.writeFileSync(path.join(root, "recap", "index.html"), renderHistoryIndex(weeks, months, { siteUrl, base: "../", generatedAt }));
 
   // Sitemap: homepage + daily index/days + launch pages.
   const urls = [
@@ -591,9 +590,9 @@ function buildAll(opt) {
     `<url><loc>${esc(siteUrl)}/about/</loc><lastmod>${esc(genDate)}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`,
   ];
   dates.forEach((d) => urls.push(`<url><loc>${esc(siteUrl)}/daily/${esc(d)}.html</loc><lastmod>${esc(d)}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>`));
-  urls.push(`<url><loc>${esc(siteUrl)}/history/</loc><lastmod>${esc(genDate)}</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>`);
-  weeks.forEach((agg) => urls.push(`<url><loc>${esc(siteUrl)}/history/week/${esc(agg.startDate)}.html</loc><lastmod>${esc(agg.endDate)}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>`));
-  months.forEach((agg) => urls.push(`<url><loc>${esc(siteUrl)}/history/month/${esc(agg.yearMonth)}.html</loc><lastmod>${esc(agg.days.length ? agg.days[agg.days.length - 1].date : genDate)}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>`));
+  urls.push(`<url><loc>${esc(siteUrl)}/recap/</loc><lastmod>${esc(genDate)}</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>`);
+  weeks.forEach((agg) => urls.push(`<url><loc>${esc(siteUrl)}/recap/week/${esc(agg.startDate)}.html</loc><lastmod>${esc(agg.endDate)}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>`));
+  months.forEach((agg) => urls.push(`<url><loc>${esc(siteUrl)}/recap/month/${esc(agg.yearMonth)}.html</loc><lastmod>${esc(agg.days.length ? agg.days[agg.days.length - 1].date : genDate)}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>`));
   slugs.forEach((s) => urls.push(`<url><loc>${esc(siteUrl)}/launch/${esc(s)}/</loc><lastmod>${esc(genDate)}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>`));
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`;
   fs.writeFileSync(path.join(root, "sitemap.xml"), sitemap);

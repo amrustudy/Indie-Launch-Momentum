@@ -101,7 +101,10 @@ assert.ok(monthHtml.includes("Bolt of the Month"), "month podium badge rendered"
 assert.ok(monthHtml.includes("Won 3 days"), "daily-winner repeat chip");
 const idxHtml = bs.renderHistoryIndex([aggW], [aggM], { siteUrl: "https://example.com/site", base: "../" });
 assert.ok(idxHtml.includes("How winners are picked"), "formula published on index");
-assert.ok(idxHtml.includes("history/"), "index renders");
+assert.ok(idxHtml.includes("/recap/"), "index renders at recap path");
+assert.ok(idxHtml.includes('href="../recap/"'), "header Recap link (About+Recap only)");
+assert.ok(!idxHtml.includes(">History</a>"), "no History label remains");
+assert.ok(weekHtml.includes('href="../../recap/"'), "week page header Recap link");
 console.log("ok history renderers");
 
 console.log("ALL HISTORY TESTS PASSED");
