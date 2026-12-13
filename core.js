@@ -349,6 +349,76 @@
     return { items: list.slice(0, n), shown: n, total: total, hasMore: n < total };
   }
 
+  /* Trends scoring (Plan 15): pure candidate ranking for /trends/.
+     GitHub TrendScore: 40% stars/day percentile + 30% stars +
+     15% forks + 15% recency (younger ranks higher), all percentiles
+     within the candidate pool (core percentile: ties share lowest rank).
+     Hugging Face TrendScore: 40% trendingScore + 25% downloads +
+     20% likes + 15% like-rate (likes/downloads). Returns top 10. */
+  function pctOf(values, v) {
+    var sorted = values.slice().sort(function (a, b) { return a - b; });
+    return percentile(sorted, v) * 100;
+  }
+  function round1(n) { return Math.round(n * 10) / 10; }
+
+  function scoreGithubTrends(candidates, now) {
+    var list = (candidates || []).filter(function (c) { return c && c.stars != null; }).map(function (c) {
+      var age = ageDaysOf(c.createdAt, now);
+      var ageDays = age == null ? 30 : Math.max(age, 1 / 24);
+      var out = Object.assign({}, c, { starsPerDay: round1(c.stars / ageDays) });
+      out._vel = c.stars / ageDays;
+      out._age = ageDays;
+      return out;
+    });
+    var vels = list.map(function (c) { return c._vel; });
+    var starVals = list.map(function (c) { return c.stars; });
+    var forkVals = list.map(function (c) { return c.forks || 0; });
+    var negAges = list.map(function (c) { return -c._age; });
+    return list.map(function (c) {
+      var parts = {
+        velocity: pctOf(vels, c._vel),
+        stars: pctOf(starVals, c.stars),
+        forks: pctOf(forkVals, c.forks || 0),
+        recency: pctOf(negAges, -c._age),
+      };
+      var out = Object.assign({}, c, {
+        trendScore: round1(0.4 * parts.velocity + 0.3 * parts.stars + 0.15 * parts.forks + 0.15 * parts.recency),
+        scoreParts: parts,
+      });
+      delete out._vel;
+      delete out._age;
+      return out;
+    }).sort(function (a, b) { return (b.trendScore - a.trendScore) || (b.stars - a.stars) || String(a.name).localeCompare(String(b.name)); })
+      .slice(0, 10);
+  }
+
+  function scoreHfTrends(candidates) {
+    var list = (candidates || []).filter(function (c) { return c && c.trendingScore != null; }).map(function (c) {
+      var out = Object.assign({}, c);
+      out._likeRate = c.downloads > 0 ? (c.likes || 0) / c.downloads : 0;
+      return out;
+    });
+    var trVals = list.map(function (c) { return c.trendingScore; });
+    var dlVals = list.map(function (c) { return c.downloads || 0; });
+    var lkVals = list.map(function (c) { return c.likes || 0; });
+    var lrVals = list.map(function (c) { return c._likeRate; });
+    return list.map(function (c) {
+      var parts = {
+        trending: pctOf(trVals, c.trendingScore),
+        downloads: pctOf(dlVals, c.downloads || 0),
+        likes: pctOf(lkVals, c.likes || 0),
+        likeRate: pctOf(lrVals, c._likeRate),
+      };
+      var out = Object.assign({}, c, {
+        trendScore: round1(0.4 * parts.trending + 0.25 * parts.downloads + 0.2 * parts.likes + 0.15 * parts.likeRate),
+        scoreParts: parts,
+      });
+      delete out._likeRate;
+      return out;
+    }).sort(function (a, b) { return (b.trendScore - a.trendScore) || (b.downloads - a.downloads) || String(a.name).localeCompare(String(b.name)); })
+      .slice(0, 10);
+  }
+
   var api = {
     BANDS: BANDS, band: band, percentile: percentile,
     ageDaysOf: ageDaysOf, ageHoursOf: ageHoursOf,
@@ -359,6 +429,7 @@
     pruneReceipts: pruneReceipts, RECEIPT_WINDOW_MS: RECEIPT_WINDOW_MS,
     paginateReceipts: paginateReceipts, RECEIPTS_PAGE: RECEIPTS_PAGE,
     accountAgeDays: accountAgeDays, ownerFlag: ownerFlag, safeHttpUrl: safeHttpUrl,
+    scoreGithubTrends: scoreGithubTrends, scoreHfTrends: scoreHfTrends,
     HIST_WRITE_MS: HIST_WRITE_MS, HIST_PACE_MS: HIST_PACE_MS, HIST_EXPIRE_MS: HIST_EXPIRE_MS,
   };
   if (typeof module !== "undefined" && module.exports) module.exports = api;

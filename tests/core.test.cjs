@@ -171,4 +171,30 @@ assert.strictEqual(pg.hasMore, false, "short list exhausts immediately");
 assert.strictEqual(core.paginateReceipts(null, 30).total, 0);
 console.log("ok paginateReceipts");
 
+// Plan 15 TrendScore: GitHub (velocity/stars/forks/recency percentiles)
+const tNow = Date.parse("2026-12-13T00:00:00Z");
+const ghCands = [
+  { name: "o/a", stars: 1000, forks: 100, createdAt: new Date(tNow - 10 * 864e5).toISOString() },
+  { name: "o/b", stars: 5000, forks: 500, createdAt: new Date(tNow - 30 * 864e5).toISOString() },
+  { name: "o/c", stars: 200, forks: 10, createdAt: new Date(tNow - 1 * 864e5).toISOString() },
+];
+const ghTop = core.scoreGithubTrends(ghCands, tNow);
+assert.deepStrictEqual(ghTop.map((x) => x.name), ["o/b", "o/c", "o/a"], "github trend order by composite");
+assert.strictEqual(ghTop[0].trendScore, 65); // .4*50 + .3*100 + .15*100 + .15*0
+assert.strictEqual(ghTop[2].trendScore, 30); // .4*0 + .3*50 + .15*50 + .15*50
+assert.strictEqual(ghTop[2].starsPerDay, 100);
+assert.ok(ghTop[0].scoreParts.velocity === 50 && ghTop[0].scoreParts.recency === 0);
+console.log("ok scoreGithubTrends");
+
+// Plan 15 TrendScore: Hugging Face (trending/downloads/likes/like-rate)
+const hfTop = core.scoreHfTrends([
+  { name: "a/x", trendingScore: 100, downloads: 1000, likes: 100 },
+  { name: "a/y", trendingScore: 50, downloads: 10000, likes: 500 },
+  { name: "a/z", trendingScore: 10, downloads: 100, likes: 5 },
+]);
+assert.deepStrictEqual(hfTop.map((x) => x.name), ["a/x", "a/y", "a/z"], "hf trend order by composite");
+assert.strictEqual(hfTop[0].trendScore, 77.5); // .4*100 + .25*50 + .2*50 + .15*100
+assert.strictEqual(hfTop[1].trendScore, 65);
+console.log("ok scoreHfTrends");
+
 console.log("ALL CORE TESTS PASSED");

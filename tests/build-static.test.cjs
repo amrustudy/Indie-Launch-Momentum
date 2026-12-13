@@ -61,4 +61,28 @@ assert.ok(idxHtml.includes("Top One"), "index top launch");
 assert.ok(idxHtml.includes("3 tracked"), "index counts");
 console.log("ok dailySummary + daily pages");
 
+// Plan 15 Trends page: About-style tabs (GitHub default), rich cards
+const trendsHtml = bs.renderTrendsPage({
+  generatedAt: "2026-12-13T00:00:00Z",
+  githubFetchedAt: "2026-12-13T00:00:00Z",
+  huggingfaceFetchedAt: "2026-12-13T00:00:00Z",
+  github: [
+    { name: "owner/repo", owner: "owner", repo: "repo", description: "A <b>trending</b> repo", url: "https://github.com/owner/repo", language: "TypeScript", topics: ["ai", "cli"], stars: 5000, forks: 500, starsPerDay: 166.7, trendScore: 65, newAccountFlag: "new-account:" },
+  ],
+  huggingface: [
+    { name: "org/model-x", author: "org", model: "model-x", pipeline: "text-generation", library: "transformers", tags: ["gguf", "license:apache-2.0", "region:us"], likes: 100, downloads: 1000, trendingScore: 2329, trendScore: 77.5, url: "https://huggingface.co/org/model-x" },
+  ],
+}, { siteUrl: "https://example.com/site", base: "../" });
+assert.ok(trendsHtml.includes('id="tab-github" aria-selected="true"'), "GitHub tab selected by default");
+assert.ok(trendsHtml.includes('id="panel-huggingface" role="tabpanel" aria-labelledby="tab-huggingface" hidden'), "HF panel hidden initially");
+assert.ok(trendsHtml.includes("https://opengraph.githubassets.com/1/owner/repo"), "GitHub card uses official OG preview image");
+assert.ok(trendsHtml.includes("TrendScore 65"), "trend score badge on GitHub card");
+assert.ok(trendsHtml.includes("New account — verify stars"), "owner-age flag chip shown");
+assert.ok(trendsHtml.includes("A &lt;b&gt;trending&lt;/b&gt; repo") && !trendsHtml.includes("<b>trending</b>"), "description escaped");
+assert.ok(trendsHtml.includes("View on Hugging Face"), "HF CTA present");
+assert.ok(!trendsHtml.includes("license:apache-2.0"), "internal HF tags filtered from chips");
+assert.ok(trendsHtml.includes("How TrendScore works"), "formula published");
+assert.ok(trendsHtml.includes('href="../recap/"'), "generated header links Recap");
+console.log("ok renderTrendsPage");
+
 console.log("ALL BUILD-STATIC TESTS PASSED");

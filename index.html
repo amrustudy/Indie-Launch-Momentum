@@ -251,6 +251,7 @@
       <button type="button" data-tab="hype"      class="tabbtn">Hype check</button>
       <button type="button" data-tab="news"     class="tabbtn">News</button>
       <button type="button" data-tab="receipts" class="tabbtn">Receipts</button>
+      <a href="trends/" class="tabbtn relative z-10 whitespace-nowrap rounded-full px-3.5 py-1.5 text-[13px] transition-colors text-[var(--muted)] hover:text-[var(--accent)]" aria-label="GitHub and Hugging Face trends">Trending</a>
     </nav>
     <div class="ml-auto hidden shrink-0 items-center gap-3.5 text-[11px] text-[var(--muted)] lg:flex" id="legend">
       <span class="band-breakout flex items-center gap-1.5"><i class="size-1.5 rounded-full" style="background:var(--band)"></i>Breakout &ge;90</span>
@@ -434,6 +435,7 @@
         <a class="underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--accent)] transition-colors" href="tools/">Tools</a>
         <a class="underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--accent)] transition-colors" href="daily/">Daily archive</a>
         <a class="underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--accent)] transition-colors" href="recap/">Recap</a>
+        <a class="underline decoration-[var(--line)] underline-offset-2 hover:text-[var(--accent)] transition-colors" href="trends/">Trending</a>
       </nav>
       <p class="mt-1.5 font-semibold text-[var(--text)]">What is climbing right now, measured honestly.</p>
       <p class="mt-1.5">Every launch is scored 0&ndash;100 by momentum per hour against today&rsquo;s other launches &mdash; votes and points next to real GitHub traction, refreshed every 10 minutes. Follow a topic above and matching launches highlight for you.</p>
@@ -699,7 +701,7 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-13T09:40:26.049Z","niche":"indie-l
   }
 
   function renderTabs() {
-    $$(".tabbtn").forEach(btn => {
+    $$(".tabbtn[data-tab]").forEach(btn => {
       const on = btn.dataset.tab === tab;
       btn.classList.toggle("text-[var(--text)]", on);
       btn.classList.toggle("font-semibold", on);
@@ -708,7 +710,7 @@ window.ILM_EMBEDDED = {"generatedAt":"2026-12-13T09:40:26.049Z","niche":"indie-l
     movePill();
   }
 
-  $$(".tabbtn").forEach(btn => {
+  $$(".tabbtn[data-tab]").forEach(btn => {
     btn.type = "button";
     btn.className += " relative z-10 whitespace-nowrap rounded-full px-3.5 py-1.5 text-[13px] transition-colors cursor-pointer";
     btn.addEventListener("click", () => { location.hash = "#" + btn.dataset.tab; });

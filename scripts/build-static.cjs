@@ -48,6 +48,10 @@ const CSS = ":root{--bg:#f7f7f5;--surface:#fff;--surface2:#f1f1ee;--line:#e5e5e1
   + "footer.site a{color:var(--muted)}footer.site a:hover{color:var(--accent)}footer.site a.lic{color:var(--muted)}footer.site a.lic:hover{color:var(--muted)}"
   + ".statgrid{display:flex;flex-wrap:wrap;gap:14px 26px;margin:16px 0}.statgrid .v{font-size:20px;font-weight:800;font-variant-numeric:tabular-nums}.statgrid .k{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}"
   + ".dcard{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:14px 18px;margin:12px 0;transition:transform .15s ease,border-color .15s ease}.dcard:hover{transform:translateY(-2px);border-color:var(--accent);box-shadow:var(--shadow)}"
+  + ".ttabs{display:inline-flex;flex-wrap:wrap;gap:4px;background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:4px;margin:14px 0 6px}"
+  + ".ttab{border:0;background:transparent;color:var(--muted);font:inherit;font-weight:700;font-size:13px;border-radius:999px;padding:7px 16px;cursor:pointer;transition:color .15s ease,background-color .15s ease}"
+  + ".ttab:hover{color:var(--accent)}"
+  + ".ttab[aria-selected=true]{background:var(--surface);color:var(--text);box-shadow:var(--shadow)}"
   + "@media (prefers-reduced-motion:reduce){*{transition:none!important}}";
 
 function pageShell(opt) {
@@ -92,7 +96,7 @@ function siteHeader(ctx) {
 function siteFooter(ctx) {
   const b = (ctx && ctx.base) || "../../";
   return '<footer class="site"><div class="wrap">'
-    + '<p><a href="' + b + 'about/">About</a> · <a href="' + b + 'tools/">Tools</a> · <a href="' + b + 'daily/">Daily archive</a> · <a href="' + b + 'recap/">Recap</a> · <a href="' + b + 'feeds/rss.xml">RSS</a> · code MIT · data <a class="lic" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Created with Love</p>'
+    + '<p><a href="' + b + 'about/">About</a> · <a href="' + b + 'tools/">Tools</a> · <a href="' + b + 'daily/">Daily archive</a> · <a href="' + b + 'recap/">Recap</a> · <a href="' + b + 'trends/">Trending</a> · <a href="' + b + 'feeds/rss.xml">RSS</a> · code MIT · data <a class="lic" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Created with Love</p>'
     + '<p>Indie Launch Momentum&rsquo;s own data files are licensed under CC BY 4.0: you can reuse them, including commercially, if you credit Indie Launch Momentum with a link.</p>'
     + '<p class="meta">Snapshot ' + esc(ctx.generatedAt || "") + " · Numbers as reported by each source when checked.</p>"
     + "</div></footer>";
@@ -526,6 +530,140 @@ function renderHistoryIndex(weeks, months, ctx) {
   return pageShell({ title: "Recap — weekly & monthly top movers", ogDesc: "Weekly recaps and monthly winners of Indie Launch Momentum, ranked by sustained daily momentum scores.", canonical: `${ctx.siteUrl}/recap/`, body });
 }
 
+/* ---- Plan 15 Trends page: GitHub + Hugging Face top-10 cards ---- */
+
+function trendHue(str) {
+  let h = 0;
+  const s = String(str || "");
+  for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
+  return h % 360;
+}
+
+function trendRing(rank) {
+  return rank === 1 ? "#f59e0b" : rank === 2 ? "#94a3b8" : rank === 3 ? "#b45309" : "var(--accent)";
+}
+
+function trendScoreBadge(score) {
+  return '<span style="position:absolute;top:10px;right:10px;background:rgba(12,10,8,.62);color:#fff;font-size:12px;font-weight:800;border-radius:999px;padding:4px 10px">TrendScore ' + esc(String(score)) + "</span>";
+}
+
+function trendTiles(pairs) {
+  const html = pairs.filter((t) => t && t[1] != null && t[1] !== "").map((t) =>
+    '<div style="min-width:96px"><div style="font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">' + esc(t[0]) + '</div><div style="font-size:14px;font-weight:600">' + esc(String(t[1])) + "</div></div>").join("");
+  return html ? '<div style="display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)">' + html + "</div>" : "";
+}
+
+function trendChips(items) {
+  if (!items || !items.length) return "";
+  return '<p style="margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px">' + items.map((t) => badgeChip(t, "var(--surface2)", "var(--muted)")).join("") + "</p>";
+}
+
+function trendCardShell(rank, imageHtml, eyebrow, titleHtml, descHtml, chipsHtml, tilesHtml, ctaHtml) {
+  return '<div class="dcard" style="padding:0;overflow:hidden;margin:0">'
+    + imageHtml
+    + '<div style="padding:16px 18px 18px"><div style="display:flex;gap:14px;align-items:flex-start">'
+    + rankMedallion(rank, trendRing(rank), false)
+    + '<div style="min-width:0;flex:1">'
+    + '<p style="margin:0;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)">' + eyebrow + "</p>"
+    + '<p style="margin:4px 0 0">' + titleHtml + "</p>"
+    + descHtml + chipsHtml + tilesHtml
+    + '<p style="margin:14px 0 0">' + ctaHtml + "</p>"
+    + "</div></div></div></div>";
+}
+
+function trendCardGh(it, rank, base) {
+  const src = core.safeHttpUrl(it.url, base + "trends/");
+  const hue = trendHue(it.language || it.name);
+  const og = "https://opengraph.githubassets.com/1/" + encodeURI(it.name || "");
+  const monogram = esc(String(it.owner || it.name || "?").charAt(0).toUpperCase());
+  const imageHtml = '<div style="position:relative;height:180px;overflow:hidden;background:linear-gradient(135deg,hsl(' + hue + ' 65% 42%),hsl(' + ((hue + 50) % 360) + ' 65% 30%))">'
+    + '<div aria-hidden="true" style="position:absolute;inset:0;display:grid;place-items:center;font-size:52px;font-weight:800;color:rgba(255,255,255,.75)">' + monogram + "</div>"
+    + '<img src="' + esc(og) + '" alt="" loading="lazy" onerror="this.remove()" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">'
+    + trendScoreBadge(it.trendScore) + "</div>";
+  const title = '<a href="' + esc(src) + '" target="_blank" rel="noopener" style="font-weight:700;font-size:16px;line-height:1.35">' + esc(it.name || it.title || "") + "</a>";
+  const desc = it.description ? '<p style="margin:6px 0 0;font-size:13.5px;line-height:1.5;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">' + esc(it.description) + "</p>" : "";
+  const flag = it.newAccountFlag ? " " + badgeChip("New account — verify stars", "var(--accent-soft)", "var(--text)") : "";
+  const tiles = trendTiles([
+    ["Stars", fmt(it.stars)],
+    ["Forks", fmt(it.forks)],
+    ["Stars/day", it.starsPerDay],
+  ]);
+  const cta = '<a href="' + esc(src) + '" target="_blank" rel="noopener" style="display:inline-block;background:var(--accent);color:#fff;font-weight:700;font-size:13px;text-decoration:none;border-radius:10px;padding:8px 14px">View on GitHub ↗</a>';
+  return trendCardShell(rank, imageHtml, esc(it.language || "GitHub") + flag, title, desc, trendChips((it.topics || []).slice(0, 3)), tiles, cta);
+}
+
+function trendCardHf(it, rank, base) {
+  const src = core.safeHttpUrl(it.url, base + "trends/");
+  const hue = trendHue(it.pipeline || it.name);
+  const monogram = esc(String(it.author || it.name || "?").slice(0, 2).toUpperCase());
+  const imageHtml = '<div style="position:relative;height:180px;overflow:hidden;background:linear-gradient(135deg,hsl(' + hue + ' 65% 42%),hsl(' + ((hue + 50) % 360) + ' 65% 30%))">'
+    + '<div aria-hidden="true" style="position:absolute;inset:0;display:grid;place-items:center;font-size:52px;font-weight:800;color:rgba(255,255,255,.85)">' + monogram + "</div>"
+    + '<span style="position:absolute;left:10px;bottom:10px;background:rgba(12,10,8,.62);color:#fff;font-size:11px;font-weight:700;border-radius:999px;padding:3px 10px">' + esc(it.pipeline || it.library || "model") + "</span>"
+    + trendScoreBadge(it.trendScore) + "</div>";
+  const title = '<a href="' + esc(src) + '" target="_blank" rel="noopener" style="font-weight:700;font-size:16px;line-height:1.35">' + esc(it.name || "") + "</a>";
+  const descText = [it.pipeline, it.library].filter(Boolean).join(" · ");
+  const desc = descText ? '<p style="margin:6px 0 0;font-size:13.5px;line-height:1.5;color:var(--muted)">' + esc(descText) + (it.author ? " by " + esc(it.author) : "") + "</p>" : "";
+  const skipTag = (t) => /^(license:|region:|arxiv:|base_model)/.test(t) || t === "endpoints_compatible";
+  const tiles = trendTiles([
+    ["Likes", fmt(it.likes)],
+    ["Downloads", fmt(it.downloads)],
+    ["Trending", it.trendingScore],
+  ]);
+  const cta = '<a href="' + esc(src) + '" target="_blank" rel="noopener" style="display:inline-block;background:var(--accent);color:#fff;font-weight:700;font-size:13px;text-decoration:none;border-radius:10px;padding:8px 14px">View on Hugging Face ↗</a>';
+  return trendCardShell(rank, imageHtml, esc(it.library || "Hugging Face"), title, desc, trendChips((it.tags || []).filter((t) => !skipTag(t)).slice(0, 3)), tiles, cta);
+}
+
+function renderTrendsPage(trends, ctx) {
+  const base = ctx.base || "../";
+  const gh = trends.github || [];
+  const hf = trends.huggingface || [];
+  const gridStyle = 'display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px';
+  const ghCards = gh.length ? '<div style="' + gridStyle + '">' + gh.map((it, i) => trendCardGh(it, i + 1, base)).join("\n") + "</div>" : '<p class="meta">No GitHub trending items right now — the next refresh lands within the hour.</p>';
+  const hfCards = hf.length ? '<div style="' + gridStyle + '">' + hf.map((it, i) => trendCardHf(it, i + 1, base)).join("\n") + "</div>" : '<p class="meta">No Hugging Face trending items right now — the next refresh lands within the hour.</p>';
+  const updated = [trends.githubFetchedAt ? "GitHub refreshed " + trends.githubFetchedAt : null, trends.huggingfaceFetchedAt ? "Hugging Face refreshed " + trends.huggingfaceFetchedAt : null].filter(Boolean).join(" · ");
+  const tabScript = `<script>
+(function () {
+  "use strict";
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  function activate(tab) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      document.getElementById(t.getAttribute("data-panel")).hidden = !on;
+    });
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener("click", function () { activate(t); });
+    t.addEventListener("keydown", function (e) {
+      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+      e.preventDefault();
+      var next = tabs[(i + (e.key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length];
+      activate(next); next.focus();
+    });
+  });
+  if (location.hash === "#huggingface") activate(document.getElementById("tab-huggingface"));
+})();
+</script>`;
+  const body = siteHeader(ctx)
+    + "<main>"
+    + '<p class="eyebrow">Trends</p>'
+    + "<h1>Trending on GitHub &amp; Hugging Face</h1>"
+    + '<p class="meta">The top 10 on each platform — not by raw stars or downloads alone, but re-ranked by our TrendScore (formula below). Candidates come from the official GitHub Search API and the Hugging Face Hub API.</p>'
+    + (updated ? '<p class="meta">' + esc(updated) + "</p>" : "")
+    + '<div class="ttabs" role="tablist" aria-label="Trending sources">'
+    + '<button type="button" class="ttab" role="tab" id="tab-github" aria-selected="true" aria-controls="panel-github" data-panel="panel-github">GitHub</button>'
+    + '<button type="button" class="ttab" role="tab" id="tab-huggingface" aria-selected="false" aria-controls="panel-huggingface" data-panel="panel-huggingface">Hugging Face</button>'
+    + "</div>"
+    + '<section id="panel-github" role="tabpanel" aria-labelledby="tab-github">' + ghCards + "</section>"
+    + '<section id="panel-huggingface" role="tabpanel" aria-labelledby="tab-huggingface" hidden>' + hfCards + "</section>"
+    + "<h2>How TrendScore works</h2>"
+    + '<p class="meta" style="line-height:1.7"><strong>GitHub</strong> (repos created in the last 30 days, 100+ stars, quality-filtered): <strong>40%</strong> stars-per-day velocity percentile, <strong>30%</strong> total stars, <strong>15%</strong> forks, <strong>15%</strong> recency — all percentiles within the candidate pool. Brand-new accounts driving extreme velocity get a visible flag, never silent hiding. <strong>Hugging Face</strong> (top 50 by the Hub&rsquo;s own trending rank): <strong>40%</strong> trending score, <strong>25%</strong> downloads, <strong>20%</strong> likes, <strong>15%</strong> like-rate (likes ÷ downloads). Only the top 10 per platform are shown.</p>'
+    + tabScript
+    + "</main>"
+    + siteFooter(ctx);
+  return pageShell({ title: "Trending — GitHub & Hugging Face", ogDesc: "The top GitHub repos and Hugging Face models right now, re-ranked by Indie Launch Momentum's TrendScore.", canonical: `${ctx.siteUrl}/trends/`, body });
+}
+
 function buildAll(opt) {
   opt = opt || {};
   const root = opt.root || path.join(__dirname, "..");
@@ -582,6 +720,17 @@ function buildAll(opt) {
   months.forEach((agg) => fs.writeFileSync(path.join(outMonth, agg.yearMonth + ".html"), renderHistoryMonth(agg, { siteUrl, base: "../../", generatedAt })));
   fs.writeFileSync(path.join(root, "recap", "index.html"), renderHistoryIndex(weeks, months, { siteUrl, base: "../", generatedAt }));
 
+  // Trends page (Plan 15) from the collector's data/trends.json, when present.
+  let trendsWritten = false;
+  try {
+    const trendsData = JSON.parse(fs.readFileSync(path.join(root, "data", "trends.json"), "utf8"));
+    if (trendsData && (((trendsData.github || []).length) || ((trendsData.huggingface || []).length))) {
+      fs.mkdirSync(path.join(root, "trends"), { recursive: true });
+      fs.writeFileSync(path.join(root, "trends", "index.html"), renderTrendsPage(trendsData, { siteUrl, base: "../", generatedAt }));
+      trendsWritten = true;
+    }
+  } catch (e) { /* trends collector has not run yet; page appears after its first run */ }
+
   // Sitemap: homepage + daily index/days + launch pages.
   const urls = [
     `<url><loc>${esc(siteUrl)}/</loc><lastmod>${esc(genDate)}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>`,
@@ -593,16 +742,17 @@ function buildAll(opt) {
   urls.push(`<url><loc>${esc(siteUrl)}/recap/</loc><lastmod>${esc(genDate)}</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>`);
   weeks.forEach((agg) => urls.push(`<url><loc>${esc(siteUrl)}/recap/week/${esc(agg.startDate)}.html</loc><lastmod>${esc(agg.endDate)}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>`));
   months.forEach((agg) => urls.push(`<url><loc>${esc(siteUrl)}/recap/month/${esc(agg.yearMonth)}.html</loc><lastmod>${esc(agg.days.length ? agg.days[agg.days.length - 1].date : genDate)}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>`));
+  if (trendsWritten) urls.push(`<url><loc>${esc(siteUrl)}/trends/</loc><lastmod>${esc(genDate)}</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>`);
   slugs.forEach((s) => urls.push(`<url><loc>${esc(siteUrl)}/launch/${esc(s)}/</loc><lastmod>${esc(genDate)}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>`));
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`;
   fs.writeFileSync(path.join(root, "sitemap.xml"), sitemap);
 
-  return { launches: slugs, dailies: dates, histories: weeks.length + months.length, sitemapUrls: urls.length, generatedAt };
+  return { launches: slugs, dailies: dates, histories: weeks.length + months.length, trends: trendsWritten ? 1 : 0, sitemapUrls: urls.length, generatedAt };
 }
 
 if (require.main === module) {
   const res = buildAll({});
-  console.log(`[build-static] launches=${res.launches.length} dailies=${res.dailies.length} histories=${res.histories} sitemapUrls=${res.sitemapUrls}`);
+  console.log(`[build-static] launches=${res.launches.length} dailies=${res.dailies.length} histories=${res.histories} trends=${res.trends} sitemapUrls=${res.sitemapUrls}`);
 }
 
-module.exports = { esc, slugify, launchSlug, fmt, pageShell, renderLaunchPage, renderDailyPage, renderDailyIndex, dailySummary, statStrip, dayNav, siteHeader, siteFooter, bandColor, scoredOf, buildAll, DEFAULT_SITE_URL, percentileOf, velocityOf, dayScores, mondayOf, addDays, fmtDay, WEEK_BADGES, weekBadge, MONTH_PODIUM_BADGES, aggregateWeek, aggregateMonth, renderHistoryWeek, renderHistoryMonth, renderHistoryIndex };
+module.exports = { esc, slugify, launchSlug, fmt, pageShell, renderLaunchPage, renderDailyPage, renderDailyIndex, dailySummary, statStrip, dayNav, siteHeader, siteFooter, bandColor, scoredOf, buildAll, DEFAULT_SITE_URL, percentileOf, velocityOf, dayScores, mondayOf, addDays, fmtDay, WEEK_BADGES, weekBadge, MONTH_PODIUM_BADGES, aggregateWeek, aggregateMonth, renderHistoryWeek, renderHistoryMonth, renderHistoryIndex, renderTrendsPage };

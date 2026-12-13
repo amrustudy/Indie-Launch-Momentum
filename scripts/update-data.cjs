@@ -80,6 +80,77 @@ function readJson(p, fallback) {
   try { return JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8")); } catch (e) { return fallback; }
 }
 
+/* Trends collectors (Plan 15): GitHub Search (official API, wider 30d
+   window than the board's 7d) + Hugging Face Hub API trending models.
+   Candidates are re-ranked by core TrendScore formulas; only the top 10
+   per section are published. HF fetch is gated to ~hourly; any failure
+   keeps the previous section (page never blanks). Demo mode: no network. */
+async function collectTrends(http, env, now) {
+  const prev = readJson("data/trends.json", null) || {};
+  const out = {
+    generatedAt: new Date(now).toISOString(),
+    github: prev.github || [],
+    huggingface: prev.huggingface || [],
+    githubFetchedAt: prev.githubFetchedAt || null,
+    huggingfaceFetchedAt: prev.huggingfaceFetchedAt || null,
+  };
+  if (DEMO) return out;
+  try {
+    const since = new Date(now - 30 * 864e5).toISOString().slice(0, 10);
+    const q = encodeURIComponent("created:>" + since + " stars:>100 forks:>10");
+    const headers = env.GITHUB_TOKEN ? { Authorization: "Bearer " + env.GITHUB_TOKEN } : {};
+    const j = await http.json("https://api.github.com/search/repositories?q=" + q + "&sort=stars&order=desc&per_page=50", { headers });
+    const cands = (j.items || []).filter((r) => core.githubQualityOk(r)).map((r) => ({
+      id: "gh:" + r.full_name.toLowerCase(),
+      name: r.full_name,
+      owner: r.owner && r.owner.login,
+      repo: String(r.full_name || "").split("/")[1] || r.full_name,
+      description: r.description || "",
+      url: r.html_url,
+      language: r.language || "",
+      topics: r.topics || [],
+      stars: r.stargazers_count,
+      forks: r.forks_count || 0,
+      createdAt: r.created_at,
+      newAccountFlag: core.ownerFlag(r, r.owner && r.owner.created_at, now),
+    }));
+    out.github = core.scoreGithubTrends(cands, now);
+    out.githubFetchedAt = new Date(now).toISOString();
+  } catch (e) {
+    console.warn("[trends] github failed, keeping previous section:", redact(e && e.message ? e.message : String(e), env));
+  }
+  await sleep(PAUSE_MS);
+  const hfAge = out.huggingfaceFetchedAt ? now - Date.parse(out.huggingfaceFetchedAt) : Infinity;
+  if (!(hfAge < 55 * 60 * 1000)) {
+    try {
+      const j = await http.json("https://huggingface.co/api/models?sort=trendingScore&direction=-1&limit=50");
+      const cands = (j || []).filter((m) => m && !m.private && (m.id || m.modelId)).map((m) => {
+        const id = m.id || m.modelId;
+        const slash = id.indexOf("/");
+        return {
+          id: "hf:" + id.toLowerCase(),
+          name: id,
+          author: slash > 0 ? id.slice(0, slash) : "",
+          model: slash > 0 ? id.slice(slash + 1) : id,
+          pipeline: m.pipeline_tag || "",
+          library: m.library_name || "",
+          tags: m.tags || [],
+          likes: m.likes || 0,
+          downloads: m.downloads || 0,
+          trendingScore: m.trendingScore || 0,
+          createdAt: m.createdAt || "",
+          url: "https://huggingface.co/" + id,
+        };
+      });
+      out.huggingface = core.scoreHfTrends(cands);
+      out.huggingfaceFetchedAt = new Date(now).toISOString();
+    } catch (e) {
+      console.warn("[trends] huggingface failed, keeping previous section:", redact(e && e.message ? e.message : String(e), env));
+    }
+  }
+  return out;
+}
+
 async function main() {
   const env = process.env;
   const http = makeHttp(env);
@@ -153,6 +224,7 @@ async function main() {
   const built = core.build(raw, { now, histPrev: sameVersion ? (prev.hist || {}) : {} });
   const prevReceipts = readJson("data/receipts.json", []);
   const receipts = core.mergeReceipts(prevReceipts, built.raw, now);
+  const trends = await collectTrends(http, env, now);
   const scored = built.raw.filter((i) => i.scored !== false);
 
   // Public payload is sanitized (Plan 2): no per-source auth/docs/error
@@ -175,6 +247,7 @@ async function main() {
   fs.writeFileSync(path.join(ROOT, "data/latest.json"), json);
   fs.writeFileSync(path.join(ROOT, "data/latest.jsonp.js"), "window.ILM_DATA=" + json + ";\n");
   fs.writeFileSync(path.join(ROOT, "data/receipts.json"), JSON.stringify(receipts, null, 2) + "\n");
+  fs.writeFileSync(path.join(ROOT, "data/trends.json"), JSON.stringify(trends, null, 2) + "\n");
   const day = nowIso.slice(0, 10);
   fs.mkdirSync(path.join(ROOT, "data/daily"), { recursive: true });
   fs.writeFileSync(path.join(ROOT, `data/daily/${day}.json`), json);
