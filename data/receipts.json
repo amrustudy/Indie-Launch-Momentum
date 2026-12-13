@@ -2938,6 +2938,15 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "hn:50870672",
+    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-12",
+    "momentum": 88,
+    "lastPeak": "2026-12-13"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -3227,15 +3236,6 @@
     "title": "ACE-Music/ACE-Music-V1-Flash — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
     "source": "github_new",
-    "firstPeak": "2026-12-12",
-    "momentum": 87,
-    "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "hn:50870672",
-    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-    "url": "https://math.mit.edu/~drew/erh/",
-    "source": "hn_front",
     "firstPeak": "2026-12-12",
     "momentum": 87,
     "lastPeak": "2026-12-13"
