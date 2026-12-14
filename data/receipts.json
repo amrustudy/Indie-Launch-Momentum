@@ -1820,6 +1820,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5265083",
+    "title": "GitHub Actions: Automate Your Workflow",
+    "url": "https://dev.to/izmroen/github-actions-automate-your-workflow-1co4",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -5202,6 +5210,14 @@
     "title": "Swapping on TRON Before the New Year? Here's an Extra 2.5% for You",
     "url": "https://dev.to/coinmarket_news/swapping-on-tron-before-the-new-year-heres-an-extra-25-for-you-50c3",
     "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50893915",
+    "title": "Show HN: Cat Home Simulator",
+    "url": "https://dthree.github.io/cat-home-simulator/",
+    "source": "hn_show",
     "firstPeak": "2026-12-14",
     "momentum": 88
   },
