@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T17:55:39.832Z",
+  "generatedAt": "2026-12-14T18:05:39.707Z",
   "github": [
     {
       "id": "gh:tiann/idroid",
@@ -14,11 +14,11 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 12791,
-      "forks": 1384,
+      "stars": 12799,
+      "forks": 1385,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 2455,
+      "starsPerDay": 2453.2,
       "trendScore": 95.4,
       "scoreParts": {
         "velocity": 100,
@@ -45,11 +45,11 @@
         "rust",
         "step"
       ],
-      "stars": 25857,
-      "forks": 2010,
+      "stars": 25867,
+      "forks": 2011,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2156.4,
+      "starsPerDay": 2156,
       "trendScore": 94.3,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -67,11 +67,11 @@
       "url": "https://github.com/larpcity/larp",
       "language": "HLSL",
       "topics": [],
-      "stars": 16927,
-      "forks": 2673,
+      "stars": 16928,
+      "forks": 2674,
       "createdAt": "2026-12-05T11:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 1823.6,
+      "starsPerDay": 1822.3,
       "trendScore": 94.1,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -89,11 +89,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 9547,
-      "forks": 982,
+      "stars": 9567,
+      "forks": 983,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1214.1,
+      "starsPerDay": 1215.6,
       "trendScore": 87.9,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -125,11 +125,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 6601,
+      "stars": 6602,
       "forks": 676,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1624.8,
+      "starsPerDay": 1622.3,
       "trendScore": 81.6,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -162,7 +162,7 @@
       "forks": 691,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 858.7,
+      "starsPerDay": 858,
       "trendScore": 79.7,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -189,11 +189,11 @@
         "rust",
         "vulkan"
       ],
-      "stars": 8701,
+      "stars": 8703,
       "forks": 1093,
       "createdAt": "2026-11-27T20:42:34Z",
       "newAccountFlag": null,
-      "starsPerDay": 515.3,
+      "starsPerDay": 515.2,
       "trendScore": 76.2,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -232,11 +232,11 @@
         "rust",
         "typescript"
       ],
-      "stars": 16713,
+      "stars": 16714,
       "forks": 1419,
       "createdAt": "2026-11-16T12:10:36Z",
       "newAccountFlag": null,
-      "starsPerDay": 591.8,
+      "starsPerDay": 591.7,
       "trendScore": 74.4,
       "scoreParts": {
         "velocity": 79.59183673469387,
@@ -254,11 +254,11 @@
       "url": "https://github.com/mxhm11cr/WSM",
       "language": "C++",
       "topics": [],
-      "stars": 7427,
-      "forks": 480,
+      "stars": 7428,
+      "forks": 479,
       "createdAt": "2026-12-02T08:36:55Z",
       "newAccountFlag": null,
-      "starsPerDay": 599.5,
+      "starsPerDay": 599.3,
       "trendScore": 72.4,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -291,11 +291,11 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 8041,
-      "forks": 1201,
+      "stars": 8047,
+      "forks": 1202,
       "createdAt": "2026-11-25T07:28:51Z",
       "newAccountFlag": null,
-      "starsPerDay": 413.7,
+      "starsPerDay": 413.9,
       "trendScore": 71.5,
       "scoreParts": {
         "velocity": 69.38775510204081,
@@ -676,6 +676,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-14T17:55:39.832Z",
+  "githubFetchedAt": "2026-12-14T18:05:39.707Z",
   "huggingfaceFetchedAt": "2026-12-14T17:45:36.331Z"
 }
