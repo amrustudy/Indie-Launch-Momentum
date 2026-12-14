@@ -3240,7 +3240,8 @@
     "url": "https://api-docs.deepseek.com/zh-cn/updates/",
     "source": "hn_front",
     "firstPeak": "2026-12-14",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-14"
   },
   {
     "id": "hn:50822944",
@@ -6635,5 +6636,13 @@
     "firstPeak": "2026-12-14",
     "momentum": 85,
     "lastPeak": "2026-12-14"
+  },
+  {
+    "id": "hn:50889337",
+    "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+    "url": "https://github.com/skillland-io/skill-validator",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 85
   }
 ]
