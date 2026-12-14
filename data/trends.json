@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T06:53:40.574Z",
+  "generatedAt": "2026-12-14T07:03:40.839Z",
   "github": [
     {
       "id": "gh:tiann/idroid",
@@ -14,11 +14,11 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 11971,
+      "stars": 11983,
       "forks": 1294,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 2519.9,
+      "starsPerDay": 2518.8,
       "trendScore": 95.7,
       "scoreParts": {
         "velocity": 100,
@@ -45,11 +45,11 @@
         "rust",
         "step"
       ],
-      "stars": 24376,
-      "forks": 1905,
+      "stars": 24409,
+      "forks": 1908,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2114,
+      "starsPerDay": 2115.6,
       "trendScore": 94.6,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -67,11 +67,11 @@
       "url": "https://github.com/larpcity/larp",
       "language": "HLSL",
       "topics": [],
-      "stars": 16805,
-      "forks": 2665,
+      "stars": 16806,
+      "forks": 2666,
       "createdAt": "2026-12-05T11:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 1904.8,
+      "starsPerDay": 1903.4,
       "trendScore": 94.4,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -89,11 +89,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 8644,
-      "forks": 876,
+      "stars": 8656,
+      "forks": 879,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1167.6,
+      "starsPerDay": 1168.1,
       "trendScore": 87.2,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -125,11 +125,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 6379,
-      "forks": 650,
+      "stars": 6382,
+      "forks": 651,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1770.5,
+      "starsPerDay": 1767.9,
       "trendScore": 81.3,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -159,10 +159,10 @@
         "rl-environment"
       ],
       "stars": 7156,
-      "forks": 677,
+      "forks": 678,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 886.7,
+      "starsPerDay": 886,
       "trendScore": 81.2,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -180,11 +180,11 @@
       "url": "https://github.com/nvdriver/nvdriver",
       "language": "Rust",
       "topics": [],
-      "stars": 8636,
+      "stars": 8638,
       "forks": 1078,
       "createdAt": "2026-11-27T20:42:34Z",
       "newAccountFlag": null,
-      "starsPerDay": 525.8,
+      "starsPerDay": 525.7,
       "trendScore": 76.5,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -223,11 +223,11 @@
         "rust",
         "typescript"
       ],
-      "stars": 16600,
+      "stars": 16602,
       "forks": 1415,
       "createdAt": "2026-11-16T12:10:36Z",
       "newAccountFlag": null,
-      "starsPerDay": 597.6,
+      "starsPerDay": 597.5,
       "trendScore": 74.7,
       "scoreParts": {
         "velocity": 79.59183673469387,
@@ -249,7 +249,7 @@
       "forks": 474,
       "createdAt": "2026-12-02T08:36:55Z",
       "newAccountFlag": null,
-      "starsPerDay": 616.9,
+      "starsPerDay": 616.6,
       "trendScore": 74,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -274,7 +274,7 @@
       "forks": 675,
       "createdAt": "2026-12-08T10:52:45Z",
       "newAccountFlag": null,
-      "starsPerDay": 777.2,
+      "starsPerDay": 776.2,
       "trendScore": 71,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -663,6 +663,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-14T06:53:40.574Z",
+  "githubFetchedAt": "2026-12-14T07:03:40.839Z",
   "huggingfaceFetchedAt": "2026-12-14T06:43:38.220Z"
 }

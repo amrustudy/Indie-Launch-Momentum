@@ -1523,6 +1523,14 @@
     "momentum": 91
   },
   {
+    "id": "hn:50886364",
+    "title": "Show HN: Compile a local AI model into one native executable",
+    "url": "https://github.com/p10node/aot-llm",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -4495,6 +4503,14 @@
     "firstPeak": "2026-12-14",
     "momentum": 88,
     "lastPeak": "2026-12-14"
+  },
+  {
+    "id": "hn:50886001",
+    "title": "Instagram, WhatsApp, Muse, and other Meta products down",
+    "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-14",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
