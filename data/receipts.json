@@ -1795,6 +1795,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5256588",
+    "title": "I traced a docs agent with Sentry. It showed my bill 3.8x too high, and the cause was one missing field",
+    "url": "https://dev.to/anishisbusy/i-traced-a-docs-agent-with-sentry-it-showed-my-bill-38x-too-high-and-the-cause-was-one-missing-1c8d",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -3394,6 +3402,14 @@
     "firstPeak": "2026-12-14",
     "momentum": 90,
     "lastPeak": "2026-12-14"
+  },
+  {
+    "id": "hn:50893397",
+    "title": "Show HN: Grad – open-source post-training stack for developers",
+    "url": "https://github.com/gradiated/grad",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -5145,7 +5161,8 @@
     "url": "https://github.com/runtypelabs/rsim",
     "source": "hn_show",
     "firstPeak": "2026-12-14",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-14"
   },
   {
     "id": "hn:50825398",
@@ -6484,6 +6501,15 @@
     "lastPeak": "2026-12-14"
   },
   {
+    "id": "hn:50893168",
+    "title": "Show HN: Substrate, have your testers talk to your local agent",
+    "url": "https://substrate.gliph.sh",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 86,
+    "lastPeak": "2026-12-14"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -6898,14 +6924,6 @@
     "title": "Service Degradation on Microsoft 365",
     "url": "https://status.cloud.microsoft/#2026-12-14",
     "source": "hn_front",
-    "firstPeak": "2026-12-14",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50893168",
-    "title": "Show HN: Substrate, have your testers talk to your local agent",
-    "url": "https://substrate.gliph.sh",
-    "source": "hn_show",
     "firstPeak": "2026-12-14",
     "momentum": 85
   }
