@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:46:13.806Z",
+  "generatedAt": "2026-12-14T21:56:16.919Z",
   "github": [
     {
       "id": "gh:tiann/idroid",
@@ -14,11 +14,11 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 12903,
-      "forks": 1402,
+      "stars": 12908,
+      "forks": 1403,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 2402.6,
+      "starsPerDay": 2400.5,
       "trendScore": 95.4,
       "scoreParts": {
         "velocity": 100,
@@ -45,11 +45,11 @@
         "rust",
         "step"
       ],
-      "stars": 26044,
-      "forks": 2027,
+      "stars": 26049,
+      "forks": 2028,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2143.4,
+      "starsPerDay": 2142.6,
       "trendScore": 94.6,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -67,11 +67,11 @@
       "url": "https://github.com/larpcity/larp",
       "language": "HLSL",
       "topics": [],
-      "stars": 16961,
+      "stars": 16962,
       "forks": 2683,
       "createdAt": "2026-12-05T11:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 1796.3,
+      "starsPerDay": 1795.1,
       "trendScore": 94.1,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -89,11 +89,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 9822,
-      "forks": 1027,
+      "stars": 9832,
+      "forks": 1028,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1224.2,
+      "starsPerDay": 1224.4,
       "trendScore": 87.9,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -129,7 +129,7 @@
       "forks": 678,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1568.6,
+      "starsPerDay": 1566.1,
       "trendScore": 81.6,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -162,7 +162,7 @@
       "forks": 693,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 846.4,
+      "starsPerDay": 845.7,
       "trendScore": 79.7,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -189,11 +189,11 @@
         "rust",
         "vulkan"
       ],
-      "stars": 8723,
+      "stars": 8724,
       "forks": 1094,
       "createdAt": "2026-11-27T20:42:34Z",
       "newAccountFlag": null,
-      "starsPerDay": 511.8,
+      "starsPerDay": 511.6,
       "trendScore": 76.2,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -232,11 +232,11 @@
         "rust",
         "typescript"
       ],
-      "stars": 16744,
+      "stars": 16745,
       "forks": 1423,
       "createdAt": "2026-11-16T12:10:36Z",
       "newAccountFlag": null,
-      "starsPerDay": 589.6,
+      "starsPerDay": 589.5,
       "trendScore": 74.4,
       "scoreParts": {
         "velocity": 79.59183673469387,
@@ -254,11 +254,11 @@
       "url": "https://github.com/mxhm11cr/WSM",
       "language": "C++",
       "topics": [],
-      "stars": 7444,
+      "stars": 7445,
       "forks": 480,
       "createdAt": "2026-12-02T08:36:55Z",
       "newAccountFlag": null,
-      "starsPerDay": 593.2,
+      "starsPerDay": 593,
       "trendScore": 72.4,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -268,33 +268,40 @@
       }
     },
     {
-      "id": "gh:microsoft/freehand",
-      "name": "microsoft/FreeHand",
-      "owner": "microsoft",
-      "repo": "FreeHand",
-      "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
-      "url": "https://github.com/microsoft/FreeHand",
+      "id": "gh:gary23w/f-ck_data_brokers",
+      "name": "gary23w/f-ck_data_brokers",
+      "owner": "gary23w",
+      "repo": "f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
       "language": "Python",
       "topics": [
-        "agent-harness",
-        "agentopt",
-        "ai-agents",
+        "ccpa",
         "cli",
-        "coding-agent",
-        "llm-agents",
-        "terminal-agent"
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd",
+        "mcp",
+        "mcp-server",
+        "opt-out",
+        "personal-data",
+        "pipeda",
+        "privacy",
+        "privacy-tools",
+        "python"
       ],
-      "stars": 11768,
-      "forks": 928,
-      "createdAt": "2026-11-17T09:07:41Z",
+      "stars": 7777,
+      "forks": 635,
+      "createdAt": "2026-11-26T17:53:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 427.5,
+      "starsPerDay": 428,
       "trendScore": 70.2,
       "scoreParts": {
         "velocity": 71.42857142857143,
-        "stars": 91.83673469387756,
-        "forks": 75.51020408163265,
-        "recency": 18.367346938775512
+        "stars": 77.55102040816327,
+        "forks": 65.3061224489796,
+        "recency": 57.14285714285714
       }
     }
   ],
@@ -669,6 +676,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-14T21:46:13.806Z",
+  "githubFetchedAt": "2026-12-14T21:56:16.919Z",
   "huggingfaceFetchedAt": "2026-12-14T21:46:13.806Z"
 }
