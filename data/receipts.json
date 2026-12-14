@@ -1572,6 +1572,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5212848",
+    "title": "Immutable AMIs with Packer: build, sign and promote a multi-region golden image",
+    "url": "https://dev.to/florient_4262fab5463a691/immutable-amis-with-packer-build-sign-and-promote-a-multi-region-golden-image-214j",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -5858,7 +5866,8 @@
     "url": "https://github.com/Misakago/banana-live2d-studio",
     "source": "github_new",
     "firstPeak": "2026-12-14",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-14"
   },
   {
     "id": "hn:50831767",
