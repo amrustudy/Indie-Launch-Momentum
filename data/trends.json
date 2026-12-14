@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:15:04.636Z",
+  "generatedAt": "2026-12-14T14:24:59.756Z",
   "github": [
     {
       "id": "gh:tiann/idroid",
@@ -14,11 +14,11 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 12564,
+      "stars": 12576,
       "forks": 1366,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 2484.5,
+      "starsPerDay": 2483.5,
       "trendScore": 95.4,
       "scoreParts": {
         "velocity": 100,
@@ -45,11 +45,11 @@
         "rust",
         "step"
       ],
-      "stars": 25439,
-      "forks": 1976,
+      "stars": 25459,
+      "forks": 1979,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2149,
+      "starsPerDay": 2149.5,
       "trendScore": 94.3,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -67,11 +67,11 @@
       "url": "https://github.com/larpcity/larp",
       "language": "HLSL",
       "topics": [],
-      "stars": 16886,
-      "forks": 2674,
+      "stars": 16888,
+      "forks": 2673,
       "createdAt": "2026-12-05T11:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 1849.7,
+      "starsPerDay": 1848.5,
       "trendScore": 94.1,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -89,11 +89,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 9181,
-      "forks": 940,
+      "stars": 9192,
+      "forks": 943,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1190.8,
+      "starsPerDay": 1191.2,
       "trendScore": 87.2,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -125,11 +125,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 6551,
+      "stars": 6552,
       "forks": 673,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1675.7,
+      "starsPerDay": 1673,
       "trendScore": 81.6,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -158,7 +158,7 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 7268,
+      "stars": 7274,
       "forks": 688,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
@@ -189,11 +189,11 @@
         "rust",
         "vulkan"
       ],
-      "stars": 8674,
-      "forks": 1089,
+      "stars": 8675,
+      "forks": 1090,
       "createdAt": "2026-11-27T20:42:34Z",
       "newAccountFlag": null,
-      "starsPerDay": 518.4,
+      "starsPerDay": 518.3,
       "trendScore": 76.2,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -232,11 +232,11 @@
         "rust",
         "typescript"
       ],
-      "stars": 16663,
+      "stars": 16666,
       "forks": 1417,
       "createdAt": "2026-11-16T12:10:36Z",
       "newAccountFlag": null,
-      "starsPerDay": 593.3,
+      "starsPerDay": 593.2,
       "trendScore": 74.4,
       "scoreParts": {
         "velocity": 79.59183673469387,
@@ -255,10 +255,10 @@
       "language": "C++",
       "topics": [],
       "stars": 7407,
-      "forks": 478,
+      "forks": 479,
       "createdAt": "2026-12-02T08:36:55Z",
       "newAccountFlag": null,
-      "starsPerDay": 605.4,
+      "starsPerDay": 605.1,
       "trendScore": 73.7,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -291,11 +291,11 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 7919,
-      "forks": 1192,
+      "stars": 7924,
+      "forks": 1193,
       "createdAt": "2026-11-25T07:28:51Z",
       "newAccountFlag": null,
-      "starsPerDay": 410.7,
+      "starsPerDay": 410.8,
       "trendScore": 71.5,
       "scoreParts": {
         "velocity": 69.38775510204081,
@@ -690,6 +690,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-14T14:15:04.636Z",
+  "githubFetchedAt": "2026-12-14T14:24:59.756Z",
   "huggingfaceFetchedAt": "2026-12-14T13:44:50.593Z"
 }
