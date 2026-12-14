@@ -2923,6 +2923,14 @@
     "lastPeak": "2026-12-14"
   },
   {
+    "id": "hn:50885757",
+    "title": "Show HN: AI Slop Machine, a satirical browser clicker game",
+    "url": "https://ai-slop-machine.pages.dev/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -3649,6 +3657,30 @@
     "firstPeak": "2026-12-14",
     "momentum": 89,
     "lastPeak": "2026-12-14"
+  },
+  {
+    "id": "devto:5259284",
+    "title": "Why Relationships between Data Matter More than the Data Itself.",
+    "url": "https://dev.to/aayush_rane_22fcacbae54e0/why-relationships-between-data-matter-more-than-the-data-itself-3hfe",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5259283",
+    "title": "Diwan: Our Coding Agents at Work in History's Houses of Learning",
+    "url": "https://dev.to/jservodotcom/diwan-our-coding-agents-at-work-in-historys-houses-of-learning-4731",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5259269",
+    "title": "IT Manpower Recruitment & Consulting Services in India – Hire Skilled IT Engineers & Technical Professionals | Care Infotech",
+    "url": "https://dev.to/ayan_careinfotech_302a28/it-manpower-recruitment-consulting-services-in-india-hire-skilled-it-engineers-technical-20pp",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
