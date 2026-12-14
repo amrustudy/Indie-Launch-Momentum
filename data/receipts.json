@@ -1836,6 +1836,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5088617",
+    "title": "How many tokens does an MCP server add to every request? I measured it",
+    "url": "https://dev.to/alkhatibdev/how-many-tokens-does-an-mcp-server-add-to-every-request-i-measured-it-2hmo",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -5673,6 +5681,14 @@
     "title": "I asked an AI to draw a watershed",
     "url": "https://dev.to/eportto/i-asked-an-ai-to-draw-a-watershed-3dld",
     "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 87
+  },
+  {
+    "id": "hn:50894458",
+    "title": "Permission received from Arm to keep running this site",
+    "url": "https://arm.jonpalmisc.com/?date=20261214",
+    "source": "hn_front",
     "firstPeak": "2026-12-14",
     "momentum": 87
   },
