@@ -1458,6 +1458,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5258317",
+    "title": "7 AI Memory Projects on GitHub—and What Each Is Built For",
+    "url": "https://dev.to/memorax_ai/7-ai-memory-projects-on-github-and-what-each-is-built-for-25o2",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -5895,5 +5903,13 @@
     "firstPeak": "2026-12-14",
     "momentum": 85,
     "lastPeak": "2026-12-14"
+  },
+  {
+    "id": "hn:50883914",
+    "title": "Young viewers are rapidly losing interest in AI-made content",
+    "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-14",
+    "momentum": 85
   }
 ]
