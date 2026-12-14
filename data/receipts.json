@@ -1621,6 +1621,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5262160",
+    "title": "Who's Calling? Passing User Identity to Your AI Agent",
+    "url": "https://dev.to/max4nhost/whos-calling-passing-user-identity-to-your-ai-agent-4e5j",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -3115,6 +3123,14 @@
     "lastPeak": "2026-12-14"
   },
   {
+    "id": "hn:50888478",
+    "title": "Show HN: Claude Code that calls you, with local speech and no API key",
+    "url": "https://github.com/Aayush-683/yap-fc",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -3920,6 +3936,22 @@
     "id": "devto:5221197",
     "title": "OpenShift Routes: edge, reencrypt or passthrough, choosing without breaking your TLS termination",
     "url": "https://dev.to/florient_4262fab5463a691/openshift-routes-edge-reencrypt-or-passthrough-choosing-without-breaking-your-tls-termination-2l1p",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5260027",
+    "title": "Writing Apache Iceberg Tables with AWS Glue: Catalog Options and MERGE Patterns",
+    "url": "https://dev.to/aniketsoni/writing-apache-iceberg-tables-with-aws-glue-catalog-options-and-merge-patterns-4fe3",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5262256",
+    "title": "How Biometric Attendance Systems Work (and How to Process Their Data with Python)",
+    "url": "https://dev.to/kingsecurity/how-biometric-attendance-systems-work-and-how-to-process-their-data-with-python-5ah",
     "source": "devto_launches",
     "firstPeak": "2026-12-14",
     "momentum": 89
