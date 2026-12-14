@@ -3249,7 +3249,8 @@
     "url": "https://wallofdecks.com",
     "source": "hn_show",
     "firstPeak": "2026-12-14",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-14"
   },
   {
     "id": "hn:50822944",
@@ -4927,6 +4928,24 @@
     "momentum": 88
   },
   {
+    "id": "hn:50889025",
+    "title": "Show HN: Kaze-Katana – Wireless control for your Boss Katana amps",
+    "url": "https://github.com/narioinc/kaze-katana",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 88,
+    "lastPeak": "2026-12-14"
+  },
+  {
+    "id": "hn:50889337",
+    "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+    "url": "https://github.com/skillland-io/skill-validator",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 88,
+    "lastPeak": "2026-12-14"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -6218,27 +6237,9 @@
     "lastPeak": "2026-12-14"
   },
   {
-    "id": "hn:50889025",
-    "title": "Show HN: Kaze-Katana – Wireless control for your Boss Katana amps",
-    "url": "https://github.com/narioinc/kaze-katana",
-    "source": "hn_show",
-    "firstPeak": "2026-12-14",
-    "momentum": 86,
-    "lastPeak": "2026-12-14"
-  },
-  {
     "id": "hn:50888861",
     "title": "Show HN: Compare your take-home salary across all 50 US states",
     "url": "https://www.infocaptor.com/calculators/take-home-pay-by-state",
-    "source": "hn_show",
-    "firstPeak": "2026-12-14",
-    "momentum": 86,
-    "lastPeak": "2026-12-14"
-  },
-  {
-    "id": "hn:50889337",
-    "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
-    "url": "https://github.com/skillland-io/skill-validator",
     "source": "hn_show",
     "firstPeak": "2026-12-14",
     "momentum": 86,
