@@ -1852,6 +1852,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5265372",
+    "title": "How we connect customer feature requests to Linear without losing touch with users",
+    "url": "https://dev.to/shayy/how-we-connect-customer-feature-requests-to-linear-without-losing-touch-with-users-4pih",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -3453,6 +3461,15 @@
     "lastPeak": "2026-12-14"
   },
   {
+    "id": "hn:50893915",
+    "title": "Show HN: Cat Home Simulator",
+    "url": "https://dthree.github.io/cat-home-simulator/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 90,
+    "lastPeak": "2026-12-14"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -4331,15 +4348,6 @@
     "id": "hn:50891276",
     "title": "Show HN: Penultimate, a FOSS note-taking app",
     "url": "https://github.com/Mischou01/penultimate",
-    "source": "hn_show",
-    "firstPeak": "2026-12-14",
-    "momentum": 89,
-    "lastPeak": "2026-12-14"
-  },
-  {
-    "id": "hn:50893915",
-    "title": "Show HN: Cat Home Simulator",
-    "url": "https://dthree.github.io/cat-home-simulator/",
     "source": "hn_show",
     "firstPeak": "2026-12-14",
     "momentum": 89,
@@ -5256,6 +5264,15 @@
     "lastPeak": "2026-12-14"
   },
   {
+    "id": "hn:50894283",
+    "title": "Show HN: GetChatChat – a small social site where your profile is yours",
+    "url": "https://getchatchat.com/login",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 88,
+    "lastPeak": "2026-12-14"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -5700,6 +5717,15 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-14",
     "momentum": 87
+  },
+  {
+    "id": "hn:50894035",
+    "title": "Show HN: AidenBar – Native macOS menu bar app for the Fellow Aiden coffee maker",
+    "url": "https://github.com/PPACI/aiden-bar",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 87,
+    "lastPeak": "2026-12-14"
   },
   {
     "id": "hn:50825217",
@@ -6609,6 +6635,55 @@
     "lastPeak": "2026-12-14"
   },
   {
+    "id": "hn:50893960",
+    "title": "Show HN: Homebrew 16-bit computer with its own assembly language and emulator",
+    "url": "https://github.com/cc40-dev/nova16",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 86,
+    "lastPeak": "2026-12-14"
+  },
+  {
+    "id": "devto:5265378",
+    "title": "A Crypto Risk Score Is Not a Decision: Designing Better AML Workflows",
+    "url": "https://dev.to/coinmarket_pro/a-crypto-risk-score-is-not-a-decision-designing-better-aml-workflows-18oe",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 86
+  },
+  {
+    "id": "devto:5265370",
+    "title": "Your USDT Looks Fine. But Do You Know Where It Came From?",
+    "url": "https://dev.to/tronscan_pro/your-usdt-looks-fine-but-do-you-know-where-it-came-from-4hao",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 86
+  },
+  {
+    "id": "devto:5265355",
+    "title": "A Wallet Score Is Not a Verdict: How to Read TRON Risk Signals Like an Engineer",
+    "url": "https://dev.to/telegraph_news/a-wallet-score-is-not-a-verdict-how-to-read-tron-risk-signals-like-an-engineer-562p",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 86
+  },
+  {
+    "id": "devto:5265353",
+    "title": "The Crypto Risk You Inherit: Why a Wallet’s History Matters Before You Send USDT",
+    "url": "https://dev.to/coindesk_news1/the-crypto-risk-you-inherit-why-a-wallets-history-matters-before-you-send-usdt-41mk",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 86
+  },
+  {
+    "id": "devto:5265350",
+    "title": "Your AML Alert Just Became a Customer Support Problem. Now What?",
+    "url": "https://dev.to/tronnews22/your-aml-alert-just-became-a-customer-support-problem-now-what-ef8",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -7035,34 +7110,19 @@
     "momentum": 85
   },
   {
-    "id": "hn:50894283",
-    "title": "Show HN: GetChatChat – a small social site where your profile is yours",
-    "url": "https://getchatchat.com/login",
-    "source": "hn_show",
-    "firstPeak": "2026-12-14",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50894035",
-    "title": "Show HN: AidenBar – Native macOS menu bar app for the Fellow Aiden coffee maker",
-    "url": "https://github.com/PPACI/aiden-bar",
-    "source": "hn_show",
-    "firstPeak": "2026-12-14",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50893960",
-    "title": "Show HN: Homebrew 16-bit computer with its own assembly language and emulator",
-    "url": "https://github.com/cc40-dev/nova16",
-    "source": "hn_show",
-    "firstPeak": "2026-12-14",
-    "momentum": 85
-  },
-  {
     "id": "hn:50893958",
     "title": "Show HN: EigenEnterprise – Your whole company on your VPS",
     "url": "https://eigenenterprise.app/en",
     "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 85,
+    "lastPeak": "2026-12-14"
+  },
+  {
+    "id": "devto:5195047",
+    "title": "Excel Word PDF Workflow for Product Specification Sheets",
+    "url": "https://dev.to/docxforgepro/excel-word-pdf-workflow-for-product-specification-sheets-4fn4",
+    "source": "devto_launches",
     "firstPeak": "2026-12-14",
     "momentum": 85
   }
