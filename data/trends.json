@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T05:53:28.658Z",
+  "generatedAt": "2026-12-14T06:03:31.065Z",
   "github": [
     {
       "id": "gh:tiann/idroid",
@@ -14,11 +14,11 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 11895,
+      "stars": 11907,
       "forks": 1286,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 2526.2,
+      "starsPerDay": 2525,
       "trendScore": 95.7,
       "scoreParts": {
         "velocity": 100,
@@ -45,11 +45,11 @@
         "rust",
         "step"
       ],
-      "stars": 24255,
-      "forks": 1888,
+      "stars": 24275,
+      "forks": 1891,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2111.1,
+      "starsPerDay": 2111.6,
       "trendScore": 94.6,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -67,11 +67,11 @@
       "url": "https://github.com/larpcity/larp",
       "language": "HLSL",
       "topics": [],
-      "stars": 16799,
-      "forks": 2663,
+      "stars": 16800,
+      "forks": 2664,
       "createdAt": "2026-12-05T11:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 1913.2,
+      "starsPerDay": 1911.8,
       "trendScore": 94.4,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -89,11 +89,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 8570,
-      "forks": 869,
+      "stars": 8581,
+      "forks": 871,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1164.1,
+      "starsPerDay": 1164.5,
       "trendScore": 86.6,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -125,15 +125,15 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 6369,
+      "stars": 6370,
       "forks": 648,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1788.5,
-      "trendScore": 81.9,
+      "starsPerDay": 1785.3,
+      "trendScore": 81.3,
       "scoreParts": {
         "velocity": 93.87755102040816,
-        "stars": 63.26530612244898,
+        "stars": 61.224489795918366,
         "forks": 69.38775510204081,
         "recency": 100
       }
@@ -158,11 +158,11 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 7131,
+      "stars": 7135,
       "forks": 676,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 888.2,
+      "starsPerDay": 887.9,
       "trendScore": 81.2,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -181,10 +181,10 @@
       "language": "Rust",
       "topics": [],
       "stars": 8634,
-      "forks": 1077,
+      "forks": 1078,
       "createdAt": "2026-11-27T20:42:34Z",
       "newAccountFlag": null,
-      "starsPerDay": 527,
+      "starsPerDay": 526.8,
       "trendScore": 77.1,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -223,11 +223,11 @@
         "rust",
         "typescript"
       ],
-      "stars": 16588,
+      "stars": 16589,
       "forks": 1413,
       "createdAt": "2026-11-16T12:10:36Z",
       "newAccountFlag": null,
-      "starsPerDay": 598,
+      "starsPerDay": 597.9,
       "trendScore": 74.7,
       "scoreParts": {
         "velocity": 79.59183673469387,
@@ -249,7 +249,7 @@
       "forks": 474,
       "createdAt": "2026-12-02T08:36:55Z",
       "newAccountFlag": null,
-      "starsPerDay": 618.7,
+      "starsPerDay": 618.3,
       "trendScore": 74,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -274,7 +274,7 @@
       "forks": 675,
       "createdAt": "2026-12-08T10:52:45Z",
       "newAccountFlag": null,
-      "starsPerDay": 782.3,
+      "starsPerDay": 781.3,
       "trendScore": 71,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -663,6 +663,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-14T05:53:28.658Z",
+  "githubFetchedAt": "2026-12-14T06:03:31.065Z",
   "huggingfaceFetchedAt": "2026-12-14T05:43:25.525Z"
 }
