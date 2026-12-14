@@ -2792,6 +2792,15 @@
     "lastPeak": "2026-12-14"
   },
   {
+    "id": "hn:50883261",
+    "title": "Show HN: Fragment Shaders with GPT Astra 6.3",
+    "url": "https://twitter.com/gokayfem/status/2132155118778757339",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 90,
+    "lastPeak": "2026-12-14"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -3493,9 +3502,9 @@
     "lastPeak": "2026-12-14"
   },
   {
-    "id": "hn:50883261",
-    "title": "Show HN: Fragment Shaders with GPT Astra 6.3",
-    "url": "https://twitter.com/gokayfem/status/2132155118778757339",
+    "id": "hn:50883174",
+    "title": "Show HN: TickScope - Rust/WebGPU tick and L2 orderbook backtest debugger",
+    "url": "https://tickscope.pages.dev",
     "source": "hn_show",
     "firstPeak": "2026-12-14",
     "momentum": 89
@@ -5787,5 +5796,13 @@
     "firstPeak": "2026-12-14",
     "momentum": 85,
     "lastPeak": "2026-12-14"
+  },
+  {
+    "id": "hn:50882876",
+    "title": "Why I Am Leaving Canonical",
+    "url": "https://vurt.org/articles/leaving-canonical/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-14",
+    "momentum": 85
   }
 ]
