@@ -1730,6 +1730,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5263518",
+    "title": "MCP Interoperability: Your Server Is About to Get More Callers",
+    "url": "https://dev.to/rupa_tiwari_dd308948d710f/mcp-interoperability-your-server-is-about-to-get-more-callers-3k3p",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -4142,7 +4150,8 @@
     "url": "https://github.com/gnawbit/tabretake",
     "source": "hn_show",
     "firstPeak": "2026-12-14",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-14"
   },
   {
     "id": "hn:50825833",
@@ -4987,6 +4996,14 @@
     "lastPeak": "2026-12-14"
   },
   {
+    "id": "hn:50890457",
+    "title": "Show HN: Chonk – Work through GitHub PRs faster in a locally synced app",
+    "url": "https://chonk.gg/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -5414,6 +5431,14 @@
     "firstPeak": "2026-12-14",
     "momentum": 87,
     "lastPeak": "2026-12-14"
+  },
+  {
+    "id": "hn:50889233",
+    "title": "HashiCorp HCP Terraform is still down after the weekend",
+    "url": "https://status.hashicorp.com",
+    "source": "hn_front",
+    "firstPeak": "2026-12-14",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
