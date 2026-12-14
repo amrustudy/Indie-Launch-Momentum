@@ -27,6 +27,14 @@
     "lastPeak": "2026-12-14"
   },
   {
+    "id": "gh:philschmidd/veyra-wallet",
+    "title": "philschmidd/veyra-wallet — Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture.",
+    "url": "https://github.com/philschmidd/veyra-wallet",
+    "source": "github_new",
+    "firstPeak": "2026-12-14",
+    "momentum": 99
+  },
+  {
     "id": "gh:51bodila/quant-trading-math",
     "title": "51bodila/quant-trading-math — The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
     "url": "https://github.com/51bodila/quant-trading-math",
@@ -4103,6 +4111,15 @@
     "momentum": 89
   },
   {
+    "id": "hn:50889337",
+    "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+    "url": "https://github.com/skillland-io/skill-validator",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 89,
+    "lastPeak": "2026-12-14"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -4939,15 +4956,6 @@
     "id": "hn:50889025",
     "title": "Show HN: Kaze-Katana – Wireless control for your Boss Katana amps",
     "url": "https://github.com/narioinc/kaze-katana",
-    "source": "hn_show",
-    "firstPeak": "2026-12-14",
-    "momentum": 88,
-    "lastPeak": "2026-12-14"
-  },
-  {
-    "id": "hn:50889337",
-    "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
-    "url": "https://github.com/skillland-io/skill-validator",
     "source": "hn_show",
     "firstPeak": "2026-12-14",
     "momentum": 88,
