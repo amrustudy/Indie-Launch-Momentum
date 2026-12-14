@@ -1580,6 +1580,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5256276",
+    "title": "How to Fix Flutter Layout Errors with Codex, MCP, and Agent Skills",
+    "url": "https://dev.to/techwithsam/how-to-fix-flutter-layout-errors-with-codex-mcp-and-agent-skills-23do",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -3827,6 +3835,30 @@
     "id": "devto:5260273",
     "title": "Building a Knowledge System That Refuses to Turn Hearsay Into Facts",
     "url": "https://dev.to/zenoamo/building-a-knowledge-system-that-refuses-to-turn-hearsay-into-facts-22c5",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 89
+  },
+  {
+    "id": "hn:50887248",
+    "title": "Show HN: Forward Tree – a Forward button that remembers every branch",
+    "url": "https://1vcian.me/ForwardTree/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5260964",
+    "title": "giggs.store",
+    "url": "https://dev.to/rriswan_muhammed_5c28eee8/giggsstore-gbn",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5221197",
+    "title": "OpenShift Routes: edge, reencrypt or passthrough, choosing without breaking your TLS termination",
+    "url": "https://dev.to/florient_4262fab5463a691/openshift-routes-edge-reencrypt-or-passthrough-choosing-without-breaking-your-tls-termination-2l1p",
     "source": "devto_launches",
     "firstPeak": "2026-12-14",
     "momentum": 89
