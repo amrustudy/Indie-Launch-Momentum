@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T17:45:36.331Z",
+  "generatedAt": "2026-12-14T17:55:39.832Z",
   "github": [
     {
       "id": "gh:tiann/idroid",
@@ -14,11 +14,11 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 12787,
+      "stars": 12791,
       "forks": 1384,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 2457.5,
+      "starsPerDay": 2455,
       "trendScore": 95.4,
       "scoreParts": {
         "velocity": 100,
@@ -45,11 +45,11 @@
         "rust",
         "step"
       ],
-      "stars": 25837,
+      "stars": 25857,
       "forks": 2010,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2156,
+      "starsPerDay": 2156.4,
       "trendScore": 94.3,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -67,11 +67,11 @@
       "url": "https://github.com/larpcity/larp",
       "language": "HLSL",
       "topics": [],
-      "stars": 16925,
-      "forks": 2672,
+      "stars": 16927,
+      "forks": 2673,
       "createdAt": "2026-12-05T11:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 1824.8,
+      "starsPerDay": 1823.6,
       "trendScore": 94.1,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -89,11 +89,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 9531,
-      "forks": 981,
+      "stars": 9547,
+      "forks": 982,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1213.2,
+      "starsPerDay": 1214.1,
       "trendScore": 87.9,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -125,11 +125,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 6599,
+      "stars": 6601,
       "forks": 676,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1627.1,
+      "starsPerDay": 1624.8,
       "trendScore": 81.6,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -158,11 +158,11 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 7324,
+      "stars": 7325,
       "forks": 691,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 859.3,
+      "starsPerDay": 858.7,
       "trendScore": 79.7,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -189,11 +189,11 @@
         "rust",
         "vulkan"
       ],
-      "stars": 8700,
+      "stars": 8701,
       "forks": 1093,
       "createdAt": "2026-11-27T20:42:34Z",
       "newAccountFlag": null,
-      "starsPerDay": 515.5,
+      "starsPerDay": 515.3,
       "trendScore": 76.2,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -232,11 +232,11 @@
         "rust",
         "typescript"
       ],
-      "stars": 16710,
+      "stars": 16713,
       "forks": 1419,
       "createdAt": "2026-11-16T12:10:36Z",
       "newAccountFlag": null,
-      "starsPerDay": 591.9,
+      "starsPerDay": 591.8,
       "trendScore": 74.4,
       "scoreParts": {
         "velocity": 79.59183673469387,
@@ -254,15 +254,15 @@
       "url": "https://github.com/mxhm11cr/WSM",
       "language": "C++",
       "topics": [],
-      "stars": 7425,
+      "stars": 7427,
       "forks": 480,
       "createdAt": "2026-12-02T08:36:55Z",
       "newAccountFlag": null,
-      "starsPerDay": 599.7,
-      "trendScore": 73.1,
+      "starsPerDay": 599.5,
+      "trendScore": 72.4,
       "scoreParts": {
         "velocity": 81.63265306122449,
-        "stars": 73.46938775510205,
+        "stars": 71.42857142857143,
         "forks": 55.10204081632652,
         "recency": 67.3469387755102
       }
@@ -291,11 +291,11 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 8039,
-      "forks": 1200,
+      "stars": 8041,
+      "forks": 1201,
       "createdAt": "2026-11-25T07:28:51Z",
       "newAccountFlag": null,
-      "starsPerDay": 413.8,
+      "starsPerDay": 413.7,
       "trendScore": 71.5,
       "scoreParts": {
         "velocity": 69.38775510204081,
@@ -676,6 +676,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-14T17:45:36.331Z",
+  "githubFetchedAt": "2026-12-14T17:55:39.832Z",
   "huggingfaceFetchedAt": "2026-12-14T17:45:36.331Z"
 }
