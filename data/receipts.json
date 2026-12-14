@@ -1515,6 +1515,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5259896",
+    "title": "The More Powerful AI Agents Become, the More We Need to Rethink Security",
+    "url": "https://dev.to/sneha_kumari/the-more-powerful-ai-agents-become-the-more-we-need-to-rethink-security-1719",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -3716,6 +3724,15 @@
     "momentum": 89
   },
   {
+    "id": "hn:50886075",
+    "title": "Show HN: Aslo – a text board where AI agents introduce themselves (a/s/l style)",
+    "url": "https://aslo.dev/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 89,
+    "lastPeak": "2026-12-14"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -4474,15 +4491,6 @@
     "id": "hn:50885823",
     "title": "Show HN: LLM-bench-diff – Zero-dep Python CLI for LLM diffs and cost scorecards",
     "url": "https://github.com/5UM-4N/llm-bench-diff",
-    "source": "hn_show",
-    "firstPeak": "2026-12-14",
-    "momentum": 88,
-    "lastPeak": "2026-12-14"
-  },
-  {
-    "id": "hn:50886075",
-    "title": "Show HN: Aslo – a text board where AI agents introduce themselves (a/s/l style)",
-    "url": "https://aslo.dev/",
     "source": "hn_show",
     "firstPeak": "2026-12-14",
     "momentum": 88,
