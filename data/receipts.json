@@ -4686,6 +4686,14 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "hn:50883369",
+    "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+    "source": "hn_front",
+    "firstPeak": "2026-12-14",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
