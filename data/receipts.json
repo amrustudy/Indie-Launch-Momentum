@@ -1844,6 +1844,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5265313",
+    "title": "Claix: SQL Firewall and Read-Only Rollback Engine for AI Agents",
+    "url": "https://dev.to/claix/claix-sql-firewall-and-read-only-rollback-engine-for-ai-agents-8bd",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -5239,6 +5247,15 @@
     "momentum": 88
   },
   {
+    "id": "hn:50894458",
+    "title": "Permission received from Arm to keep running this site",
+    "url": "https://arm.jonpalmisc.com/?date=20261214",
+    "source": "hn_front",
+    "firstPeak": "2026-12-14",
+    "momentum": 88,
+    "lastPeak": "2026-12-14"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -5681,14 +5698,6 @@
     "title": "I asked an AI to draw a watershed",
     "url": "https://dev.to/eportto/i-asked-an-ai-to-draw-a-watershed-3dld",
     "source": "devto_launches",
-    "firstPeak": "2026-12-14",
-    "momentum": 87
-  },
-  {
-    "id": "hn:50894458",
-    "title": "Permission received from Arm to keep running this site",
-    "url": "https://arm.jonpalmisc.com/?date=20261214",
-    "source": "hn_front",
     "firstPeak": "2026-12-14",
     "momentum": 87
   },
@@ -7022,6 +7031,38 @@
     "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
     "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
     "source": "hn_front",
+    "firstPeak": "2026-12-14",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50894283",
+    "title": "Show HN: GetChatChat – a small social site where your profile is yours",
+    "url": "https://getchatchat.com/login",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50894035",
+    "title": "Show HN: AidenBar – Native macOS menu bar app for the Fellow Aiden coffee maker",
+    "url": "https://github.com/PPACI/aiden-bar",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50893960",
+    "title": "Show HN: Homebrew 16-bit computer with its own assembly language and emulator",
+    "url": "https://github.com/cc40-dev/nova16",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50893958",
+    "title": "Show HN: EigenEnterprise – Your whole company on your VPS",
+    "url": "https://eigenenterprise.app/en",
+    "source": "hn_show",
     "firstPeak": "2026-12-14",
     "momentum": 85
   }
