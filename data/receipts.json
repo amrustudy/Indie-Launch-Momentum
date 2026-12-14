@@ -32,7 +32,8 @@
     "url": "https://github.com/philschmidd/veyra-wallet",
     "source": "github_new",
     "firstPeak": "2026-12-14",
-    "momentum": 99
+    "momentum": 99,
+    "lastPeak": "2026-12-14"
   },
   {
     "id": "gh:51bodila/quant-trading-math",
@@ -1708,6 +1709,14 @@
     "id": "devto:5263121",
     "title": "Meme Monday",
     "url": "https://dev.to/ben/meme-monday-1kk1",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5263004",
+    "title": "5 things that break when you add a second server",
+    "url": "https://dev.to/spran1/5-things-that-break-when-you-add-a-second-server-4gho",
     "source": "devto_launches",
     "firstPeak": "2026-12-14",
     "momentum": 91
