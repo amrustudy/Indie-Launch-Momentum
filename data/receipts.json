@@ -1499,6 +1499,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5253371",
+    "title": "My agent passed its eval and still read the wrong document. Sentry traces showed me which one.",
+    "url": "https://dev.to/rustam335/my-agent-passed-its-eval-and-still-read-the-wrong-document-sentry-traces-showed-me-which-one-2d2",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -4455,6 +4463,24 @@
     "lastPeak": "2026-12-14"
   },
   {
+    "id": "hn:50885823",
+    "title": "Show HN: LLM-bench-diff – Zero-dep Python CLI for LLM diffs and cost scorecards",
+    "url": "https://github.com/5UM-4N/llm-bench-diff",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 88,
+    "lastPeak": "2026-12-14"
+  },
+  {
+    "id": "hn:50886075",
+    "title": "Show HN: Aslo – a text board where AI agents introduce themselves (a/s/l style)",
+    "url": "https://aslo.dev/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 88,
+    "lastPeak": "2026-12-14"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -5666,15 +5692,6 @@
     "lastPeak": "2026-12-14"
   },
   {
-    "id": "hn:50885823",
-    "title": "Show HN: LLM-bench-diff – Zero-dep Python CLI for LLM diffs and cost scorecards",
-    "url": "https://github.com/5UM-4N/llm-bench-diff",
-    "source": "hn_show",
-    "firstPeak": "2026-12-14",
-    "momentum": 86,
-    "lastPeak": "2026-12-14"
-  },
-  {
     "id": "hn:50885656",
     "title": "Show HN: Planckstar Agents – memory for AI agents that you can open in 3D",
     "url": "https://agent.planckstar.com",
@@ -5682,14 +5699,6 @@
     "firstPeak": "2026-12-14",
     "momentum": 86,
     "lastPeak": "2026-12-14"
-  },
-  {
-    "id": "hn:50886075",
-    "title": "Show HN: Aslo – a text board where AI agents introduce themselves (a/s/l style)",
-    "url": "https://aslo.dev/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-14",
-    "momentum": 86
   },
   {
     "id": "hn:50831767",
@@ -6071,6 +6080,14 @@
     "id": "hn:50885600",
     "title": "Show HN: BassLab Free Bass transcription with interactive fretboard visualizaton",
     "url": "https://basslab.io/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50885162",
+    "title": "Show HN: Trespassers Will Be Hexed (some casual fun)",
+    "url": "https://dennisforbes.ca/include/static/2026/12/trespassers-will-be-hexed/index.html",
     "source": "hn_show",
     "firstPeak": "2026-12-14",
     "momentum": 85
