@@ -1762,6 +1762,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5264070",
+    "title": "Explaining AI to Indian Relatives: A Survival Guide (in Comics) 😅",
+    "url": "https://dev.to/sridhar_s_dfc5fa7b6b295f9/explaining-ai-to-indian-relatives-a-survival-guide-in-comics-2aof",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -5094,6 +5102,15 @@
     "url": "https://github.com/Mischou01/penultimate",
     "source": "hn_show",
     "firstPeak": "2026-12-14",
+    "momentum": 88,
+    "lastPeak": "2026-12-14"
+  },
+  {
+    "id": "hn:50891170",
+    "title": "Show HN: Pomar – Small, fast compiling, system programming language",
+    "url": "https://bbodi.github.io/pomarlang/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
     "momentum": 88
   },
   {
@@ -6411,7 +6428,8 @@
     "url": "https://www.mjanssen.nl/devbeacon/",
     "source": "hn_show",
     "firstPeak": "2026-12-14",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-14"
   },
   {
     "id": "hn:50831767",
