@@ -1474,6 +1474,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5258579",
+    "title": "Claude Code Memory Deep Dive (3): The Claude API Memory Tool",
+    "url": "https://dev.to/_94be737e156beb4d74df2/claude-code-memory-deep-dive-3-the-claude-api-memory-tool-5d5k",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -2883,7 +2891,17 @@
     "url": "https://github.com/Crux-xurC/mict",
     "source": "hn_show",
     "firstPeak": "2026-12-14",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-14"
+  },
+  {
+    "id": "hn:50883914",
+    "title": "Young viewers are rapidly losing interest in AI-made content",
+    "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-14",
+    "momentum": 90,
+    "lastPeak": "2026-12-14"
   },
   {
     "id": "hn:50822944",
@@ -4774,15 +4792,6 @@
     "id": "hn:50883369",
     "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
     "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-    "source": "hn_front",
-    "firstPeak": "2026-12-14",
-    "momentum": 87,
-    "lastPeak": "2026-12-14"
-  },
-  {
-    "id": "hn:50883914",
-    "title": "Young viewers are rapidly losing interest in AI-made content",
-    "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
     "source": "hn_front",
     "firstPeak": "2026-12-14",
     "momentum": 87,
