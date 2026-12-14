@@ -1787,6 +1787,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5264766",
+    "title": "I built ShieldDeck: an agentless, ~70 MB RAM multi-VPS Trivy vulnerability panel",
+    "url": "https://dev.to/sytx/i-built-shielddeck-an-agentless-70-mb-ram-multi-vps-trivy-vulnerability-panel-2844",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -6876,5 +6884,13 @@
     "firstPeak": "2026-12-14",
     "momentum": 85,
     "lastPeak": "2026-12-14"
+  },
+  {
+    "id": "hn:50891222",
+    "title": "Service Degradation on Microsoft 365",
+    "url": "https://status.cloud.microsoft/#2026-12-14",
+    "source": "hn_front",
+    "firstPeak": "2026-12-14",
+    "momentum": 85
   }
 ]
