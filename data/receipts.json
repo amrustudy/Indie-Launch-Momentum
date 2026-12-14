@@ -1803,6 +1803,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:50893397",
+    "title": "Show HN: Grad – open-source post-training stack for developers",
+    "url": "https://github.com/gradiated/grad",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 91,
+    "lastPeak": "2026-12-14"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -3402,14 +3411,6 @@
     "firstPeak": "2026-12-14",
     "momentum": 90,
     "lastPeak": "2026-12-14"
-  },
-  {
-    "id": "hn:50893397",
-    "title": "Show HN: Grad – open-source post-training stack for developers",
-    "url": "https://github.com/gradiated/grad",
-    "source": "hn_show",
-    "firstPeak": "2026-12-14",
-    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -5165,6 +5166,38 @@
     "lastPeak": "2026-12-14"
   },
   {
+    "id": "devto:5264947",
+    "title": "The Hidden Complexity Behind a Simple TRON Swap: What Users Should Check Before Confirming",
+    "url": "https://dev.to/tron_dao_news/the-hidden-complexity-behind-a-simple-tron-swap-what-users-should-check-before-confirming-3e46",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5264940",
+    "title": "The TRON Holiday Swap: Why Your Next Crypto Exchange Could Be Worth 2.5% More",
+    "url": "https://dev.to/cointelegraph_news/the-tron-holiday-swap-why-your-next-crypto-exchange-could-be-worth-25-more-2kkl",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5264927",
+    "title": "The TRON Christmas Swap: Exchange Crypto Without Connecting Your Wallet",
+    "url": "https://dev.to/coindesk_news/the-tron-christmas-swap-exchange-crypto-without-connecting-your-wallet-3505",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5264914",
+    "title": "Swapping on TRON Before the New Year? Here's an Extra 2.5% for You",
+    "url": "https://dev.to/coinmarket_news/swapping-on-tron-before-the-new-year-heres-an-extra-25-for-you-50c3",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -5601,6 +5634,14 @@
     "firstPeak": "2026-12-14",
     "momentum": 87,
     "lastPeak": "2026-12-14"
+  },
+  {
+    "id": "devto:5264931",
+    "title": "I asked an AI to draw a watershed",
+    "url": "https://dev.to/eportto/i-asked-an-ai-to-draw-a-watershed-3dld",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
