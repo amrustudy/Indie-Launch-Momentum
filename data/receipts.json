@@ -3244,6 +3244,14 @@
     "lastPeak": "2026-12-14"
   },
   {
+    "id": "hn:50889457",
+    "title": "Show HN: Wall of Decks – a public library of pre-seed and seed pitch decks",
+    "url": "https://wallofdecks.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -6228,6 +6236,15 @@
     "lastPeak": "2026-12-14"
   },
   {
+    "id": "hn:50889337",
+    "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+    "url": "https://github.com/skillland-io/skill-validator",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 86,
+    "lastPeak": "2026-12-14"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -6636,13 +6653,5 @@
     "firstPeak": "2026-12-14",
     "momentum": 85,
     "lastPeak": "2026-12-14"
-  },
-  {
-    "id": "hn:50889337",
-    "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
-    "url": "https://github.com/skillland-io/skill-validator",
-    "source": "hn_show",
-    "firstPeak": "2026-12-14",
-    "momentum": 85
   }
 ]
