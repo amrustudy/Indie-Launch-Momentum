@@ -1688,6 +1688,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:50889013",
+    "title": "DeepSeek-v4.1-Flash-1214",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-14",
+    "momentum": 91,
+    "lastPeak": "2026-12-14"
+  },
+  {
+    "id": "devto:5263121",
+    "title": "Meme Monday",
+    "url": "https://dev.to/ben/meme-monday-1kk1",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -3230,15 +3247,6 @@
     "title": "Show HN: A Short Break,a Cooking Game [video]",
     "url": "https://www.youtube.com/watch?v=mlnoR_6Yxag",
     "source": "hn_show",
-    "firstPeak": "2026-12-14",
-    "momentum": 90,
-    "lastPeak": "2026-12-14"
-  },
-  {
-    "id": "hn:50889013",
-    "title": "DeepSeek-v4.1-Flash-1214",
-    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-    "source": "hn_front",
     "firstPeak": "2026-12-14",
     "momentum": 90,
     "lastPeak": "2026-12-14"
