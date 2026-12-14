@@ -3132,6 +3132,22 @@
     "lastPeak": "2026-12-14"
   },
   {
+    "id": "hn:50888617",
+    "title": "Show HN: MacCI.dev – the cheapest macOS runners for GitHub Actions",
+    "url": "https://macci.dev",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 90
+  },
+  {
+    "id": "ph:1343047",
+    "title": "own.page 2.0 — Paste one link. AI builds your bento link in bio",
+    "url": "https://www.producthunt.com/r/AO6UXDQ3KE3FL5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-14",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -4749,6 +4765,14 @@
     "lastPeak": "2026-12-14"
   },
   {
+    "id": "ph:1359227",
+    "title": "PixVerse V7 — A flagship AI video model for fast, precise production",
+    "url": "https://www.producthunt.com/r/PIYGXUFUUS6X2U?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-14",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -6029,6 +6053,14 @@
     "firstPeak": "2026-12-14",
     "momentum": 86,
     "lastPeak": "2026-12-14"
+  },
+  {
+    "id": "ph:1337636",
+    "title": "DFIRST — One shared Claude Code agent for marketing teams",
+    "url": "https://www.producthunt.com/r/42CUSO72INVDAU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-14",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
