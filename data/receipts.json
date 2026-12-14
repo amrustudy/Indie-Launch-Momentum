@@ -1738,6 +1738,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5260640",
+    "title": "How I Gave Claude Desktop Live Google Search with the SerpApi MCP Server",
+    "url": "https://dev.to/divyanshu_kumar_0704/how-i-gave-claude-desktop-live-google-search-with-the-serpapi-mcp-server-14bp",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-14",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -3288,6 +3296,15 @@
     "id": "hn:50889457",
     "title": "Show HN: Wall of Decks – a public library of pre-seed and seed pitch decks",
     "url": "https://wallofdecks.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 90,
+    "lastPeak": "2026-12-14"
+  },
+  {
+    "id": "hn:50890457",
+    "title": "Show HN: Chonk – Work through GitHub PRs faster in a locally synced app",
+    "url": "https://chonk.gg/",
     "source": "hn_show",
     "firstPeak": "2026-12-14",
     "momentum": 90,
@@ -4996,14 +5013,6 @@
     "lastPeak": "2026-12-14"
   },
   {
-    "id": "hn:50890457",
-    "title": "Show HN: Chonk – Work through GitHub PRs faster in a locally synced app",
-    "url": "https://chonk.gg/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-14",
-    "momentum": 88
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -5438,7 +5447,8 @@
     "url": "https://status.hashicorp.com",
     "source": "hn_front",
     "firstPeak": "2026-12-14",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-14"
   },
   {
     "id": "hn:50825217",
