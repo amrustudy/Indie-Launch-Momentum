@@ -1972,6 +1972,15 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "hn:50902879",
+    "title": "Show HN: NoteRecall – Local-first desktop notes with verbatim date-cited Q&A",
+    "url": "https://www.zhiyuanv.com/en/noterecall.html",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 91,
+    "lastPeak": "2026-12-15"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -3753,6 +3762,15 @@
     "id": "hn:50902130",
     "title": "Show HN: Bitview – a terminal style network viewer for macOS",
     "url": "https://github.com/omkarkaul/bitview",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 90,
+    "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50902738",
+    "title": "Show HN: Pomodoro timer for agents to direct your focus",
+    "url": "https://github.com/kingo55/kettyl",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
     "momentum": 90,
@@ -6257,18 +6275,18 @@
     "lastPeak": "2026-12-15"
   },
   {
-    "id": "hn:50902738",
-    "title": "Show HN: Pomodoro timer for agents to direct your focus",
-    "url": "https://github.com/kingo55/kettyl",
+    "id": "hn:50902704",
+    "title": "Show HN: Free Background Remover – 3 PNGs Daily, No Watermark",
+    "url": "https://removebackground.me/",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
     "momentum": 87,
     "lastPeak": "2026-12-15"
   },
   {
-    "id": "hn:50902704",
-    "title": "Show HN: Free Background Remover – 3 PNGs Daily, No Watermark",
-    "url": "https://removebackground.me/",
+    "id": "hn:50902801",
+    "title": "Show HN: UniC – pure-Rust compiler, 7 back ends (VM,C,JS,Py,Rust,WASM,x86-64)",
+    "url": "https://github.com/SimoesCTT/UniC",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
     "momentum": 87,
@@ -7321,23 +7339,6 @@
     "lastPeak": "2026-12-15"
   },
   {
-    "id": "hn:50902801",
-    "title": "Show HN: UniC – pure-Rust compiler, 7 back ends (VM,C,JS,Py,Rust,WASM,x86-64)",
-    "url": "https://github.com/SimoesCTT/UniC",
-    "source": "hn_show",
-    "firstPeak": "2026-12-15",
-    "momentum": 86,
-    "lastPeak": "2026-12-15"
-  },
-  {
-    "id": "hn:50902879",
-    "title": "Show HN: NoteRecall – Local-first desktop notes with verbatim date-cited Q&A",
-    "url": "https://www.zhiyuanv.com/en/noterecall.html",
-    "source": "hn_show",
-    "firstPeak": "2026-12-15",
-    "momentum": 86
-  },
-  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -7839,5 +7840,13 @@
     "firstPeak": "2026-12-15",
     "momentum": 85,
     "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50902382",
+    "title": "Beal's Conjecture Solved [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+    "source": "hn_front",
+    "firstPeak": "2026-12-15",
+    "momentum": 85
   }
 ]
