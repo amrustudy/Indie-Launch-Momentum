@@ -2210,6 +2210,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:50911966",
+    "title": "Show HN: Polydag is a compiler for high volume agentic workflows",
+    "url": "https://www.polydag.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 91,
+    "lastPeak": "2026-12-15"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -8252,13 +8261,20 @@
     "lastPeak": "2026-12-15"
   },
   {
-    "id": "hn:50911966",
-    "title": "Show HN: Polydag is a compiler for high volume agentic workflows",
-    "url": "https://www.polydag.com/",
+    "id": "hn:50912369",
+    "title": "Show HN: I guess what you're thinking",
+    "url": "https://mantis.kulku.eu/",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
-    "momentum": 86,
-    "lastPeak": "2026-12-15"
+    "momentum": 86
+  },
+  {
+    "id": "hn:50912326",
+    "title": "Show HN: TTT – A terminal IDE in a single Go binary, now with a debugger",
+    "url": "https://github.com/eugenioenko/ttt",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
