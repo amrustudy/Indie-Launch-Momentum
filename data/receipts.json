@@ -2178,6 +2178,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5276499",
+    "title": "Building A Commercial Construction AIoT Platform: Identify, Sense, Decide, Act",
+    "url": "https://dev.to/isadora_gift/building-a-commercial-construction-aiot-platform-identify-sense-decide-act-1dil",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-15",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -4212,6 +4220,24 @@
     "id": "hn:50910932",
     "title": "Show HN: Lavalight, desktop app and CLI for the Basalt engine on Blackwell GPUs",
     "url": "https://github.com/fabwaseem/lavalight",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 90,
+    "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50911450",
+    "title": "Show HN: Vybelog – Shared memory for coding agents",
+    "url": "https://github.com/vybesystem/vybelog",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 90,
+    "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50911226",
+    "title": "Show HN: Proof, a traction page for solo founders from Stripe data",
+    "url": "https://proof.arsalandev.studio",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
     "momentum": 90,
@@ -6409,24 +6435,6 @@
     "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
     "url": "https://www.health100.com/phr_privacy_policy",
     "source": "hn_front",
-    "firstPeak": "2026-12-15",
-    "momentum": 88,
-    "lastPeak": "2026-12-15"
-  },
-  {
-    "id": "hn:50911450",
-    "title": "Show HN: Vybelog – Shared memory for coding agents",
-    "url": "https://github.com/vybesystem/vybelog",
-    "source": "hn_show",
-    "firstPeak": "2026-12-15",
-    "momentum": 88,
-    "lastPeak": "2026-12-15"
-  },
-  {
-    "id": "hn:50911226",
-    "title": "Show HN: Proof, a traction page for solo founders from Stripe data",
-    "url": "https://proof.arsalandev.studio",
-    "source": "hn_show",
     "firstPeak": "2026-12-15",
     "momentum": 88,
     "lastPeak": "2026-12-15"
