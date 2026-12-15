@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:39:56.310Z",
+  "generatedAt": "2026-12-15T16:49:34.964Z",
   "github": [
     {
       "id": "gh:tiann/idroid",
@@ -14,11 +14,11 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 13765,
+      "stars": 13769,
       "forks": 1514,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 2235.4,
+      "starsPerDay": 2233.7,
       "trendScore": 95.5,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -45,11 +45,11 @@
         "rust",
         "step"
       ],
-      "stars": 27834,
-      "forks": 2154,
+      "stars": 27855,
+      "forks": 2155,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2151.3,
+      "starsPerDay": 2151.8,
       "trendScore": 93.5,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -67,11 +67,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 11019,
-      "forks": 1164,
+      "stars": 11032,
+      "forks": 1165,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1250.7,
+      "starsPerDay": 1251.2,
       "trendScore": 89.1,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -103,11 +103,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 6935,
+      "stars": 6938,
       "forks": 712,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1384.2,
+      "starsPerDay": 1383,
       "trendScore": 83.5,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -136,17 +136,52 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 7680,
-      "forks": 730,
+      "stars": 7684,
+      "forks": 731,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 810.4,
+      "starsPerDay": 810.2,
       "trendScore": 82.8,
       "scoreParts": {
         "velocity": 89.79591836734694,
         "stars": 79.59183673469387,
         "forks": 75.51020408163265,
         "recency": 77.55102040816327
+      }
+    },
+    {
+      "id": "gh:walidboulanouar/freefall",
+      "name": "walidboulanouar/freefall",
+      "owner": "walidboulanouar",
+      "repo": "freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "gemini",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "swift",
+        "swiftui",
+        "voice-assistant"
+      ],
+      "stars": 3974,
+      "forks": 698,
+      "createdAt": "2026-12-15T00:03:35Z",
+      "newAccountFlag": null,
+      "starsPerDay": 5688.4,
+      "trendScore": 76.7,
+      "scoreParts": {
+        "velocity": 100,
+        "stars": 36.734693877551024,
+        "forks": 71.42857142857143,
+        "recency": 100
       }
     },
     {
@@ -179,11 +214,11 @@
         "rust",
         "typescript"
       ],
-      "stars": 16875,
+      "stars": 16876,
       "forks": 1436,
       "createdAt": "2026-11-16T12:10:36Z",
       "newAccountFlag": null,
-      "starsPerDay": 578.2,
+      "starsPerDay": 578.1,
       "trendScore": 75.5,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -214,48 +249,13 @@
       "forks": 1101,
       "createdAt": "2026-11-27T20:42:34Z",
       "newAccountFlag": null,
-      "starsPerDay": 492.7,
+      "starsPerDay": 492.5,
       "trendScore": 75.1,
       "scoreParts": {
         "velocity": 71.42857142857143,
         "stars": 85.71428571428571,
         "forks": 83.6734693877551,
         "recency": 55.10204081632652
-      }
-    },
-    {
-      "id": "gh:walidboulanouar/freefall",
-      "name": "walidboulanouar/freefall",
-      "owner": "walidboulanouar",
-      "repo": "freefall",
-      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "language": "Python",
-      "topics": [
-        "ai-agent",
-        "claude",
-        "computer-use",
-        "gemini",
-        "llm",
-        "macos",
-        "mcp",
-        "open-source",
-        "openai",
-        "swift",
-        "swiftui",
-        "voice-assistant"
-      ],
-      "stars": 3888,
-      "forks": 682,
-      "createdAt": "2026-12-15T00:03:35Z",
-      "newAccountFlag": null,
-      "starsPerDay": 5619.2,
-      "trendScore": 74.9,
-      "scoreParts": {
-        "velocity": 100,
-        "stars": 32.6530612244898,
-        "forks": 67.3469387755102,
-        "recency": 100
       }
     },
     {
@@ -267,11 +267,11 @@
       "url": "https://github.com/rokartur/rscode",
       "language": "Rust",
       "topics": [],
-      "stars": 10421,
-      "forks": 587,
+      "stars": 10431,
+      "forks": 588,
       "createdAt": "2026-11-25T10:08:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 514.1,
+      "starsPerDay": 514.4,
       "trendScore": 72.8,
       "scoreParts": {
         "velocity": 75.51020408163265,
@@ -281,32 +281,25 @@
       }
     },
     {
-      "id": "gh:51bodila/quant-trading-math",
-      "name": "51bodila/quant-trading-math",
-      "owner": "51bodila",
-      "repo": "quant-trading-math",
-      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "url": "https://github.com/51bodila/quant-trading-math",
-      "language": "Python",
-      "topics": [
-        "algorithmic-trading",
-        "black-scholes",
-        "python",
-        "quant",
-        "quant-interview",
-        "quantitative-finance"
-      ],
-      "stars": 3963,
-      "forks": 871,
-      "createdAt": "2026-12-09T22:03:13Z",
+      "id": "gh:mxhm11cr/wsm",
+      "name": "mxhm11cr/WSM",
+      "owner": "mxhm11cr",
+      "repo": "WSM",
+      "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "language": "C++",
+      "topics": [],
+      "stars": 7522,
+      "forks": 486,
+      "createdAt": "2026-12-02T08:36:55Z",
       "newAccountFlag": null,
-      "starsPerDay": 686.2,
-      "trendScore": 71.8,
+      "starsPerDay": 563.8,
+      "trendScore": 71.3,
       "scoreParts": {
-        "velocity": 87.75510204081633,
-        "stars": 36.734693877551024,
-        "forks": 77.55102040816327,
-        "recency": 93.87755102040816
+        "velocity": 79.59183673469387,
+        "stars": 73.46938775510205,
+        "forks": 53.06122448979592,
+        "recency": 63.26530612244898
       }
     }
   ],
@@ -328,9 +321,9 @@
         "endpoints_compatible",
         "region:us"
       ],
-      "likes": 9825,
+      "likes": 9837,
       "downloads": 331870,
-      "trendingScore": 1823,
+      "trendingScore": 1818,
       "createdAt": "2026-12-03T02:45:46.000Z",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "trendScore": 83.9,
@@ -363,16 +356,16 @@
         "license:apache-2.0",
         "region:us"
       ],
-      "likes": 3760,
+      "likes": 3768,
       "downloads": 12116254,
-      "trendingScore": 905.0999999999999,
+      "trendingScore": 905.8,
       "createdAt": "2026-12-04T06:23:33.000Z",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "trendScore": 81.1,
+      "trendScore": 80.7,
       "scoreParts": {
         "trending": 95.91836734693877,
         "downloads": 97.95918367346938,
-        "likes": 83.6734693877551,
+        "likes": 81.63265306122449,
         "likeRate": 10.204081632653061
       }
     },
@@ -396,16 +389,16 @@
         "region:us",
         "conversational"
       ],
-      "likes": 3955,
+      "likes": 3965,
       "downloads": 31858394,
-      "trendingScore": 823,
+      "trendingScore": 819,
       "createdAt": "2026-12-03T04:11:31.000Z",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "trendScore": 78.4,
+      "trendScore": 78,
       "scoreParts": {
         "trending": 89.79591836734694,
         "downloads": 100,
-        "likes": 85.71428571428571,
+        "likes": 83.6734693877551,
         "likeRate": 2.0408163265306123
       }
     },
@@ -433,51 +426,17 @@
         "license:apache-2.0",
         "region:us"
       ],
-      "likes": 2230,
+      "likes": 2233,
       "downloads": 4766974,
-      "trendingScore": 832,
+      "trendingScore": 830,
       "createdAt": "2026-12-05T18:27:15.000Z",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "trendScore": 77.3,
+      "trendScore": 76.8,
       "scoreParts": {
         "trending": 91.83673469387756,
-        "downloads": 93.87755102040816,
+        "downloads": 91.83673469387756,
         "likes": 73.46938775510205,
         "likeRate": 16.3265306122449
-      }
-    },
-    {
-      "id": "hf:deepseek-ai/deepseek-v4.1-flash-1214",
-      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "author": "deepseek-ai",
-      "model": "DeepSeek-V4.1-Flash-1214",
-      "pipeline": "image-text-to-text",
-      "library": "transformers",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "deepseek_v41",
-        "text-generation",
-        "image-text-to-text",
-        "conversational",
-        "license:mit",
-        "eval-results",
-        "endpoints_compatible",
-        "8-bit",
-        "fp8",
-        "region:us"
-      ],
-      "likes": 2654,
-      "downloads": 22018,
-      "trendingScore": 2349,
-      "createdAt": "2026-12-12T15:40:56.000Z",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "trendScore": 76.1,
-      "scoreParts": {
-        "trending": 100,
-        "downloads": 32.6530612244898,
-        "likes": 75.51020408163265,
-        "likeRate": 85.71428571428571
       }
     },
     {
@@ -518,17 +477,51 @@
         "license:other",
         "region:us"
       ],
-      "likes": 15717,
+      "likes": 15725,
       "downloads": 3297334,
       "trendingScore": 288,
       "createdAt": "2026-07-23T07:55:24.000Z",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "trendScore": 76,
+      "trendScore": 76.6,
       "scoreParts": {
-        "trending": 69.38775510204081,
-        "downloads": 89.79591836734694,
+        "trending": 71.42857142857143,
+        "downloads": 87.75510204081633,
         "likes": 100,
-        "likeRate": 38.775510204081634
+        "likeRate": 40.816326530612244
+      }
+    },
+    {
+      "id": "hf:deepseek-ai/deepseek-v4.1-flash-1214",
+      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "author": "deepseek-ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "pipeline": "image-text-to-text",
+      "library": "transformers",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v41",
+        "text-generation",
+        "image-text-to-text",
+        "conversational",
+        "license:mit",
+        "eval-results",
+        "endpoints_compatible",
+        "8-bit",
+        "fp8",
+        "region:us"
+      ],
+      "likes": 2678,
+      "downloads": 22018,
+      "trendingScore": 2368,
+      "createdAt": "2026-12-12T15:40:56.000Z",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "trendScore": 76.1,
+      "scoreParts": {
+        "trending": 100,
+        "downloads": 32.6530612244898,
+        "likes": 75.51020408163265,
+        "likeRate": 85.71428571428571
       }
     },
     {
@@ -553,9 +546,9 @@
         "diffusers:Ideogram46Pipeline",
         "region:us"
       ],
-      "likes": 1165,
+      "likes": 1169,
       "downloads": 7989,
-      "trendingScore": 842,
+      "trendingScore": 846,
       "createdAt": "2026-12-01T19:10:20.000Z",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "trendScore": 70.2,
@@ -590,9 +583,9 @@
         "eval-results",
         "region:us"
       ],
-      "likes": 1549,
+      "likes": 1552,
       "downloads": 14787,
-      "trendingScore": 616,
+      "trendingScore": 619,
       "createdAt": "2026-12-08T01:40:01.000Z",
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "trendScore": 66.7,
@@ -620,17 +613,17 @@
         "license:other",
         "region:us"
       ],
-      "likes": 990,
+      "likes": 991,
       "downloads": 384341,
       "trendingScore": 560,
       "createdAt": "2026-12-07T17:02:52.000Z",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-      "trendScore": 65.7,
+      "trendScore": 66,
       "scoreParts": {
         "trending": 83.6734693877551,
         "downloads": 63.26530612244898,
         "likes": 59.183673469387756,
-        "likeRate": 30.612244897959183
+        "likeRate": 32.6530612244898
       }
     },
     {
@@ -684,9 +677,9 @@
         "license:other",
         "region:us"
       ],
-      "likes": 813,
+      "likes": 816,
       "downloads": 6745,
-      "trendingScore": 644,
+      "trendingScore": 647,
       "createdAt": "2026-12-11T04:24:00.000Z",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "trendScore": 64.3,
@@ -698,6 +691,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-15T16:39:56.310Z",
-  "huggingfaceFetchedAt": "2026-12-15T15:49:21.560Z"
+  "githubFetchedAt": "2026-12-15T16:49:34.964Z",
+  "huggingfaceFetchedAt": "2026-12-15T16:49:34.964Z"
 }
