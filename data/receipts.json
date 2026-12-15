@@ -3660,6 +3660,15 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "hn:50900000",
+    "title": "Show HN: FlickPill – Floating window switcher for Mac (mouse and remote touch)",
+    "url": "https://flickpill.infyniclick.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 90,
+    "lastPeak": "2026-12-15"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -7108,15 +7117,6 @@
     "id": "hn:50900013",
     "title": "Show HN: NewGameDrops – daily browser games with same-day answer pages",
     "url": "https://newgamedrops.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-15",
-    "momentum": 86,
-    "lastPeak": "2026-12-15"
-  },
-  {
-    "id": "hn:50900000",
-    "title": "Show HN: FlickPill – Floating window switcher for Mac (mouse and remote touch)",
-    "url": "https://flickpill.infyniclick.com",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
     "momentum": 86,
