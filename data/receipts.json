@@ -3701,7 +3701,17 @@
     "url": "https://fpgator.com",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50900859",
+    "title": "Show HN: Gremlins – Go mutation testing that a coding agent can run end to end",
+    "url": "https://gremlins.dev/0.9/usage/agents/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 90,
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "hn:50822944",
@@ -4637,15 +4647,6 @@
     "title": "Notes on Reuters' agency names in the NemesIIS exploitation, and on why Preferred Networks' breach is on hold",
     "url": "https://dev.to/veritaschain/notes-on-reuters-agency-names-in-the-nemesiis-exploitation-and-on-why-preferred-networks-breach-52p7",
     "source": "devto_launches",
-    "firstPeak": "2026-12-15",
-    "momentum": 89,
-    "lastPeak": "2026-12-15"
-  },
-  {
-    "id": "hn:50900859",
-    "title": "Show HN: Gremlins – Go mutation testing that a coding agent can run end to end",
-    "url": "https://gremlins.dev/0.9/usage/agents/",
-    "source": "hn_show",
     "firstPeak": "2026-12-15",
     "momentum": 89,
     "lastPeak": "2026-12-15"
