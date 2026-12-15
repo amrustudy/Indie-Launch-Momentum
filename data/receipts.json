@@ -3885,6 +3885,22 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "devto:5257633",
+    "title": "HPA: Un Lenguaje de Programación Bare-Metal desde Cero a los 13 Años — Cap. 01: Benchmarks en Vivo (Arquitectura de Silicio - Lexer / Motor Pratt)",
+    "url": "https://dev.to/bucoandrew/hpa-un-lenguaje-de-programacion-bare-metal-desde-cero-a-los-13-anos-cap-01-benchmarks-en-vivo-3h34",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-15",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5273915",
+    "title": "Give the agent the existing clipboard helper, not a direct navigator.clipboard call",
+    "url": "https://dev.to/sherotree/give-the-agent-the-existing-clipboard-helper-not-a-direct-navigatorclipboard-call-1ocp",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-15",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -5919,6 +5935,51 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "hn:50905886",
+    "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+    "url": "https://news.ycombinator.com/item?id=50905886",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 88,
+    "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50905669",
+    "title": "Show HN: CodeforcesApp Native Android app with 9 home-screen widgets for CF",
+    "url": "https://github.com/tirth-patel06/CodeforcesApp",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 88,
+    "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50905657",
+    "title": "Show HN: I Made a TBPN Christmas Special",
+    "url": "https://twitter.com/AComeau15/status/2132840319012294675",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 88,
+    "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50905649",
+    "title": "Show HN: SeatingChartPlan – 300-DPI vector wedding seating charts from CSV",
+    "url": "https://seatingchartplan.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 88,
+    "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50905608",
+    "title": "Show HN: Flashline – a nuclear detonation at true scale in your own sky (iOS)",
+    "url": "https://apps.apple.com/us/app/flashline-nuclear-effects/id6833057757",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 88,
+    "lastPeak": "2026-12-15"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -6476,6 +6537,15 @@
     "id": "hn:50904602",
     "title": "Show HN: Epotli – free, ad-free, no-install games I built for my kids",
     "url": "https://epotli.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 87,
+    "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50905436",
+    "title": "Show HN: I rebuilt Claude's loading dots in SVG",
+    "url": "https://sentacraft.github.io/corner-dots/",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
     "momentum": 87,
@@ -7590,6 +7660,24 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "hn:50905358",
+    "title": "Show HN: Tandem, an editor where Claude Code edits your local files with you",
+    "url": "https://github.com/bloknayrb/tandem",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 86,
+    "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50905403",
+    "title": "Show HN: Mango – open-source agentic harness for end-to-end robot design",
+    "url": "https://mango.keivalya.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 86,
+    "lastPeak": "2026-12-15"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -8158,82 +8246,18 @@
     "momentum": 85
   },
   {
-    "id": "hn:50905358",
-    "title": "Show HN: Tandem, an editor where Claude Code edits your local files with you",
-    "url": "https://github.com/bloknayrb/tandem",
+    "id": "hn:50905283",
+    "title": "Show HN: Agentenv – Switch Claude and Codex accounts per project",
+    "url": "https://github.com/UseHandoff/agentenv",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
     "momentum": 85,
     "lastPeak": "2026-12-15"
   },
   {
-    "id": "hn:50905283",
-    "title": "Show HN: Agentenv – Switch Claude and Codex accounts per project",
-    "url": "https://github.com/UseHandoff/agentenv",
-    "source": "hn_show",
-    "firstPeak": "2026-12-15",
-    "momentum": 85
-  },
-  {
     "id": "hn:50904895",
     "title": "Show HN: Horavell – an hours and pay tracker for hourly workers, no subscription",
     "url": "https://horavell.app",
-    "source": "hn_show",
-    "firstPeak": "2026-12-15",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50905886",
-    "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-    "url": "https://news.ycombinator.com/item?id=50905886",
-    "source": "hn_show",
-    "firstPeak": "2026-12-15",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50905669",
-    "title": "Show HN: CodeforcesApp Native Android app with 9 home-screen widgets for CF",
-    "url": "https://github.com/tirth-patel06/CodeforcesApp",
-    "source": "hn_show",
-    "firstPeak": "2026-12-15",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50905657",
-    "title": "Show HN: I Made a TBPN Christmas Special",
-    "url": "https://twitter.com/AComeau15/status/2132840319012294675",
-    "source": "hn_show",
-    "firstPeak": "2026-12-15",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50905649",
-    "title": "Show HN: SeatingChartPlan – 300-DPI vector wedding seating charts from CSV",
-    "url": "https://seatingchartplan.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-15",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50905608",
-    "title": "Show HN: Flashline – a nuclear detonation at true scale in your own sky (iOS)",
-    "url": "https://apps.apple.com/us/app/flashline-nuclear-effects/id6833057757",
-    "source": "hn_show",
-    "firstPeak": "2026-12-15",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50905436",
-    "title": "Show HN: I rebuilt Claude's loading dots in SVG",
-    "url": "https://sentacraft.github.io/corner-dots/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-15",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50905403",
-    "title": "Show HN: Mango – open-source agentic harness for end-to-end robot design",
-    "url": "https://mango.keivalya.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
     "momentum": 85

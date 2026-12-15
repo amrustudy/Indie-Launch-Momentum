@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:29:19.312Z",
+  "generatedAt": "2026-12-15T15:39:19.767Z",
   "github": [
     {
       "id": "gh:tiann/idroid",
@@ -14,11 +14,11 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 13730,
-      "forks": 1509,
+      "stars": 13737,
+      "forks": 1512,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 2247.7,
+      "starsPerDay": 2246.2,
       "trendScore": 94.9,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -45,11 +45,11 @@
         "rust",
         "step"
       ],
-      "stars": 27723,
-      "forks": 2142,
+      "stars": 27739,
+      "forks": 2143,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2150.9,
+      "starsPerDay": 2151,
       "trendScore": 93.2,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -67,11 +67,11 @@
       "url": "https://github.com/larpcity/larp",
       "language": "HLSL",
       "topics": [],
-      "stars": 17094,
+      "stars": 17095,
       "forks": 2708,
       "createdAt": "2026-12-05T11:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 1679.1,
+      "starsPerDay": 1678,
       "trendScore": 93,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -89,8 +89,8 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 10935,
-      "forks": 1152,
+      "stars": 10944,
+      "forks": 1154,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
       "starsPerDay": 1248.1,
@@ -125,11 +125,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 6913,
+      "stars": 6919,
       "forks": 712,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1393.5,
+      "starsPerDay": 1392.7,
       "trendScore": 81.7,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -158,11 +158,11 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 7658,
+      "stars": 7662,
       "forks": 728,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 812.2,
+      "starsPerDay": 812.1,
       "trendScore": 81.3,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -189,11 +189,11 @@
         "rust",
         "vulkan"
       ],
-      "stars": 8781,
+      "stars": 8783,
       "forks": 1100,
       "createdAt": "2026-11-27T20:42:34Z",
       "newAccountFlag": null,
-      "starsPerDay": 493.8,
+      "starsPerDay": 493.7,
       "trendScore": 75,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -232,11 +232,11 @@
         "rust",
         "typescript"
       ],
-      "stars": 16867,
+      "stars": 16870,
       "forks": 1433,
       "createdAt": "2026-11-16T12:10:36Z",
       "newAccountFlag": null,
-      "starsPerDay": 578.9,
+      "starsPerDay": 578.8,
       "trendScore": 74.6,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -254,11 +254,11 @@
       "url": "https://github.com/rokartur/rscode",
       "language": "Rust",
       "topics": [],
-      "stars": 10344,
+      "stars": 10356,
       "forks": 581,
       "createdAt": "2026-11-25T10:08:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 511.5,
+      "starsPerDay": 511.9,
       "trendScore": 71.8,
       "scoreParts": {
         "velocity": 75.51020408163265,
@@ -268,25 +268,38 @@
       }
     },
     {
-      "id": "gh:mxhm11cr/wsm",
-      "name": "mxhm11cr/WSM",
-      "owner": "mxhm11cr",
-      "repo": "WSM",
-      "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "language": "C++",
-      "topics": [],
-      "stars": 7514,
-      "forks": 486,
-      "createdAt": "2026-12-02T08:36:55Z",
+      "id": "gh:walidboulanouar/freefall",
+      "name": "walidboulanouar/freefall",
+      "owner": "walidboulanouar",
+      "repo": "freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "gemini",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "swift",
+        "swiftui",
+        "voice-assistant"
+      ],
+      "stars": 3443,
+      "forks": 599,
+      "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 565.5,
-      "trendScore": 70.4,
+      "starsPerDay": 5298.4,
+      "trendScore": 71.5,
       "scoreParts": {
-        "velocity": 79.59183673469387,
-        "stars": 71.42857142857143,
-        "forks": 51.02040816326531,
-        "recency": 63.26530612244898
+        "velocity": 100,
+        "stars": 24.489795918367346,
+        "forks": 61.224489795918366,
+        "recency": 100
       }
     }
   ],
@@ -678,6 +691,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-15T15:29:19.312Z",
+  "githubFetchedAt": "2026-12-15T15:39:19.767Z",
   "huggingfaceFetchedAt": "2026-12-15T14:49:10.787Z"
 }
