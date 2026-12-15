@@ -7912,5 +7912,53 @@
     "firstPeak": "2026-12-15",
     "momentum": 85,
     "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50903377",
+    "title": "Show HN: Mirabase – a shared context layer for agentic networks is open-source",
+    "url": "https://github.com/mirabase/mirabase",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50903370",
+    "title": "Show HN: Postmote – Email inboxes that AI agents create and read on their own",
+    "url": "https://postmote.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50903346",
+    "title": "Show HN: SrcWranglr v1.8 – Reliable/Fast Vuln Discovery",
+    "url": "https://github.com/jdefrancesco/SrcWranglr",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50903335",
+    "title": "Show HN: Cubicle – See all your AI chats and coding agents as one office",
+    "url": "https://github.com/ShakedBraimok/cubicle",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50903329",
+    "title": "Show HN: Lyricode – Spotify lyrics comes alive like code",
+    "url": "https://github.com/shafayet98/lyricode",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50903299",
+    "title": "Show HN: MetaOut – Zero-upload lossless EXIF/C2PA/ComfyUI/PDF metadata stripper",
+    "url": "https://metaout.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 85
   }
 ]
