@@ -3777,6 +3777,14 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "hn:50903193",
+    "title": "Show HN: Pzip – efficient, searchable compression for network packets",
+    "url": "https://github.com/DelftThreatIntelligenceLab/pzip",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -7362,7 +7370,8 @@
     "url": "https://tapirscan.dev/",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "hn:50831767",
@@ -7875,5 +7884,21 @@
     "firstPeak": "2026-12-15",
     "momentum": 85,
     "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50903220",
+    "title": "Show HN: Quizzes on your own code while Claude Code works. BYOK",
+    "url": "https://popcode.beny.io",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50903174",
+    "title": "Show HN: Namo – Single-binary Rust daemon linking Lark/Feishu to coding agents",
+    "url": "https://github.com/dofy/namo",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 85
   }
 ]
