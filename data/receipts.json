@@ -4147,6 +4147,15 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "hn:50909348",
+    "title": "OpenPilot 1.0",
+    "url": "https://blog.comma.ai/openpilot1.0/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-15",
+    "momentum": 90,
+    "lastPeak": "2026-12-15"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -6332,14 +6341,6 @@
     "firstPeak": "2026-12-15",
     "momentum": 88,
     "lastPeak": "2026-12-15"
-  },
-  {
-    "id": "hn:50909348",
-    "title": "OpenPilot 1.0",
-    "url": "https://blog.comma.ai/openpilot1.0/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-15",
-    "momentum": 88
   },
   {
     "id": "hn:50825398",
@@ -8744,5 +8745,13 @@
     "firstPeak": "2026-12-15",
     "momentum": 85,
     "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50908326",
+    "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+    "url": "https://news.ycombinator.com/item?id=50908326",
+    "source": "hn_front",
+    "firstPeak": "2026-12-15",
+    "momentum": 85
   }
 ]
