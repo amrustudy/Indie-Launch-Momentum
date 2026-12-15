@@ -5568,6 +5568,15 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "hn:50899580",
+    "title": "Show HN: Orquesta-mesh – mesh as code for Claude Code, Codex and your own agents",
+    "url": "https://github.com/Getorquesta/orquesta-mesh",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 88,
+    "lastPeak": "2026-12-15"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -7069,15 +7078,6 @@
     "lastPeak": "2026-12-15"
   },
   {
-    "id": "hn:50899580",
-    "title": "Show HN: Orquesta-mesh – mesh as code for Claude Code, Codex and your own agents",
-    "url": "https://github.com/Getorquesta/orquesta-mesh",
-    "source": "hn_show",
-    "firstPeak": "2026-12-15",
-    "momentum": 86,
-    "lastPeak": "2026-12-15"
-  },
-  {
     "id": "hn:50899544",
     "title": "Show HN: Rewriting Nginx/OpenResty in C++23 for Higher Performance",
     "url": "https://github.com/fiber-net-gateway/fiber-gateway-cpp",
@@ -7092,7 +7092,8 @@
     "url": "https://strawly.ai/sign-in",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "hn:50831767",
