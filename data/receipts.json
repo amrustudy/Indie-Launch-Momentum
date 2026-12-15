@@ -2170,6 +2170,14 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "devto:5276057",
+    "title": "Building an Offline-First Novel Writing App with Flutter and Cloudflare",
+    "url": "https://dev.to/hayakato/building-an-offline-first-novel-writing-app-with-flutter-and-cloudflare-1og2",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-15",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -8778,6 +8786,14 @@
     "title": "Ask HN: Are you using your co-workers vibecoded tools?",
     "url": "https://news.ycombinator.com/item?id=50908326",
     "source": "hn_front",
+    "firstPeak": "2026-12-15",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50909886",
+    "title": "Show HN: TROLLEY",
+    "url": "https://trolley.dantarcti.ca/",
+    "source": "hn_show",
     "firstPeak": "2026-12-15",
     "momentum": 85
   }
