@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T20:20:06.499Z",
+  "generatedAt": "2026-12-15T20:30:05.894Z",
   "github": [
     {
       "id": "gh:tiann/idroid",
@@ -14,11 +14,11 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 13876,
+      "stars": 13880,
       "forks": 1524,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 2198.9,
+      "starsPerDay": 2197.1,
       "trendScore": 95.5,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -45,11 +45,11 @@
         "rust",
         "step"
       ],
-      "stars": 28097,
-      "forks": 2170,
+      "stars": 28107,
+      "forks": 2171,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2146.3,
+      "starsPerDay": 2145.9,
       "trendScore": 93.5,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -67,8 +67,8 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 11263,
-      "forks": 1199,
+      "stars": 11271,
+      "forks": 1201,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
       "starsPerDay": 1256.5,
@@ -103,50 +103,17 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 6970,
+      "stars": 6974,
       "forks": 715,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1350,
+      "starsPerDay": 1349,
       "trendScore": 83.2,
       "scoreParts": {
         "velocity": 93.87755102040816,
         "stars": 67.3469387755102,
         "forks": 71.42857142857143,
         "recency": 97.95918367346938
-      }
-    },
-    {
-      "id": "gh:hkuds/game-anything",
-      "name": "HKUDS/Game-Anything",
-      "owner": "HKUDS",
-      "repo": "Game-Anything",
-      "description": "Game-Anything: Play Games. Learn Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "language": "JavaScript",
-      "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "browser-games",
-        "edtech",
-        "game-based-learning",
-        "game-development",
-        "game-generation",
-        "llm",
-        "reinforcement-learning",
-        "rl-environment"
-      ],
-      "stars": 7725,
-      "forks": 732,
-      "createdAt": "2026-12-06T05:12:35Z",
-      "newAccountFlag": null,
-      "starsPerDay": 802.2,
-      "trendScore": 82.4,
-      "scoreParts": {
-        "velocity": 89.79591836734694,
-        "stars": 79.59183673469387,
-        "forks": 73.46938775510205,
-        "recency": 77.55102040816327
       }
     },
     {
@@ -171,17 +138,50 @@
         "swiftui",
         "voice-assistant"
       ],
-      "stars": 5382,
-      "forks": 943,
+      "stars": 5425,
+      "forks": 950,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 6370.7,
-      "trendScore": 81.9,
+      "starsPerDay": 6369.3,
+      "trendScore": 82.6,
       "scoreParts": {
         "velocity": 100,
-        "stars": 51.02040816326531,
+        "stars": 53.06122448979592,
         "forks": 77.55102040816327,
         "recency": 100
+      }
+    },
+    {
+      "id": "gh:hkuds/game-anything",
+      "name": "HKUDS/Game-Anything",
+      "owner": "HKUDS",
+      "repo": "Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "language": "JavaScript",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ],
+      "stars": 7728,
+      "forks": 734,
+      "createdAt": "2026-12-06T05:12:35Z",
+      "newAccountFlag": null,
+      "starsPerDay": 801.9,
+      "trendScore": 82.4,
+      "scoreParts": {
+        "velocity": 89.79591836734694,
+        "stars": 79.59183673469387,
+        "forks": 73.46938775510205,
+        "recency": 77.55102040816327
       }
     },
     {
@@ -214,11 +214,11 @@
         "rust",
         "typescript"
       ],
-      "stars": 16902,
+      "stars": 16903,
       "forks": 1439,
       "createdAt": "2026-11-16T12:10:36Z",
       "newAccountFlag": null,
-      "starsPerDay": 576.1,
+      "starsPerDay": 576,
       "trendScore": 76.3,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -249,7 +249,7 @@
       "forks": 1102,
       "createdAt": "2026-11-27T20:42:34Z",
       "newAccountFlag": null,
-      "starsPerDay": 489.1,
+      "starsPerDay": 488.9,
       "trendScore": 74.5,
       "scoreParts": {
         "velocity": 71.42857142857143,
@@ -267,11 +267,11 @@
       "url": "https://github.com/rokartur/rscode",
       "language": "Rust",
       "topics": [],
-      "stars": 10647,
+      "stars": 10653,
       "forks": 603,
       "createdAt": "2026-11-25T10:08:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 521.3,
+      "starsPerDay": 521.4,
       "trendScore": 73.1,
       "scoreParts": {
         "velocity": 75.51020408163265,
@@ -304,11 +304,11 @@
         "privacy-tools",
         "python"
       ],
-      "stars": 9083,
+      "stars": 9094,
       "forks": 703,
       "createdAt": "2026-11-26T17:53:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 475.5,
+      "starsPerDay": 475.9,
       "trendScore": 71.8,
       "scoreParts": {
         "velocity": 69.38775510204081,
@@ -706,6 +706,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-15T20:20:06.499Z",
+  "githubFetchedAt": "2026-12-15T20:30:05.894Z",
   "huggingfaceFetchedAt": "2026-12-15T19:50:04.076Z"
 }

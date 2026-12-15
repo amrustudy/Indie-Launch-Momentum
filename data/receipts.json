@@ -2152,6 +2152,15 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "hn:50909611",
+    "title": "Show HN: CapLeak – Security Check for Lovable, Bolt, and Cursor Apps",
+    "url": "https://capleak.vercel.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 91,
+    "lastPeak": "2026-12-15"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -4151,15 +4160,6 @@
     "title": "OpenPilot 1.0",
     "url": "https://blog.comma.ai/openpilot1.0/",
     "source": "hn_front",
-    "firstPeak": "2026-12-15",
-    "momentum": 90,
-    "lastPeak": "2026-12-15"
-  },
-  {
-    "id": "hn:50909611",
-    "title": "Show HN: CapLeak – Security Check for Lovable, Bolt, and Cursor Apps",
-    "url": "https://capleak.vercel.app/",
-    "source": "hn_show",
     "firstPeak": "2026-12-15",
     "momentum": 90,
     "lastPeak": "2026-12-15"
@@ -6355,6 +6355,15 @@
     "id": "hn:50910147",
     "title": "Show HN: Ocelot – Compiled programming language for modelling programs with FSP",
     "url": "https://github.com/ocelotlang/ocelot",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 88,
+    "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50910180",
+    "title": "Show HN: Terno – a local email client for Mac, Windows and Linux",
+    "url": "https://terno.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
     "momentum": 88
