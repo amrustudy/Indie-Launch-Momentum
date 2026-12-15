@@ -2126,6 +2126,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5275075",
+    "title": "The Software Developer Career Roadmap for 2027: What to Learn, What to Skip, and How to Stay Relevant",
+    "url": "https://dev.to/qavilocareer/the-software-developer-career-roadmap-for-2027-what-to-learn-what-to-skip-and-how-to-stay-489g",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-15",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -7961,6 +7969,46 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "hn:50908330",
+    "title": "Show HN: Purr – review tool for AI generated code",
+    "url": "https://github.com/tautvilas/purr",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50908327",
+    "title": "Show HN: Node Spin - a slot game",
+    "url": "https://haktandilber.github.io/nodespin/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50908257",
+    "title": "Show HN: EOTW – Tracking quantum computing risks to Bitcoin signatures",
+    "url": "https://proof-and-cipher.plainchili3.chatgpt.site/alarms",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50907851",
+    "title": "Show HN: Entrpy – Social Memory for AI",
+    "url": "https://entrpy.dev/explore",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50907838",
+    "title": "Show HN: Proxy-string – Type-safe WHATWG proxy parser for Python 3.12",
+    "url": "https://github.com/sergey-scat/proxy-string",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -8573,6 +8621,14 @@
     "id": "hn:50906833",
     "title": "Show HN: SphereLUT – Zero-multiply LLM runtime, 3x faster JSON than llama.cpp",
     "url": "https://github.com/inSeas0n/SphereLUT",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50907782",
+    "title": "Show HN: BreadPilot – An open-source 3D electronics lab for Arduino and Pico",
+    "url": "https://github.com/Prestical/BreadPilot",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
     "momentum": 85
