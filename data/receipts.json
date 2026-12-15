@@ -6968,6 +6968,15 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "hn:50907145",
+    "title": "Show HN: Deterministic SPF 10-Lookup, DMARC, DKIM and MTA-STS Auditor (Edge)",
+    "url": "https://mailauth-api.getlancreations.workers.dev",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 87,
+    "lastPeak": "2026-12-15"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -8133,15 +8142,6 @@
     "id": "hn:50907838",
     "title": "Show HN: Proxy-string – Type-safe WHATWG proxy parser for Python 3.12",
     "url": "https://github.com/sergey-scat/proxy-string",
-    "source": "hn_show",
-    "firstPeak": "2026-12-15",
-    "momentum": 86,
-    "lastPeak": "2026-12-15"
-  },
-  {
-    "id": "hn:50907145",
-    "title": "Show HN: Deterministic SPF 10-Lookup, DMARC, DKIM and MTA-STS Auditor (Edge)",
-    "url": "https://mailauth-api.getlancreations.workers.dev",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
     "momentum": 86,
