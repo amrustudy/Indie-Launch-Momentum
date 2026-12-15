@@ -72,6 +72,15 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "gh:saadkamal/opensky",
+    "title": "saadkamal/opensky — An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.",
+    "url": "https://github.com/saadkamal/opensky",
+    "source": "github_new",
+    "firstPeak": "2026-12-15",
+    "momentum": 95,
+    "lastPeak": "2026-12-15"
+  },
+  {
     "id": "gh:larpcity/larp",
     "title": "larpcity/larp — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
     "url": "https://github.com/larpcity/larp",
@@ -95,15 +104,6 @@
     "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
     "source": "github_new",
     "firstPeak": "2026-12-11",
-    "momentum": 94,
-    "lastPeak": "2026-12-15"
-  },
-  {
-    "id": "gh:saadkamal/opensky",
-    "title": "saadkamal/opensky — An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.",
-    "url": "https://github.com/saadkamal/opensky",
-    "source": "github_new",
-    "firstPeak": "2026-12-15",
     "momentum": 94,
     "lastPeak": "2026-12-15"
   },
