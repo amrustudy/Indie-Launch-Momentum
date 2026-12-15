@@ -3741,6 +3741,14 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "hn:50902064",
+    "title": "Show HN: WebSockets built into the Django request cycle without Channels/Daphne",
+    "url": "https://github.com/tanrax/django-asgi-realtime",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -4677,6 +4685,14 @@
     "firstPeak": "2026-12-15",
     "momentum": 89,
     "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50902632",
+    "title": "Show HN: A bench for coding agents with 10 tasks and 6 break tests",
+    "url": "https://www.minotauris.app/bench",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
