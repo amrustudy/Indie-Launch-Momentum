@@ -104,7 +104,8 @@
     "url": "https://github.com/saadkamal/opensky",
     "source": "github_new",
     "firstPeak": "2026-12-15",
-    "momentum": 94
+    "momentum": 94,
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "gh:bunnymarcus/nano-banana-3-api",
