@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:39:19.767Z",
+  "generatedAt": "2026-12-15T15:49:21.560Z",
   "github": [
     {
       "id": "gh:tiann/idroid",
@@ -14,11 +14,11 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 13737,
-      "forks": 1512,
+      "stars": 13743,
+      "forks": 1513,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 2246.2,
+      "starsPerDay": 2244.7,
       "trendScore": 94.9,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -45,11 +45,11 @@
         "rust",
         "step"
       ],
-      "stars": 27739,
+      "stars": 27748,
       "forks": 2143,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2151,
+      "starsPerDay": 2150.5,
       "trendScore": 93.2,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -67,11 +67,11 @@
       "url": "https://github.com/larpcity/larp",
       "language": "HLSL",
       "topics": [],
-      "stars": 17095,
+      "stars": 17097,
       "forks": 2708,
       "createdAt": "2026-12-05T11:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 1678,
+      "starsPerDay": 1677.1,
       "trendScore": 93,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -89,11 +89,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 10944,
-      "forks": 1154,
+      "stars": 10954,
+      "forks": 1155,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1248.1,
+      "starsPerDay": 1248.3,
       "trendScore": 87.7,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -125,11 +125,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 6919,
+      "stars": 6921,
       "forks": 712,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1392.7,
+      "starsPerDay": 1391.2,
       "trendScore": 81.7,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -158,48 +158,17 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 7662,
-      "forks": 728,
+      "stars": 7666,
+      "forks": 729,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 812.1,
+      "starsPerDay": 811.9,
       "trendScore": 81.3,
       "scoreParts": {
         "velocity": 87.75510204081633,
         "stars": 77.55102040816327,
         "forks": 73.46938775510205,
         "recency": 79.59183673469387
-      }
-    },
-    {
-      "id": "gh:nvdriver/nvdriver",
-      "name": "nvdriver/nvdriver",
-      "owner": "nvdriver",
-      "repo": "nvdriver",
-      "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
-      "url": "https://github.com/nvdriver/nvdriver",
-      "language": "Rust",
-      "topics": [
-        "cuda",
-        "drm",
-        "gpu-driver",
-        "linux-kernel",
-        "nvidia",
-        "open-source-driver",
-        "rust",
-        "vulkan"
-      ],
-      "stars": 8783,
-      "forks": 1100,
-      "createdAt": "2026-11-27T20:42:34Z",
-      "newAccountFlag": null,
-      "starsPerDay": 493.7,
-      "trendScore": 75,
-      "scoreParts": {
-        "velocity": 73.46938775510205,
-        "stars": 83.6734693877551,
-        "forks": 81.63265306122449,
-        "recency": 55.10204081632652
       }
     },
     {
@@ -232,11 +201,11 @@
         "rust",
         "typescript"
       ],
-      "stars": 16870,
+      "stars": 16871,
       "forks": 1433,
       "createdAt": "2026-11-16T12:10:36Z",
       "newAccountFlag": null,
-      "starsPerDay": 578.8,
+      "starsPerDay": 578.7,
       "trendScore": 74.6,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -246,25 +215,34 @@
       }
     },
     {
-      "id": "gh:rokartur/rscode",
-      "name": "rokartur/rscode",
-      "owner": "rokartur",
-      "repo": "rscode",
-      "description": "Visual Studio Code, rebuilt in Rust",
-      "url": "https://github.com/rokartur/rscode",
+      "id": "gh:nvdriver/nvdriver",
+      "name": "nvdriver/nvdriver",
+      "owner": "nvdriver",
+      "repo": "nvdriver",
+      "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
+      "url": "https://github.com/nvdriver/nvdriver",
       "language": "Rust",
-      "topics": [],
-      "stars": 10356,
-      "forks": 581,
-      "createdAt": "2026-11-25T10:08:13Z",
+      "topics": [
+        "cuda",
+        "drm",
+        "gpu-driver",
+        "linux-kernel",
+        "nvidia",
+        "open-source-driver",
+        "rust",
+        "vulkan"
+      ],
+      "stars": 8783,
+      "forks": 1100,
+      "createdAt": "2026-11-27T20:42:34Z",
       "newAccountFlag": null,
-      "starsPerDay": 511.9,
-      "trendScore": 71.8,
+      "starsPerDay": 493.5,
+      "trendScore": 74.2,
       "scoreParts": {
-        "velocity": 75.51020408163265,
-        "stars": 87.75510204081633,
-        "forks": 59.183673469387756,
-        "recency": 42.857142857142854
+        "velocity": 71.42857142857143,
+        "stars": 83.6734693877551,
+        "forks": 81.63265306122449,
+        "recency": 55.10204081632652
       }
     },
     {
@@ -289,17 +267,39 @@
         "swiftui",
         "voice-assistant"
       ],
-      "stars": 3443,
-      "forks": 599,
+      "stars": 3515,
+      "forks": 608,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 5298.4,
-      "trendScore": 71.5,
+      "starsPerDay": 5351.8,
+      "trendScore": 72.4,
       "scoreParts": {
         "velocity": 100,
-        "stars": 24.489795918367346,
-        "forks": 61.224489795918366,
+        "stars": 26.53061224489796,
+        "forks": 63.26530612244898,
         "recency": 100
+      }
+    },
+    {
+      "id": "gh:rokartur/rscode",
+      "name": "rokartur/rscode",
+      "owner": "rokartur",
+      "repo": "rscode",
+      "description": "Visual Studio Code, rebuilt in Rust",
+      "url": "https://github.com/rokartur/rscode",
+      "language": "Rust",
+      "topics": [],
+      "stars": 10368,
+      "forks": 581,
+      "createdAt": "2026-11-25T10:08:13Z",
+      "newAccountFlag": null,
+      "starsPerDay": 512.3,
+      "trendScore": 71.8,
+      "scoreParts": {
+        "velocity": 75.51020408163265,
+        "stars": 87.75510204081633,
+        "forks": 59.183673469387756,
+        "recency": 42.857142857142854
       }
     }
   ],
@@ -321,9 +321,9 @@
         "endpoints_compatible",
         "region:us"
       ],
-      "likes": 9812,
+      "likes": 9825,
       "downloads": 331870,
-      "trendingScore": 1831,
+      "trendingScore": 1823,
       "createdAt": "2026-12-03T02:45:46.000Z",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "trendScore": 83.9,
@@ -356,9 +356,9 @@
         "license:apache-2.0",
         "region:us"
       ],
-      "likes": 3750,
+      "likes": 3760,
       "downloads": 12116254,
-      "trendingScore": 907.9,
+      "trendingScore": 905.0999999999999,
       "createdAt": "2026-12-04T06:23:33.000Z",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "trendScore": 81.1,
@@ -389,9 +389,9 @@
         "region:us",
         "conversational"
       ],
-      "likes": 3950,
+      "likes": 3955,
       "downloads": 31858394,
-      "trendingScore": 830,
+      "trendingScore": 823,
       "createdAt": "2026-12-03T04:11:31.000Z",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "trendScore": 78.4,
@@ -426,9 +426,9 @@
         "license:apache-2.0",
         "region:us"
       ],
-      "likes": 2227,
+      "likes": 2230,
       "downloads": 4766974,
-      "trendingScore": 831,
+      "trendingScore": 832,
       "createdAt": "2026-12-05T18:27:15.000Z",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "trendScore": 77.3,
@@ -437,6 +437,40 @@
         "downloads": 93.87755102040816,
         "likes": 73.46938775510205,
         "likeRate": 16.3265306122449
+      }
+    },
+    {
+      "id": "hf:deepseek-ai/deepseek-v4.1-flash-1214",
+      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "author": "deepseek-ai",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "pipeline": "image-text-to-text",
+      "library": "transformers",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v41",
+        "text-generation",
+        "image-text-to-text",
+        "conversational",
+        "license:mit",
+        "eval-results",
+        "endpoints_compatible",
+        "8-bit",
+        "fp8",
+        "region:us"
+      ],
+      "likes": 2654,
+      "downloads": 22018,
+      "trendingScore": 2349,
+      "createdAt": "2026-12-12T15:40:56.000Z",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "trendScore": 76.1,
+      "scoreParts": {
+        "trending": 100,
+        "downloads": 32.6530612244898,
+        "likes": 75.51020408163265,
+        "likeRate": 85.71428571428571
       }
     },
     {
@@ -477,9 +511,9 @@
         "license:other",
         "region:us"
       ],
-      "likes": 15708,
+      "likes": 15717,
       "downloads": 3297334,
-      "trendingScore": 290,
+      "trendingScore": 288,
       "createdAt": "2026-07-23T07:55:24.000Z",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "trendScore": 76,
@@ -488,40 +522,6 @@
         "downloads": 89.79591836734694,
         "likes": 100,
         "likeRate": 38.775510204081634
-      }
-    },
-    {
-      "id": "hf:deepseek-ai/deepseek-v4.1-flash-1214",
-      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "author": "deepseek-ai",
-      "model": "DeepSeek-V4.1-Flash-1214",
-      "pipeline": "image-text-to-text",
-      "library": "transformers",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "deepseek_v41",
-        "text-generation",
-        "image-text-to-text",
-        "conversational",
-        "license:mit",
-        "eval-results",
-        "endpoints_compatible",
-        "8-bit",
-        "fp8",
-        "region:us"
-      ],
-      "likes": 2625,
-      "downloads": 22018,
-      "trendingScore": 2324,
-      "createdAt": "2026-12-12T15:40:56.000Z",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "trendScore": 75.8,
-      "scoreParts": {
-        "trending": 100,
-        "downloads": 32.6530612244898,
-        "likes": 75.51020408163265,
-        "likeRate": 83.6734693877551
       }
     },
     {
@@ -546,9 +546,9 @@
         "diffusers:Ideogram46Pipeline",
         "region:us"
       ],
-      "likes": 1162,
+      "likes": 1165,
       "downloads": 7989,
-      "trendingScore": 840,
+      "trendingScore": 842,
       "createdAt": "2026-12-01T19:10:20.000Z",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "trendScore": 70.2,
@@ -613,9 +613,9 @@
         "license:other",
         "region:us"
       ],
-      "likes": 987,
+      "likes": 990,
       "downloads": 384341,
-      "trendingScore": 557,
+      "trendingScore": 560,
       "createdAt": "2026-12-07T17:02:52.000Z",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
       "trendScore": 65.7,
@@ -677,20 +677,20 @@
         "license:other",
         "region:us"
       ],
-      "likes": 811,
+      "likes": 813,
       "downloads": 6745,
-      "trendingScore": 643,
+      "trendingScore": 644,
       "createdAt": "2026-12-11T04:24:00.000Z",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "trendScore": 64.6,
+      "trendScore": 64.3,
       "scoreParts": {
         "trending": 87.75510204081633,
         "downloads": 22.448979591836736,
         "likes": 55.10204081632652,
-        "likeRate": 85.71428571428571
+        "likeRate": 83.6734693877551
       }
     }
   ],
-  "githubFetchedAt": "2026-12-15T15:39:19.767Z",
-  "huggingfaceFetchedAt": "2026-12-15T14:49:10.787Z"
+  "githubFetchedAt": "2026-12-15T15:49:21.560Z",
+  "huggingfaceFetchedAt": "2026-12-15T15:49:21.560Z"
 }
