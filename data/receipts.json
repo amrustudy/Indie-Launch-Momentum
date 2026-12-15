@@ -1990,6 +1990,15 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "hn:50903628",
+    "title": "Show HN: CADground – open-source 3D agent harness for real world scans",
+    "url": "https://github.com/flatlogic/cadground",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 91,
+    "lastPeak": "2026-12-15"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -3795,21 +3804,13 @@
     "lastPeak": "2026-12-15"
   },
   {
-    "id": "hn:50903628",
-    "title": "Show HN: CADground – open-source 3D agent harness for real world scans",
-    "url": "https://github.com/flatlogic/cadground",
-    "source": "hn_show",
-    "firstPeak": "2026-12-15",
-    "momentum": 90,
-    "lastPeak": "2026-12-15"
-  },
-  {
     "id": "hn:50903665",
     "title": "Show HN: Swfactory – papers, releases and threads on AI coding agents",
     "url": "https://swfactory.org/",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "ph:1349468",
@@ -3817,7 +3818,8 @@
     "url": "https://www.producthunt.com/r/JH42WLFMOAX7LK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-15",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "hn:50822944",
@@ -5805,6 +5807,23 @@
     "url": "https://www.producthunt.com/r/SW4X57PIS6JPQP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-15",
+    "momentum": 88,
+    "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50903734",
+    "title": "Show HN: Ehlo – Gmail \"Send as\" for your own domain, after Google removes it",
+    "url": "https://github.com/momentmaker/ehlo",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50903661",
+    "title": "Show HN: StandIn\" is a Mac app that loops you so you can step away from calls",
+    "url": "https://standincam.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
     "momentum": 88
   },
   {
@@ -7440,7 +7459,8 @@
     "url": "https://www.producthunt.com/r/DPM77JSCUYXYUI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-15",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "hn:50831767",
@@ -7999,6 +8019,14 @@
     "title": "Show HN: MetaOut – Zero-upload lossless EXIF/C2PA/ComfyUI/PDF metadata stripper",
     "url": "https://metaout.com/",
     "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50903585",
+    "title": "Principles of Loop Engineering",
+    "url": "https://jonathannen.com/principles-of-loop-engineering/",
+    "source": "hn_front",
     "firstPeak": "2026-12-15",
     "momentum": 85
   }
