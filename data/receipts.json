@@ -2056,12 +2056,21 @@
     "url": "https://github.com/lostfnm/hotd0g",
     "source": "hn_front",
     "firstPeak": "2026-12-15",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "devto:5274265",
     "title": "An Android reminder that rings like a call: one stored alarm time, a snooze that leaves the schedule alone, and a hold on other timers",
     "url": "https://dev.to/tryreclaim/an-android-reminder-that-rings-like-a-call-one-stored-alarm-time-a-snooze-that-leaves-the-bih",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-15",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5274344",
+    "title": "All Data and AI Weekly #262 - 14 December 2026",
+    "url": "https://dev.to/timothy_spann_a41a639e47c/all-data-and-ai-weekly-262-14-december-2026-3ce4",
     "source": "devto_launches",
     "firstPeak": "2026-12-15",
     "momentum": 91
@@ -4910,6 +4919,24 @@
     "id": "hn:50905886",
     "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
     "url": "https://news.ycombinator.com/item?id=50905886",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 89,
+    "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50906807",
+    "title": "Show HN: AgentWAF – Sub-ms Go inline firewall and OS sandbox for MCP agents",
+    "url": "https://github.com/vivekparikh-ideas/agentwaf",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 89,
+    "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50906768",
+    "title": "Show HN: Tunerva – a 90s clock radio rebuilt as a web app",
+    "url": "https://tunerva.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
     "momentum": 89,
@@ -8340,22 +8367,6 @@
     "momentum": 85
   },
   {
-    "id": "hn:50906807",
-    "title": "Show HN: AgentWAF – Sub-ms Go inline firewall and OS sandbox for MCP agents",
-    "url": "https://github.com/vivekparikh-ideas/agentwaf",
-    "source": "hn_show",
-    "firstPeak": "2026-12-15",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50906768",
-    "title": "Show HN: Tunerva – a 90s clock radio rebuilt as a web app",
-    "url": "https://tunerva.app/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-15",
-    "momentum": 85
-  },
-  {
     "id": "hn:50906747",
     "title": "Show HN: Unreal Tournament 2004 in the Browser",
     "url": "https://github.com/K-Adam/UT2004",
@@ -8385,6 +8396,7 @@
     "url": "https://news.ycombinator.com/item?id=50906074",
     "source": "hn_front",
     "firstPeak": "2026-12-15",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-15"
   }
 ]
