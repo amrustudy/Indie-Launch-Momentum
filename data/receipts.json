@@ -7150,6 +7150,14 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "gh:bharinosha/portfolio-analysis",
+    "title": "bharinosha/portfolio-analysis — Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max drawdown, Calmar), efficient frontier, max Sharpe and min-vol portfolios, Monte Carlo, risk parity and rebalancing. CLI + Python, live Yahoo Finance prices, no API key.",
+    "url": "https://github.com/bharinosha/portfolio-analysis",
+    "source": "github_new",
+    "firstPeak": "2026-12-15",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
