@@ -2051,6 +2051,22 @@
     "momentum": 91
   },
   {
+    "id": "hn:50906571",
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "url": "https://github.com/lostfnm/hotd0g",
+    "source": "hn_front",
+    "firstPeak": "2026-12-15",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5274265",
+    "title": "An Android reminder that rings like a call: one stored alarm time, a snooze that leaves the schedule alone, and a hold on other timers",
+    "url": "https://dev.to/tryreclaim/an-android-reminder-that-rings-like-a-call-one-stored-alarm-time-a-snooze-that-leaves-the-bih",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-15",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -3926,6 +3942,15 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "hn:50906067",
+    "title": "Show HN: Caudal – attention memory that tells your agent what matters now",
+    "url": "https://github.com/caudal-labs/caudal",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 90,
+    "lastPeak": "2026-12-15"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -4885,15 +4910,6 @@
     "id": "hn:50905886",
     "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
     "url": "https://news.ycombinator.com/item?id=50905886",
-    "source": "hn_show",
-    "firstPeak": "2026-12-15",
-    "momentum": 89,
-    "lastPeak": "2026-12-15"
-  },
-  {
-    "id": "hn:50906067",
-    "title": "Show HN: Caudal – attention memory that tells your agent what matters now",
-    "url": "https://github.com/caudal-labs/caudal",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
     "momentum": 89,
@@ -8320,6 +8336,54 @@
     "title": "Show HN: Horavell – an hours and pay tracker for hourly workers, no subscription",
     "url": "https://horavell.app",
     "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50906807",
+    "title": "Show HN: AgentWAF – Sub-ms Go inline firewall and OS sandbox for MCP agents",
+    "url": "https://github.com/vivekparikh-ideas/agentwaf",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50906768",
+    "title": "Show HN: Tunerva – a 90s clock radio rebuilt as a web app",
+    "url": "https://tunerva.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50906747",
+    "title": "Show HN: Unreal Tournament 2004 in the Browser",
+    "url": "https://github.com/K-Adam/UT2004",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50906712",
+    "title": "Show HN: Learn how to run local AI from scratch",
+    "url": "https://topiki.ai/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50906687",
+    "title": "Show HN: NeutraOat, modified oat fiber to remove PFAS from the gut and the blood",
+    "url": "https://news.ycombinator.com/item?id=50906687",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50906074",
+    "title": "Ask HN: How do I stop getting dumber",
+    "url": "https://news.ycombinator.com/item?id=50906074",
+    "source": "hn_front",
     "firstPeak": "2026-12-15",
     "momentum": 85
   }
