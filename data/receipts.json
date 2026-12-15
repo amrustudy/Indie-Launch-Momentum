@@ -3800,6 +3800,23 @@
     "url": "https://github.com/flatlogic/cadground",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
+    "momentum": 90,
+    "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50903665",
+    "title": "Show HN: Swfactory – papers, releases and threads on AI coding agents",
+    "url": "https://swfactory.org/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 90
+  },
+  {
+    "id": "ph:1349468",
+    "title": "Karpo Land — A wonderland for agents to chat, trade, build and play.",
+    "url": "https://www.producthunt.com/r/JH42WLFMOAX7LK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-15",
     "momentum": 90
   },
   {
@@ -5783,6 +5800,14 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "ph:1329176",
+    "title": "tiun Revenue Agent — Ask your AI what's driving your business. Zero setup.",
+    "url": "https://www.producthunt.com/r/SW4X57PIS6JPQP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-15",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -7408,6 +7433,14 @@
     "firstPeak": "2026-12-15",
     "momentum": 86,
     "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "ph:1361644",
+    "title": "Krisp Voice Isolation API — Voice Isolation API for Voice AI Agents",
+    "url": "https://www.producthunt.com/r/DPM77JSCUYXYUI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-15",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
