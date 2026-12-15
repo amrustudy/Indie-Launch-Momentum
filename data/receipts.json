@@ -3822,6 +3822,15 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "hn:50903734",
+    "title": "Show HN: Ehlo – Gmail \"Send as\" for your own domain, after Google removes it",
+    "url": "https://github.com/momentmaker/ehlo",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 90,
+    "lastPeak": "2026-12-15"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -5811,17 +5820,18 @@
     "lastPeak": "2026-12-15"
   },
   {
-    "id": "hn:50903734",
-    "title": "Show HN: Ehlo – Gmail \"Send as\" for your own domain, after Google removes it",
-    "url": "https://github.com/momentmaker/ehlo",
-    "source": "hn_show",
-    "firstPeak": "2026-12-15",
-    "momentum": 88
-  },
-  {
     "id": "hn:50903661",
     "title": "Show HN: StandIn\" is a Mac app that loops you so you can step away from calls",
     "url": "https://standincam.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 88,
+    "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50903875",
+    "title": "Show HN: Dark Agents – Logic deduction puzzles",
+    "url": "https://playdarkagents.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
     "momentum": 88
@@ -6367,6 +6377,15 @@
     "title": "Show HN: UniC – pure-Rust compiler, 7 back ends (VM,C,JS,Py,Rust,WASM,x86-64)",
     "url": "https://github.com/SimoesCTT/UniC",
     "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 87,
+    "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50903585",
+    "title": "Principles of Loop Engineering",
+    "url": "https://jonathannen.com/principles-of-loop-engineering/",
+    "source": "hn_front",
     "firstPeak": "2026-12-15",
     "momentum": 87,
     "lastPeak": "2026-12-15"
@@ -8019,14 +8038,6 @@
     "title": "Show HN: MetaOut – Zero-upload lossless EXIF/C2PA/ComfyUI/PDF metadata stripper",
     "url": "https://metaout.com/",
     "source": "hn_show",
-    "firstPeak": "2026-12-15",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50903585",
-    "title": "Principles of Loop Engineering",
-    "url": "https://jonathannen.com/principles-of-loop-engineering/",
-    "source": "hn_front",
     "firstPeak": "2026-12-15",
     "momentum": 85
   }
