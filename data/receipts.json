@@ -2202,6 +2202,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5276586",
+    "title": "I built a free MCP server so coding agents stop quitting halfway through",
+    "url": "https://dev.to/demondevx/i-built-a-free-mcp-server-so-coding-agents-stop-quitting-halfway-through-1606",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-15",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -8900,12 +8908,22 @@
     "url": "https://ssh.vaultless.dev",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "hn:50911598",
     "title": "Show HN: Build your own Spotify Wrapped for any product",
     "url": "https://nevika.dev/demo/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 85,
+    "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50911966",
+    "title": "Show HN: Polydag is a compiler for high volume agentic workflows",
+    "url": "https://www.polydag.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-15",
     "momentum": 85
