@@ -6,7 +6,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-09",
     "momentum": 99,
-    "lastPeak": "2026-12-14"
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "gh:anomalyco/tear",
@@ -24,7 +24,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-10",
     "momentum": 99,
-    "lastPeak": "2026-12-14"
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "gh:philschmidd/veyra-wallet",
@@ -33,7 +33,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-14",
     "momentum": 99,
-    "lastPeak": "2026-12-14"
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "gh:51bodila/quant-trading-math",
@@ -42,7 +42,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-10",
     "momentum": 97,
-    "lastPeak": "2026-12-14"
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "gh:ritonchain/awesome-claude-trading",
@@ -60,7 +60,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-12",
     "momentum": 95,
-    "lastPeak": "2026-12-14"
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "gh:larpcity/larp",
@@ -78,7 +78,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-10",
     "momentum": 94,
-    "lastPeak": "2026-12-14"
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "gh:ritonchain/awesome-free-ai-apis",
@@ -87,7 +87,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-11",
     "momentum": 94,
-    "lastPeak": "2026-12-14"
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "gh:bunnymarcus/nano-banana-3-api",
@@ -1703,7 +1703,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-14",
     "momentum": 91,
-    "lastPeak": "2026-12-14"
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "devto:5263121",
@@ -1809,7 +1809,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-14",
     "momentum": 91,
-    "lastPeak": "2026-12-14"
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "devto:5264994",
@@ -1866,7 +1866,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-14",
     "momentum": 91,
-    "lastPeak": "2026-12-14"
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "devto:5265465",
@@ -1891,7 +1891,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-14",
     "momentum": 91,
-    "lastPeak": "2026-12-14"
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "devto:5265958",
@@ -3428,7 +3428,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-14",
     "momentum": 90,
-    "lastPeak": "2026-12-14"
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "ph:1359227",
@@ -3437,7 +3437,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-14",
     "momentum": 90,
-    "lastPeak": "2026-12-14"
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "hn:50888667",
@@ -3569,7 +3569,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-14",
     "momentum": 90,
-    "lastPeak": "2026-12-14"
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "hn:50897252",
@@ -3578,7 +3578,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-14",
     "momentum": 90,
-    "lastPeak": "2026-12-14"
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "hn:50896840",
@@ -3587,7 +3587,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-14",
     "momentum": 90,
-    "lastPeak": "2026-12-14"
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "hn:50822944",
@@ -4106,7 +4106,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-12",
     "momentum": 89,
-    "lastPeak": "2026-12-14"
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "hn:50873017",
@@ -4516,7 +4516,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-14",
     "momentum": 89,
-    "lastPeak": "2026-12-14"
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "hn:50825833",
@@ -5495,7 +5495,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-14",
     "momentum": 88,
-    "lastPeak": "2026-12-14"
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "hn:50825398",
@@ -5960,6 +5960,31 @@
     "firstPeak": "2026-12-14",
     "momentum": 87,
     "lastPeak": "2026-12-14"
+  },
+  {
+    "id": "hn:50898912",
+    "title": "Show HN: AI Keyboard for Android",
+    "url": "https://www.aikeyboard.in/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-14",
+    "momentum": 87,
+    "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "hn:50898976",
+    "title": "Show HN: Inflation Town – how money,supply and policy drive inflation",
+    "url": "https://noisehuntlab.com/lab/inflation-town/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 87
+  },
+  {
+    "id": "hn:50898956",
+    "title": "Show HN: A multiplayer game whose map is a 1:1 recreation of the Earth",
+    "url": "https://projectoverworld.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-15",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -6954,6 +6979,15 @@
     "lastPeak": "2026-12-14"
   },
   {
+    "id": "gh:petergpt/cpp-3d-styles",
+    "title": "petergpt/cpp-3d-styles — Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+    "url": "https://github.com/petergpt/cpp-3d-styles",
+    "source": "github_new",
+    "firstPeak": "2026-12-13",
+    "momentum": 86,
+    "lastPeak": "2026-12-15"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -7303,15 +7337,6 @@
     "lastPeak": "2026-12-13"
   },
   {
-    "id": "gh:petergpt/cpp-3d-styles",
-    "title": "petergpt/cpp-3d-styles — Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-    "url": "https://github.com/petergpt/cpp-3d-styles",
-    "source": "github_new",
-    "firstPeak": "2026-12-13",
-    "momentum": 85,
-    "lastPeak": "2026-12-14"
-  },
-  {
     "id": "hn:50883134",
     "title": "Show HN: App to read and learn faster (AI quizzes, flashcards, annotations)",
     "url": "https://synapace.net/?try=1&skipOnboarding=1&utm_source=hackernews&utm_medium=social&utm_campaign=showhn",
@@ -7411,15 +7436,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-14",
     "momentum": 85,
-    "lastPeak": "2026-12-14"
-  },
-  {
-    "id": "hn:50898912",
-    "title": "Show HN: AI Keyboard for Android",
-    "url": "https://www.aikeyboard.in/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-14",
-    "momentum": 85
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "hn:50898510",
@@ -7427,7 +7444,8 @@
     "url": "https://useapogee.app/free-aso-score/",
     "source": "hn_show",
     "firstPeak": "2026-12-14",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-15"
   },
   {
     "id": "hn:50898491",
@@ -7443,6 +7461,14 @@
     "url": "https://news.ycombinator.com/item?id=50898389",
     "source": "hn_show",
     "firstPeak": "2026-12-14",
+    "momentum": 85
+  },
+  {
+    "id": "gh:huami1314/facet",
+    "title": "huami1314/Facet — iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+    "url": "https://github.com/huami1314/Facet",
+    "source": "github_new",
+    "firstPeak": "2026-12-15",
     "momentum": 85
   }
 ]
