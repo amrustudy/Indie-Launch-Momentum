@@ -135,6 +135,15 @@
     "lastPeak": "2026-12-13"
   },
   {
+    "id": "gh:lymvista/deskdive",
+    "title": "lymvista/DeskDive — Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+    "url": "https://github.com/lymvista/DeskDive",
+    "source": "github_new",
+    "firstPeak": "2026-12-16",
+    "momentum": 92,
+    "lastPeak": "2026-12-16"
+  },
+  {
     "id": "hn:50825765",
     "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
     "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
@@ -2518,15 +2527,6 @@
     "momentum": 91
   },
   {
-    "id": "gh:lymvista/deskdive",
-    "title": "lymvista/DeskDive — Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-    "url": "https://github.com/lymvista/DeskDive",
-    "source": "github_new",
-    "firstPeak": "2026-12-16",
-    "momentum": 91,
-    "lastPeak": "2026-12-16"
-  },
-  {
     "id": "devto:4991524",
     "title": "31 Skills, Zero Lockfiles: Treat Agent Instructions Like Dependencies",
     "url": "https://dev.to/debashish_ghosal/31-skills-zero-lockfiles-treat-agent-instructions-like-dependencies-1da0",
@@ -2534,6 +2534,14 @@
     "firstPeak": "2026-12-16",
     "momentum": 91,
     "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "devto:5284766",
+    "title": "Show DEV: Forxé Cozy Cabin (PART 3) — 10-Day Advent Wall Calendar & Transistor Radio Mixer 🎄",
+    "url": "https://dev.to/startupcafe/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-3502",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 91
   },
   {
     "id": "hn:50825231",
@@ -4900,6 +4908,15 @@
     "lastPeak": "2026-12-16"
   },
   {
+    "id": "hn:50921022",
+    "title": "Show HN: Helio – Low-latency game/desktop streaming over post-quantum WireGuard",
+    "url": "https://helio.mihaicristian.dev/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 90,
+    "lastPeak": "2026-12-16"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -6041,15 +6058,6 @@
     "id": "hn:50920956",
     "title": "Show HN: Compare Prices and ETAS on DoorDash / Uber Eats / Grubhub",
     "url": "https://www.eatfooze.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-16",
-    "momentum": 89,
-    "lastPeak": "2026-12-16"
-  },
-  {
-    "id": "hn:50921022",
-    "title": "Show HN: Helio – Low-latency game/desktop streaming over post-quantum WireGuard",
-    "url": "https://helio.mihaicristian.dev/",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 89,
@@ -7392,6 +7400,15 @@
     "lastPeak": "2026-12-16"
   },
   {
+    "id": "hn:50920167",
+    "title": "Micron and Apple expand partnership with American-made memory",
+    "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-16",
+    "momentum": 88,
+    "lastPeak": "2026-12-16"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -8049,15 +8066,6 @@
     "title": "Show HN: ColoTycoon – build and run a hosting datacenter in the browser",
     "url": "https://colotycoon.com",
     "source": "hn_show",
-    "firstPeak": "2026-12-16",
-    "momentum": 87,
-    "lastPeak": "2026-12-16"
-  },
-  {
-    "id": "hn:50920167",
-    "title": "Micron and Apple expand partnership with American-made memory",
-    "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-    "source": "hn_front",
     "firstPeak": "2026-12-16",
     "momentum": 87,
     "lastPeak": "2026-12-16"
@@ -10094,6 +10102,7 @@
     "url": "https://github.com/saadkamal/opensky",
     "source": "hn_front",
     "firstPeak": "2026-12-16",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-16"
   }
 ]
