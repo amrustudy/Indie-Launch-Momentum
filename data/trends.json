@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:31:31.298Z",
+  "generatedAt": "2026-12-16T05:41:29.379Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -23,15 +23,15 @@
         "swiftui",
         "voice-assistant"
       ],
-      "stars": 9466,
-      "forks": 1665,
+      "stars": 9569,
+      "forks": 1678,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 7710.1,
-      "trendScore": 95.4,
+      "starsPerDay": 7750.3,
+      "trendScore": 96,
       "scoreParts": {
         "velocity": 100,
-        "stars": 87.75510204081633,
+        "stars": 89.79591836734694,
         "forks": 93.87755102040816,
         "recency": 100
       }
@@ -49,11 +49,11 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 14159,
+      "stars": 14169,
       "forks": 1564,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 2115.4,
+      "starsPerDay": 2114.7,
       "trendScore": 94.7,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -80,11 +80,11 @@
         "rust",
         "step"
       ],
-      "stars": 28692,
-      "forks": 2203,
+      "stars": 28705,
+      "forks": 2204,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2129.5,
+      "starsPerDay": 2129.3,
       "trendScore": 94,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -102,11 +102,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 11642,
-      "forks": 1267,
+      "stars": 11649,
+      "forks": 1269,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1245.6,
+      "starsPerDay": 1245.4,
       "trendScore": 89.4,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -138,11 +138,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 7032,
+      "stars": 7033,
       "forks": 727,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1268,
+      "starsPerDay": 1266.6,
       "trendScore": 83.8,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -171,11 +171,11 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 7858,
+      "stars": 7860,
       "forks": 750,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 784.8,
+      "starsPerDay": 784.4,
       "trendScore": 82.4,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -207,54 +207,17 @@
         "webrtc",
         "windows"
       ],
-      "stars": 7730,
-      "forks": 646,
+      "stars": 7739,
+      "forks": 648,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 562.2,
+      "starsPerDay": 562.6,
       "trendScore": 76.3,
       "scoreParts": {
         "velocity": 83.6734693877551,
         "stars": 77.55102040816327,
         "forks": 67.3469387755102,
         "recency": 63.26530612244898
-      }
-    },
-    {
-      "id": "gh:gary23w/f-ck_data_brokers",
-      "name": "gary23w/f-ck_data_brokers",
-      "owner": "gary23w",
-      "repo": "f-ck_data_brokers",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "language": "Python",
-      "topics": [
-        "ccpa",
-        "cli",
-        "data-brokers",
-        "data-deletion",
-        "gdpr",
-        "lgpd",
-        "mcp",
-        "mcp-server",
-        "opt-out",
-        "personal-data",
-        "pipeda",
-        "privacy",
-        "privacy-tools",
-        "python"
-      ],
-      "stars": 9507,
-      "forks": 719,
-      "createdAt": "2026-11-26T17:53:07Z",
-      "newAccountFlag": null,
-      "starsPerDay": 487.9,
-      "trendScore": 73.9,
-      "scoreParts": {
-        "velocity": 71.42857142857143,
-        "stars": 89.79591836734694,
-        "forks": 71.42857142857143,
-        "recency": 51.02040816326531
       }
     },
     {
@@ -266,11 +229,11 @@
       "url": "https://github.com/rokartur/rscode",
       "language": "Rust",
       "topics": [],
-      "stars": 11027,
-      "forks": 635,
+      "stars": 11035,
+      "forks": 636,
       "createdAt": "2026-11-25T10:08:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 529.9,
+      "starsPerDay": 530.2,
       "trendScore": 73.7,
       "scoreParts": {
         "velocity": 75.51020408163265,
@@ -297,17 +260,46 @@
         "rust",
         "vulkan"
       ],
-      "stars": 8852,
+      "stars": 8853,
       "forks": 1109,
       "createdAt": "2026-11-27T20:42:34Z",
       "newAccountFlag": null,
-      "starsPerDay": 481.9,
+      "starsPerDay": 481.8,
       "trendScore": 73.4,
       "scoreParts": {
         "velocity": 69.38775510204081,
         "stars": 83.6734693877551,
         "forks": 83.6734693877551,
         "recency": 53.06122448979592
+      }
+    },
+    {
+      "id": "gh:51bodila/quant-trading-math",
+      "name": "51bodila/quant-trading-math",
+      "owner": "51bodila",
+      "repo": "quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "language": "Python",
+      "topics": [
+        "algorithmic-trading",
+        "black-scholes",
+        "python",
+        "quant",
+        "quant-interview",
+        "quantitative-finance"
+      ],
+      "stars": 4004,
+      "forks": 879,
+      "createdAt": "2026-12-09T22:03:13Z",
+      "newAccountFlag": null,
+      "starsPerDay": 633.7,
+      "trendScore": 73.4,
+      "scoreParts": {
+        "velocity": 87.75510204081633,
+        "stars": 42.857142857142854,
+        "forks": 77.55102040816327,
+        "recency": 91.83673469387756
       }
     }
   ],
@@ -699,6 +691,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-16T05:31:31.298Z",
+  "githubFetchedAt": "2026-12-16T05:41:29.379Z",
   "huggingfaceFetchedAt": "2026-12-16T04:51:20.660Z"
 }
