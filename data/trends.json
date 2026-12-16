@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:11:16.970Z",
+  "generatedAt": "2026-12-16T04:21:16.750Z",
   "github": [
     {
       "id": "gh:tiann/idroid",
@@ -14,48 +14,17 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 14120,
+      "stars": 14126,
       "forks": 1557,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 2127.2,
+      "starsPerDay": 2125.9,
       "trendScore": 95,
       "scoreParts": {
         "velocity": 95.91836734693877,
         "stars": 97.95918367346938,
         "forks": 91.83673469387756,
         "recency": 89.79591836734694
-      }
-    },
-    {
-      "id": "gh:wrong-nebula/sculta",
-      "name": "wrong-nebula/sculta",
-      "owner": "wrong-nebula",
-      "repo": "sculta",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "language": "Rust",
-      "topics": [
-        "3d",
-        "3mf",
-        "ai-agents",
-        "cad",
-        "gltf",
-        "mcp",
-        "rust",
-        "step"
-      ],
-      "stars": 28601,
-      "forks": 2198,
-      "createdAt": "2026-12-02T18:09:07Z",
-      "newAccountFlag": null,
-      "starsPerDay": 2131.5,
-      "trendScore": 94,
-      "scoreParts": {
-        "velocity": 97.95918367346938,
-        "stars": 100,
-        "forks": 97.95918367346938,
-        "recency": 67.3469387755102
       }
     },
     {
@@ -80,17 +49,48 @@
         "swiftui",
         "voice-assistant"
       ],
-      "stars": 8795,
-      "forks": 1539,
+      "stars": 8875,
+      "forks": 1555,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 7504.2,
-      "trendScore": 93.6,
+      "starsPerDay": 7527.9,
+      "trendScore": 94.2,
       "scoreParts": {
         "velocity": 100,
-        "stars": 83.6734693877551,
+        "stars": 85.71428571428571,
         "forks": 89.79591836734694,
         "recency": 100
+      }
+    },
+    {
+      "id": "gh:wrong-nebula/sculta",
+      "name": "wrong-nebula/sculta",
+      "owner": "wrong-nebula",
+      "repo": "sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "stars": 28614,
+      "forks": 2199,
+      "createdAt": "2026-12-02T18:09:07Z",
+      "newAccountFlag": null,
+      "starsPerDay": 2131.4,
+      "trendScore": 94,
+      "scoreParts": {
+        "velocity": 97.95918367346938,
+        "stars": 100,
+        "forks": 97.95918367346938,
+        "recency": 67.3469387755102
       }
     },
     {
@@ -102,11 +102,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 11586,
-      "forks": 1252,
+      "stars": 11594,
+      "forks": 1253,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1247.1,
+      "starsPerDay": 1247,
       "trendScore": 89.4,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -142,7 +142,7 @@
       "forks": 726,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1279.4,
+      "starsPerDay": 1277.8,
       "trendScore": 83.8,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -171,11 +171,11 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 7839,
-      "forks": 747,
+      "stars": 7840,
+      "forks": 748,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 787.3,
+      "starsPerDay": 786.8,
       "trendScore": 82.4,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -207,48 +207,17 @@
         "webrtc",
         "windows"
       ],
-      "stars": 7621,
-      "forks": 635,
+      "stars": 7635,
+      "forks": 636,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 556.6,
+      "starsPerDay": 557.3,
       "trendScore": 75.7,
       "scoreParts": {
         "velocity": 83.6734693877551,
         "stars": 75.51020408163265,
         "forks": 67.3469387755102,
         "recency": 63.26530612244898
-      }
-    },
-    {
-      "id": "gh:nvdriver/nvdriver",
-      "name": "nvdriver/nvdriver",
-      "owner": "nvdriver",
-      "repo": "nvdriver",
-      "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
-      "url": "https://github.com/nvdriver/nvdriver",
-      "language": "Rust",
-      "topics": [
-        "cuda",
-        "drm",
-        "gpu-driver",
-        "linux-kernel",
-        "nvidia",
-        "open-source-driver",
-        "rust",
-        "vulkan"
-      ],
-      "stars": 8836,
-      "forks": 1107,
-      "createdAt": "2026-11-27T20:42:34Z",
-      "newAccountFlag": null,
-      "starsPerDay": 482.5,
-      "trendScore": 74,
-      "scoreParts": {
-        "velocity": 69.38775510204081,
-        "stars": 85.71428571428571,
-        "forks": 83.6734693877551,
-        "recency": 53.06122448979592
       }
     },
     {
@@ -275,11 +244,11 @@
         "privacy-tools",
         "python"
       ],
-      "stars": 9455,
+      "stars": 9464,
       "forks": 718,
       "createdAt": "2026-11-26T17:53:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 486.6,
+      "starsPerDay": 486.9,
       "trendScore": 73.9,
       "scoreParts": {
         "velocity": 71.42857142857143,
@@ -297,7 +266,7 @@
       "url": "https://github.com/rokartur/rscode",
       "language": "Rust",
       "topics": [],
-      "stars": 10968,
+      "stars": 10971,
       "forks": 628,
       "createdAt": "2026-11-25T10:08:13Z",
       "newAccountFlag": null,
@@ -308,6 +277,37 @@
         "stars": 91.83673469387756,
         "forks": 65.3061224489796,
         "recency": 40.816326530612244
+      }
+    },
+    {
+      "id": "gh:nvdriver/nvdriver",
+      "name": "nvdriver/nvdriver",
+      "owner": "nvdriver",
+      "repo": "nvdriver",
+      "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "language": "Rust",
+      "topics": [
+        "cuda",
+        "drm",
+        "gpu-driver",
+        "linux-kernel",
+        "nvidia",
+        "open-source-driver",
+        "rust",
+        "vulkan"
+      ],
+      "stars": 8836,
+      "forks": 1108,
+      "createdAt": "2026-11-27T20:42:34Z",
+      "newAccountFlag": null,
+      "starsPerDay": 482.4,
+      "trendScore": 73.4,
+      "scoreParts": {
+        "velocity": 69.38775510204081,
+        "stars": 83.6734693877551,
+        "forks": 83.6734693877551,
+        "recency": 53.06122448979592
       }
     }
   ],
@@ -699,6 +699,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-16T04:11:16.970Z",
+  "githubFetchedAt": "2026-12-16T04:21:16.750Z",
   "huggingfaceFetchedAt": "2026-12-16T03:51:15.154Z"
 }
