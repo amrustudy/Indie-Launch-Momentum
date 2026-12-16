@@ -7325,7 +7325,8 @@
     "url": "https://www.typingchinese.club",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50914565",
@@ -7333,7 +7334,8 @@
     "url": "https://github.com/MatteoRaso/Vibesweighting/tree/master",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50825217",
@@ -8532,6 +8534,14 @@
     "firstPeak": "2026-12-16",
     "momentum": 86,
     "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "hn:50914635",
+    "title": "Show HN: Visual Basic for the Web, in 2027",
+    "url": "https://github.com/SafeScript/studio",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
