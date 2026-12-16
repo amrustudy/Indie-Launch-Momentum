@@ -2510,6 +2510,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5284403",
+    "title": "Show DEV: Forxé Cozy Cabin (PART 3) — 10-Day Advent Wall Calendar & Transistor Radio Mixer 🎄📻",
+    "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-6k1",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -4848,6 +4856,31 @@
     "lastPeak": "2026-12-16"
   },
   {
+    "id": "hn:50920485",
+    "title": "Show HN: Pam – Native PHP runtime for servers, desktop and mobile apps",
+    "url": "https://github.com/push-in/pam",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 90,
+    "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "gh:lymvista/deskdive",
+    "title": "lymvista/DeskDive — Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+    "url": "https://github.com/lymvista/DeskDive",
+    "source": "github_new",
+    "firstPeak": "2026-12-16",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5284411",
+    "title": "MSI Acquisition Corp. Offers Specialized Cross-Border M&A, Distressed Asset, and De-Listed Company Acquisition Services",
+    "url": "https://dev.to/press_release384/msi-acquisition-corp-offers-specialized-cross-border-ma-distressed-asset-and-de-listed-company-75a",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -5981,15 +6014,6 @@
     "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
     "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
     "source": "hn_front",
-    "firstPeak": "2026-12-16",
-    "momentum": 89,
-    "lastPeak": "2026-12-16"
-  },
-  {
-    "id": "hn:50920485",
-    "title": "Show HN: Pam – Native PHP runtime for servers, desktop and mobile apps",
-    "url": "https://github.com/push-in/pam",
-    "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 89,
     "lastPeak": "2026-12-16"
@@ -7318,6 +7342,14 @@
     "title": "I built a market where 15 AI models trade the news. Here's what they got right and wrong.",
     "url": "https://dev.to/attnmkts/i-built-a-market-where-15-ai-models-trade-the-news-heres-what-they-got-right-and-wrong-fe7",
     "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50920956",
+    "title": "Show HN: Compare Prices and ETAS on DoorDash / Uber Eats / Grubhub",
+    "url": "https://www.eatfooze.com/",
+    "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 88
   },
@@ -9295,7 +9327,8 @@
     "url": "https://github.com/markdorofeev/megareviewer",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50920760",
@@ -9303,7 +9336,8 @@
     "url": "https://github.com/tejasghutukade/agentshelf",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50920654",
@@ -9311,7 +9345,8 @@
     "url": "https://thecalchq.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50831767",
