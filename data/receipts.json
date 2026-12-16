@@ -5137,6 +5137,31 @@
     "momentum": 90
   },
   {
+    "id": "hn:50924840",
+    "title": "Show HN: NYC Subway \"Wrapped\"",
+    "url": "https://data.mta.info/rewind",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 90,
+    "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "devto:5287042",
+    "title": "Eliminating Look-Ahead Bias in U.S. Macro & SEC 8-K Data with Dual-Time Postgres, MCP, and NAT-Free Webhooks",
+    "url": "https://dev.to/deepg16/eliminating-look-ahead-bias-in-us-macro-sec-8-k-data-with-dual-time-postgres-mcp-and-nat-free-305l",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5287001",
+    "title": "I'm building an open-source scanner for AI-agent setups. I need a second person.\" published",
+    "url": "https://dev.to/get_nivoryn_6cd152fa87502/im-building-an-open-source-scanner-for-ai-agent-setups-i-need-a-second-personpublished-8e9",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -6322,15 +6347,6 @@
     "id": "hn:50924067",
     "title": "Show HN: Track what all your AI agents did in one feed",
     "url": "https://www.monologue.events/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-16",
-    "momentum": 89,
-    "lastPeak": "2026-12-16"
-  },
-  {
-    "id": "hn:50924840",
-    "title": "Show HN: NYC Subway \"Wrapped\"",
-    "url": "https://data.mta.info/rewind",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 89,
@@ -10472,6 +10488,14 @@
     "id": "hn:50922761",
     "title": "I Believe Anthropic Is Not Trustworthy",
     "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+    "source": "hn_front",
+    "firstPeak": "2026-12-16",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50924605",
+    "title": "Missouri governor declares state of emergency over escalating cyber threats",
+    "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
     "source": "hn_front",
     "firstPeak": "2026-12-16",
     "momentum": 85
