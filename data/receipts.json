@@ -6602,6 +6602,15 @@
     "lastPeak": "2026-12-16"
   },
   {
+    "id": "hn:50913389",
+    "title": "Show HN: Haunts – Your Go-To Places (iOS)",
+    "url": "https://hauntsapp.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 88,
+    "lastPeak": "2026-12-16"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -7219,12 +7228,13 @@
     "lastPeak": "2026-12-16"
   },
   {
-    "id": "hn:50913389",
-    "title": "Show HN: Haunts – Your Go-To Places (iOS)",
-    "url": "https://hauntsapp.com/",
-    "source": "hn_show",
+    "id": "hn:50912948",
+    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+    "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+    "source": "hn_front",
     "firstPeak": "2026-12-16",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50825217",
@@ -9100,14 +9110,5 @@
     "source": "github_new",
     "firstPeak": "2026-12-16",
     "momentum": 85
-  },
-  {
-    "id": "hn:50912948",
-    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-    "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-    "source": "hn_front",
-    "firstPeak": "2026-12-16",
-    "momentum": 85,
-    "lastPeak": "2026-12-16"
   }
 ]
