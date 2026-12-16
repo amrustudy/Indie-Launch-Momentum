@@ -4590,6 +4590,22 @@
     "lastPeak": "2026-12-16"
   },
   {
+    "id": "devto:5281031",
+    "title": "What Is Egocentric Data? First-Person Video for Robot Learning",
+    "url": "https://dev.to/jojofu/what-is-egocentric-data-first-person-video-for-robot-learning-3ndh",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5280514",
+    "title": "Cloud GPU Cost: What Determines the Cost of GPU Computing?",
+    "url": "https://dev.to/vikas_thakur_ab8ba72585d5/cloud-gpu-cost-what-determines-the-cost-of-gpu-computing-710",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -5638,7 +5654,8 @@
     "url": "https://github.com/yazinsai/localgpt",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50825833",
@@ -8757,6 +8774,14 @@
     "firstPeak": "2026-12-16",
     "momentum": 86,
     "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "hn:50916660",
+    "title": "Show HN: NoteRecall – Local-first notes with character-verified citations, MCP",
+    "url": "https://www.zhiyuanv.com/en/gdpr-local-first-ai-notes.html",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
