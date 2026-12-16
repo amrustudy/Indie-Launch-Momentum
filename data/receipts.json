@@ -2696,6 +2696,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5286909",
+    "title": "What Is a Programming Opinion You Completely Changed Your Mind About?",
+    "url": "https://dev.to/sneha_kumari/what-is-a-programming-opinion-you-completely-changed-your-mind-about-2apd",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -6320,6 +6328,15 @@
     "lastPeak": "2026-12-16"
   },
   {
+    "id": "hn:50924840",
+    "title": "Show HN: NYC Subway \"Wrapped\"",
+    "url": "https://data.mta.info/rewind",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 89,
+    "lastPeak": "2026-12-16"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -7726,14 +7743,6 @@
     "firstPeak": "2026-12-16",
     "momentum": 88,
     "lastPeak": "2026-12-16"
-  },
-  {
-    "id": "hn:50924840",
-    "title": "Show HN: NYC Subway \"Wrapped\"",
-    "url": "https://data.mta.info/rewind",
-    "source": "hn_show",
-    "firstPeak": "2026-12-16",
-    "momentum": 88
   },
   {
     "id": "hn:50825398",
