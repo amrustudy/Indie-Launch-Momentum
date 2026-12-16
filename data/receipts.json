@@ -2332,6 +2332,14 @@
     "lastPeak": "2026-12-16"
   },
   {
+    "id": "devto:5279959",
+    "title": "Hardening a Multi-Tenant AI Knowledge Crawler: SSRF Redirect Defense, Domain Ownership Checks, and Subscription Gating",
+    "url": "https://dev.to/diviniket/hardening-a-multi-tenant-ai-knowledge-crawler-ssrf-redirect-defense-domain-ownership-checks-and-1djh",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
