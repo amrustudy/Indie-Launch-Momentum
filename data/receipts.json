@@ -7300,7 +7300,8 @@
     "url": "https://ballistik.io/",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50825217",
