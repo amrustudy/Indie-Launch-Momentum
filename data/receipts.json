@@ -5092,6 +5092,23 @@
     "url": "https://tactile.earth/cloudburst/",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
+    "momentum": 90,
+    "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "devto:5286550",
+    "title": "Secure Agentic Checkout: Authorization, Consent, Idempotency and Transaction Evidence",
+    "url": "https://dev.to/edo911/secure-agentic-checkout-authorization-consent-idempotency-and-transaction-evidence-31k3",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5286518",
+    "title": "UCP vs ACP vs AP2 vs MCP: A Practical Architecture Guide to Agentic Commerce Protocols",
+    "url": "https://dev.to/edo911/ucp-vs-acp-vs-ap2-vs-mcp-a-practical-architecture-guide-to-agentic-commerce-protocols-2m0i",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
     "momentum": 90
   },
   {
@@ -6267,6 +6284,14 @@
     "firstPeak": "2026-12-16",
     "momentum": 89,
     "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "devto:5286523",
+    "title": "Relay or Counterweight? What Attention-Head Ablation Actually Measures",
+    "url": "https://dev.to/mohamed_bal/relay-or-counterweight-what-attention-head-ablation-actually-measures-5hfe",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -9668,7 +9693,8 @@
     "url": "https://www.monologue.events/",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50923894",
@@ -9676,7 +9702,17 @@
     "url": "https://news.ycombinator.com/item?id=50923894",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "hn:50920909",
+    "title": "Opensky – The best open-source alternative to OpenAI Skydive",
+    "url": "https://github.com/saadkamal/opensky",
+    "source": "hn_front",
+    "firstPeak": "2026-12-16",
+    "momentum": 86,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50831767",
@@ -10376,15 +10412,6 @@
     "title": "lostfnm/hotd0g — (no description)",
     "url": "https://github.com/lostfnm/hotd0g",
     "source": "github_new",
-    "firstPeak": "2026-12-16",
-    "momentum": 85,
-    "lastPeak": "2026-12-16"
-  },
-  {
-    "id": "hn:50920909",
-    "title": "Opensky – The best open-source alternative to OpenAI Skydive",
-    "url": "https://github.com/saadkamal/opensky",
-    "source": "hn_front",
     "firstPeak": "2026-12-16",
     "momentum": 85,
     "lastPeak": "2026-12-16"
