@@ -4710,7 +4710,8 @@
     "url": "https://www.producthunt.com/r/MXFWOO4UVRHBAY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-16",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50822944",
@@ -5797,6 +5798,14 @@
     "firstPeak": "2026-12-16",
     "momentum": 89,
     "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "hn:50918265",
+    "title": "Show HN: Counted Time – A free, local-first focus timer with no sign-up",
+    "url": "https://www.countedtime.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -7062,7 +7071,8 @@
     "url": "https://www.producthunt.com/r/SZVY43BH35NF2W?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-16",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50825398",
@@ -8984,7 +8994,8 @@
     "url": "https://www.producthunt.com/r/E7JQDHGL5TAWIW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-16",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50831767",
