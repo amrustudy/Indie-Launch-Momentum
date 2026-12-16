@@ -4870,7 +4870,8 @@
     "url": "https://github.com/lymvista/DeskDive",
     "source": "github_new",
     "firstPeak": "2026-12-16",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "devto:5284411",
@@ -7349,6 +7350,15 @@
     "id": "hn:50920956",
     "title": "Show HN: Compare Prices and ETAS on DoorDash / Uber Eats / Grubhub",
     "url": "https://www.eatfooze.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 88,
+    "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "hn:50921022",
+    "title": "Show HN: Helio – Low-latency game/desktop streaming over post-quantum WireGuard",
+    "url": "https://helio.mihaicristian.dev/",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 88
