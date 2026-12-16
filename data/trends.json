@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T07:31:47.903Z",
+  "generatedAt": "2026-12-16T07:41:47.447Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -23,11 +23,11 @@
         "swiftui",
         "voice-assistant"
       ],
-      "stars": 10707,
-      "forks": 1899,
+      "stars": 10815,
+      "forks": 1921,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 8165.4,
+      "starsPerDay": 8204.4,
       "trendScore": 96.3,
       "scoreParts": {
         "velocity": 100,
@@ -49,11 +49,11 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 14234,
+      "stars": 14243,
       "forks": 1571,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 2100.3,
+      "starsPerDay": 2099.5,
       "trendScore": 94.7,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -80,11 +80,11 @@
         "rust",
         "step"
       ],
-      "stars": 28897,
-      "forks": 2220,
+      "stars": 28917,
+      "forks": 2221,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2131.5,
+      "starsPerDay": 2131.8,
       "trendScore": 94,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -102,11 +102,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 11722,
-      "forks": 1286,
+      "stars": 11732,
+      "forks": 1290,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1243.1,
+      "starsPerDay": 1243.2,
       "trendScore": 89.4,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -138,11 +138,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 7045,
-      "forks": 729,
+      "stars": 7047,
+      "forks": 730,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1251.5,
+      "starsPerDay": 1250.3,
       "trendScore": 83.8,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -171,11 +171,11 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 7903,
+      "stars": 7904,
       "forks": 754,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 782.7,
+      "starsPerDay": 782.3,
       "trendScore": 81.8,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -207,11 +207,11 @@
         "webrtc",
         "windows"
       ],
-      "stars": 7926,
-      "forks": 662,
+      "stars": 7943,
+      "forks": 665,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 573,
+      "starsPerDay": 574,
       "trendScore": 76.9,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -229,11 +229,11 @@
       "url": "https://github.com/rokartur/rscode",
       "language": "Rust",
       "topics": [],
-      "stars": 11130,
+      "stars": 11140,
       "forks": 642,
       "createdAt": "2026-11-25T10:08:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 532.8,
+      "starsPerDay": 533.1,
       "trendScore": 74.5,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -262,7 +262,7 @@
       "forks": 879,
       "createdAt": "2026-12-09T22:03:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 626.9,
+      "starsPerDay": 626.2,
       "trendScore": 74,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -289,11 +289,11 @@
         "rust",
         "vulkan"
       ],
-      "stars": 8882,
+      "stars": 8883,
       "forks": 1113,
       "createdAt": "2026-11-27T20:42:34Z",
       "newAccountFlag": null,
-      "starsPerDay": 481.4,
+      "starsPerDay": 481.3,
       "trendScore": 73.4,
       "scoreParts": {
         "velocity": 69.38775510204081,
@@ -691,6 +691,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-16T07:31:47.903Z",
+  "githubFetchedAt": "2026-12-16T07:41:47.447Z",
   "huggingfaceFetchedAt": "2026-12-16T06:51:37.936Z"
 }
