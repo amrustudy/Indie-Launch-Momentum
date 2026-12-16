@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:11:05.792Z",
+  "generatedAt": "2026-12-16T03:21:06.354Z",
   "github": [
     {
       "id": "gh:tiann/idroid",
@@ -14,11 +14,11 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 14074,
+      "stars": 14081,
       "forks": 1555,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 2133.7,
+      "starsPerDay": 2132.6,
       "trendScore": 95.8,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -45,11 +45,11 @@
         "rust",
         "step"
       ],
-      "stars": 28515,
-      "forks": 2192,
+      "stars": 28530,
+      "forks": 2194,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2131.7,
+      "starsPerDay": 2131.8,
       "trendScore": 93.2,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -80,11 +80,11 @@
         "swiftui",
         "voice-assistant"
       ],
-      "stars": 8168,
-      "forks": 1417,
+      "stars": 8280,
+      "forks": 1442,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 7226.9,
+      "starsPerDay": 7281.2,
       "trendScore": 93,
       "scoreParts": {
         "velocity": 100,
@@ -102,11 +102,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 11551,
+      "stars": 11555,
       "forks": 1242,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1248.9,
+      "starsPerDay": 1248.4,
       "trendScore": 89.4,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -142,7 +142,7 @@
       "forks": 726,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1288.6,
+      "starsPerDay": 1287,
       "trendScore": 83.8,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -171,70 +171,17 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 7823,
+      "stars": 7824,
       "forks": 746,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 789,
+      "starsPerDay": 788.5,
       "trendScore": 82.4,
       "scoreParts": {
         "velocity": 89.79591836734694,
         "stars": 79.59183673469387,
         "forks": 75.51020408163265,
         "recency": 75.51020408163265
-      }
-    },
-    {
-      "id": "gh:rokartur/rscode",
-      "name": "rokartur/rscode",
-      "owner": "rokartur",
-      "repo": "rscode",
-      "description": "Visual Studio Code, rebuilt in Rust",
-      "url": "https://github.com/rokartur/rscode",
-      "language": "Rust",
-      "topics": [],
-      "stars": 10925,
-      "forks": 626,
-      "createdAt": "2026-11-25T10:08:13Z",
-      "newAccountFlag": null,
-      "starsPerDay": 527.5,
-      "trendScore": 74,
-      "scoreParts": {
-        "velocity": 75.51020408163265,
-        "stars": 91.83673469387756,
-        "forks": 67.3469387755102,
-        "recency": 40.816326530612244
-      }
-    },
-    {
-      "id": "gh:nvdriver/nvdriver",
-      "name": "nvdriver/nvdriver",
-      "owner": "nvdriver",
-      "repo": "nvdriver",
-      "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
-      "url": "https://github.com/nvdriver/nvdriver",
-      "language": "Rust",
-      "topics": [
-        "cuda",
-        "drm",
-        "gpu-driver",
-        "linux-kernel",
-        "nvidia",
-        "open-source-driver",
-        "rust",
-        "vulkan"
-      ],
-      "stars": 8826,
-      "forks": 1106,
-      "createdAt": "2026-11-27T20:42:34Z",
-      "newAccountFlag": null,
-      "starsPerDay": 483.1,
-      "trendScore": 74,
-      "scoreParts": {
-        "velocity": 69.38775510204081,
-        "stars": 85.71428571428571,
-        "forks": 83.6734693877551,
-        "recency": 53.06122448979592
       }
     },
     {
@@ -260,17 +207,48 @@
         "webrtc",
         "windows"
       ],
-      "stars": 7519,
-      "forks": 623,
+      "stars": 7535,
+      "forks": 626,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 550.8,
-      "trendScore": 74,
+      "starsPerDay": 551.7,
+      "trendScore": 74.8,
       "scoreParts": {
-        "velocity": 81.63265306122449,
+        "velocity": 83.6734693877551,
         "stars": 73.46938775510205,
         "forks": 65.3061224489796,
         "recency": 63.26530612244898
+      }
+    },
+    {
+      "id": "gh:nvdriver/nvdriver",
+      "name": "nvdriver/nvdriver",
+      "owner": "nvdriver",
+      "repo": "nvdriver",
+      "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "language": "Rust",
+      "topics": [
+        "cuda",
+        "drm",
+        "gpu-driver",
+        "linux-kernel",
+        "nvidia",
+        "open-source-driver",
+        "rust",
+        "vulkan"
+      ],
+      "stars": 8827,
+      "forks": 1106,
+      "createdAt": "2026-11-27T20:42:34Z",
+      "newAccountFlag": null,
+      "starsPerDay": 483,
+      "trendScore": 74,
+      "scoreParts": {
+        "velocity": 69.38775510204081,
+        "stars": 85.71428571428571,
+        "forks": 83.6734693877551,
+        "recency": 53.06122448979592
       }
     },
     {
@@ -297,17 +275,39 @@
         "privacy-tools",
         "python"
       ],
-      "stars": 9420,
+      "stars": 9426,
       "forks": 715,
       "createdAt": "2026-11-26T17:53:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 485.9,
+      "starsPerDay": 486,
       "trendScore": 73.9,
       "scoreParts": {
         "velocity": 71.42857142857143,
         "stars": 89.79591836734694,
         "forks": 71.42857142857143,
         "recency": 51.02040816326531
+      }
+    },
+    {
+      "id": "gh:rokartur/rscode",
+      "name": "rokartur/rscode",
+      "owner": "rokartur",
+      "repo": "rscode",
+      "description": "Visual Studio Code, rebuilt in Rust",
+      "url": "https://github.com/rokartur/rscode",
+      "language": "Rust",
+      "topics": [],
+      "stars": 10935,
+      "forks": 626,
+      "createdAt": "2026-11-25T10:08:13Z",
+      "newAccountFlag": null,
+      "starsPerDay": 527.8,
+      "trendScore": 73.7,
+      "scoreParts": {
+        "velocity": 75.51020408163265,
+        "stars": 91.83673469387756,
+        "forks": 65.3061224489796,
+        "recency": 40.816326530612244
       }
     }
   ],
@@ -699,6 +699,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-16T03:11:05.792Z",
+  "githubFetchedAt": "2026-12-16T03:21:06.354Z",
   "huggingfaceFetchedAt": "2026-12-16T02:51:02.453Z"
 }
