@@ -2388,6 +2388,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5281489",
+    "title": "4 Python try-except Mistakes That Break Production Scripts",
+    "url": "https://dev.to/sameerqaiser17/4-python-try-except-mistakes-that-break-production-scripts-2e9b",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -4625,6 +4633,14 @@
     "id": "devto:5280514",
     "title": "Cloud GPU Cost: What Determines the Cost of GPU Computing?",
     "url": "https://dev.to/vikas_thakur_ab8ba72585d5/cloud-gpu-cost-what-determines-the-cost-of-gpu-computing-710",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5281514",
+    "title": "Dedicated Server Hosting in India: Performance, Control and Reliability",
+    "url": "https://dev.to/vikas_thakur_ab8ba72585d5/dedicated-server-hosting-in-india-performance-control-and-reliability-4jno",
     "source": "devto_launches",
     "firstPeak": "2026-12-16",
     "momentum": 90
@@ -8857,7 +8873,8 @@
     "url": "https://github.com/mission-kit/mini-runner",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50916921",
@@ -8865,7 +8882,8 @@
     "url": "https://github.com/bzdvdn/reactifact",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50831767",
@@ -9541,6 +9559,14 @@
     "title": "cayden970207/nb3-pixel-character-craft — Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
     "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
     "source": "github_new",
+    "firstPeak": "2026-12-16",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50917039",
+    "title": "Show HN: Scalix Desktop – AI workspace with inline browser Take Over and BYOK",
+    "url": "https://scalix.world/desktop",
+    "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 85
   }
