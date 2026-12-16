@@ -2637,6 +2637,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5285618",
+    "title": "Recording Human-like Demo Videos with Playwright",
+    "url": "https://dev.to/vitalets/recording-human-like-demo-videos-with-playwright-238h",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -7592,6 +7600,41 @@
     "lastPeak": "2026-12-16"
   },
   {
+    "id": "hn:50923452",
+    "title": "Show HN: Mediarr, Manage TV shows, movies and requests",
+    "url": "https://github.com/boscovn/mediarr",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 88,
+    "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "hn:50923297",
+    "title": "Show HN: Stepci – A GDB-style step-debugger with rollback for GitHub Actions",
+    "url": "https://github.com/vmskonakanchi/stepci",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 88,
+    "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "hn:50923747",
+    "title": "Show HN: Blit – Write build logs as you go",
+    "url": "https://github.com/sudo-bendg/blit",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 88,
+    "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "hn:50924015",
+    "title": "Show HN: I spent two days cloning a restaurant ERP I have no use for",
+    "url": "https://restaurant.typeser.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -8239,24 +8282,6 @@
     "id": "hn:50919394",
     "title": "Show HN: Design Wave – A Synthesizing Anorthoscope",
     "url": "https://reiterate.app/design-wave",
-    "source": "hn_show",
-    "firstPeak": "2026-12-16",
-    "momentum": 87,
-    "lastPeak": "2026-12-16"
-  },
-  {
-    "id": "hn:50923452",
-    "title": "Show HN: Mediarr, Manage TV shows, movies and requests",
-    "url": "https://github.com/boscovn/mediarr",
-    "source": "hn_show",
-    "firstPeak": "2026-12-16",
-    "momentum": 87,
-    "lastPeak": "2026-12-16"
-  },
-  {
-    "id": "hn:50923297",
-    "title": "Show HN: Stepci – A GDB-style step-debugger with rollback for GitHub Actions",
-    "url": "https://github.com/vmskonakanchi/stepci",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 87,
@@ -9599,15 +9624,6 @@
     "id": "hn:50922006",
     "title": "Show HN: I ran semantic search on 1M vectors on my Pixel 8 phone",
     "url": "https://www.lkuffo.com/duckdb-vector-search-on-phone/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-16",
-    "momentum": 86,
-    "lastPeak": "2026-12-16"
-  },
-  {
-    "id": "hn:50923747",
-    "title": "Show HN: Blit – Write build logs as you go",
-    "url": "https://github.com/sudo-bendg/blit",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 86,
