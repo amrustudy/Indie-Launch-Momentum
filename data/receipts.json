@@ -2726,7 +2726,8 @@
     "url": "https://dev.to/dan52242644dan/claw-mas-improv-workshop-4ld2",
     "source": "devto_launches",
     "firstPeak": "2026-12-16",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50825231",
@@ -5264,6 +5265,14 @@
     "firstPeak": "2026-12-16",
     "momentum": 90,
     "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "hn:50927683",
+    "title": "Show HN: HashJoin, a memory-bandwidth-bound iterated-join proof of work",
+    "url": "https://github.com/aeeravsar/HashJoin",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -7915,7 +7924,8 @@
     "url": "https://wisdomtable.ai/",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50825398",
