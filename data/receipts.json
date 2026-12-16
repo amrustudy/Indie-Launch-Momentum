@@ -2612,6 +2612,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5285665",
+    "title": "We built Touchdown, an open-source desktop agent for Windows 11",
+    "url": "https://dev.to/rsjii/we-built-touchdown-an-open-source-desktop-agent-for-windows-11-38lh",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -7527,7 +7535,8 @@
     "url": "https://github.com/jackskip22/rapier-jxl",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50922541",
@@ -7535,7 +7544,8 @@
     "url": "https://panelclub.my/index",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50825398",
@@ -9538,7 +9548,8 @@
     "url": "https://www.lkuffo.com/duckdb-vector-search-on-phone/",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50831767",
