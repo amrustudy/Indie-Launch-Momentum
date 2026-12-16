@@ -2544,6 +2544,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:50920485",
+    "title": "Show HN: Pam – Native PHP runtime for servers, desktop and mobile apps",
+    "url": "https://github.com/push-in/pam",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 91,
+    "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "devto:5284884",
+    "title": "Learn Magento 2 Development from Scratch: A Step-by-Step Roadmap (Free Hindi + English Course)",
+    "url": "https://dev.to/mandeep_54fb540e72d8d3a95/learn-magento-2-development-from-scratch-a-step-by-step-roadmap-free-hindi-english-course-md3",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -4882,15 +4899,6 @@
     "lastPeak": "2026-12-16"
   },
   {
-    "id": "hn:50920485",
-    "title": "Show HN: Pam – Native PHP runtime for servers, desktop and mobile apps",
-    "url": "https://github.com/push-in/pam",
-    "source": "hn_show",
-    "firstPeak": "2026-12-16",
-    "momentum": 90,
-    "lastPeak": "2026-12-16"
-  },
-  {
     "id": "devto:5284411",
     "title": "MSI Acquisition Corp. Offers Specialized Cross-Border M&A, Distressed Asset, and De-Listed Company Acquisition Services",
     "url": "https://dev.to/press_release384/msi-acquisition-corp-offers-specialized-cross-border-ma-distressed-asset-and-de-listed-company-75a",
@@ -4915,6 +4923,23 @@
     "firstPeak": "2026-12-16",
     "momentum": 90,
     "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "hn:50920956",
+    "title": "Show HN: Compare Prices and ETAS on DoorDash / Uber Eats / Grubhub",
+    "url": "https://www.eatfooze.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 90,
+    "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "hn:50921547",
+    "title": "Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-16",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -6055,9 +6080,9 @@
     "lastPeak": "2026-12-16"
   },
   {
-    "id": "hn:50920956",
-    "title": "Show HN: Compare Prices and ETAS on DoorDash / Uber Eats / Grubhub",
-    "url": "https://www.eatfooze.com/",
+    "id": "hn:50920936",
+    "title": "Show HN: Megareviewer – Code Review Harness",
+    "url": "https://github.com/markdorofeev/megareviewer",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 89,
@@ -7391,19 +7416,19 @@
     "momentum": 88
   },
   {
-    "id": "hn:50920936",
-    "title": "Show HN: Megareviewer – Code Review Harness",
-    "url": "https://github.com/markdorofeev/megareviewer",
-    "source": "hn_show",
+    "id": "hn:50920167",
+    "title": "Micron and Apple expand partnership with American-made memory",
+    "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+    "source": "hn_front",
     "firstPeak": "2026-12-16",
     "momentum": 88,
     "lastPeak": "2026-12-16"
   },
   {
-    "id": "hn:50920167",
-    "title": "Micron and Apple expand partnership with American-made memory",
-    "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-    "source": "hn_front",
+    "id": "hn:50920327",
+    "title": "Show HN: ColoTycoon – build and run a hosting datacenter in the browser",
+    "url": "https://colotycoon.com",
+    "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 88,
     "lastPeak": "2026-12-16"
@@ -8062,13 +8087,12 @@
     "lastPeak": "2026-12-16"
   },
   {
-    "id": "hn:50920327",
-    "title": "Show HN: ColoTycoon – build and run a hosting datacenter in the browser",
-    "url": "https://colotycoon.com",
-    "source": "hn_show",
+    "id": "hn:50921426",
+    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+    "source": "hn_front",
     "firstPeak": "2026-12-16",
-    "momentum": 87,
-    "lastPeak": "2026-12-16"
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -9395,6 +9419,22 @@
     "lastPeak": "2026-12-16"
   },
   {
+    "id": "hn:50921385",
+    "title": "Show HN: Tonen, comments on live websites that agents can act on",
+    "url": "https://tonen.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50921223",
+    "title": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
+    "url": "https://stanfordbunny.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -10104,5 +10144,13 @@
     "firstPeak": "2026-12-16",
     "momentum": 85,
     "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "hn:50921125",
+    "title": "Show HN: A supermarket where you can push trolleys around with strangers",
+    "url": "https://silencio.es/supermarket",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 85
   }
 ]
