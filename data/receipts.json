@@ -5774,6 +5774,15 @@
     "lastPeak": "2026-12-16"
   },
   {
+    "id": "hn:50917761",
+    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-16",
+    "momentum": 89,
+    "lastPeak": "2026-12-16"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -7030,14 +7039,6 @@
     "firstPeak": "2026-12-16",
     "momentum": 88,
     "lastPeak": "2026-12-16"
-  },
-  {
-    "id": "hn:50917761",
-    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-16",
-    "momentum": 88
   },
   {
     "id": "hn:50825398",
