@@ -2670,6 +2670,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:50924255",
+    "title": "Show HN: A relief map you can pour water on",
+    "url": "https://tactile.earth/cloudburst/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 91,
+    "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "hn:50924202",
+    "title": "The End of Anna's Archive",
+    "url": "https://annas-archive.gl/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-16",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -5081,15 +5098,6 @@
     "id": "hn:50924015",
     "title": "Show HN: I spent two days cloning a restaurant ERP I have no use for",
     "url": "https://restaurant.typeser.com",
-    "source": "hn_show",
-    "firstPeak": "2026-12-16",
-    "momentum": 90,
-    "lastPeak": "2026-12-16"
-  },
-  {
-    "id": "hn:50924255",
-    "title": "Show HN: A relief map you can pour water on",
-    "url": "https://tactile.earth/cloudburst/",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 90,
@@ -7693,6 +7701,24 @@
     "lastPeak": "2026-12-16"
   },
   {
+    "id": "hn:50924067",
+    "title": "Show HN: Track what all your AI agents did in one feed",
+    "url": "https://www.monologue.events/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 88,
+    "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "hn:50923894",
+    "title": "Show HN: Post-apocalyptic central Belgrade as a playable browser game",
+    "url": "https://news.ycombinator.com/item?id=50923894",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 88,
+    "lastPeak": "2026-12-16"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -9682,24 +9708,6 @@
     "id": "hn:50922006",
     "title": "Show HN: I ran semantic search on 1M vectors on my Pixel 8 phone",
     "url": "https://www.lkuffo.com/duckdb-vector-search-on-phone/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-16",
-    "momentum": 86,
-    "lastPeak": "2026-12-16"
-  },
-  {
-    "id": "hn:50924067",
-    "title": "Show HN: Track what all your AI agents did in one feed",
-    "url": "https://www.monologue.events/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-16",
-    "momentum": 86,
-    "lastPeak": "2026-12-16"
-  },
-  {
-    "id": "hn:50923894",
-    "title": "Show HN: Post-apocalyptic central Belgrade as a playable browser game",
-    "url": "https://news.ycombinator.com/item?id=50923894",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 86,
