@@ -5367,6 +5367,30 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "devto:5277207",
+    "title": "Holding JST Is One Thing. Knowing How to Exchange It Is Another",
+    "url": "https://dev.to/tron_dao_news/holding-jst-is-one-thing-knowing-how-to-exchange-it-is-another-2pi5",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5277198",
+    "title": "Blowtorch: A Headless WebKit Browser That AI Agents Drive From the CLI",
+    "url": "https://dev.to/xenochrome370/blowtorch-a-headless-webkit-browser-that-ai-agents-drive-from-the-cli-1h4c",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5277187",
+    "title": "Beyond USDT: How to Evaluate Token Swaps Across the TRON Ecosystem",
+    "url": "https://dev.to/coindesk_news/beyond-usdt-how-to-evaluate-token-swaps-across-the-tron-ecosystem-26lk",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -6544,6 +6568,14 @@
     "lastPeak": "2026-12-16"
   },
   {
+    "id": "hn:50913346",
+    "title": "Show HN: Letter4U – Make shareable digital letters with photos and music",
+    "url": "https://letter4u.org/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -7159,6 +7191,14 @@
     "firstPeak": "2026-12-16",
     "momentum": 87,
     "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "hn:50913048",
+    "title": "Protect Open Models. Protect Free Speech. Protect American Innovation",
+    "url": "https://openintelligence.foundation/protect-open-models/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-16",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -9032,6 +9072,14 @@
     "title": "cayden970207/nb3-pixel-character-craft — Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
     "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
     "source": "github_new",
+    "firstPeak": "2026-12-16",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50912948",
+    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+    "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+    "source": "hn_front",
     "firstPeak": "2026-12-16",
     "momentum": 85
   }
