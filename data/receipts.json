@@ -5025,7 +5025,17 @@
     "url": "https://github.com/sohamw03/media-search",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "hn:50923220",
+    "title": "Hebrew Wikipedia's Erasure of Palestinians",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869",
+    "source": "hn_front",
+    "firstPeak": "2026-12-16",
+    "momentum": 90,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50822944",
@@ -7574,14 +7584,6 @@
     "lastPeak": "2026-12-16"
   },
   {
-    "id": "hn:50923220",
-    "title": "Hebrew Wikipedia's Erasure of Palestinians",
-    "url": "https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869",
-    "source": "hn_front",
-    "firstPeak": "2026-12-16",
-    "momentum": 88
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -8240,7 +8242,8 @@
     "url": "https://github.com/boscovn/mediarr",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50923297",
@@ -8248,7 +8251,8 @@
     "url": "https://github.com/vmskonakanchi/stepci",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50825217",
@@ -9591,6 +9595,14 @@
     "firstPeak": "2026-12-16",
     "momentum": 86,
     "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "hn:50923747",
+    "title": "Show HN: Blit – Write build logs as you go",
+    "url": "https://github.com/sudo-bendg/blit",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
