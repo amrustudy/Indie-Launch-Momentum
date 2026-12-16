@@ -2356,6 +2356,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5276404",
+    "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+    "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -5625,6 +5633,14 @@
     "momentum": 89
   },
   {
+    "id": "hn:50914919",
+    "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+    "url": "https://github.com/yazinsai/localgpt",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -8739,7 +8755,8 @@
     "url": "https://www.eloovor.com/tools/resume-keyword-checker",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50831767",
