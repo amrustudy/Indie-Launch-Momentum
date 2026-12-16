@@ -2470,6 +2470,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5283893",
+    "title": "SneakPeek: New update rolling in to Forxe Cozy Cabin in a few hours!",
+    "url": "https://dev.to/necoz/sneakpeek-new-update-rolling-in-to-forxe-cozy-cabin-in-a-few-hours-4l8c",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -4786,7 +4794,8 @@
     "url": "https://rendermate.com",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50822944",
@@ -5900,6 +5909,22 @@
     "firstPeak": "2026-12-16",
     "momentum": 89,
     "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "devto:5283905",
+    "title": "How to Choose Packaging Boxes for Cosmetic Products: Engineering & Freight Guide",
+    "url": "https://dev.to/peter7865/how-to-choose-packaging-boxes-for-cosmetic-products-engineering-freight-guide-5g4f",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5283884",
+    "title": "Seven Strategic Imperatives for an AI-Enabled Enterprise Modernization Blueprint",
+    "url": "https://dev.to/melissadissouza/seven-strategic-imperatives-for-an-ai-enabled-enterprise-modernization-blueprint-40f7",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
