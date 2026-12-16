@@ -4828,7 +4828,8 @@
     "url": "https://github.com/the0807/git-graph-plus",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50822944",
@@ -5967,6 +5968,14 @@
     "firstPeak": "2026-12-16",
     "momentum": 89,
     "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "hn:50920485",
+    "title": "Show HN: Pam – Native PHP runtime for servers, desktop and mobile apps",
+    "url": "https://github.com/push-in/pam",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -7925,6 +7934,15 @@
     "lastPeak": "2026-12-16"
   },
   {
+    "id": "hn:50920327",
+    "title": "Show HN: ColoTycoon – build and run a hosting datacenter in the browser",
+    "url": "https://colotycoon.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 87,
+    "lastPeak": "2026-12-16"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -9229,14 +9247,6 @@
     "firstPeak": "2026-12-16",
     "momentum": 86,
     "lastPeak": "2026-12-16"
-  },
-  {
-    "id": "hn:50920327",
-    "title": "Show HN: ColoTycoon – build and run a hosting datacenter in the browser",
-    "url": "https://colotycoon.com",
-    "source": "hn_show",
-    "firstPeak": "2026-12-16",
-    "momentum": 86
   },
   {
     "id": "hn:50831767",
