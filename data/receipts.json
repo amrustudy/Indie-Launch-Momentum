@@ -24,7 +24,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-10",
     "momentum": 99,
-    "lastPeak": "2026-12-15"
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "gh:philschmidd/veyra-wallet",
@@ -42,7 +42,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-15",
     "momentum": 99,
-    "lastPeak": "2026-12-15"
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "gh:51bodila/quant-trading-math",
@@ -52,6 +52,15 @@
     "firstPeak": "2026-12-10",
     "momentum": 97,
     "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "gh:saadkamal/opensky",
+    "title": "saadkamal/opensky — An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.",
+    "url": "https://github.com/saadkamal/opensky",
+    "source": "github_new",
+    "firstPeak": "2026-12-15",
+    "momentum": 96,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "gh:ritonchain/awesome-claude-trading",
@@ -69,16 +78,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-12",
     "momentum": 95,
-    "lastPeak": "2026-12-15"
-  },
-  {
-    "id": "gh:saadkamal/opensky",
-    "title": "saadkamal/opensky — An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.",
-    "url": "https://github.com/saadkamal/opensky",
-    "source": "github_new",
-    "firstPeak": "2026-12-15",
-    "momentum": 95,
-    "lastPeak": "2026-12-15"
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "gh:larpcity/larp",
@@ -105,7 +105,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-11",
     "momentum": 94,
-    "lastPeak": "2026-12-15"
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "gh:bunnymarcus/nano-banana-3-api",
@@ -2219,6 +2219,31 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "gh:ace-music/ace-music-v1-flash",
+    "title": "ACE-Music/ACE-Music-V1-Flash — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "source": "github_new",
+    "firstPeak": "2026-12-12",
+    "momentum": 91,
+    "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "gh:identitycop/car-negotiation-skill",
+    "title": "IdentityCop/car-negotiation-skill — (no description)",
+    "url": "https://github.com/IdentityCop/car-negotiation-skill",
+    "source": "github_new",
+    "firstPeak": "2026-12-16",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5276818",
+    "title": "I'm building out this manager architecture this weekend.",
+    "url": "https://dev.to/smw355/im-building-out-this-manager-architecture-this-weekend-j7o",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -4039,7 +4064,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-15",
     "momentum": 90,
-    "lastPeak": "2026-12-15"
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50903734",
@@ -4803,15 +4828,6 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-13",
     "momentum": 89
-  },
-  {
-    "id": "gh:ace-music/ace-music-v1-flash",
-    "title": "ACE-Music/ACE-Music-V1-Flash — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-    "source": "github_new",
-    "firstPeak": "2026-12-12",
-    "momentum": 89,
-    "lastPeak": "2026-12-15"
   },
   {
     "id": "hn:50873017",
@@ -6353,7 +6369,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-15",
     "momentum": 88,
-    "lastPeak": "2026-12-15"
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "ph:1329176",
@@ -6371,7 +6387,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-15",
     "momentum": 88,
-    "lastPeak": "2026-12-15"
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50903700",
@@ -7088,6 +7104,15 @@
     "firstPeak": "2026-12-15",
     "momentum": 87,
     "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "gh:petergpt/cpp-3d-styles",
+    "title": "petergpt/cpp-3d-styles — Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+    "url": "https://github.com/petergpt/cpp-3d-styles",
+    "source": "github_new",
+    "firstPeak": "2026-12-13",
+    "momentum": 87,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50825217",
@@ -8082,15 +8107,6 @@
     "lastPeak": "2026-12-14"
   },
   {
-    "id": "gh:petergpt/cpp-3d-styles",
-    "title": "petergpt/cpp-3d-styles — Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-    "url": "https://github.com/petergpt/cpp-3d-styles",
-    "source": "github_new",
-    "firstPeak": "2026-12-13",
-    "momentum": 86,
-    "lastPeak": "2026-12-15"
-  },
-  {
     "id": "hn:50899639",
     "title": "Show HN: Strawly, a market research tool for your agent",
     "url": "https://strawly.ai/sign-in",
@@ -8955,5 +8971,13 @@
     "firstPeak": "2026-12-15",
     "momentum": 85,
     "lastPeak": "2026-12-15"
+  },
+  {
+    "id": "gh:cayden970207/nb3-pixel-character-craft",
+    "title": "cayden970207/nb3-pixel-character-craft — Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+    "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+    "source": "github_new",
+    "firstPeak": "2026-12-16",
+    "momentum": 85
   }
 ]

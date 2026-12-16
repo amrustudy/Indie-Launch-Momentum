@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:50:34.999Z",
+  "generatedAt": "2026-12-16T00:00:40.743Z",
   "github": [
     {
       "id": "gh:tiann/idroid",
@@ -14,17 +14,17 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 13951,
+      "stars": 13957,
       "forks": 1539,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 2160.7,
-      "trendScore": 95.5,
+      "starsPerDay": 2159.3,
+      "trendScore": 95.8,
       "scoreParts": {
         "velocity": 97.95918367346938,
-        "stars": 95.91836734693877,
+        "stars": 97.95918367346938,
         "forks": 91.83673469387756,
-        "recency": 91.83673469387756
+        "recency": 89.79591836734694
       }
     },
     {
@@ -45,17 +45,17 @@
         "rust",
         "step"
       ],
-      "stars": 28284,
+      "stars": 28291,
       "forks": 2177,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2136.7,
-      "trendScore": 93.5,
+      "starsPerDay": 2136.1,
+      "trendScore": 93.2,
       "scoreParts": {
         "velocity": 95.91836734693877,
         "stars": 100,
         "forks": 97.95918367346938,
-        "recency": 69.38775510204081
+        "recency": 67.3469387755102
       }
     },
     {
@@ -67,17 +67,17 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 11417,
-      "forks": 1220,
+      "stars": 11425,
+      "forks": 1221,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1253.3,
-      "trendScore": 89.1,
+      "starsPerDay": 1253.2,
+      "trendScore": 89.7,
       "scoreParts": {
         "velocity": 91.83673469387756,
-        "stars": 91.83673469387756,
-        "forks": 85.71428571428571,
-        "recency": 79.59183673469387
+        "stars": 93.87755102040816,
+        "forks": 87.75510204081633,
+        "recency": 77.55102040816327
       }
     },
     {
@@ -102,16 +102,16 @@
         "swiftui",
         "voice-assistant"
       ],
-      "stars": 6375,
-      "forks": 1101,
+      "stars": 6428,
+      "forks": 1114,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 6433.1,
-      "trendScore": 85,
+      "starsPerDay": 6441,
+      "trendScore": 87.4,
       "scoreParts": {
         "velocity": 100,
-        "stars": 59.183673469387756,
-        "forks": 81.63265306122449,
+        "stars": 65.3061224489796,
+        "forks": 85.71428571428571,
         "recency": 100
       }
     },
@@ -138,17 +138,17 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 7002,
+      "stars": 7004,
       "forks": 720,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1318.9,
-      "trendScore": 83.2,
+      "starsPerDay": 1317.5,
+      "trendScore": 84.4,
       "scoreParts": {
         "velocity": 93.87755102040816,
-        "stars": 67.3469387755102,
-        "forks": 71.42857142857143,
-        "recency": 97.95918367346938
+        "stars": 71.42857142857143,
+        "forks": 73.46938775510205,
+        "recency": 95.91836734693877
       }
     },
     {
@@ -171,60 +171,17 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 7752,
+      "stars": 7757,
       "forks": 739,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
       "starsPerDay": 792.9,
-      "trendScore": 82.4,
+      "trendScore": 83.1,
       "scoreParts": {
         "velocity": 89.79591836734694,
-        "stars": 79.59183673469387,
-        "forks": 73.46938775510205,
-        "recency": 77.55102040816327
-      }
-    },
-    {
-      "id": "gh:erkamyaman/rust-anything",
-      "name": "erkamyaman/rust-anything",
-      "owner": "erkamyaman",
-      "repo": "rust-anything",
-      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-      "url": "https://github.com/erkamyaman/rust-anything",
-      "language": "Rust",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "cli",
-        "code-migration",
-        "codex",
-        "ffi",
-        "golang",
-        "java",
-        "javascript",
-        "mcp",
-        "migration",
-        "napi",
-        "performance",
-        "porting",
-        "pyo3",
-        "python",
-        "rea",
-        "rewrite",
-        "rust",
-        "typescript"
-      ],
-      "stars": 16921,
-      "forks": 1439,
-      "createdAt": "2026-11-16T12:10:36Z",
-      "newAccountFlag": null,
-      "starsPerDay": 573.9,
-      "trendScore": 76.3,
-      "scoreParts": {
-        "velocity": 83.6734693877551,
-        "stars": 97.95918367346938,
-        "forks": 89.79591836734694,
-        "recency": 0
+        "stars": 81.63265306122449,
+        "forks": 75.51020408163265,
+        "recency": 75.51020408163265
       }
     },
     {
@@ -249,50 +206,64 @@
       "forks": 1102,
       "createdAt": "2026-11-27T20:42:34Z",
       "newAccountFlag": null,
-      "starsPerDay": 485.9,
-      "trendScore": 74.5,
+      "starsPerDay": 485.7,
+      "trendScore": 74.8,
       "scoreParts": {
         "velocity": 71.42857142857143,
-        "stars": 83.6734693877551,
+        "stars": 85.71428571428571,
         "forks": 83.6734693877551,
-        "recency": 55.10204081632652
+        "recency": 53.06122448979592
       }
     },
     {
-      "id": "gh:gary23w/f-ck_data_brokers",
-      "name": "gary23w/f-ck_data_brokers",
-      "owner": "gary23w",
-      "repo": "f-ck_data_brokers",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "id": "gh:mxhm11cr/wsm",
+      "name": "mxhm11cr/WSM",
+      "owner": "mxhm11cr",
+      "repo": "WSM",
+      "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "language": "C++",
+      "topics": [],
+      "stars": 7536,
+      "forks": 487,
+      "createdAt": "2026-12-02T08:36:55Z",
+      "newAccountFlag": null,
+      "starsPerDay": 552.4,
+      "trendScore": 74,
+      "scoreParts": {
+        "velocity": 81.63265306122449,
+        "stars": 77.55102040816327,
+        "forks": 59.183673469387756,
+        "recency": 61.224489795918366
+      }
+    },
+    {
+      "id": "gh:51bodila/quant-trading-math",
+      "name": "51bodila/quant-trading-math",
+      "owner": "51bodila",
+      "repo": "quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "url": "https://github.com/51bodila/quant-trading-math",
       "language": "Python",
       "topics": [
-        "ccpa",
-        "cli",
-        "data-brokers",
-        "data-deletion",
-        "gdpr",
-        "lgpd",
-        "mcp",
-        "mcp-server",
-        "opt-out",
-        "personal-data",
-        "pipeda",
-        "privacy",
-        "privacy-tools",
-        "python"
+        "algorithmic-trading",
+        "black-scholes",
+        "python",
+        "quant",
+        "quant-interview",
+        "quantitative-finance"
       ],
-      "stars": 9262,
-      "forks": 709,
-      "createdAt": "2026-11-26T17:53:07Z",
+      "stars": 3987,
+      "forks": 876,
+      "createdAt": "2026-12-09T22:03:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 481.2,
-      "trendScore": 72.4,
+      "starsPerDay": 655.6,
+      "trendScore": 73.4,
       "scoreParts": {
-        "velocity": 69.38775510204081,
-        "stars": 87.75510204081633,
-        "forks": 69.38775510204081,
-        "recency": 53.06122448979592
+        "velocity": 87.75510204081633,
+        "stars": 42.857142857142854,
+        "forks": 77.55102040816327,
+        "recency": 91.83673469387756
       }
     },
     {
@@ -304,17 +275,17 @@
       "url": "https://github.com/rokartur/rscode",
       "language": "Rust",
       "topics": [],
-      "stars": 10810,
+      "stars": 10811,
       "forks": 612,
       "createdAt": "2026-11-25T10:08:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 525.5,
-      "trendScore": 72.2,
+      "starsPerDay": 525.4,
+      "trendScore": 73.2,
       "scoreParts": {
         "velocity": 73.46938775510205,
-        "stars": 89.79591836734694,
-        "forks": 63.26530612244898,
-        "recency": 42.857142857142854
+        "stars": 91.83673469387756,
+        "forks": 67.3469387755102,
+        "recency": 40.816326530612244
       }
     }
   ],
@@ -686,6 +657,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-15T23:50:34.999Z",
+  "githubFetchedAt": "2026-12-16T00:00:40.743Z",
   "huggingfaceFetchedAt": "2026-12-15T23:50:34.999Z"
 }
