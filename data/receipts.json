@@ -2684,7 +2684,8 @@
     "url": "https://annas-archive.gl/",
     "source": "hn_front",
     "firstPeak": "2026-12-16",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50825231",
@@ -6302,6 +6303,15 @@
     "momentum": 89
   },
   {
+    "id": "hn:50924067",
+    "title": "Show HN: Track what all your AI agents did in one feed",
+    "url": "https://www.monologue.events/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 89,
+    "lastPeak": "2026-12-16"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -7695,15 +7705,6 @@
     "id": "hn:50923747",
     "title": "Show HN: Blit – Write build logs as you go",
     "url": "https://github.com/sudo-bendg/blit",
-    "source": "hn_show",
-    "firstPeak": "2026-12-16",
-    "momentum": 88,
-    "lastPeak": "2026-12-16"
-  },
-  {
-    "id": "hn:50924067",
-    "title": "Show HN: Track what all your AI agents did in one feed",
-    "url": "https://www.monologue.events/",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 88,
