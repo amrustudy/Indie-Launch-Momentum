@@ -2730,6 +2730,15 @@
     "lastPeak": "2026-12-16"
   },
   {
+    "id": "hn:50927560",
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "url": "https://wisdomtable.ai/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 91,
+    "lastPeak": "2026-12-16"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -5270,15 +5279,6 @@
     "id": "hn:50927683",
     "title": "Show HN: HashJoin, a memory-bandwidth-bound iterated-join proof of work",
     "url": "https://github.com/aeeravsar/HashJoin",
-    "source": "hn_show",
-    "firstPeak": "2026-12-16",
-    "momentum": 90,
-    "lastPeak": "2026-12-16"
-  },
-  {
-    "id": "hn:50927560",
-    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-    "url": "https://wisdomtable.ai/",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 90,
@@ -9951,6 +9951,15 @@
     "lastPeak": "2026-12-16"
   },
   {
+    "id": "hn:50924548",
+    "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+    "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-16",
+    "momentum": 86,
+    "lastPeak": "2026-12-16"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -10685,15 +10694,6 @@
     "source": "hn_front",
     "firstPeak": "2026-12-16",
     "momentum": 85
-  },
-  {
-    "id": "hn:50924548",
-    "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-    "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-16",
-    "momentum": 85,
-    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50925298",
