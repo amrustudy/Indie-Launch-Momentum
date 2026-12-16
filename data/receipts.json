@@ -117,6 +117,15 @@
     "lastPeak": "2026-12-10"
   },
   {
+    "id": "gh:lymvista/deskdive",
+    "title": "lymvista/DeskDive — Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+    "url": "https://github.com/lymvista/DeskDive",
+    "source": "github_new",
+    "firstPeak": "2026-12-16",
+    "momentum": 93,
+    "lastPeak": "2026-12-16"
+  },
+  {
     "id": "gh:hkuds/game-anything",
     "title": "HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
@@ -133,15 +142,6 @@
     "firstPeak": "2026-12-12",
     "momentum": 92,
     "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "gh:lymvista/deskdive",
-    "title": "lymvista/DeskDive — Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-    "url": "https://github.com/lymvista/DeskDive",
-    "source": "github_new",
-    "firstPeak": "2026-12-16",
-    "momentum": 92,
-    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50825765",
@@ -2561,6 +2561,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:50921547",
+    "title": "Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-16",
+    "momentum": 91,
+    "lastPeak": "2026-12-16"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -4934,12 +4943,13 @@
     "lastPeak": "2026-12-16"
   },
   {
-    "id": "hn:50921547",
-    "title": "Gemini Titanium",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "id": "hn:50921426",
+    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
     "source": "hn_front",
     "firstPeak": "2026-12-16",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50822944",
@@ -6083,6 +6093,15 @@
     "id": "hn:50920936",
     "title": "Show HN: Megareviewer – Code Review Harness",
     "url": "https://github.com/markdorofeev/megareviewer",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 89,
+    "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "hn:50920327",
+    "title": "Show HN: ColoTycoon – build and run a hosting datacenter in the browser",
+    "url": "https://colotycoon.com",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 89,
@@ -7425,9 +7444,9 @@
     "lastPeak": "2026-12-16"
   },
   {
-    "id": "hn:50920327",
-    "title": "Show HN: ColoTycoon – build and run a hosting datacenter in the browser",
-    "url": "https://colotycoon.com",
+    "id": "hn:50921385",
+    "title": "Show HN: Tonen, comments on live websites that agents can act on",
+    "url": "https://tonen.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 88,
@@ -8085,14 +8104,6 @@
     "firstPeak": "2026-12-16",
     "momentum": 87,
     "lastPeak": "2026-12-16"
-  },
-  {
-    "id": "hn:50921426",
-    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-16",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -9419,20 +9430,13 @@
     "lastPeak": "2026-12-16"
   },
   {
-    "id": "hn:50921385",
-    "title": "Show HN: Tonen, comments on live websites that agents can act on",
-    "url": "https://tonen.app/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-16",
-    "momentum": 86
-  },
-  {
     "id": "hn:50921223",
     "title": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
     "url": "https://stanfordbunny.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50831767",
@@ -10151,6 +10155,7 @@
     "url": "https://silencio.es/supermarket",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-16"
   }
 ]
