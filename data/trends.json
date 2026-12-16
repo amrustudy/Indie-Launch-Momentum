@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:01:51.484Z",
+  "generatedAt": "2026-12-16T08:11:50.012Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -23,11 +23,11 @@
         "swiftui",
         "voice-assistant"
       ],
-      "stars": 11020,
-      "forks": 1962,
+      "stars": 11121,
+      "forks": 1977,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 8272.4,
+      "starsPerDay": 8305.1,
       "trendScore": 96.3,
       "scoreParts": {
         "velocity": 100,
@@ -49,11 +49,11 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 14251,
+      "stars": 14260,
       "forks": 1574,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 2096.4,
+      "starsPerDay": 2095.6,
       "trendScore": 94.7,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -80,7 +80,7 @@
         "rust",
         "step"
       ],
-      "stars": 28938,
+      "stars": 28953,
       "forks": 2223,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
@@ -102,16 +102,16 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 11743,
-      "forks": 1291,
+      "stars": 11748,
+      "forks": 1292,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1242.5,
-      "trendScore": 89.4,
+      "starsPerDay": 1242.2,
+      "trendScore": 89.7,
       "scoreParts": {
         "velocity": 91.83673469387756,
         "stars": 93.87755102040816,
-        "forks": 85.71428571428571,
+        "forks": 87.75510204081633,
         "recency": 77.55102040816327
       }
     },
@@ -138,11 +138,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 7054,
+      "stars": 7055,
       "forks": 730,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1248.4,
+      "starsPerDay": 1247.1,
       "trendScore": 83.8,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -171,11 +171,11 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 7911,
-      "forks": 754,
+      "stars": 7913,
+      "forks": 755,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 781.9,
+      "starsPerDay": 781.6,
       "trendScore": 81.8,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -207,11 +207,11 @@
         "webrtc",
         "windows"
       ],
-      "stars": 7979,
-      "forks": 669,
+      "stars": 7991,
+      "forks": 670,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 576,
+      "starsPerDay": 576.6,
       "trendScore": 76.9,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -229,11 +229,11 @@
       "url": "https://github.com/rokartur/rscode",
       "language": "Rust",
       "topics": [],
-      "stars": 11158,
+      "stars": 11166,
       "forks": 643,
       "createdAt": "2026-11-25T10:08:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 533.6,
+      "starsPerDay": 533.8,
       "trendScore": 74.5,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -262,7 +262,7 @@
       "forks": 879,
       "createdAt": "2026-12-09T22:03:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 625.2,
+      "starsPerDay": 624.5,
       "trendScore": 74,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -289,11 +289,11 @@
         "rust",
         "vulkan"
       ],
-      "stars": 8888,
+      "stars": 8891,
       "forks": 1114,
       "createdAt": "2026-11-27T20:42:34Z",
       "newAccountFlag": null,
-      "starsPerDay": 481.2,
+      "starsPerDay": 481.1,
       "trendScore": 73.4,
       "scoreParts": {
         "velocity": 69.38775510204081,
@@ -691,6 +691,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-16T08:01:51.484Z",
+  "githubFetchedAt": "2026-12-16T08:11:50.012Z",
   "huggingfaceFetchedAt": "2026-12-16T07:51:52.033Z"
 }
