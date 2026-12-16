@@ -2420,6 +2420,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:50917761",
+    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-16",
+    "momentum": 91,
+    "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "devto:5123407",
+    "title": "LLMs Don't Read, They Parse: How to Format So AI Actually Uses Your Words",
+    "url": "https://dev.to/jennyouyang/llms-dont-read-they-parse-how-to-format-so-ai-actually-uses-your-words-1jmk",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -4688,6 +4705,14 @@
     "lastPeak": "2026-12-16"
   },
   {
+    "id": "ph:1322958",
+    "title": "G-MOS — Create self-updating ad creatives from your product feed",
+    "url": "https://www.producthunt.com/r/MXFWOO4UVRHBAY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-16",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -5769,15 +5794,6 @@
     "title": "Show HN: Positron Flux, the meta layer for engineering and agentic development",
     "url": "https://positronflux.com/",
     "source": "hn_show",
-    "firstPeak": "2026-12-16",
-    "momentum": 89,
-    "lastPeak": "2026-12-16"
-  },
-  {
-    "id": "hn:50917761",
-    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-    "source": "hn_front",
     "firstPeak": "2026-12-16",
     "momentum": 89,
     "lastPeak": "2026-12-16"
@@ -7039,6 +7055,14 @@
     "firstPeak": "2026-12-16",
     "momentum": 88,
     "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "ph:1343388",
+    "title": "SparrowCRM — Unified context AI CRM to research, reach & retain customers",
+    "url": "https://www.producthunt.com/r/SZVY43BH35NF2W?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-16",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
@@ -8953,6 +8977,14 @@
     "firstPeak": "2026-12-16",
     "momentum": 86,
     "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "ph:1351100",
+    "title": "Paradev Cloud — Run your coding agents in cloud workspaces",
+    "url": "https://www.producthunt.com/r/E7JQDHGL5TAWIW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-16",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
