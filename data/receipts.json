@@ -2437,6 +2437,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5283003",
+    "title": "O Guia da Pequena Mochileira do Universo — Vol. 3: A Vida, o Universo e Tudo Mais",
+    "url": "https://dev.to/rafael_rmayer/o-guia-da-pequena-mochileira-do-universo-vol-3-a-vida-o-universo-e-tudo-mais-1pma",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -7081,7 +7089,8 @@
     "url": "https://github.com/rainer-sharp/Ai-Swarms.net",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "ph:1362430",
@@ -7089,7 +7098,8 @@
     "url": "https://www.producthunt.com/r/OKYT3OMD5JP5ZP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-16",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-16"
   },
   {
     "id": "hn:50825398",
