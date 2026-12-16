@@ -2502,6 +2502,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5284328",
+    "title": "Polymarket NEX Migration: Did Your Trading Bot Survive December 14? A Developer Checklist",
+    "url": "https://dev.to/almachquant/polymarket-nex-migration-did-your-trading-bot-survive-december-14-a-developer-checklist-3b19",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -7290,6 +7298,30 @@
     "lastPeak": "2026-12-16"
   },
   {
+    "id": "devto:5284310",
+    "title": "El defecto estaba en el límite: 3 fronteras que siempre pruebo",
+    "url": "https://dev.to/yudelyqa/el-defecto-estaba-en-el-limite-3-fronteras-que-siempre-pruebo-4no7",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5274816",
+    "title": "Blog 1: Getting In — Or, How I Spent An Afternoon Fighting Just To Log Into My Own Server",
+    "url": "https://dev.to/melnet/blog-1-getting-in-or-how-i-spent-an-afternoon-fighting-just-to-log-into-my-own-server-1gac",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5284284",
+    "title": "I built a market where 15 AI models trade the news. Here's what they got right and wrong.",
+    "url": "https://dev.to/attnmkts/i-built-a-market-where-15-ai-models-trade-the-news-heres-what-they-got-right-and-wrong-fe7",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-16",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -9256,6 +9288,30 @@
     "firstPeak": "2026-12-16",
     "momentum": 86,
     "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "hn:50920936",
+    "title": "Show HN: Megareviewer – Code Review Harness",
+    "url": "https://github.com/markdorofeev/megareviewer",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50920760",
+    "title": "Show HN: AgentShelf a local RAG app that you can connect with any agent via MCP",
+    "url": "https://github.com/tejasghutukade/agentshelf",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50920654",
+    "title": "Show HN: TheCalcHQ – 40 offline-first, zero-login web calculators",
+    "url": "https://thecalchq.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-16",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
