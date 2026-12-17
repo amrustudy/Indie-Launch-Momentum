@@ -3040,6 +3040,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:50937887",
+    "title": "Show HN: Multimodal interface to increase the bandwidth of human-agent interface",
+    "url": "https://github.com/Bicycle-HQ/bicycle-app",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 91,
+    "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "devto:5295174",
+    "title": "I got tired of babysitting 5 Claude Code terminals so I built a thing that runs them like a small dev team",
+    "url": "https://dev.to/shaurya_srivastava_027f4e/i-got-tired-of-babysitting-5-claude-code-terminals-so-i-built-a-thing-that-runs-them-like-a-small-50pd",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -5942,9 +5959,9 @@
     "lastPeak": "2026-12-17"
   },
   {
-    "id": "hn:50937887",
-    "title": "Show HN: Multimodal interface to increase the bandwidth of human-agent interface",
-    "url": "https://github.com/Bicycle-HQ/bicycle-app",
+    "id": "hn:50937849",
+    "title": "Show HN: Mailspring 2.0 – Sandboxed email plugins with local AI",
+    "url": "https://github.com/Foundry376/Mailspring/blob/master/README.md",
     "source": "hn_show",
     "firstPeak": "2026-12-17",
     "momentum": 90,
@@ -8890,12 +8907,13 @@
     "lastPeak": "2026-12-17"
   },
   {
-    "id": "hn:50937849",
-    "title": "Show HN: Mailspring 2.0 – Sandboxed email plugins with local AI",
-    "url": "https://github.com/Foundry376/Mailspring/blob/master/README.md",
-    "source": "hn_show",
+    "id": "hn:50936753",
+    "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+    "url": "https://opencode.ai/changelog/v2.6.0",
+    "source": "hn_front",
     "firstPeak": "2026-12-17",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50825398",
@@ -9617,15 +9635,6 @@
     "id": "hn:50936177",
     "title": "Gmail is still locking accounts out of the blue",
     "url": "https://news.ycombinator.com/item?id=50936177",
-    "source": "hn_front",
-    "firstPeak": "2026-12-17",
-    "momentum": 87,
-    "lastPeak": "2026-12-17"
-  },
-  {
-    "id": "hn:50936753",
-    "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-    "url": "https://opencode.ai/changelog/v2.6.0",
     "source": "hn_front",
     "firstPeak": "2026-12-17",
     "momentum": 87,
