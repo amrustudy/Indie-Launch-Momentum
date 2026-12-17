@@ -6216,6 +6216,22 @@
     "lastPeak": "2026-12-17"
   },
   {
+    "id": "devto:5297053",
+    "title": "Model Editor Shows No Groups? That Is Not an Access Denial",
+    "url": "https://dev.to/freyapetrov437/model-editor-shows-no-groups-that-is-not-an-access-denial-lnc",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5297052",
+    "title": "The ERP's best guess found 0 of 11 jobs. The lot tag found all of them.",
+    "url": "https://dev.to/trcollinson/the-erps-best-guess-found-0-of-11-jobs-the-lot-tag-found-all-of-them-339d",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -10100,6 +10116,15 @@
     "momentum": 87
   },
   {
+    "id": "hn:50939675",
+    "title": "Show HN: Gta4-reversed – Clean-room C++20 runtime reimplementation of GTA IV",
+    "url": "https://github.com/master4824/gta4-reversed",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 87,
+    "lastPeak": "2026-12-17"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -11707,15 +11732,6 @@
     "lastPeak": "2026-12-17"
   },
   {
-    "id": "hn:50939675",
-    "title": "Show HN: Gta4-reversed – Clean-room C++20 runtime reimplementation of GTA IV",
-    "url": "https://github.com/master4824/gta4-reversed",
-    "source": "hn_show",
-    "firstPeak": "2026-12-17",
-    "momentum": 86,
-    "lastPeak": "2026-12-17"
-  },
-  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -12541,6 +12557,14 @@
     "title": "Show HN: Nutriterm – An offline, open-source nutrition TUI for the terminal",
     "url": "https://github.com/Nutriterm/nutriterm",
     "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50942394",
+    "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+    "source": "hn_front",
     "firstPeak": "2026-12-17",
     "momentum": 85
   }
