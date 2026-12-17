@@ -6250,6 +6250,15 @@
     "lastPeak": "2026-12-17"
   },
   {
+    "id": "hn:50944081",
+    "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+    "url": "https://github.com/FedNazar/KittenRed",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 90,
+    "lastPeak": "2026-12-17"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -7704,6 +7713,15 @@
     "id": "hn:50942009",
     "title": "Show HN: SedimentDB – A document database for browser 991x faster than IndexedDB",
     "url": "https://github.com/Linefold/sedimentdb",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 89,
+    "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50944071",
+    "title": "Show HN: Dotplane, SQL editor with built-in data analysis",
+    "url": "https://dotplane.ai/app",
     "source": "hn_show",
     "firstPeak": "2026-12-17",
     "momentum": 89,
@@ -9397,23 +9415,8 @@
     "url": "https://github.com/emirflux/ornitorank",
     "source": "hn_show",
     "firstPeak": "2026-12-17",
-    "momentum": 88
-  },
-  {
-    "id": "hn:50944081",
-    "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-    "url": "https://github.com/FedNazar/KittenRed",
-    "source": "hn_show",
-    "firstPeak": "2026-12-17",
-    "momentum": 88
-  },
-  {
-    "id": "hn:50944071",
-    "title": "Show HN: Dotplane, SQL editor with built-in data analysis",
-    "url": "https://dotplane.ai/app",
-    "source": "hn_show",
-    "firstPeak": "2026-12-17",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50825398",
@@ -11772,6 +11775,22 @@
     "firstPeak": "2026-12-17",
     "momentum": 86,
     "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50944265",
+    "title": "Show HN: A better open-source alternative of Readwise",
+    "url": "https://heycurio.app",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50944218",
+    "title": "Show HN: RemitLocal – Browser-local X12 EDI 835/837 to Excel and EFT reconciler",
+    "url": "https://remitlocal.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
