@@ -5598,6 +5598,22 @@
     "lastPeak": "2026-12-17"
   },
   {
+    "id": "devto:5292315",
+    "title": "Three comments on my last post became Synapse Shield v0.12.4",
+    "url": "https://dev.to/0xstoic_bit/three-comments-on-my-last-post-became-synapse-shield-v0124-1h2i",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5292288",
+    "title": "# Getting Started with Postman Collections: Organising and Running API Requests",
+    "url": "https://dev.to/boyintech/-getting-started-with-postman-collections-organising-and-running-api-requests-30m7",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -9066,6 +9082,39 @@
     "lastPeak": "2026-12-17"
   },
   {
+    "id": "hn:50933143",
+    "title": "Show HN: Kobza – Helix-like editor in Go where 3w selects all three words",
+    "url": "https://github.com/ykoloch/kobza",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 87,
+    "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50933468",
+    "title": "Show HN: My coding agents launch from tasks with full context (no signup)",
+    "url": "https://karea.app",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 87
+  },
+  {
+    "id": "hn:50933286",
+    "title": "Show HN: NightGit – Native desktop Git client in Rust and egui (no Electron)",
+    "url": "https://github.com/JanBN/NightGit",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 87
+  },
+  {
+    "id": "hn:50933243",
+    "title": "Show HN: Ritto AI – teach a Windows app a web form task by example",
+    "url": "https://ritto.ai",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -10555,14 +10604,6 @@
     "firstPeak": "2026-12-17",
     "momentum": 86,
     "lastPeak": "2026-12-17"
-  },
-  {
-    "id": "hn:50933143",
-    "title": "Show HN: Kobza – Helix-like editor in Go where 3w selects all three words",
-    "url": "https://github.com/ykoloch/kobza",
-    "source": "hn_show",
-    "firstPeak": "2026-12-17",
-    "momentum": 86
   },
   {
     "id": "hn:50831767",
