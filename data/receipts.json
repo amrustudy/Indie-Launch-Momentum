@@ -90,6 +90,14 @@
     "lastPeak": "2026-12-17"
   },
   {
+    "id": "gh:sirillm/siri-llm",
+    "title": "SirilLM/siri-llm — Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+    "url": "https://github.com/SirilLM/siri-llm",
+    "source": "github_new",
+    "firstPeak": "2026-12-17",
+    "momentum": 95
+  },
+  {
     "id": "gh:larpcity/larp",
     "title": "larpcity/larp — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
     "url": "https://github.com/larpcity/larp",
@@ -2773,6 +2781,14 @@
     "firstPeak": "2026-12-17",
     "momentum": 91,
     "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "devto:5288579",
+    "title": "AI Agent Security Essentials: Certification with Credly badge",
+    "url": "https://dev.to/tigeraio/ai-agent-security-essentials-certification-with-credly-badge-4dhg",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 91
   },
   {
     "id": "hn:50825231",
