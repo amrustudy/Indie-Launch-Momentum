@@ -2933,6 +2933,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5293865",
+    "title": "Building an Event-Driven Check-in App With Graftcode and RabbitMQ",
+    "url": "https://dev.to/coderoflagos/building-an-event-driven-check-in-app-with-graftcode-and-rabbitmq-386o",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -5760,6 +5768,14 @@
     "id": "devto:5293874",
     "title": "The Cash Flow Puzzle: Why Growing Businesses Still Struggle With Money",
     "url": "https://dev.to/akansha_pawar_e2e81026226/the-cash-flow-puzzle-why-growing-businesses-still-struggle-with-money-525m",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5293841",
+    "title": "RECALLX: Building an AI-Powered Incident Response Agent with Persistent Memory",
+    "url": "https://dev.to/sony_kattula_fb336418e87f/recallx-building-an-ai-powered-incident-response-agent-with-persistent-memory-388j",
     "source": "devto_launches",
     "firstPeak": "2026-12-17",
     "momentum": 90
@@ -10839,6 +10855,30 @@
     "firstPeak": "2026-12-17",
     "momentum": 86,
     "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50935767",
+    "title": "Show HN: Thencee: A multiplayer interface for team and agent context",
+    "url": "https://www.thencee.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50935683",
+    "title": "Show HN: Remyral – self-hosted control plane for Claude Code and Codex agents",
+    "url": "https://github.com/dotKa/remyral",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50935495",
+    "title": "Show HN: Pearlin, a private photo vault you move to a new phone as one file",
+    "url": "https://www.pearlin.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
