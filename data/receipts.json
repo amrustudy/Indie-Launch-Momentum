@@ -135,6 +135,15 @@
     "lastPeak": "2026-12-17"
   },
   {
+    "id": "gh:azakhary/humanoit",
+    "title": "azakhary/humanoit — Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "url": "https://github.com/azakhary/humanoit",
+    "source": "github_new",
+    "firstPeak": "2026-12-16",
+    "momentum": 93,
+    "lastPeak": "2026-12-17"
+  },
+  {
     "id": "gh:hkuds/game-anything",
     "title": "HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
@@ -151,15 +160,6 @@
     "firstPeak": "2026-12-12",
     "momentum": 92,
     "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "gh:azakhary/humanoit",
-    "title": "azakhary/humanoit — Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-    "url": "https://github.com/azakhary/humanoit",
-    "source": "github_new",
-    "firstPeak": "2026-12-16",
-    "momentum": 92,
-    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50825765",
@@ -2757,6 +2757,15 @@
     "lastPeak": "2026-12-17"
   },
   {
+    "id": "hn:50927814",
+    "title": "I don't want your goddamn Claude output",
+    "url": "https://news.ycombinator.com/item?id=50927814",
+    "source": "hn_front",
+    "firstPeak": "2026-12-16",
+    "momentum": 91,
+    "lastPeak": "2026-12-17"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -5294,13 +5303,20 @@
     "lastPeak": "2026-12-17"
   },
   {
-    "id": "hn:50927814",
-    "title": "I don't want your goddamn Claude output",
-    "url": "https://news.ycombinator.com/item?id=50927814",
-    "source": "hn_front",
-    "firstPeak": "2026-12-16",
-    "momentum": 90,
-    "lastPeak": "2026-12-17"
+    "id": "devto:5288222",
+    "title": "GBase Database: Local Connection Works, Remote Connection Fails — A 3-Step Troubleshooting Guide",
+    "url": "https://dev.to/mmllllzcn/gbase-database-local-connection-works-remote-connection-fails-a-3-step-troubleshooting-guide-44i1",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5288216",
+    "title": "TIL: GBase Database Isolation Levels Can Influence Lock Contention",
+    "url": "https://dev.to/mmllllzcn/til-gbase-database-isolation-levels-can-influence-lock-contention-59lp",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -7978,6 +7994,14 @@
     "firstPeak": "2026-12-16",
     "momentum": 88,
     "lastPeak": "2026-12-16"
+  },
+  {
+    "id": "hn:50928720",
+    "title": "Show HN: Clipboard Share – move files between phone and PC in a browser tab",
+    "url": "https://www.clipboardapp.org/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
