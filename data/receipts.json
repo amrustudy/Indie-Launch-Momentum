@@ -3115,6 +3115,22 @@
     "momentum": 91
   },
   {
+    "id": "hn:50940661",
+    "title": "Show HN: Aether – a tarot site that mixes quantum randomness into the shuffle",
+    "url": "https://aetherreadings.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5295648",
+    "title": "100,000 CVEs in 2026: Notes on long term software maintenance.",
+    "url": "https://dev.to/kirtivr/100000-cves-in-2026-notes-on-long-term-software-maintenance-1ap5",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -6099,6 +6115,14 @@
     "firstPeak": "2026-12-17",
     "momentum": 90,
     "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "devto:5296268",
+    "title": "Coding Agent Prompt Injection: When Tests Become Authority",
+    "url": "https://dev.to/ai-agent-security/coding-agent-prompt-injection-when-tests-become-authority-4ppf",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -9133,6 +9157,24 @@
     "lastPeak": "2026-12-17"
   },
   {
+    "id": "hn:50940765",
+    "title": "Show HN: LinkAudit – see your site the way ChatGPT's search crawler sees it",
+    "url": "https://linkaudit.app/scan",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 88,
+    "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50940537",
+    "title": "Show HN: Gem Alarm – a mission alarm app without ads or subscriptions",
+    "url": "https://gemalarm.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 88,
+    "lastPeak": "2026-12-17"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -9858,18 +9900,10 @@
     "lastPeak": "2026-12-17"
   },
   {
-    "id": "hn:50940765",
-    "title": "Show HN: LinkAudit – see your site the way ChatGPT's search crawler sees it",
-    "url": "https://linkaudit.app/scan",
-    "source": "hn_show",
-    "firstPeak": "2026-12-17",
-    "momentum": 87
-  },
-  {
-    "id": "hn:50940537",
-    "title": "Show HN: Gem Alarm – a mission alarm app without ads or subscriptions",
-    "url": "https://gemalarm.app/",
-    "source": "hn_show",
+    "id": "hn:50940325",
+    "title": "Mistral 5 Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "source": "hn_front",
     "firstPeak": "2026-12-17",
     "momentum": 87
   },
