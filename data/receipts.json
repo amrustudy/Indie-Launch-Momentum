@@ -3155,7 +3155,8 @@
     "url": "https://dev.to/avivgerzhue/i-built-9-agent-skills-to-change-how-grok-build-works-without-touching-the-model-9j",
     "source": "devto_launches",
     "firstPeak": "2026-12-17",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50825231",
@@ -11596,6 +11597,14 @@
     "firstPeak": "2026-12-17",
     "momentum": 86,
     "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50938539",
+    "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+    "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+    "source": "hn_front",
+    "firstPeak": "2026-12-17",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
