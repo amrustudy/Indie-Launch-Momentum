@@ -2949,6 +2949,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5294142",
+    "title": "Can Athena Write to an S3 Tables Table While PutRows Keeps Streaming into It? I Tested It",
+    "url": "https://dev.to/aws-builders/can-athena-write-to-an-s3-tables-table-while-putrows-keeps-streaming-into-it-i-tested-it-4fmi",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -8656,6 +8664,14 @@
     "firstPeak": "2026-12-17",
     "momentum": 88,
     "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50935939",
+    "title": "Show HN: A county map of 310k US truck crashes from FMCSA's public crash file",
+    "url": "https://truckdefendant.com/truck-crash-map",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
