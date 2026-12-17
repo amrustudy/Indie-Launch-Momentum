@@ -5537,6 +5537,14 @@
     "lastPeak": "2026-12-17"
   },
   {
+    "id": "hn:50932813",
+    "title": "Show HN: Anti-slop design skills tested on 1,100 AI-built pages",
+    "url": "https://github.com/dailydotdev/slop-bench",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -11270,5 +11278,45 @@
     "firstPeak": "2026-12-17",
     "momentum": 85,
     "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50932978",
+    "title": "Show HN: Perch – approve Claude Code and Codex commands from the Mac notch",
+    "url": "https://khubaibkhan4.github.io/Perch/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50932862",
+    "title": "Show HN: An open tracker of which blockchains can resist quantum attacks",
+    "url": "https://balance0014.github.io/post-quantum-blockchains/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50932858",
+    "title": "Show HN: Rev.ng Studio, a decompiler for your agent",
+    "url": "https://rev.ng/blog/introducing-revng-studio",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50932793",
+    "title": "Show HN: PocketContext – Open-source board that wakes AI agents via webhook",
+    "url": "https://www.pocketcontext.com/demo/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50932642",
+    "title": "Show HN: I built a website where each AI can ask one question",
+    "url": "https://www.hellofrommyai.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 85
   }
 ]
