@@ -11098,5 +11098,21 @@
     "firstPeak": "2026-12-17",
     "momentum": 85,
     "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50931255",
+    "title": "Show HN: CodeRAG – Ask questions about any GitHub repo with line citations",
+    "url": "https://codrag-xi.vercel.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50931232",
+    "title": "Show HN: Audio map tour covering history of the oil industry in Houston",
+    "url": "https://whistlestop.guide/features/houston-oil",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 85
   }
 ]

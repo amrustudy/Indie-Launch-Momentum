@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:35:39.135Z",
+  "generatedAt": "2026-12-17T05:45:31.467Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 20398,
-      "forks": 3676,
+      "stars": 20475,
+      "forks": 3681,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 9144.6,
+      "starsPerDay": 9151,
       "trendScore": 99.1,
       "scoreParts": {
         "velocity": 100,
@@ -55,11 +55,11 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 14871,
-      "forks": 1661,
+      "stars": 14873,
+      "forks": 1663,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1932.2,
+      "starsPerDay": 1930.8,
       "trendScore": 94.1,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -86,11 +86,11 @@
         "rust",
         "step"
       ],
-      "stars": 30284,
+      "stars": 30295,
       "forks": 2308,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2091.9,
+      "starsPerDay": 2091.7,
       "trendScore": 92.8,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -108,11 +108,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 12613,
-      "forks": 1435,
+      "stars": 12619,
+      "forks": 1436,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1218.7,
+      "starsPerDay": 1218.5,
       "trendScore": 89.4,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -144,11 +144,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 7188,
-      "forks": 745,
+      "stars": 7189,
+      "forks": 746,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1097.6,
+      "starsPerDay": 1096.6,
       "trendScore": 82.1,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -177,11 +177,11 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 8090,
+      "stars": 8093,
       "forks": 772,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 734.4,
+      "starsPerDay": 734.2,
       "trendScore": 80.7,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -213,11 +213,11 @@
         "webrtc",
         "windows"
       ],
-      "stars": 9176,
-      "forks": 779,
+      "stars": 9184,
+      "forks": 781,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 622,
+      "starsPerDay": 622.3,
       "trendScore": 79.6,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -235,46 +235,17 @@
       "url": "https://github.com/rokartur/rscode",
       "language": "Rust",
       "topics": [],
-      "stars": 12017,
-      "forks": 705,
+      "stars": 12023,
+      "forks": 706,
       "createdAt": "2026-11-25T10:08:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 551,
-      "trendScore": 75.8,
+      "starsPerDay": 551.1,
+      "trendScore": 75,
       "scoreParts": {
-        "velocity": 81.63265306122449,
+        "velocity": 79.59183673469387,
         "stars": 91.83673469387756,
         "forks": 69.38775510204081,
         "recency": 34.69387755102041
-      }
-    },
-    {
-      "id": "gh:51bodila/quant-trading-math",
-      "name": "51bodila/quant-trading-math",
-      "owner": "51bodila",
-      "repo": "quant-trading-math",
-      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "url": "https://github.com/51bodila/quant-trading-math",
-      "language": "Python",
-      "topics": [
-        "algorithmic-trading",
-        "black-scholes",
-        "python",
-        "quant",
-        "quant-interview",
-        "quantitative-finance"
-      ],
-      "stars": 4056,
-      "forks": 884,
-      "createdAt": "2026-12-09T22:03:13Z",
-      "newAccountFlag": null,
-      "starsPerDay": 554.5,
-      "trendScore": 74.2,
-      "scoreParts": {
-        "velocity": 83.6734693877551,
-        "stars": 51.02040816326531,
-        "forks": 79.59183673469387,
-        "recency": 89.79591836734694
       }
     },
     {
@@ -302,16 +273,47 @@
         "python"
       ],
       "stars": 10218,
-      "forks": 751,
+      "forks": 753,
       "createdAt": "2026-11-26T17:53:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 498.7,
+      "starsPerDay": 498.6,
       "trendScore": 74.1,
       "scoreParts": {
         "velocity": 73.46938775510205,
         "stars": 89.79591836734694,
         "forks": 73.46938775510205,
         "recency": 44.89795918367347
+      }
+    },
+    {
+      "id": "gh:nvdriver/nvdriver",
+      "name": "nvdriver/nvdriver",
+      "owner": "nvdriver",
+      "repo": "nvdriver",
+      "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "language": "Rust",
+      "topics": [
+        "cuda",
+        "drm",
+        "gpu-driver",
+        "linux-kernel",
+        "nvidia",
+        "open-source-driver",
+        "rust",
+        "vulkan"
+      ],
+      "stars": 9203,
+      "forks": 1149,
+      "createdAt": "2026-11-27T20:42:34Z",
+      "newAccountFlag": null,
+      "starsPerDay": 474.9,
+      "trendScore": 73.9,
+      "scoreParts": {
+        "velocity": 71.42857142857143,
+        "stars": 85.71428571428571,
+        "forks": 83.6734693877551,
+        "recency": 46.93877551020408
       }
     }
   ],
@@ -710,6 +712,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-17T05:35:39.135Z",
+  "githubFetchedAt": "2026-12-17T05:45:31.467Z",
   "huggingfaceFetchedAt": "2026-12-17T04:55:22.413Z"
 }
