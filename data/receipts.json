@@ -153,6 +153,14 @@
     "lastPeak": "2026-12-17"
   },
   {
+    "id": "gh:xzx34/paperdraw",
+    "title": "xzx34/PaperDraw — PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+    "url": "https://github.com/xzx34/PaperDraw",
+    "source": "github_new",
+    "firstPeak": "2026-12-17",
+    "momentum": 93
+  },
+  {
     "id": "gh:hkuds/game-anything",
     "title": "HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
@@ -2887,6 +2895,14 @@
     "title": "I Taught an Agent What I Reject, Using Hindsight",
     "url": "https://dev.to/sruthi_kosaraju_0ed7d9a22/i-taught-an-agent-what-i-reject-using-hindsight-4hm9",
     "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 91
+  },
+  {
+    "id": "hn:50934382",
+    "title": "Show HN: Termpaper, a modern terminal emulator with browser content in the CLI",
+    "url": "https://github.com/hanoixan/termpaper",
+    "source": "hn_show",
     "firstPeak": "2026-12-17",
     "momentum": 91
   },
@@ -5686,7 +5702,8 @@
     "url": "https://www.producthunt.com/r/ZFMCYY5JED54E4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-17",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50822944",
@@ -8491,6 +8508,23 @@
     "url": "https://www.producthunt.com/r/FB3QWCCWGF7LAO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-17",
+    "momentum": 88,
+    "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50934342",
+    "title": "Show HN: CouncilAI – an LLM council desktop app for Windows, with local models",
+    "url": "https://councilai.ca/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50934326",
+    "title": "Show HN: EvalDiff – 100% local LLM eval JSONL diff and CI gate (no uploads)",
+    "url": "https://evaldiff.miaodui.workers.dev/try",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
     "momentum": 88
   },
   {
@@ -10697,7 +10731,8 @@
     "url": "https://www.producthunt.com/r/RQE36G2E46GO6Z?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-17",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50831767",
