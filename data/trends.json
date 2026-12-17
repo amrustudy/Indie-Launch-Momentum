@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:54:40.747Z",
+  "generatedAt": "2026-12-17T00:04:38.231Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 18160,
-      "forks": 3263,
+      "stars": 18203,
+      "forks": 3267,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 9108.2,
+      "starsPerDay": 9098.2,
       "trendScore": 99.1,
       "scoreParts": {
         "velocity": 100,
@@ -55,11 +55,11 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 14740,
-      "forks": 1644,
+      "stars": 14742,
+      "forks": 1645,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1976,
+      "starsPerDay": 1974.4,
       "trendScore": 93.8,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -86,17 +86,17 @@
         "rust",
         "step"
       ],
-      "stars": 29919,
+      "stars": 29923,
       "forks": 2285,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2101.1,
-      "trendScore": 93.4,
+      "starsPerDay": 2100.3,
+      "trendScore": 92.8,
       "scoreParts": {
         "velocity": 97.95918367346938,
         "stars": 100,
         "forks": 95.91836734693877,
-        "recency": 65.3061224489796
+        "recency": 61.224489795918366
       }
     },
     {
@@ -108,15 +108,15 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 12441,
-      "forks": 1407,
+      "stars": 12446,
+      "forks": 1410,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1230.3,
-      "trendScore": 88.8,
+      "starsPerDay": 1229.9,
+      "trendScore": 89.4,
       "scoreParts": {
         "velocity": 91.83673469387756,
-        "stars": 91.83673469387756,
+        "stars": 93.87755102040816,
         "forks": 87.75510204081633,
         "recency": 75.51020408163265
       }
@@ -148,12 +148,12 @@
       "forks": 741,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1134.7,
-      "trendScore": 81.2,
+      "starsPerDay": 1133.4,
+      "trendScore": 82.1,
       "scoreParts": {
         "velocity": 89.79591836734694,
-        "stars": 69.38775510204081,
-        "forks": 69.38775510204081,
+        "stars": 71.42857142857143,
+        "forks": 71.42857142857143,
         "recency": 93.87755102040816
       }
     },
@@ -181,13 +181,13 @@
       "forks": 764,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 744.8,
-      "trendScore": 80.7,
+      "starsPerDay": 744.3,
+      "trendScore": 81,
       "scoreParts": {
         "velocity": 87.75510204081633,
-        "stars": 77.55102040816327,
-        "forks": 75.51020408163265,
-        "recency": 73.46938775510205
+        "stars": 79.59183673469387,
+        "forks": 77.55102040816327,
+        "recency": 69.38775510204081
       }
     },
     {
@@ -213,17 +213,17 @@
         "webrtc",
         "windows"
       ],
-      "stars": 8926,
-      "forks": 746,
+      "stars": 8930,
+      "forks": 748,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 615,
-      "trendScore": 78.7,
+      "starsPerDay": 614.9,
+      "trendScore": 79,
       "scoreParts": {
         "velocity": 85.71428571428571,
-        "stars": 81.63265306122449,
-        "forks": 71.42857142857143,
-        "recency": 61.224489795918366
+        "stars": 83.6734693877551,
+        "forks": 73.46938775510205,
+        "recency": 57.14285714285714
       }
     },
     {
@@ -235,17 +235,17 @@
       "url": "https://github.com/rokartur/rscode",
       "language": "Rust",
       "topics": [],
-      "stars": 11796,
+      "stars": 11797,
       "forks": 694,
       "createdAt": "2026-11-25T10:08:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 546.8,
-      "trendScore": 74.4,
+      "starsPerDay": 546.6,
+      "trendScore": 74.7,
       "scoreParts": {
         "velocity": 79.59183673469387,
-        "stars": 89.79591836734694,
-        "forks": 65.3061224489796,
-        "recency": 38.775510204081634
+        "stars": 91.83673469387756,
+        "forks": 67.3469387755102,
+        "recency": 34.69387755102041
       }
     },
     {
@@ -272,48 +272,46 @@
         "privacy-tools",
         "python"
       ],
-      "stars": 10125,
+      "stars": 10127,
       "forks": 749,
       "createdAt": "2026-11-26T17:53:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 500,
-      "trendScore": 74.1,
+      "starsPerDay": 499.9,
+      "trendScore": 74.4,
       "scoreParts": {
         "velocity": 73.46938775510205,
-        "stars": 87.75510204081633,
-        "forks": 73.46938775510205,
-        "recency": 48.97959183673469
+        "stars": 89.79591836734694,
+        "forks": 75.51020408163265,
+        "recency": 44.89795918367347
       }
     },
     {
-      "id": "gh:nvdriver/nvdriver",
-      "name": "nvdriver/nvdriver",
-      "owner": "nvdriver",
-      "repo": "nvdriver",
-      "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
-      "url": "https://github.com/nvdriver/nvdriver",
-      "language": "Rust",
+      "id": "gh:51bodila/quant-trading-math",
+      "name": "51bodila/quant-trading-math",
+      "owner": "51bodila",
+      "repo": "quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "language": "Python",
       "topics": [
-        "cuda",
-        "drm",
-        "gpu-driver",
-        "linux-kernel",
-        "nvidia",
-        "open-source-driver",
-        "rust",
-        "vulkan"
+        "algorithmic-trading",
+        "black-scholes",
+        "python",
+        "quant",
+        "quant-interview",
+        "quantitative-finance"
       ],
-      "stars": 9143,
-      "forks": 1143,
-      "createdAt": "2026-11-27T20:42:34Z",
+      "stars": 4045,
+      "forks": 883,
+      "createdAt": "2026-12-09T22:03:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 477.9,
-      "trendScore": 73.1,
+      "starsPerDay": 571,
+      "trendScore": 74.2,
       "scoreParts": {
-        "velocity": 69.38775510204081,
-        "stars": 83.6734693877551,
-        "forks": 83.6734693877551,
-        "recency": 51.02040816326531
+        "velocity": 83.6734693877551,
+        "stars": 51.02040816326531,
+        "forks": 79.59183673469387,
+        "recency": 89.79591836734694
       }
     }
   ],
@@ -712,6 +710,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-16T23:54:40.747Z",
+  "githubFetchedAt": "2026-12-17T00:04:38.231Z",
   "huggingfaceFetchedAt": "2026-12-16T23:54:40.747Z"
 }

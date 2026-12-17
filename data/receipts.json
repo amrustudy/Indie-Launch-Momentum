@@ -42,7 +42,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-15",
     "momentum": 99,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "gh:51bodila/quant-trading-math",
@@ -60,7 +60,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-15",
     "momentum": 96,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "gh:ritonchain/awesome-claude-trading",
@@ -78,7 +78,16 @@
     "source": "github_new",
     "firstPeak": "2026-12-12",
     "momentum": 95,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "gh:lymvista/deskdive",
+    "title": "lymvista/DeskDive — Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+    "url": "https://github.com/lymvista/DeskDive",
+    "source": "github_new",
+    "firstPeak": "2026-12-16",
+    "momentum": 95,
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "gh:larpcity/larp",
@@ -108,15 +117,6 @@
     "lastPeak": "2026-12-16"
   },
   {
-    "id": "gh:lymvista/deskdive",
-    "title": "lymvista/DeskDive — Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-    "url": "https://github.com/lymvista/DeskDive",
-    "source": "github_new",
-    "firstPeak": "2026-12-16",
-    "momentum": 94,
-    "lastPeak": "2026-12-16"
-  },
-  {
     "id": "gh:bunnymarcus/nano-banana-3-api",
     "title": "bunnymarcus/nano-banana-3-api — 🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
     "url": "https://github.com/bunnymarcus/nano-banana-3-api",
@@ -124,6 +124,14 @@
     "firstPeak": "2026-12-09",
     "momentum": 93,
     "lastPeak": "2026-12-10"
+  },
+  {
+    "id": "gh:naklecha/caramel-2",
+    "title": "naklecha/caramel-2 — Caramel-2, a voice model that runs on your MacBook",
+    "url": "https://github.com/naklecha/caramel-2",
+    "source": "github_new",
+    "firstPeak": "2026-12-17",
+    "momentum": 93
   },
   {
     "id": "gh:hkuds/game-anything",
@@ -2234,7 +2242,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-12",
     "momentum": 91,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "gh:identitycop/car-negotiation-skill",
@@ -2243,7 +2251,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-16",
     "momentum": 91,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "devto:5276818",
@@ -2567,7 +2575,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-16",
     "momentum": 91,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50922026",
@@ -2626,7 +2634,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 91,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "devto:5286190",
@@ -2676,7 +2684,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 91,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50924202",
@@ -2685,7 +2693,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-16",
     "momentum": 91,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "devto:5286795",
@@ -2727,7 +2735,7 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-16",
     "momentum": 91,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50927560",
@@ -2736,7 +2744,16 @@
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 91,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "gh:azakhary/humanoit",
+    "title": "azakhary/humanoit — Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "url": "https://github.com/azakhary/humanoit",
+    "source": "github_new",
+    "firstPeak": "2026-12-16",
+    "momentum": 91,
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50825231",
@@ -4937,7 +4954,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-16",
     "momentum": 90,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "devto:5280487",
@@ -5013,7 +5030,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-16",
     "momentum": 90,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "devto:5283372",
@@ -5178,7 +5195,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 90,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "devto:5287042",
@@ -5212,7 +5229,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-16",
     "momentum": 90,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50926082",
@@ -5221,7 +5238,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 90,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50925247",
@@ -5239,7 +5256,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 90,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50926633",
@@ -5248,7 +5265,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 90,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "devto:5234584",
@@ -5267,22 +5284,22 @@
     "momentum": 90
   },
   {
-    "id": "gh:azakhary/humanoit",
-    "title": "azakhary/humanoit — Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-    "url": "https://github.com/azakhary/humanoit",
-    "source": "github_new",
-    "firstPeak": "2026-12-16",
-    "momentum": 90,
-    "lastPeak": "2026-12-16"
-  },
-  {
     "id": "hn:50927683",
     "title": "Show HN: HashJoin, a memory-bandwidth-bound iterated-join proof of work",
     "url": "https://github.com/aeeravsar/HashJoin",
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 90,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50927814",
+    "title": "I don't want your goddamn Claude output",
+    "url": "https://news.ycombinator.com/item?id=50927814",
+    "source": "hn_front",
+    "firstPeak": "2026-12-16",
+    "momentum": 90,
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50822944",
@@ -7677,7 +7694,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-13",
     "momentum": 88,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50914146",
@@ -7776,7 +7793,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-16",
     "momentum": 88,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50918891",
@@ -7908,7 +7925,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 88,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50927060",
@@ -7917,7 +7934,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-16",
     "momentum": 88,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50926544",
@@ -8600,11 +8617,11 @@
     "lastPeak": "2026-12-16"
   },
   {
-    "id": "hn:50927814",
-    "title": "I don't want your goddamn Claude output",
-    "url": "https://news.ycombinator.com/item?id=50927814",
-    "source": "hn_front",
-    "firstPeak": "2026-12-16",
+    "id": "gh:geohot0199/jepa",
+    "title": "geohot0199/JEPA — Here is it what you need. ",
+    "url": "https://github.com/geohot0199/JEPA",
+    "source": "github_new",
+    "firstPeak": "2026-12-17",
     "momentum": 87
   },
   {
@@ -10667,7 +10684,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-16",
     "momentum": 85,
-    "lastPeak": "2026-12-16"
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50921125",
