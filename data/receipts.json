@@ -8254,6 +8254,15 @@
     "lastPeak": "2026-12-17"
   },
   {
+    "id": "hn:50927980",
+    "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
+    "url": "https://news.ycombinator.com/item?id=50927980",
+    "source": "hn_front",
+    "firstPeak": "2026-12-17",
+    "momentum": 88,
+    "lastPeak": "2026-12-17"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -8929,15 +8938,6 @@
     "title": "geohot0199/JEPA — Here is it what you need. ",
     "url": "https://github.com/geohot0199/JEPA",
     "source": "github_new",
-    "firstPeak": "2026-12-17",
-    "momentum": 87,
-    "lastPeak": "2026-12-17"
-  },
-  {
-    "id": "hn:50927980",
-    "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
-    "url": "https://news.ycombinator.com/item?id=50927980",
-    "source": "hn_front",
     "firstPeak": "2026-12-17",
     "momentum": 87,
     "lastPeak": "2026-12-17"
@@ -10416,6 +10416,15 @@
     "momentum": 86
   },
   {
+    "id": "hn:50930674",
+    "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+    "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-17",
+    "momentum": 86,
+    "lastPeak": "2026-12-17"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -11184,13 +11193,5 @@
     "firstPeak": "2026-12-17",
     "momentum": 85,
     "lastPeak": "2026-12-17"
-  },
-  {
-    "id": "hn:50930674",
-    "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-    "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-17",
-    "momentum": 85
   }
 ]
