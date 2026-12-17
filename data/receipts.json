@@ -2883,6 +2883,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5292572",
+    "title": "I Taught an Agent What I Reject, Using Hindsight",
+    "url": "https://dev.to/sruthi_kosaraju_0ed7d9a22/i-taught-an-agent-what-i-reject-using-hindsight-4hm9",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -5633,6 +5641,15 @@
     "id": "hn:50933286",
     "title": "Show HN: NightGit – Native desktop Git client in Rust and egui (no Electron)",
     "url": "https://github.com/JanBN/NightGit",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 90,
+    "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50933468",
+    "title": "Show HN: My coding agents launch from tasks with full context (no signup)",
+    "url": "https://karea.app",
     "source": "hn_show",
     "firstPeak": "2026-12-17",
     "momentum": 90,
@@ -8412,15 +8429,6 @@
     "id": "hn:50932642",
     "title": "Show HN: I built a website where each AI can ask one question",
     "url": "https://www.hellofrommyai.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-17",
-    "momentum": 88,
-    "lastPeak": "2026-12-17"
-  },
-  {
-    "id": "hn:50933468",
-    "title": "Show HN: My coding agents launch from tasks with full context (no signup)",
-    "url": "https://karea.app",
     "source": "hn_show",
     "firstPeak": "2026-12-17",
     "momentum": 88,
