@@ -11201,6 +11201,30 @@
     "momentum": 86
   },
   {
+    "id": "hn:50938569",
+    "title": "Show HN: Breach – hack fake networks in a terminal before your trace hits 100%",
+    "url": "https://breachgame.xyz",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50938491",
+    "title": "Show HN: Prison – AI-assisted coding in isolated per-project micro-VMs",
+    "url": "https://github.com/gjazali/prison",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50938344",
+    "title": "Show HN: Mardo can open a 50 GB Markdown file in less than 200 ms",
+    "url": "https://mardo.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
