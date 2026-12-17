@@ -5420,7 +5420,8 @@
     "url": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
     "source": "devto_launches",
     "firstPeak": "2026-12-17",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "devto:5289387",
@@ -5428,7 +5429,8 @@
     "url": "https://dev.to/nexvolu/ai-holiday-scams-are-targeting-your-customers-send-this-before-christmas-255f",
     "source": "devto_launches",
     "firstPeak": "2026-12-17",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50822944",
@@ -11069,5 +11071,29 @@
     "firstPeak": "2026-12-17",
     "momentum": 85,
     "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50930844",
+    "title": "Show HN: Credroster – Self hosted governance solution for secrets",
+    "url": "https://credroster.io/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50930840",
+    "title": "Show HN: Zipt – short links that show clicks, country and referrer",
+    "url": "https://www.zipt.io/psetlt",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50930828",
+    "title": "Show HN: Microapps, open-source desktop app sandbox for Agent built apps",
+    "url": "https://github.com/RohitEdathil/microapps",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 85
   }
 ]

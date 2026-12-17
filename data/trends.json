@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:45:21.452Z",
+  "generatedAt": "2026-12-17T04:55:22.413Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 20080,
-      "forks": 3619,
+      "stars": 20153,
+      "forks": 3628,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 9145.2,
+      "starsPerDay": 9149.5,
       "trendScore": 99.1,
       "scoreParts": {
         "velocity": 100,
@@ -56,10 +56,10 @@
         "virtual-machine"
       ],
       "stars": 14852,
-      "forks": 1658,
+      "forks": 1659,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1938.6,
+      "starsPerDay": 1936.8,
       "trendScore": 94.1,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -86,11 +86,11 @@
         "rust",
         "step"
       ],
-      "stars": 30226,
-      "forks": 2304,
+      "stars": 30233,
+      "forks": 2306,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2092.9,
+      "starsPerDay": 2092.4,
       "trendScore": 92.8,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -108,11 +108,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 12590,
-      "forks": 1432,
+      "stars": 12595,
+      "forks": 1433,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1220.6,
+      "starsPerDay": 1220.3,
       "trendScore": 89.4,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -148,7 +148,7 @@
       "forks": 745,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1102.7,
+      "starsPerDay": 1101.6,
       "trendScore": 82.1,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -177,11 +177,11 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 8085,
+      "stars": 8086,
       "forks": 771,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 736.3,
+      "starsPerDay": 735.9,
       "trendScore": 80.7,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -213,7 +213,7 @@
         "webrtc",
         "windows"
       ],
-      "stars": 9131,
+      "stars": 9136,
       "forks": 773,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
@@ -235,7 +235,7 @@
       "url": "https://github.com/rokartur/rscode",
       "language": "Rust",
       "topics": [],
-      "stars": 11991,
+      "stars": 11995,
       "forks": 706,
       "createdAt": "2026-11-25T10:08:13Z",
       "newAccountFlag": null,
@@ -268,7 +268,7 @@
       "forks": 884,
       "createdAt": "2026-12-09T22:03:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 557.1,
+      "starsPerDay": 556.5,
       "trendScore": 74.2,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -301,11 +301,11 @@
         "privacy-tools",
         "python"
       ],
-      "stars": 10206,
+      "stars": 10208,
       "forks": 751,
       "createdAt": "2026-11-26T17:53:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 499,
+      "starsPerDay": 498.9,
       "trendScore": 74.1,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -333,9 +333,9 @@
         "endpoints_compatible",
         "region:us"
       ],
-      "likes": 10199,
+      "likes": 10209,
       "downloads": 355962,
-      "trendingScore": 1579,
+      "trendingScore": 1576,
       "createdAt": "2026-12-03T02:45:46.000Z",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "trendScore": 82.1,
@@ -368,9 +368,9 @@
         "license:apache-2.0",
         "region:us"
       ],
-      "likes": 4064,
+      "likes": 4066,
       "downloads": 13017502,
-      "trendingScore": 834.4,
+      "trendingScore": 832.3,
       "createdAt": "2026-12-04T06:23:33.000Z",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "trendScore": 80.8,
@@ -401,9 +401,9 @@
         "region:us",
         "conversational"
       ],
-      "likes": 4157,
+      "likes": 4160,
       "downloads": 33426285,
-      "trendingScore": 674,
+      "trendingScore": 667,
       "createdAt": "2026-12-03T04:11:31.000Z",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "trendScore": 78.1,
@@ -452,9 +452,9 @@
         "license:other",
         "region:us"
       ],
-      "likes": 15990,
+      "likes": 15993,
       "downloads": 3327061,
-      "trendingScore": 322,
+      "trendingScore": 320,
       "createdAt": "2026-07-23T07:55:24.000Z",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "trendScore": 78,
@@ -489,9 +489,9 @@
         "license:apache-2.0",
         "region:us"
       ],
-      "likes": 2375,
+      "likes": 2379,
       "downloads": 5044120,
-      "trendingScore": 731,
+      "trendingScore": 729,
       "createdAt": "2026-12-05T18:27:15.000Z",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "trendScore": 76.4,
@@ -523,9 +523,9 @@
         "fp8",
         "region:us"
       ],
-      "likes": 3314,
+      "likes": 3323,
       "downloads": 44508,
-      "trendingScore": 2791,
+      "trendingScore": 2799,
       "createdAt": "2026-12-12T15:40:56.000Z",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "trendScore": 74.3,
@@ -560,7 +560,7 @@
       ],
       "likes": 1316,
       "downloads": 8624,
-      "trendingScore": 651,
+      "trendingScore": 637,
       "createdAt": "2026-12-01T19:10:20.000Z",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "trendScore": 67.6,
@@ -622,9 +622,9 @@
         "license:other",
         "region:us"
       ],
-      "likes": 992,
+      "likes": 994,
       "downloads": 7849,
-      "trendingScore": 735,
+      "trendingScore": 737,
       "createdAt": "2026-12-11T04:24:00.000Z",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "trendScore": 66.9,
@@ -652,9 +652,9 @@
         "license:other",
         "region:us"
       ],
-      "likes": 1152,
+      "likes": 1153,
       "downloads": 409761,
-      "trendingScore": 506,
+      "trendingScore": 501,
       "createdAt": "2026-12-07T17:02:52.000Z",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
       "trendScore": 65.9,
@@ -696,9 +696,9 @@
         "license:apache-2.0",
         "region:us"
       ],
-      "likes": 1418,
+      "likes": 1423,
       "downloads": 7272867,
-      "trendingScore": 259,
+      "trendingScore": 258.3,
       "createdAt": "2026-12-04T14:01:48.000Z",
       "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "trendScore": 64.3,
@@ -710,6 +710,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-17T04:45:21.452Z",
-  "huggingfaceFetchedAt": "2026-12-17T03:55:13.012Z"
+  "githubFetchedAt": "2026-12-17T04:55:22.413Z",
+  "huggingfaceFetchedAt": "2026-12-17T04:55:22.413Z"
 }
