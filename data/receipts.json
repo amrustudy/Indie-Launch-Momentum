@@ -2941,6 +2941,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5293846",
+    "title": "5 cache mistakes that backfire under real traffic",
+    "url": "https://dev.to/spran1/5-cache-mistakes-that-backfire-under-real-traffic-3g",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -8605,6 +8613,51 @@
     "lastPeak": "2026-12-17"
   },
   {
+    "id": "hn:50935276",
+    "title": "Show HN: FD-PRC – Self-healing reservoir computing in 1.3 KB of zero-alloc C99",
+    "url": "https://github.com/synthesis496/FD-PRC",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 88,
+    "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50935269",
+    "title": "Show HN: Convert HTML, URLs, and sitemaps to Markdown (53 chars)",
+    "url": "https://freehtmltomarkdown.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 88,
+    "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50935767",
+    "title": "Show HN: Thencee: A multiplayer interface for team and agent context",
+    "url": "https://www.thencee.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 88,
+    "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50935683",
+    "title": "Show HN: Remyral – self-hosted control plane for Claude Code and Codex agents",
+    "url": "https://github.com/dotKa/remyral",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 88,
+    "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50935495",
+    "title": "Show HN: Pearlin, a private photo vault you move to a new phone as one file",
+    "url": "https://www.pearlin.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 88,
+    "lastPeak": "2026-12-17"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -9307,6 +9360,15 @@
     "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
     "url": "https://news.ycombinator.com/item?id=50933107",
     "source": "hn_front",
+    "firstPeak": "2026-12-17",
+    "momentum": 87,
+    "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50935198",
+    "title": "Show HN: Life Timeline – see your life: what has passed, and what remains",
+    "url": "https://ltimeline.com/en/",
+    "source": "hn_show",
     "firstPeak": "2026-12-17",
     "momentum": 87,
     "lastPeak": "2026-12-17"
@@ -10812,33 +10874,6 @@
     "lastPeak": "2026-12-17"
   },
   {
-    "id": "hn:50935276",
-    "title": "Show HN: FD-PRC – Self-healing reservoir computing in 1.3 KB of zero-alloc C99",
-    "url": "https://github.com/synthesis496/FD-PRC",
-    "source": "hn_show",
-    "firstPeak": "2026-12-17",
-    "momentum": 86,
-    "lastPeak": "2026-12-17"
-  },
-  {
-    "id": "hn:50935269",
-    "title": "Show HN: Convert HTML, URLs, and sitemaps to Markdown (53 chars)",
-    "url": "https://freehtmltomarkdown.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-17",
-    "momentum": 86,
-    "lastPeak": "2026-12-17"
-  },
-  {
-    "id": "hn:50935198",
-    "title": "Show HN: Life Timeline – see your life: what has passed, and what remains",
-    "url": "https://ltimeline.com/en/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-17",
-    "momentum": 86,
-    "lastPeak": "2026-12-17"
-  },
-  {
     "id": "hn:50935177",
     "title": "Show HN: Agent Notes",
     "url": "https://github.com/sorensd/agent-notes",
@@ -10855,30 +10890,6 @@
     "firstPeak": "2026-12-17",
     "momentum": 86,
     "lastPeak": "2026-12-17"
-  },
-  {
-    "id": "hn:50935767",
-    "title": "Show HN: Thencee: A multiplayer interface for team and agent context",
-    "url": "https://www.thencee.com",
-    "source": "hn_show",
-    "firstPeak": "2026-12-17",
-    "momentum": 86
-  },
-  {
-    "id": "hn:50935683",
-    "title": "Show HN: Remyral – self-hosted control plane for Claude Code and Codex agents",
-    "url": "https://github.com/dotKa/remyral",
-    "source": "hn_show",
-    "firstPeak": "2026-12-17",
-    "momentum": 86
-  },
-  {
-    "id": "hn:50935495",
-    "title": "Show HN: Pearlin, a private photo vault you move to a new phone as one file",
-    "url": "https://www.pearlin.app/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-17",
-    "momentum": 86
   },
   {
     "id": "hn:50831767",
