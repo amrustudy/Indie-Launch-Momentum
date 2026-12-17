@@ -7728,6 +7728,30 @@
     "lastPeak": "2026-12-17"
   },
   {
+    "id": "devto:5297528",
+    "title": "How To Evaluate An Energy AIoT Pilot Without Hype",
+    "url": "https://dev.to/isadora_gift/how-to-evaluate-an-energy-aiot-pilot-without-hype-179a",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5297502",
+    "title": "Why I'm Building a Free Collaboration Platform for Developers and AI Agents",
+    "url": "https://dev.to/mathhmadureira/why-im-building-a-free-collaboration-platform-for-developers-and-ai-agents-3k3e",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5297493",
+    "title": "Building Energy AIoT: Identify, Sense, Decide, Act - For Devs",
+    "url": "https://dev.to/isadora_gift/building-energy-aiot-identify-sense-decide-act-for-devs-1422",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -12631,5 +12655,13 @@
     "firstPeak": "2026-12-17",
     "momentum": 85,
     "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50944080",
+    "title": "Pangram Bounty Claimed",
+    "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+    "source": "hn_front",
+    "firstPeak": "2026-12-17",
+    "momentum": 85
   }
 ]
