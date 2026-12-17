@@ -3016,6 +3016,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5294927",
+    "title": "How I built my own personal assistant on my own laptop (security first)",
+    "url": "https://dev.to/vianeltxt/how-i-built-my-own-personal-assistant-on-my-own-laptop-security-first-55n8",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -5894,6 +5902,15 @@
     "id": "hn:50936289",
     "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
     "url": "https://openii.gs/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 90,
+    "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50937158",
+    "title": "Show HN: Simreceipt – before/after screenshots of iOS Simulator UI changes",
+    "url": "https://github.com/miguelangelxramirez/simreceipt",
     "source": "hn_show",
     "firstPeak": "2026-12-17",
     "momentum": 90,
@@ -9546,20 +9563,13 @@
     "lastPeak": "2026-12-17"
   },
   {
-    "id": "hn:50937158",
-    "title": "Show HN: Simreceipt – before/after screenshots of iOS Simulator UI changes",
-    "url": "https://github.com/miguelangelxramirez/simreceipt",
-    "source": "hn_show",
-    "firstPeak": "2026-12-17",
-    "momentum": 87
-  },
-  {
     "id": "hn:50936177",
     "title": "Gmail is still locking accounts out of the blue",
     "url": "https://news.ycombinator.com/item?id=50936177",
     "source": "hn_front",
     "firstPeak": "2026-12-17",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50825217",
