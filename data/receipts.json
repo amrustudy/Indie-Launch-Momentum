@@ -6681,6 +6681,30 @@
     "momentum": 89
   },
   {
+    "id": "devto:5289212",
+    "title": "Beyond Holding BTT: Exploring Crypto Swaps, Token Access, and Better Exchange Rates on TRON",
+    "url": "https://dev.to/coinwebcrypto/beyond-holding-btt-exploring-crypto-swaps-token-access-and-better-exchange-rates-on-tron-hld",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5289204",
+    "title": "A Token Is Only the Beginning: Making PROS Easier to Buy, Swap and Use on TRON",
+    "url": "https://dev.to/cryptolady/a-token-is-only-the-beginning-making-pros-easier-to-buy-swap-and-use-on-tron-1ng2",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5289194",
+    "title": "Beyond Holding: How TBK SWAP Connects Token Ownership With Everyday Crypto Utility on TRON",
+    "url": "https://dev.to/cointron/beyond-holding-how-tbk-swap-connects-token-ownership-with-everyday-crypto-utility-on-tron-2855",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -10226,6 +10250,38 @@
     "firstPeak": "2026-12-17",
     "momentum": 86,
     "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50930618",
+    "title": "Show HN: Kram Relay – open-source AI agent harness in the browser tab",
+    "url": "https://github.com/Kram-Org/relay",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 86
+  },
+  {
+    "id": "devto:5289200",
+    "title": "Why We Built 4 Personal Finance Calculators in Plain HTML/JS on Cloudflare Workers",
+    "url": "https://dev.to/canadareferralcodes/why-we-built-4-personal-finance-calculators-in-plain-htmljs-on-cloudflare-workers-1i1",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 86
+  },
+  {
+    "id": "devto:5289185",
+    "title": "Grid Trading Bot Backtest: How to Do It Honestly",
+    "url": "https://dev.to/botlab/grid-trading-bot-backtest-how-to-do-it-honestly-5602",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 86
+  },
+  {
+    "id": "devto:5289181",
+    "title": "Meta Muse Agent Arrives on Smart Glasses in US Beta",
+    "url": "https://dev.to/976905690/meta-muse-agent-arrives-on-smart-glasses-in-us-beta-225n",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
