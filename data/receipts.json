@@ -95,7 +95,8 @@
     "url": "https://github.com/SirilLM/siri-llm",
     "source": "github_new",
     "firstPeak": "2026-12-17",
-    "momentum": 95
+    "momentum": 95,
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "gh:larpcity/larp",
@@ -2786,6 +2787,14 @@
     "id": "devto:5288579",
     "title": "AI Agent Security Essentials: Certification with Credly badge",
     "url": "https://dev.to/tigeraio/ai-agent-security-essentials-certification-with-credly-badge-4dhg",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5288603",
+    "title": "[Boost]",
+    "url": "https://dev.to/alisterbaroi/-3ppi",
     "source": "devto_launches",
     "firstPeak": "2026-12-17",
     "momentum": 91
@@ -8744,6 +8753,22 @@
     "firstPeak": "2026-12-17",
     "momentum": 87,
     "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50929480",
+    "title": "Show HN: God's Eye in Design – agent skill that audits and fixes existing UI",
+    "url": "https://github.com/carlosphyll/gods-eye-in-design",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 87
+  },
+  {
+    "id": "hn:50929394",
+    "title": "Show HN: Temporal_prop – Temporal model checking and PBT in pure Dart",
+    "url": "https://gist.github.com/dfdgsdfg/21eee7a737e1003e8e1364ec6494f332",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",

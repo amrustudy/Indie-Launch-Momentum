@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:25:03.881Z",
+  "generatedAt": "2026-12-17T02:35:00.182Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 19094,
-      "forks": 3413,
+      "stars": 19186,
+      "forks": 3431,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 9100,
+      "starsPerDay": 9113.8,
       "trendScore": 99.1,
       "scoreParts": {
         "velocity": 100,
@@ -55,11 +55,11 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 14794,
+      "stars": 14802,
       "forks": 1650,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1955.9,
+      "starsPerDay": 1955.1,
       "trendScore": 93.8,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -86,11 +86,11 @@
         "rust",
         "step"
       ],
-      "stars": 30059,
-      "forks": 2296,
+      "stars": 30070,
+      "forks": 2297,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2095.5,
+      "starsPerDay": 2095.3,
       "trendScore": 92.8,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -108,11 +108,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 12505,
+      "stars": 12511,
       "forks": 1419,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1224,
+      "starsPerDay": 1223.7,
       "trendScore": 89.4,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -148,7 +148,7 @@
       "forks": 743,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1117.3,
+      "starsPerDay": 1116.1,
       "trendScore": 82.1,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -177,11 +177,11 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 8048,
-      "forks": 766,
+      "stars": 8050,
+      "forks": 767,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 739.5,
+      "starsPerDay": 739.2,
       "trendScore": 81,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -213,8 +213,8 @@
         "webrtc",
         "windows"
       ],
-      "stars": 9042,
-      "forks": 761,
+      "stars": 9046,
+      "forks": 762,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
       "starsPerDay": 618.5,
@@ -235,46 +235,17 @@
       "url": "https://github.com/rokartur/rscode",
       "language": "Rust",
       "topics": [],
-      "stars": 11895,
-      "forks": 698,
+      "stars": 11901,
+      "forks": 699,
       "createdAt": "2026-11-25T10:08:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 548.7,
-      "trendScore": 75.5,
+      "starsPerDay": 548.8,
+      "trendScore": 75.8,
       "scoreParts": {
         "velocity": 81.63265306122449,
         "stars": 91.83673469387756,
-        "forks": 67.3469387755102,
+        "forks": 69.38775510204081,
         "recency": 34.69387755102041
-      }
-    },
-    {
-      "id": "gh:51bodila/quant-trading-math",
-      "name": "51bodila/quant-trading-math",
-      "owner": "51bodila",
-      "repo": "quant-trading-math",
-      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "url": "https://github.com/51bodila/quant-trading-math",
-      "language": "Python",
-      "topics": [
-        "algorithmic-trading",
-        "black-scholes",
-        "python",
-        "quant",
-        "quant-interview",
-        "quantitative-finance"
-      ],
-      "stars": 4050,
-      "forks": 884,
-      "createdAt": "2026-12-09T22:03:13Z",
-      "newAccountFlag": null,
-      "starsPerDay": 563.9,
-      "trendScore": 74.2,
-      "scoreParts": {
-        "velocity": 83.6734693877551,
-        "stars": 51.02040816326531,
-        "forks": 79.59183673469387,
-        "recency": 89.79591836734694
       }
     },
     {
@@ -301,17 +272,46 @@
         "privacy-tools",
         "python"
       ],
-      "stars": 10163,
+      "stars": 10168,
       "forks": 749,
       "createdAt": "2026-11-26T17:53:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 499.3,
-      "trendScore": 74.1,
+      "starsPerDay": 499.4,
+      "trendScore": 74.9,
       "scoreParts": {
-        "velocity": 73.46938775510205,
+        "velocity": 75.51020408163265,
         "stars": 89.79591836734694,
         "forks": 73.46938775510205,
         "recency": 44.89795918367347
+      }
+    },
+    {
+      "id": "gh:51bodila/quant-trading-math",
+      "name": "51bodila/quant-trading-math",
+      "owner": "51bodila",
+      "repo": "quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "language": "Python",
+      "topics": [
+        "algorithmic-trading",
+        "black-scholes",
+        "python",
+        "quant",
+        "quant-interview",
+        "quantitative-finance"
+      ],
+      "stars": 4050,
+      "forks": 884,
+      "createdAt": "2026-12-09T22:03:13Z",
+      "newAccountFlag": null,
+      "starsPerDay": 563.4,
+      "trendScore": 74.2,
+      "scoreParts": {
+        "velocity": 83.6734693877551,
+        "stars": 51.02040816326531,
+        "forks": 79.59183673469387,
+        "recency": 89.79591836734694
       }
     }
   ],
@@ -710,6 +710,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-17T02:25:03.881Z",
+  "githubFetchedAt": "2026-12-17T02:35:00.182Z",
   "huggingfaceFetchedAt": "2026-12-17T01:54:53.396Z"
 }
