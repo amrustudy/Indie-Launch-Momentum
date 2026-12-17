@@ -3120,7 +3120,8 @@
     "url": "https://aetherreadings.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-17",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "devto:5295648",
@@ -6123,6 +6124,15 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-17",
     "momentum": 90
+  },
+  {
+    "id": "hn:50940325",
+    "title": "Mistral 5 Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-17",
+    "momentum": 90,
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50822944",
@@ -9900,10 +9910,10 @@
     "lastPeak": "2026-12-17"
   },
   {
-    "id": "hn:50940325",
-    "title": "Mistral 5 Nano and Flash",
-    "url": "https://mistral.ai/news/mistral-5/",
-    "source": "hn_front",
+    "id": "hn:50941086",
+    "title": "Show HN: A Game Hidden in a Song",
+    "url": "https://crickets.256.fi/chip.html",
+    "source": "hn_show",
     "firstPeak": "2026-12-17",
     "momentum": 87
   },
