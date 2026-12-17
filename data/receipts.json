@@ -2841,6 +2841,14 @@
     "momentum": 91
   },
   {
+    "id": "gh:tielixir/blender-anything",
+    "title": "TiElixir/blender-anything — Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+    "url": "https://github.com/TiElixir/blender-anything",
+    "source": "github_new",
+    "firstPeak": "2026-12-17",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -5499,6 +5507,14 @@
     "firstPeak": "2026-12-17",
     "momentum": 90,
     "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50932179",
+    "title": "Show HN: Real Notes – meeting notes that are transcribed and written on your Mac",
+    "url": "https://realnotes.aiksir.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
