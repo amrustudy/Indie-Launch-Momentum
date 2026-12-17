@@ -8660,6 +8660,15 @@
     "lastPeak": "2026-12-17"
   },
   {
+    "id": "hn:50927980",
+    "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
+    "url": "https://news.ycombinator.com/item?id=50927980",
+    "source": "hn_front",
+    "firstPeak": "2026-12-17",
+    "momentum": 87,
+    "lastPeak": "2026-12-17"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -10763,13 +10772,5 @@
     "firstPeak": "2026-12-16",
     "momentum": 85,
     "lastPeak": "2026-12-16"
-  },
-  {
-    "id": "hn:50927980",
-    "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
-    "url": "https://news.ycombinator.com/item?id=50927980",
-    "source": "hn_front",
-    "firstPeak": "2026-12-17",
-    "momentum": 85
   }
 ]
