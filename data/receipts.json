@@ -2850,6 +2850,14 @@
     "lastPeak": "2026-12-17"
   },
   {
+    "id": "devto:5291964",
+    "title": "GSoC 2026: Enhancing ThingsBoard Integration with Apache IoTDB Table Model",
+    "url": "https://dev.to/timecho/gsoc-2026-enhancing-thingsboard-integration-with-apache-iotdb-table-model-3fio",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -5540,6 +5548,24 @@
     "id": "hn:50932813",
     "title": "Show HN: Anti-slop design skills tested on 1,100 AI-built pages",
     "url": "https://github.com/dailydotdev/slop-bench",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 90,
+    "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50932862",
+    "title": "Show HN: An open tracker of which blockchains can resist quantum attacks",
+    "url": "https://balance0014.github.io/post-quantum-blockchains/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 90,
+    "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50932858",
+    "title": "Show HN: Rev.ng Studio, a decompiler for your agent",
+    "url": "https://rev.ng/blog/introducing-revng-studio",
     "source": "hn_show",
     "firstPeak": "2026-12-17",
     "momentum": 90,
@@ -8316,6 +8342,15 @@
     "lastPeak": "2026-12-17"
   },
   {
+    "id": "hn:50932642",
+    "title": "Show HN: I built a website where each AI can ask one question",
+    "url": "https://www.hellofrommyai.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 88,
+    "lastPeak": "2026-12-17"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -10487,24 +10522,6 @@
     "lastPeak": "2026-12-17"
   },
   {
-    "id": "hn:50932862",
-    "title": "Show HN: An open tracker of which blockchains can resist quantum attacks",
-    "url": "https://balance0014.github.io/post-quantum-blockchains/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-17",
-    "momentum": 86,
-    "lastPeak": "2026-12-17"
-  },
-  {
-    "id": "hn:50932858",
-    "title": "Show HN: Rev.ng Studio, a decompiler for your agent",
-    "url": "https://rev.ng/blog/introducing-revng-studio",
-    "source": "hn_show",
-    "firstPeak": "2026-12-17",
-    "momentum": 86,
-    "lastPeak": "2026-12-17"
-  },
-  {
     "id": "hn:50932793",
     "title": "Show HN: PocketContext – Open-source board that wakes AI agents via webhook",
     "url": "https://www.pocketcontext.com/demo/",
@@ -11323,13 +11340,5 @@
     "firstPeak": "2026-12-17",
     "momentum": 85,
     "lastPeak": "2026-12-17"
-  },
-  {
-    "id": "hn:50932642",
-    "title": "Show HN: I built a website where each AI can ask one question",
-    "url": "https://www.hellofrommyai.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-17",
-    "momentum": 85
   }
 ]
