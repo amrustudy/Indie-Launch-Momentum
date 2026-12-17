@@ -5542,7 +5542,8 @@
     "url": "https://github.com/dailydotdev/slop-bench",
     "source": "hn_show",
     "firstPeak": "2026-12-17",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50822944",
@@ -10477,6 +10478,50 @@
     "lastPeak": "2026-12-17"
   },
   {
+    "id": "hn:50932978",
+    "title": "Show HN: Perch – approve Claude Code and Codex commands from the Mac notch",
+    "url": "https://khubaibkhan4.github.io/Perch/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 86,
+    "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50932862",
+    "title": "Show HN: An open tracker of which blockchains can resist quantum attacks",
+    "url": "https://balance0014.github.io/post-quantum-blockchains/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 86,
+    "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50932858",
+    "title": "Show HN: Rev.ng Studio, a decompiler for your agent",
+    "url": "https://rev.ng/blog/introducing-revng-studio",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 86,
+    "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50932793",
+    "title": "Show HN: PocketContext – Open-source board that wakes AI agents via webhook",
+    "url": "https://www.pocketcontext.com/demo/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 86,
+    "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50933143",
+    "title": "Show HN: Kobza – Helix-like editor in Go where 3w selects all three words",
+    "url": "https://github.com/ykoloch/kobza",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -11278,38 +11323,6 @@
     "firstPeak": "2026-12-17",
     "momentum": 85,
     "lastPeak": "2026-12-17"
-  },
-  {
-    "id": "hn:50932978",
-    "title": "Show HN: Perch – approve Claude Code and Codex commands from the Mac notch",
-    "url": "https://khubaibkhan4.github.io/Perch/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-17",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50932862",
-    "title": "Show HN: An open tracker of which blockchains can resist quantum attacks",
-    "url": "https://balance0014.github.io/post-quantum-blockchains/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-17",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50932858",
-    "title": "Show HN: Rev.ng Studio, a decompiler for your agent",
-    "url": "https://rev.ng/blog/introducing-revng-studio",
-    "source": "hn_show",
-    "firstPeak": "2026-12-17",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50932793",
-    "title": "Show HN: PocketContext – Open-source board that wakes AI agents via webhook",
-    "url": "https://www.pocketcontext.com/demo/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-17",
-    "momentum": 85
   },
   {
     "id": "hn:50932642",
