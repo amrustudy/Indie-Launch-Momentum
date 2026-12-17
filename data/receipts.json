@@ -5665,6 +5665,22 @@
     "lastPeak": "2026-12-17"
   },
   {
+    "id": "devto:5292841",
+    "title": "🏡 Want to make your home more beautiful without spending a fortune?\r\n\r\nDiscover 10 practical interior design tips to create a cozy, stylish, and welcoming living space. From choosing the right colors to improving lighting and organizing small spaces, these",
+    "url": "https://dev.to/home_stylingguide_160378/want-to-make-your-home-more-beautiful-without-spending-a-fortune-discover-10-practical-2ne5",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5292824",
+    "title": "# How to Create a Beautiful Home: 10 Practical Interior Design Tips",
+    "url": "https://dev.to/home_stylingguide_160378/-how-to-create-a-beautiful-home-10-practical-interior-design-tips-1koo",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -9160,6 +9176,15 @@
     "lastPeak": "2026-12-17"
   },
   {
+    "id": "hn:50933107",
+    "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+    "url": "https://news.ycombinator.com/item?id=50933107",
+    "source": "hn_front",
+    "firstPeak": "2026-12-17",
+    "momentum": 87,
+    "lastPeak": "2026-12-17"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -11452,13 +11477,5 @@
     "firstPeak": "2026-12-17",
     "momentum": 85,
     "lastPeak": "2026-12-17"
-  },
-  {
-    "id": "hn:50933107",
-    "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-    "url": "https://news.ycombinator.com/item?id=50933107",
-    "source": "hn_front",
-    "firstPeak": "2026-12-17",
-    "momentum": 85
   }
 ]
