@@ -2925,6 +2925,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5293864",
+    "title": "Die Psychologie der Digitalisierung: Warum technologischer Fortschritt nicht automatisch die Produktivität steigert",
+    "url": "https://dev.to/theforeman024/die-psychologie-der-digitalisierung-warum-technologischer-fortschritt-nicht-automatisch-die-40i6",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -5744,6 +5752,14 @@
     "id": "devto:5293556",
     "title": "What Should a Company Assess Before Connecting AI Decisions to Equipment or Robots?",
     "url": "https://dev.to/davidad001/what-should-a-company-assess-before-connecting-ai-decisions-to-equipment-or-robots-1o9p",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-17",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5293874",
+    "title": "The Cash Flow Puzzle: Why Growing Businesses Still Struggle With Money",
+    "url": "https://dev.to/akansha_pawar_e2e81026226/the-cash-flow-puzzle-why-growing-businesses-still-struggle-with-money-525m",
     "source": "devto_launches",
     "firstPeak": "2026-12-17",
     "momentum": 90
@@ -10821,7 +10837,8 @@
     "url": "https://pinnacle-os.eu/blog/ten-days-later/",
     "source": "hn_show",
     "firstPeak": "2026-12-17",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50831767",
