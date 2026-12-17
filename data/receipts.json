@@ -5524,7 +5524,8 @@
     "url": "https://kycle.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-17",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-17"
   },
   {
     "id": "hn:50822944",
@@ -11227,5 +11228,29 @@
     "firstPeak": "2026-12-17",
     "momentum": 85,
     "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50932431",
+    "title": "Show HN: IntactQR – static QR codes that can't expire, plus a print check",
+    "url": "https://intactqr.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50932164",
+    "title": "Show HN: Guess three words to reveal a fact about today's date",
+    "url": "https://todayinthree.com/today",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50932103",
+    "title": "Show HN: OmniMetric – open-source check for what changed in a converted 3D model",
+    "url": "https://huggingface.co/spaces/pocketmemory-ai/omnimetric",
+    "source": "hn_show",
+    "firstPeak": "2026-12-17",
+    "momentum": 85
   }
 ]
