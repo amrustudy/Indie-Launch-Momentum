@@ -54,6 +54,15 @@
     "lastPeak": "2026-12-15"
   },
   {
+    "id": "gh:anthropics/rattle",
+    "title": "anthropics/rattle — (no description)",
+    "url": "https://github.com/anthropics/rattle",
+    "source": "github_new",
+    "firstPeak": "2026-12-18",
+    "momentum": 97,
+    "lastPeak": "2026-12-18"
+  },
+  {
     "id": "gh:saadkamal/opensky",
     "title": "saadkamal/opensky — An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.",
     "url": "https://github.com/saadkamal/opensky",
@@ -68,15 +77,6 @@
     "url": "https://github.com/SirilLM/siri-llm",
     "source": "github_new",
     "firstPeak": "2026-12-17",
-    "momentum": 96,
-    "lastPeak": "2026-12-18"
-  },
-  {
-    "id": "gh:anthropics/rattle",
-    "title": "anthropics/rattle — (no description)",
-    "url": "https://github.com/anthropics/rattle",
-    "source": "github_new",
-    "firstPeak": "2026-12-18",
     "momentum": 96,
     "lastPeak": "2026-12-18"
   },
@@ -3543,6 +3543,14 @@
     "lastPeak": "2026-12-18"
   },
   {
+    "id": "devto:5305519",
+    "title": "Joist: small .NET packages for the production plumbing every ASP.NET Core team rewrites",
+    "url": "https://dev.to/ak409/joist-small-net-packages-for-the-production-plumbing-every-aspnet-core-team-rewrites-22c",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -6948,6 +6956,14 @@
     "firstPeak": "2026-12-18",
     "momentum": 90,
     "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "devto:5305527",
+    "title": "30 valid bugs in 24 live bounties and audit contests",
+    "url": "https://dev.to/rajat_gahlot/30-valid-bugs-in-24-live-bounties-and-audit-contests-528j",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -13069,6 +13085,22 @@
     "id": "hn:50948514",
     "title": "Show HN: Showcase video of orchestration layer of RMA",
     "url": "https://twitter.com/morewebsoft/status/2133644740075962393",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50954255",
+    "title": "Show HN: Kelvin – PCB design in Rust, opens and saves KiCad 10 files",
+    "url": "https://github.com/hridaya423/kelvin",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50954111",
+    "title": "Show HN: Formal Verification for TypeScript",
+    "url": "https://news.ycombinator.com/item?id=50954111",
     "source": "hn_show",
     "firstPeak": "2026-12-18",
     "momentum": 86
