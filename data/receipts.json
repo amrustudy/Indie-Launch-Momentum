@@ -3499,6 +3499,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5304607",
+    "title": "Got a Question About Building a Startup? There's Still Time to Ask ☕",
+    "url": "https://dev.to/startupcafe/got-a-question-about-building-a-startup-theres-still-time-to-ask-41p3",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -6853,6 +6861,14 @@
     "lastPeak": "2026-12-18"
   },
   {
+    "id": "devto:5301674",
+    "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+    "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -8615,6 +8631,14 @@
     "firstPeak": "2026-12-18",
     "momentum": 89,
     "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "hn:50952488",
+    "title": "Show HN: Spotify Wrapped for iMessage – who you text, ghost, laugh at",
+    "url": "https://www.imessage-wrapped.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
