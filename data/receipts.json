@@ -3184,6 +3184,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5297735",
+    "title": "Building Event & Venue People Tracking: Identify, Sense, Decide, Act",
+    "url": "https://dev.to/isadora_gift/building-event-venue-people-tracking-identify-sense-decide-act-3lkc",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -11852,7 +11860,8 @@
     "url": "https://github.com/yushu-ing/MacOverseas",
     "source": "github_new",
     "firstPeak": "2026-12-18",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "hn:50831767",
@@ -12698,7 +12707,8 @@
     "url": "https://github.com/nexu-io/opentv",
     "source": "github_new",
     "firstPeak": "2026-12-18",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "gh:huizhi-ai/ai-iam",
@@ -12706,6 +12716,7 @@
     "url": "https://github.com/huizhi-ai/AI-IAM",
     "source": "github_new",
     "firstPeak": "2026-12-18",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-18"
   }
 ]
