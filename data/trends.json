@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:59:39.136Z",
+  "generatedAt": "2026-12-18T06:09:46.087Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 27061,
-      "forks": 4760,
+      "stars": 27102,
+      "forks": 4768,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 8333.5,
+      "starsPerDay": 8328.1,
       "trendScore": 99.1,
       "scoreParts": {
         "velocity": 100,
@@ -55,11 +55,11 @@
         "ios",
         "ios-on-android"
       ],
-      "stars": 15723,
-      "forks": 1781,
+      "stars": 15733,
+      "forks": 1784,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1804.5,
+      "starsPerDay": 1804.2,
       "trendScore": 94.1,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -86,11 +86,11 @@
         "rust",
         "step"
       ],
-      "stars": 31549,
+      "stars": 31558,
       "forks": 2411,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2036.3,
+      "starsPerDay": 2035.9,
       "trendScore": 92.8,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -108,11 +108,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 13448,
-      "forks": 1579,
+      "stars": 13451,
+      "forks": 1581,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1183.2,
+      "starsPerDay": 1182.7,
       "trendScore": 89.4,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -144,11 +144,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 7581,
+      "stars": 7586,
       "forks": 795,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 1002.1,
+      "starsPerDay": 1001.8,
       "trendScore": 82.8,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -180,11 +180,11 @@
         "webrtc",
         "windows"
       ],
-      "stars": 10492,
-      "forks": 884,
+      "stars": 10499,
+      "forks": 885,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 665.4,
+      "starsPerDay": 665.5,
       "trendScore": 80.8,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -213,11 +213,11 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 8258,
-      "forks": 792,
+      "stars": 8259,
+      "forks": 793,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 686.3,
+      "starsPerDay": 686,
       "trendScore": 80.4,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -256,39 +256,17 @@
         "voice-control",
         "windows"
       ],
-      "stars": 5033,
+      "stars": 5041,
       "forks": 706,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 1517.3,
+      "starsPerDay": 1516.5,
       "trendScore": 80.1,
       "scoreParts": {
         "velocity": 93.87755102040816,
         "stars": 59.183673469387756,
         "forks": 67.3469387755102,
         "recency": 97.95918367346938
-      }
-    },
-    {
-      "id": "gh:rokartur/rscode",
-      "name": "rokartur/rscode",
-      "owner": "rokartur",
-      "repo": "rscode",
-      "description": "Visual Studio Code, rebuilt in Rust",
-      "url": "https://github.com/rokartur/rscode",
-      "language": "Rust",
-      "topics": [],
-      "stars": 12933,
-      "forks": 763,
-      "createdAt": "2026-11-25T10:08:13Z",
-      "newAccountFlag": null,
-      "starsPerDay": 566.6,
-      "trendScore": 75.8,
-      "scoreParts": {
-        "velocity": 81.63265306122449,
-        "stars": 91.83673469387756,
-        "forks": 69.38775510204081,
-        "recency": 34.69387755102041
       }
     },
     {
@@ -319,13 +297,35 @@
       "forks": 766,
       "createdAt": "2026-11-26T17:53:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 489,
-      "trendScore": 75.4,
+      "starsPerDay": 488.9,
+      "trendScore": 76.2,
       "scoreParts": {
-        "velocity": 77.55102040816327,
+        "velocity": 79.59183673469387,
         "stars": 89.79591836734694,
         "forks": 71.42857142857143,
         "recency": 44.89795918367347
+      }
+    },
+    {
+      "id": "gh:rokartur/rscode",
+      "name": "rokartur/rscode",
+      "owner": "rokartur",
+      "repo": "rscode",
+      "description": "Visual Studio Code, rebuilt in Rust",
+      "url": "https://github.com/rokartur/rscode",
+      "language": "Rust",
+      "topics": [],
+      "stars": 12940,
+      "forks": 763,
+      "createdAt": "2026-11-25T10:08:13Z",
+      "newAccountFlag": null,
+      "starsPerDay": 566.7,
+      "trendScore": 75.8,
+      "scoreParts": {
+        "velocity": 81.63265306122449,
+        "stars": 91.83673469387756,
+        "forks": 69.38775510204081,
+        "recency": 34.69387755102041
       }
     }
   ],
@@ -722,6 +722,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-18T05:59:39.136Z",
+  "githubFetchedAt": "2026-12-18T06:09:46.087Z",
   "huggingfaceFetchedAt": "2026-12-18T05:59:39.136Z"
 }
