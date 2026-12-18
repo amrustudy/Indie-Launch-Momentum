@@ -3613,6 +3613,22 @@
     "lastPeak": "2026-12-18"
   },
   {
+    "id": "hn:50955089",
+    "title": "Show HN: OCR Arena, the fastest way to benchmark OCR",
+    "url": "https://www.ocrarena.ai",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5306304",
+    "title": "What Is OpenTelemetry? A Plain Guide for Engineers",
+    "url": "https://dev.to/bronto_io/what-is-opentelemetry-a-plain-guide-for-engineers-574p",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -7074,6 +7090,14 @@
     "title": "Agents CLI 2.0 alpha: CLI for coding agents, Command Center for humans",
     "url": "https://dev.to/googlecloud/agents-cli-20-alpha-cli-for-coding-agents-command-center-for-humans-1maf",
     "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 90
+  },
+  {
+    "id": "hn:50956174",
+    "title": "Show HN: Cuddle-1 – A full-duplex speech model with memory encoded in audio",
+    "url": "https://taicu.org/cuddle",
+    "source": "hn_show",
     "firstPeak": "2026-12-18",
     "momentum": 90
   },
