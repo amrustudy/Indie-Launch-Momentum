@@ -3208,6 +3208,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5298417",
+    "title": "Official APIs vs Third-Party APIs: What Competitor Reviews Can You Actually Get?",
+    "url": "https://dev.to/pangolinfo/official-apis-vs-third-party-apis-what-competitor-reviews-can-you-actually-get-2c21",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -11969,6 +11977,22 @@
     "firstPeak": "2026-12-17",
     "momentum": 86,
     "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50945873",
+    "title": "Show HN: Duckparq – Datadog at home using single binary and DuckDB and obj store",
+    "url": "https://duckparq.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50945610",
+    "title": "Show HN: Postgres –> SQLite sync for local-first apps",
+    "url": "https://github.com/eddiew/warpsync",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
