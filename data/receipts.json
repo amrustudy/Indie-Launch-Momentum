@@ -10538,7 +10538,8 @@
     "url": "https://meet.hn",
     "source": "hn_front",
     "firstPeak": "2026-12-18",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "hn:50825217",
@@ -12155,6 +12156,14 @@
     "firstPeak": "2026-12-18",
     "momentum": 86,
     "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "hn:50947394",
+    "title": "Show HN: My Wealth – Multi-Currency Net Worth and Portfolio Tracker",
+    "url": "https://ipulseai.com/my-wealth",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
