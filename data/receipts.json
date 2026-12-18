@@ -3678,7 +3678,8 @@
     "url": "https://dev.to/kasir-barati/error-handling-how-to-handle-errors-as-values-597p",
     "source": "devto_launches",
     "firstPeak": "2026-12-18",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "hn:50825231",
@@ -13408,6 +13409,30 @@
     "firstPeak": "2026-12-18",
     "momentum": 86,
     "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "hn:50958775",
+    "title": "Show HN: Contextlift, a zero-LLM SQL trap X-ray and eval tool for agents",
+    "url": "https://github.com/moutasemalakkad/context-lift",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50958682",
+    "title": "Show HN: AI Music Self Hosted Studio",
+    "url": "https://github.com/citizenadam/kingbalancemusic",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50958671",
+    "title": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
+    "url": "https://github.com/Dmytroportianka/local-ai-toolkit",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
