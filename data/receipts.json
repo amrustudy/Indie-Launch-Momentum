@@ -3560,6 +3560,14 @@
     "lastPeak": "2026-12-18"
   },
   {
+    "id": "devto:5305701",
+    "title": "Skydive Is OpenAI’s Boldest Bet Yet. How It Works, What It Costs, Where It Breaks.",
+    "url": "https://dev.to/kislay/skydive-is-openais-boldest-bet-yet-how-it-works-what-it-costs-where-it-breaks-4b97",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -6984,6 +6992,15 @@
     "lastPeak": "2026-12-18"
   },
   {
+    "id": "hn:50953918",
+    "title": "Show HN: 34,846,916 reversible 2D Moore cellular automata, proved in Lean 4",
+    "url": "https://github.com/zerobounds/axiomzero",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 90,
+    "lastPeak": "2026-12-18"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -8755,6 +8772,22 @@
     "firstPeak": "2026-12-18",
     "momentum": 89,
     "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "devto:5305689",
+    "title": "Samsung Galaxy A38 Rumors & Specs: Best Budget 5G Phone Under $500?",
+    "url": "https://dev.to/peteramosdev5/samsung-galaxy-a38-rumors-specs-best-budget-5g-phone-under-500-4n74",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5305674",
+    "title": "Connect your AI assistant to Tracky with MCP (v0.6.0)",
+    "url": "https://dev.to/mscalessio/connect-your-ai-assistant-to-tracky-with-mcp-v060-a1e",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -10625,21 +10658,13 @@
     "lastPeak": "2026-12-18"
   },
   {
-    "id": "hn:50953918",
-    "title": "Show HN: 34,846,916 reversible 2D Moore cellular automata, proved in Lean 4",
-    "url": "https://github.com/zerobounds/axiomzero",
-    "source": "hn_show",
-    "firstPeak": "2026-12-18",
-    "momentum": 88,
-    "lastPeak": "2026-12-18"
-  },
-  {
     "id": "hn:50954400",
     "title": "Show HN: MCP for Santa",
     "url": "https://santaclaude.quest/en/",
     "source": "hn_show",
     "firstPeak": "2026-12-18",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "hn:50825398",
@@ -13111,6 +13136,22 @@
     "id": "hn:50948514",
     "title": "Show HN: Showcase video of orchestration layer of RMA",
     "url": "https://twitter.com/morewebsoft/status/2133644740075962393",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50954736",
+    "title": "Show HN: AeroSearch – Delete half the vector dims, beat Meta FAISS (1M in 61MB)",
+    "url": "https://github.com/ishaanrathodd/aerosearch",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50954099",
+    "title": "Show HN: Quill – drafts the recap, SOW and deck from your client calls",
+    "url": "https://www.quillai.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-18",
     "momentum": 86
