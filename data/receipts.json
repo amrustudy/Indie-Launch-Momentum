@@ -171,6 +171,15 @@
     "lastPeak": "2026-12-18"
   },
   {
+    "id": "gh:jonathanmuller/nomodem",
+    "title": "jonathanmuller/NoModem — LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "source": "github_new",
+    "firstPeak": "2026-12-18",
+    "momentum": 93,
+    "lastPeak": "2026-12-18"
+  },
+  {
     "id": "gh:hkuds/game-anything",
     "title": "HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
@@ -187,15 +196,6 @@
     "firstPeak": "2026-12-12",
     "momentum": 92,
     "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "gh:jonathanmuller/nomodem",
-    "title": "jonathanmuller/NoModem — LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-    "url": "https://github.com/jonathanmuller/NoModem",
-    "source": "github_new",
-    "firstPeak": "2026-12-18",
-    "momentum": 92,
-    "lastPeak": "2026-12-18"
   },
   {
     "id": "hn:50825765",
@@ -3486,6 +3486,14 @@
     "id": "devto:5304400",
     "title": "MVI Technologies Technical Interview Experience | Java Developer Interview Questions",
     "url": "https://dev.to/narasimma/mvi-technologies-technical-interview-experience-java-developer-interview-questions-103j",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5244847",
+    "title": "The End of the Amateur Hacker: When Technical Expertise Becomes a Subscription",
+    "url": "https://dev.to/khalisollis/the-end-of-the-amateur-hacker-when-technical-expertise-becomes-a-subscription-4hi2",
     "source": "devto_launches",
     "firstPeak": "2026-12-18",
     "momentum": 91
@@ -6834,6 +6842,15 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-18",
     "momentum": 90
+  },
+  {
+    "id": "hn:50952125",
+    "title": "Show HN: Which way should your coffee lid hole point?",
+    "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 90,
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "hn:50822944",
@@ -10423,20 +10440,13 @@
     "lastPeak": "2026-12-18"
   },
   {
-    "id": "hn:50952125",
-    "title": "Show HN: Which way should your coffee lid hole point?",
-    "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
-    "source": "hn_show",
-    "firstPeak": "2026-12-18",
-    "momentum": 88
-  },
-  {
     "id": "hn:50951857",
     "title": "Show HN: Firma – Open-source, self-hosted e-signatures for AI agents (MCP)",
     "url": "https://github.com/mmajoris/firma",
     "source": "hn_show",
     "firstPeak": "2026-12-18",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "hn:50825398",
@@ -12877,6 +12887,15 @@
     "momentum": 86
   },
   {
+    "id": "gh:web-casa/divemakeup",
+    "title": "web-casa/divemakeup — Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+    "url": "https://github.com/web-casa/divemakeup",
+    "source": "github_new",
+    "firstPeak": "2026-12-18",
+    "momentum": 86,
+    "lastPeak": "2026-12-18"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -13765,15 +13784,6 @@
     "source": "hn_show",
     "firstPeak": "2026-12-18",
     "momentum": 85
-  },
-  {
-    "id": "gh:web-casa/divemakeup",
-    "title": "web-casa/divemakeup — Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-    "url": "https://github.com/web-casa/divemakeup",
-    "source": "github_new",
-    "firstPeak": "2026-12-18",
-    "momentum": 85,
-    "lastPeak": "2026-12-18"
   },
   {
     "id": "hn:50950582",
