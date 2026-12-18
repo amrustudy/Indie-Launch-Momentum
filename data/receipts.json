@@ -3578,6 +3578,15 @@
     "lastPeak": "2026-12-18"
   },
   {
+    "id": "hn:50954400",
+    "title": "Show HN: MCP for Santa",
+    "url": "https://santaclaude.quest/en/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 91,
+    "lastPeak": "2026-12-18"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -6996,15 +7005,6 @@
     "id": "hn:50954111",
     "title": "Show HN: Formal Verification for TypeScript",
     "url": "https://news.ycombinator.com/item?id=50954111",
-    "source": "hn_show",
-    "firstPeak": "2026-12-18",
-    "momentum": 90,
-    "lastPeak": "2026-12-18"
-  },
-  {
-    "id": "hn:50954400",
-    "title": "Show HN: MCP for Santa",
-    "url": "https://santaclaude.quest/en/",
     "source": "hn_show",
     "firstPeak": "2026-12-18",
     "momentum": 90,
@@ -13183,6 +13183,23 @@
     "id": "hn:50954853",
     "title": "Show HN: Pixel Router, one API for image and video models across 8 providers",
     "url": "https://pixelrouter.ai",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 86,
+    "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "hn:50954968",
+    "title": "Show HN: Mosaic – a tiny macOS window tiler",
+    "url": "https://onsi.github.io/mosaic/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50954893",
+    "title": "Show HN: Agent of Empires Desks: Software Factory Plugin",
+    "url": "https://github.com/agent-of-empires/plugin-desks",
     "source": "hn_show",
     "firstPeak": "2026-12-18",
     "momentum": 86
