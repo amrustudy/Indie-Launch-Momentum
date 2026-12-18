@@ -3358,6 +3358,23 @@
     "momentum": 91
   },
   {
+    "id": "gh:jonathanmuller/nomodem",
+    "title": "jonathanmuller/NoModem — LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "source": "github_new",
+    "firstPeak": "2026-12-18",
+    "momentum": 91,
+    "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "devto:5302927",
+    "title": "The Denny's Myth Is Real: How Jensen Huang Almost Went Bankrupt Twice Before NVIDIA Hit $3 Trillion",
+    "url": "https://dev.to/catnews/the-dennys-myth-is-real-how-jensen-huang-almost-went-bankrupt-twice-before-nvidia-hit-3-trillion-1e38",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -6563,15 +6580,6 @@
     "momentum": 90
   },
   {
-    "id": "gh:jonathanmuller/nomodem",
-    "title": "jonathanmuller/NoModem — LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-    "url": "https://github.com/jonathanmuller/NoModem",
-    "source": "github_new",
-    "firstPeak": "2026-12-18",
-    "momentum": 90,
-    "lastPeak": "2026-12-18"
-  },
-  {
     "id": "devto:5302871",
     "title": "Why Static MCP Gateways Fail Indirect Prompt Injection — Deterministic Information-Flow Control on Gemma 4 12B",
     "url": "https://dev.to/askeban/why-static-mcp-gateways-fail-indirect-prompt-injection-deterministic-information-flow-control-on-2h6h",
@@ -8248,6 +8256,22 @@
     "firstPeak": "2026-12-18",
     "momentum": 89,
     "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "devto:5302936",
+    "title": "Your AI coding agent has a model. Give it a workflow.",
+    "url": "https://dev.to/avivgerzhue/your-ai-coding-agent-has-a-model-give-it-a-workflow-5bfn",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5302914",
+    "title": "NVIDIA Server GPU: What to Evaluate Before Deployment",
+    "url": "https://dev.to/vikas_thakur_ab8ba72585d5/nvidia-server-gpu-what-to-evaluate-before-deployment-437a",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
