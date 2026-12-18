@@ -131,7 +131,8 @@
     "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
     "source": "github_new",
     "firstPeak": "2026-12-18",
-    "momentum": 94
+    "momentum": 94,
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "gh:bunnymarcus/nano-banana-3-api",
@@ -10530,6 +10531,14 @@
     "firstPeak": "2026-12-17",
     "momentum": 87,
     "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "hn:50947153",
+    "title": "The Hacker News community in your city",
+    "url": "https://meet.hn",
+    "source": "hn_front",
+    "firstPeak": "2026-12-18",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
