@@ -3433,6 +3433,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5303598",
+    "title": "The Dashboard Was Green. The Data Was 47 Minutes Old.",
+    "url": "https://dev.to/le_beltagy/the-dashboard-was-green-the-data-was-47-minutes-old-30ej",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -8441,6 +8449,14 @@
     "lastPeak": "2026-12-18"
   },
   {
+    "id": "hn:50950847",
+    "title": "Show HN: VeriDSH – DeepSeek Harness with a formally verified Rust kernel",
+    "url": "https://github.com/vharness/veriDSH",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -10238,6 +10254,30 @@
     "firstPeak": "2026-12-18",
     "momentum": 88,
     "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "devto:5303674",
+    "title": "Designing Agent Memory That Fails Gracefully (and Shows Its Work)",
+    "url": "https://dev.to/sayyadsanaruhabux/designing-agent-memory-that-fails-gracefully-and-shows-its-work-1p32",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5303669",
+    "title": "Dedicated Server Provider in Noida: How to Choose Wisely",
+    "url": "https://dev.to/vikas_thakur_ab8ba72585d5/dedicated-server-provider-in-noida-how-to-choose-wisely-ooc",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5303668",
+    "title": "Product Owner Role With AI Coding Agents: What Changes",
+    "url": "https://dev.to/nixonperinchery/product-owner-role-with-ai-coding-agents-what-changes-1b3",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
@@ -12664,6 +12704,30 @@
     "id": "hn:50948514",
     "title": "Show HN: Showcase video of orchestration layer of RMA",
     "url": "https://twitter.com/morewebsoft/status/2133644740075962393",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50951007",
+    "title": "Show HN: I built a calendar where to-do list is part of the event",
+    "url": "https://apps.apple.com/ph/app/daily-planner-zesfy/id6479947874",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50950890",
+    "title": "Show HN: The Industrial Council, a game that utilizes a local LLM",
+    "url": "https://store.steampowered.com/app/4181990/The_Industrial_Council/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50950575",
+    "title": "Show HN: Colorize.photos – Free AI tool to colorize black and white photos",
+    "url": "https://colorize.photos/",
     "source": "hn_show",
     "firstPeak": "2026-12-18",
     "momentum": 86
