@@ -6811,6 +6811,14 @@
     "lastPeak": "2026-12-18"
   },
   {
+    "id": "hn:50951237",
+    "title": "Long Live Anna's Archive",
+    "url": "https://murugappan.com/long-live-annas-archive/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-18",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -10380,6 +10388,23 @@
     "lastPeak": "2026-12-18"
   },
   {
+    "id": "hn:50951695",
+    "title": "Show HN: Date Picker",
+    "url": "https://eastern-black-lbmetjtc.edgeone.dev/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 88,
+    "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "hn:50951707",
+    "title": "Show HN: dcut.studio – Auto-expand simple prompts into cinematic AI video prompt",
+    "url": "https://dcut.studio",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -11165,14 +11190,6 @@
     "firstPeak": "2026-12-18",
     "momentum": 87,
     "lastPeak": "2026-12-18"
-  },
-  {
-    "id": "hn:50951695",
-    "title": "Show HN: Date Picker",
-    "url": "https://eastern-black-lbmetjtc.edgeone.dev/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-18",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -13730,6 +13747,7 @@
     "url": "https://lispm.ai/",
     "source": "hn_show",
     "firstPeak": "2026-12-18",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-18"
   }
 ]
