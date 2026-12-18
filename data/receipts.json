@@ -3375,6 +3375,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5302962",
+    "title": "NVIDIA GPU for Deep Learning: How to Choose the Right Hardware",
+    "url": "https://dev.to/vikas_thakur_ab8ba72585d5/nvidia-gpu-for-deep-learning-how-to-choose-the-right-hardware-1o34",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -6596,6 +6604,23 @@
     "momentum": 90
   },
   {
+    "id": "hn:50949810",
+    "title": "Show HN: Extracting the Library of Congress' Newspapers",
+    "url": "https://snewpapers.com/connect",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 90,
+    "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "ph:1367462",
+    "title": "Inflow AI — Bring AI to every text field for context aware output",
+    "url": "https://www.producthunt.com/r/VBQVGKCTMHSFBN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-18",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -8249,15 +8274,6 @@
     "momentum": 89
   },
   {
-    "id": "hn:50949810",
-    "title": "Show HN: Extracting the Library of Congress' Newspapers",
-    "url": "https://snewpapers.com/connect",
-    "source": "hn_show",
-    "firstPeak": "2026-12-18",
-    "momentum": 89,
-    "lastPeak": "2026-12-18"
-  },
-  {
     "id": "devto:5302936",
     "title": "Your AI coding agent has a model. Give it a workflow.",
     "url": "https://dev.to/avivgerzhue/your-ai-coding-agent-has-a-model-give-it-a-workflow-5bfn",
@@ -8272,6 +8288,15 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-18",
     "momentum": 89
+  },
+  {
+    "id": "hn:50949571",
+    "title": "Show HN: Long-term memory for AI agents in 70 MB of RAM (Go port of Hindsight)",
+    "url": "https://github.com/nkopylov/hindsight-go-port/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 89,
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "hn:50825833",
@@ -10064,13 +10089,12 @@
     "lastPeak": "2026-12-18"
   },
   {
-    "id": "hn:50949571",
-    "title": "Show HN: Long-term memory for AI agents in 70 MB of RAM (Go port of Hindsight)",
-    "url": "https://github.com/nkopylov/hindsight-go-port/",
-    "source": "hn_show",
+    "id": "ph:1355591",
+    "title": "agentcall — Your AI agents join meetings and speak 90+ languages",
+    "url": "https://www.producthunt.com/r/W36JT3JUS2R5LE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
     "firstPeak": "2026-12-18",
-    "momentum": 88,
-    "lastPeak": "2026-12-18"
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
@@ -12502,6 +12526,14 @@
     "momentum": 86
   },
   {
+    "id": "ph:1368533",
+    "title": "Revolte 2.0 — Your always-on software factory. You approve what ships.",
+    "url": "https://www.producthunt.com/r/JRWSE26L5I6KEJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-18",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -13388,6 +13420,14 @@
     "title": "Show HN: 6 languages (Go, Rust, Python, Java, .NET, Julia) on a messy pipeline",
     "url": "https://github.com/firfircelik/six-language-pipeline-bench",
     "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50950000",
+    "title": "IP address retention by ISPs approved in Germany",
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+    "source": "hn_front",
     "firstPeak": "2026-12-18",
     "momentum": 85
   }
