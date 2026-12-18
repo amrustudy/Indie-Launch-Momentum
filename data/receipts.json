@@ -3224,6 +3224,15 @@
     "momentum": 91
   },
   {
+    "id": "devto:5299117",
+    "title": "Beyond Basic Crypto Swaps: Exploring a Simpler Way to Exchange TRON Tokens with PROS SWAP",
+    "url": "https://dev.to/cryptolady/beyond-basic-crypto-swaps-exploring-a-simpler-way-to-exchange-tron-tokens-with-pros-swap-39k9",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 91,
+    "lastPeak": "2026-12-18"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -6355,6 +6364,15 @@
     "momentum": 90
   },
   {
+    "id": "devto:5299112",
+    "title": "The Missing Piece of a Token Ecosystem: Why TRON Users Need Better Ways to Swap, Acquire, and Manage SUNDOG",
+    "url": "https://dev.to/cointron/the-missing-piece-of-a-token-ecosystem-why-tron-users-need-better-ways-to-swap-acquire-and-3oak",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 90,
+    "lastPeak": "2026-12-18"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -7933,24 +7951,6 @@
     "title": "Show HN: FusionAuth Experimental Agent Sandbox",
     "url": "https://free-tier-control-plane-production.up.railway.app/",
     "source": "hn_show",
-    "firstPeak": "2026-12-18",
-    "momentum": 89,
-    "lastPeak": "2026-12-18"
-  },
-  {
-    "id": "devto:5299117",
-    "title": "Beyond Basic Crypto Swaps: Exploring a Simpler Way to Exchange TRON Tokens with PROS SWAP",
-    "url": "https://dev.to/cryptolady/beyond-basic-crypto-swaps-exploring-a-simpler-way-to-exchange-tron-tokens-with-pros-swap-39k9",
-    "source": "devto_launches",
-    "firstPeak": "2026-12-18",
-    "momentum": 89,
-    "lastPeak": "2026-12-18"
-  },
-  {
-    "id": "devto:5299112",
-    "title": "The Missing Piece of a Token Ecosystem: Why TRON Users Need Better Ways to Swap, Acquire, and Manage SUNDOG",
-    "url": "https://dev.to/cointron/the-missing-piece-of-a-token-ecosystem-why-tron-users-need-better-ways-to-swap-acquire-and-3oak",
-    "source": "devto_launches",
     "firstPeak": "2026-12-18",
     "momentum": 89,
     "lastPeak": "2026-12-18"
@@ -12120,6 +12120,22 @@
     "firstPeak": "2026-12-17",
     "momentum": 86,
     "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "hn:50947108",
+    "title": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
+    "url": "https://sqlite.org/forum/forumpost/3609795cdc8d",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50946942",
+    "title": "Show HN: Clackinator – Mechanical keyboard sounds for Mac",
+    "url": "https://clackinator.explosion.fun/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
