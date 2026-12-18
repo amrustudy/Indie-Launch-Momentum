@@ -3308,6 +3308,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:50949129",
+    "title": "Show HN: Linear Algebra book (with Lean proofs)",
+    "url": "https://math3.tamnd.com/read/a1/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 91,
+    "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "devto:5302524",
+    "title": "How to Build a Reddit-Style Community Site on WordPress",
+    "url": "https://dev.to/divdivya/how-to-build-a-reddit-style-community-site-on-wordpress-4l3p",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -6481,13 +6498,21 @@
     "momentum": 90
   },
   {
-    "id": "hn:50949129",
-    "title": "Show HN: Linear Algebra book (with Lean proofs)",
-    "url": "https://math3.tamnd.com/read/a1/",
+    "id": "hn:50949528",
+    "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
+    "url": "https://valuationvertigo.com/map",
     "source": "hn_show",
     "firstPeak": "2026-12-18",
     "momentum": 90,
     "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "devto:5302530",
+    "title": "Why We Built Convoxa: A WhatsApp Business API Workspace & OTP API with 0% Message Markup",
+    "url": "https://dev.to/convoxa/why-we-built-convoxa-a-whatsapp-business-api-workspace-otp-api-with-0-message-markup-1312",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -9933,14 +9958,6 @@
     "lastPeak": "2026-12-18"
   },
   {
-    "id": "hn:50949528",
-    "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
-    "url": "https://valuationvertigo.com/map",
-    "source": "hn_show",
-    "firstPeak": "2026-12-18",
-    "momentum": 88
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -10706,6 +10723,15 @@
     "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
     "source": "hn_front",
     "firstPeak": "2026-12-17",
+    "momentum": 87,
+    "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "hn:50949223",
+    "title": "Show HN: Qwen4-m3pro-turbo – standalone C++20/Metal 4 runtime for 36GB Macs",
+    "url": "https://github.com/fiale-plus/qwen4-m3pro-turbo",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
     "momentum": 87,
     "lastPeak": "2026-12-18"
   },
@@ -12361,6 +12387,15 @@
     "momentum": 86
   },
   {
+    "id": "hn:50949171",
+    "title": "Show HN: 25-city ad-free iOS subway strategy game built with Flutter and Flame",
+    "url": "https://metrobraid.web.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 86,
+    "lastPeak": "2026-12-18"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -13241,22 +13276,6 @@
     "firstPeak": "2026-12-18",
     "momentum": 85,
     "lastPeak": "2026-12-18"
-  },
-  {
-    "id": "hn:50949223",
-    "title": "Show HN: Qwen4-m3pro-turbo – standalone C++20/Metal 4 runtime for 36GB Macs",
-    "url": "https://github.com/fiale-plus/qwen4-m3pro-turbo",
-    "source": "hn_show",
-    "firstPeak": "2026-12-18",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50949171",
-    "title": "Show HN: 25-city ad-free iOS subway strategy game built with Flutter and Flame",
-    "url": "https://metrobraid.web.app/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-18",
-    "momentum": 85
   },
   {
     "id": "hn:50949132",
