@@ -3551,6 +3551,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:50953587",
+    "title": "Gemini Helium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-18",
+    "momentum": 91,
+    "lastPeak": "2026-12-18"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -6940,15 +6949,6 @@
     "lastPeak": "2026-12-18"
   },
   {
-    "id": "hn:50953587",
-    "title": "Gemini Helium",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-18",
-    "momentum": 90,
-    "lastPeak": "2026-12-18"
-  },
-  {
     "id": "hn:50953720",
     "title": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
     "url": "https://sapphire-lang.org/playground/",
@@ -6964,6 +6964,24 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-18",
     "momentum": 90
+  },
+  {
+    "id": "hn:50954255",
+    "title": "Show HN: Kelvin – PCB design in Rust, opens and saves KiCad 10 files",
+    "url": "https://github.com/hridaya423/kelvin",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 90,
+    "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "hn:50954111",
+    "title": "Show HN: Formal Verification for TypeScript",
+    "url": "https://news.ycombinator.com/item?id=50954111",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 90,
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "hn:50822944",
@@ -13085,22 +13103,6 @@
     "id": "hn:50948514",
     "title": "Show HN: Showcase video of orchestration layer of RMA",
     "url": "https://twitter.com/morewebsoft/status/2133644740075962393",
-    "source": "hn_show",
-    "firstPeak": "2026-12-18",
-    "momentum": 86
-  },
-  {
-    "id": "hn:50954255",
-    "title": "Show HN: Kelvin – PCB design in Rust, opens and saves KiCad 10 files",
-    "url": "https://github.com/hridaya423/kelvin",
-    "source": "hn_show",
-    "firstPeak": "2026-12-18",
-    "momentum": 86
-  },
-  {
-    "id": "hn:50954111",
-    "title": "Show HN: Formal Verification for TypeScript",
-    "url": "https://news.ycombinator.com/item?id=50954111",
     "source": "hn_show",
     "firstPeak": "2026-12-18",
     "momentum": 86
