@@ -6563,6 +6563,31 @@
     "momentum": 90
   },
   {
+    "id": "gh:jonathanmuller/nomodem",
+    "title": "jonathanmuller/NoModem — LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "source": "github_new",
+    "firstPeak": "2026-12-18",
+    "momentum": 90,
+    "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "devto:5302871",
+    "title": "Why Static MCP Gateways Fail Indirect Prompt Injection — Deterministic Information-Flow Control on Gemma 4 12B",
+    "url": "https://dev.to/askeban/why-static-mcp-gateways-fail-indirect-prompt-injection-deterministic-information-flow-control-on-2h6h",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5302869",
+    "title": "Best Cloud Server Hosting: How to Evaluate Your Options",
+    "url": "https://dev.to/vikas_thakur_ab8ba72585d5/best-cloud-server-hosting-how-to-evaluate-your-options-4cg2",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -8200,15 +8225,6 @@
     "lastPeak": "2026-12-18"
   },
   {
-    "id": "gh:jonathanmuller/nomodem",
-    "title": "jonathanmuller/NoModem — LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-    "url": "https://github.com/jonathanmuller/NoModem",
-    "source": "github_new",
-    "firstPeak": "2026-12-18",
-    "momentum": 89,
-    "lastPeak": "2026-12-18"
-  },
-  {
     "id": "devto:5302433",
     "title": "Why Insurance Broker Emails Fall Through the Cracks (and How to Fix It With Ticketing)",
     "url": "https://dev.to/klynk/why-insurance-broker-emails-fall-through-the-cracks-and-how-to-fix-it-with-ticketing-349k",
@@ -8223,6 +8239,15 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-18",
     "momentum": 89
+  },
+  {
+    "id": "hn:50949810",
+    "title": "Show HN: Extracting the Library of Congress' Newspapers",
+    "url": "https://snewpapers.com/connect",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 89,
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "hn:50825833",
@@ -10015,21 +10040,13 @@
     "lastPeak": "2026-12-18"
   },
   {
-    "id": "hn:50949810",
-    "title": "Show HN: Extracting the Library of Congress' Newspapers",
-    "url": "https://snewpapers.com/connect",
-    "source": "hn_show",
-    "firstPeak": "2026-12-18",
-    "momentum": 88,
-    "lastPeak": "2026-12-18"
-  },
-  {
     "id": "hn:50949571",
     "title": "Show HN: Long-term memory for AI agents in 70 MB of RAM (Go port of Hindsight)",
     "url": "https://github.com/nkopylov/hindsight-go-port/",
     "source": "hn_show",
     "firstPeak": "2026-12-18",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "hn:50825398",
