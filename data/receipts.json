@@ -8110,6 +8110,15 @@
     "lastPeak": "2026-12-18"
   },
   {
+    "id": "hn:50949129",
+    "title": "Show HN: Linear Algebra book (with Lean proofs)",
+    "url": "https://math3.tamnd.com/read/a1/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 89,
+    "lastPeak": "2026-12-18"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -9886,15 +9895,6 @@
     "title": "The Hacker News community in your city",
     "url": "https://meet.hn",
     "source": "hn_front",
-    "firstPeak": "2026-12-18",
-    "momentum": 88,
-    "lastPeak": "2026-12-18"
-  },
-  {
-    "id": "hn:50949129",
-    "title": "Show HN: Linear Algebra book (with Lean proofs)",
-    "url": "https://math3.tamnd.com/read/a1/",
-    "source": "hn_show",
     "firstPeak": "2026-12-18",
     "momentum": 88,
     "lastPeak": "2026-12-18"
@@ -12320,6 +12320,14 @@
     "momentum": 86
   },
   {
+    "id": "gh:jonathanmuller/nomodem",
+    "title": "jonathanmuller/NoModem — LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "source": "github_new",
+    "firstPeak": "2026-12-18",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -13200,5 +13208,29 @@
     "firstPeak": "2026-12-18",
     "momentum": 85,
     "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "hn:50949223",
+    "title": "Show HN: Qwen4-m3pro-turbo – standalone C++20/Metal 4 runtime for 36GB Macs",
+    "url": "https://github.com/fiale-plus/qwen4-m3pro-turbo",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50949171",
+    "title": "Show HN: 25-city ad-free iOS subway strategy game built with Flutter and Flame",
+    "url": "https://metrobraid.web.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50949132",
+    "title": "Show HN: 6 languages (Go, Rust, Python, Java, .NET, Julia) on a messy pipeline",
+    "url": "https://github.com/firfircelik/six-language-pipeline-bench",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 85
   }
 ]
