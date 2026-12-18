@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:10:55.413Z",
+  "generatedAt": "2026-12-18T11:20:41.781Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 28222,
-      "forks": 4937,
+      "stars": 28253,
+      "forks": 4943,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 8148.6,
+      "starsPerDay": 8141.6,
       "trendScore": 99.1,
       "scoreParts": {
         "velocity": 100,
@@ -55,11 +55,11 @@
         "ios",
         "ios-on-android"
       ],
-      "stars": 15916,
-      "forks": 1807,
+      "stars": 15922,
+      "forks": 1808,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1782.5,
+      "starsPerDay": 1781.8,
       "trendScore": 94.1,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -86,11 +86,11 @@
         "rust",
         "step"
       ],
-      "stars": 31823,
+      "stars": 31827,
       "forks": 2427,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 2025.7,
+      "starsPerDay": 2025.1,
       "trendScore": 92.4,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -108,8 +108,8 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 13628,
-      "forks": 1601,
+      "stars": 13636,
+      "forks": 1602,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
       "starsPerDay": 1176.6,
@@ -144,11 +144,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 7741,
+      "stars": 7744,
       "forks": 810,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 994.8,
+      "starsPerDay": 994.3,
       "trendScore": 82.4,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -180,7 +180,7 @@
         "webrtc",
         "windows"
       ],
-      "stars": 10770,
+      "stars": 10775,
       "forks": 915,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
@@ -223,11 +223,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 5263,
-      "forks": 738,
+      "stars": 5269,
+      "forks": 739,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 1489.6,
+      "starsPerDay": 1488.4,
       "trendScore": 79.8,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -256,11 +256,11 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 8305,
+      "stars": 8306,
       "forks": 800,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 678,
+      "starsPerDay": 677.7,
       "trendScore": 79.3,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -278,8 +278,8 @@
       "url": "https://github.com/rokartur/rscode",
       "language": "Rust",
       "topics": [],
-      "stars": 13124,
-      "forks": 779,
+      "stars": 13128,
+      "forks": 780,
       "createdAt": "2026-11-25T10:08:13Z",
       "newAccountFlag": null,
       "starsPerDay": 569.5,
@@ -315,11 +315,11 @@
         "privacy-tools",
         "python"
       ],
-      "stars": 10546,
+      "stars": 10547,
       "forks": 770,
       "createdAt": "2026-11-26T17:53:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 485.5,
+      "starsPerDay": 485.4,
       "trendScore": 74.2,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -722,6 +722,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-18T11:10:55.413Z",
+  "githubFetchedAt": "2026-12-18T11:20:41.781Z",
   "huggingfaceFetchedAt": "2026-12-18T11:00:37.508Z"
 }
