@@ -42,7 +42,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-15",
     "momentum": 99,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "gh:51bodila/quant-trading-math",
@@ -60,7 +60,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-15",
     "momentum": 96,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "gh:sirillm/siri-llm",
@@ -69,7 +69,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-17",
     "momentum": 96,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "gh:ritonchain/awesome-claude-trading",
@@ -87,7 +87,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-12",
     "momentum": 95,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "gh:lymvista/deskdive",
@@ -96,7 +96,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-16",
     "momentum": 95,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "gh:larpcity/larp",
@@ -141,7 +141,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-17",
     "momentum": 93,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "gh:azakhary/humanoit",
@@ -150,7 +150,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-16",
     "momentum": 93,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "gh:xzx34/paperdraw",
@@ -159,7 +159,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-17",
     "momentum": 93,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "gh:hkuds/game-anything",
@@ -2856,7 +2856,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-17",
     "momentum": 91,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "devto:5291964",
@@ -2988,7 +2988,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-17",
     "momentum": 91,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "devto:5292651",
@@ -3138,7 +3138,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-17",
     "momentum": 91,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "hn:50941198",
@@ -3147,7 +3147,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-17",
     "momentum": 91,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "devto:5296556",
@@ -3165,7 +3165,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-17",
     "momentum": 91,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "devto:5297618",
@@ -3173,6 +3173,14 @@
     "url": "https://dev.to/matt_clark_0eb7904e566b72/ive-been-building-cubeux-with-a-simple-vision-bring-free-professional-tools-and-on-device-ai-2a1e",
     "source": "devto_launches",
     "firstPeak": "2026-12-17",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5297666",
+    "title": "CVE-2026-142748 (NemesIIS): one curly quote away from pre-auth RCE on IIS",
+    "url": "https://dev.to/ahmed_memon_f17e868877740/cve-2026-142748-nemesiis-one-curly-quote-away-from-pre-auth-rce-on-iis-4bi3",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
     "momentum": 91
   },
   {
@@ -5972,7 +5980,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-17",
     "momentum": 90,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "hn:50935003",
@@ -6185,7 +6193,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-17",
     "momentum": 90,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "hn:50941949",
@@ -6264,7 +6272,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-17",
     "momentum": 90,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "hn:50822944",
@@ -7733,7 +7741,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-17",
     "momentum": 89,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "devto:5297528",
@@ -9249,7 +9257,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-17",
     "momentum": 88,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "hn:50935276",
@@ -9348,7 +9356,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-17",
     "momentum": 88,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "devto:4798228",
@@ -9451,7 +9459,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-17",
     "momentum": 88,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "hn:50944265",
@@ -9460,7 +9468,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-17",
     "momentum": 88,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "hn:50825398",
@@ -10220,7 +10228,16 @@
     "source": "hn_show",
     "firstPeak": "2026-12-17",
     "momentum": 87,
-    "lastPeak": "2026-12-17"
+    "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "hn:50944080",
+    "title": "Pangram Bounty Claimed",
+    "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+    "source": "hn_front",
+    "firstPeak": "2026-12-17",
+    "momentum": 87,
+    "lastPeak": "2026-12-18"
   },
   {
     "id": "hn:50825217",
@@ -11830,13 +11847,12 @@
     "lastPeak": "2026-12-17"
   },
   {
-    "id": "hn:50944080",
-    "title": "Pangram Bounty Claimed",
-    "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-    "source": "hn_front",
-    "firstPeak": "2026-12-17",
-    "momentum": 86,
-    "lastPeak": "2026-12-17"
+    "id": "gh:yushu-ing/macoverseas",
+    "title": "yushu-ing/MacOverseas — 【Mac外区伴侣】专为中国大陆 Mac 打造的原生外区生态体检与解锁启动台（Liquid Glass）",
+    "url": "https://github.com/yushu-ing/MacOverseas",
+    "source": "github_new",
+    "firstPeak": "2026-12-18",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
@@ -12675,5 +12691,21 @@
     "firstPeak": "2026-12-17",
     "momentum": 85,
     "lastPeak": "2026-12-17"
+  },
+  {
+    "id": "gh:nexu-io/opentv",
+    "title": "nexu-io/opentv — 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+    "url": "https://github.com/nexu-io/opentv",
+    "source": "github_new",
+    "firstPeak": "2026-12-18",
+    "momentum": 85
+  },
+  {
+    "id": "gh:huizhi-ai/ai-iam",
+    "title": "huizhi-ai/AI-IAM — Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+    "url": "https://github.com/huizhi-ai/AI-IAM",
+    "source": "github_new",
+    "firstPeak": "2026-12-18",
+    "momentum": 85
   }
 ]
