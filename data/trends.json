@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:02:21.461Z",
+  "generatedAt": "2026-12-18T21:12:42.007Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 30217,
-      "forks": 5255,
+      "stars": 30227,
+      "forks": 5257,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 7799.6,
+      "starsPerDay": 7787.8,
       "trendScore": 98.8,
       "scoreParts": {
         "velocity": 100,
@@ -55,11 +55,11 @@
         "ios",
         "ios-on-android"
       ],
-      "stars": 16182,
+      "stars": 16185,
       "forks": 1846,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1732.6,
+      "starsPerDay": 1731.6,
       "trendScore": 93,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -86,11 +86,11 @@
         "rust",
         "step"
       ],
-      "stars": 32213,
+      "stars": 32217,
       "forks": 2455,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1998.3,
+      "starsPerDay": 1997.6,
       "trendScore": 91.6,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -108,11 +108,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 13993,
+      "stars": 14000,
       "forks": 1648,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1166.8,
+      "starsPerDay": 1166.7,
       "trendScore": 88,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -145,10 +145,10 @@
         "uncensored-ai"
       ],
       "stars": 7913,
-      "forks": 834,
+      "forks": 836,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 965.9,
+      "starsPerDay": 965.1,
       "trendScore": 83.2,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -180,11 +180,11 @@
         "webrtc",
         "windows"
       ],
-      "stars": 11055,
+      "stars": 11059,
       "forks": 952,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 674.3,
+      "starsPerDay": 674.2,
       "trendScore": 80.6,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -223,15 +223,15 @@
         "voice-control",
         "windows"
       ],
-      "stars": 5610,
+      "stars": 5614,
       "forks": 795,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 1422.4,
-      "trendScore": 79.6,
+      "starsPerDay": 1420.9,
+      "trendScore": 79,
       "scoreParts": {
         "velocity": 91.83673469387756,
-        "stars": 61.224489795918366,
+        "stars": 59.183673469387756,
         "forks": 69.38775510204081,
         "recency": 93.87755102040816
       }
@@ -260,13 +260,35 @@
       "forks": 807,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 661.4,
+      "starsPerDay": 661,
       "trendScore": 77.7,
       "scoreParts": {
         "velocity": 81.63265306122449,
         "stars": 79.59183673469387,
         "forks": 73.46938775510205,
         "recency": 67.3469387755102
+      }
+    },
+    {
+      "id": "gh:anthropics/rattle",
+      "name": "anthropics/rattle",
+      "owner": "anthropics",
+      "repo": "rattle",
+      "description": "",
+      "url": "https://github.com/anthropics/rattle",
+      "language": "Rust",
+      "topics": [],
+      "stars": 5693,
+      "forks": 250,
+      "createdAt": "2026-12-17T15:10:54Z",
+      "newAccountFlag": null,
+      "starsPerDay": 4549.8,
+      "trendScore": 74.7,
+      "scoreParts": {
+        "velocity": 97.95918367346938,
+        "stars": 61.224489795918366,
+        "forks": 14.285714285714285,
+        "recency": 100
       }
     },
     {
@@ -279,38 +301,16 @@
       "language": "Rust",
       "topics": [],
       "stars": 13404,
-      "forks": 796,
+      "forks": 797,
       "createdAt": "2026-11-25T10:08:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 571.5,
+      "starsPerDay": 571.3,
       "trendScore": 74.2,
       "scoreParts": {
         "velocity": 77.55102040816327,
         "stars": 91.83673469387756,
         "forks": 71.42857142857143,
         "recency": 32.6530612244898
-      }
-    },
-    {
-      "id": "gh:anthropics/rattle",
-      "name": "anthropics/rattle",
-      "owner": "anthropics",
-      "repo": "rattle",
-      "description": "",
-      "url": "https://github.com/anthropics/rattle",
-      "language": "Rust",
-      "topics": [],
-      "stars": 5542,
-      "forks": 241,
-      "createdAt": "2026-12-17T15:10:54Z",
-      "newAccountFlag": null,
-      "starsPerDay": 4454.7,
-      "trendScore": 73.2,
-      "scoreParts": {
-        "velocity": 97.95918367346938,
-        "stars": 57.14285714285714,
-        "forks": 12.244897959183673,
-        "recency": 100
       }
     }
   ],
@@ -750,6 +750,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-18T21:02:21.461Z",
+  "githubFetchedAt": "2026-12-18T21:12:42.007Z",
   "huggingfaceFetchedAt": "2026-12-18T21:02:21.461Z"
 }

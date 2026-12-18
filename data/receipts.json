@@ -3665,6 +3665,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5306785",
+    "title": "Why 0.30 Gray Detail Lighting Catches UE 5.9 Material & Seam Bugs That Lit Screenshots Hide",
+    "url": "https://dev.to/argoness-prime/why-030-gray-detail-lighting-catches-ue-59-material-seam-bugs-that-lit-screenshots-hide-akm",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -7154,6 +7162,15 @@
     "momentum": 90
   },
   {
+    "id": "hn:50956987",
+    "title": "Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM",
+    "url": "https://forkscript.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 90,
+    "lastPeak": "2026-12-18"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -8948,15 +8965,6 @@
     "id": "hn:50954853",
     "title": "Show HN: Pixel Router, one API for image and video models across 8 providers",
     "url": "https://pixelrouter.ai",
-    "source": "hn_show",
-    "firstPeak": "2026-12-18",
-    "momentum": 89,
-    "lastPeak": "2026-12-18"
-  },
-  {
-    "id": "hn:50956987",
-    "title": "Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM",
-    "url": "https://forkscript.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-18",
     "momentum": 89,
@@ -11661,6 +11669,14 @@
     "firstPeak": "2026-12-18",
     "momentum": 87,
     "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "hn:50956920",
+    "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+    "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+    "source": "hn_front",
+    "firstPeak": "2026-12-18",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
