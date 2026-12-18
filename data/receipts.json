@@ -12733,6 +12733,15 @@
     "url": "https://skyofsound.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-18",
+    "momentum": 85,
+    "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "hn:50945406",
+    "title": "Show HN: Tuik Brain – Self-hosted multimodal second brain",
+    "url": "https://github.com/Tuik-AI/tuikbrain",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
     "momentum": 85
   }
 ]
