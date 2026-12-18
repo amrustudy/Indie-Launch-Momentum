@@ -6307,6 +6307,22 @@
     "momentum": 90
   },
   {
+    "id": "devto:5298118",
+    "title": "Your WIN Tokens Should Have Options: Exploring a Better Way to Swap on TRON",
+    "url": "https://dev.to/tron_dao_news/your-win-tokens-should-have-options-exploring-a-better-way-to-swap-on-tron-19gj",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5298112",
+    "title": "Beyond Basic Crypto Swaps: Why TRON Users Should Take a Closer Look at SwapTron",
+    "url": "https://dev.to/coindesk_news/beyond-basic-crypto-swaps-why-tron-users-should-take-a-closer-look-at-swaptron-51mk",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -10321,6 +10337,14 @@
     "firstPeak": "2026-12-18",
     "momentum": 87,
     "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "hn:50945609",
+    "title": "Show HN: Client-side MCP (mcp.json) validator and .env secret masker (no upload)",
+    "url": "https://www.freetoolwise.com/tools/mcp-config-validator",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
