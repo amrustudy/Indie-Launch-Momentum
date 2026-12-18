@@ -3441,6 +3441,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5262509",
+    "title": "AI SDK 7 Migration for Chat Apps: Upgrade From AI SDK 6 or 5",
+    "url": "https://dev.to/dsspec/ai-sdk-7-migration-for-chat-apps-upgrade-from-ai-sdk-6-or-5-47j2",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-18",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -10338,6 +10346,24 @@
     "momentum": 88
   },
   {
+    "id": "hn:50950890",
+    "title": "Show HN: The Industrial Council, a game that utilizes a local LLM",
+    "url": "https://store.steampowered.com/app/4181990/The_Industrial_Council/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 88,
+    "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "hn:50951276",
+    "title": "Show HN: Browser Gridfinity drawer planner with auto bed splitting (STL/3MF)",
+    "url": "https://gridfinitygenerator.net/gridfinity-drawer-layout",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 88,
+    "lastPeak": "2026-12-18"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -11116,27 +11142,9 @@
     "lastPeak": "2026-12-18"
   },
   {
-    "id": "hn:50950890",
-    "title": "Show HN: The Industrial Council, a game that utilizes a local LLM",
-    "url": "https://store.steampowered.com/app/4181990/The_Industrial_Council/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-18",
-    "momentum": 87,
-    "lastPeak": "2026-12-18"
-  },
-  {
     "id": "hn:50950575",
     "title": "Show HN: Colorize.photos – Free AI tool to colorize black and white photos",
     "url": "https://colorize.photos/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-18",
-    "momentum": 87,
-    "lastPeak": "2026-12-18"
-  },
-  {
-    "id": "hn:50951276",
-    "title": "Show HN: Browser Gridfinity drawer planner with auto bed splitting (STL/3MF)",
-    "url": "https://gridfinitygenerator.net/gridfinity-drawer-layout",
     "source": "hn_show",
     "firstPeak": "2026-12-18",
     "momentum": 87,
@@ -13680,6 +13688,14 @@
     "title": "Show HN: 6 languages (Go, Rust, Python, Java, .NET, Julia) on a messy pipeline",
     "url": "https://github.com/firfircelik/six-language-pipeline-bench",
     "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 85
+  },
+  {
+    "id": "gh:web-casa/divemakeup",
+    "title": "web-casa/divemakeup — Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+    "url": "https://github.com/web-casa/divemakeup",
+    "source": "github_new",
     "firstPeak": "2026-12-18",
     "momentum": 85
   }
