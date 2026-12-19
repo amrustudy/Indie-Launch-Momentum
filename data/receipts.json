@@ -81,6 +81,14 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "gh:the-shop/mitnc",
+    "title": "the-shop/mitnc — MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+    "url": "https://github.com/the-shop/mitnc",
+    "source": "github_new",
+    "firstPeak": "2026-12-19",
+    "momentum": 96
+  },
+  {
     "id": "gh:ritonchain/awesome-claude-trading",
     "title": "RitOnchain/awesome-claude-trading — Curated list of awesome Claude trading resources.",
     "url": "https://github.com/RitOnchain/awesome-claude-trading",
@@ -14704,6 +14712,30 @@
     "firstPeak": "2026-12-19",
     "momentum": 86,
     "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50968460",
+    "title": "Show HN: I Rebuilt Apple's First Offices",
+    "url": "https://designshippers.com/apple/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50968128",
+    "title": "Show HN: Memory Mix, Ephemeral family photo slideshows, no accounts or install",
+    "url": "https://memorymix.pages.dev/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50968092",
+    "title": "Show HN: Guess What AI's Think – Party Game",
+    "url": "https://superdupersays.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
