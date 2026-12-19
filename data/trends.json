@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:23:32.857Z",
+  "generatedAt": "2026-12-19T07:33:34.448Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 31546,
-      "forks": 5462,
+      "stars": 31568,
+      "forks": 5466,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 7326.9,
+      "starsPerDay": 7320.1,
       "trendScore": 97.3,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -55,11 +55,11 @@
         "ios",
         "ios-on-android"
       ],
-      "stars": 16499,
-      "forks": 1879,
+      "stars": 16506,
+      "forks": 1881,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1688.5,
+      "starsPerDay": 1688,
       "trendScore": 92.3,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -77,11 +77,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 12759,
-      "forks": 742,
+      "stars": 12856,
+      "forks": 750,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 7615.3,
+      "starsPerDay": 7641.4,
       "trendScore": 91.7,
       "scoreParts": {
         "velocity": 100,
@@ -108,11 +108,11 @@
         "rust",
         "step"
       ],
-      "stars": 32533,
-      "forks": 2479,
+      "stars": 32539,
+      "forks": 2480,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1965.5,
+      "starsPerDay": 1965.1,
       "trendScore": 90.7,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -130,11 +130,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 14247,
+      "stars": 14254,
       "forks": 1694,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1146.7,
+      "starsPerDay": 1146.6,
       "trendScore": 86.8,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -166,11 +166,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 8004,
-      "forks": 855,
+      "stars": 8005,
+      "forks": 857,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 928.1,
+      "starsPerDay": 927.5,
       "trendScore": 81.1,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -209,11 +209,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 5840,
+      "stars": 5850,
       "forks": 817,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 1334.8,
+      "starsPerDay": 1334.9,
       "trendScore": 79.4,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -245,7 +245,7 @@
         "webrtc",
         "windows"
       ],
-      "stars": 11291,
+      "stars": 11295,
       "forks": 975,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
@@ -278,11 +278,11 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 8423,
-      "forks": 811,
+      "stars": 8426,
+      "forks": 812,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 643.4,
+      "starsPerDay": 643.3,
       "trendScore": 74.2,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -300,11 +300,11 @@
       "url": "https://github.com/rokartur/rscode",
       "language": "Rust",
       "topics": [],
-      "stars": 13547,
+      "stars": 13549,
       "forks": 800,
       "createdAt": "2026-11-25T10:08:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 567.2,
+      "starsPerDay": 567.1,
       "trendScore": 71.3,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -786,6 +786,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-19T07:23:32.857Z",
+  "githubFetchedAt": "2026-12-19T07:33:34.448Z",
   "huggingfaceFetchedAt": "2026-12-19T07:13:29.286Z"
 }

@@ -9122,6 +9122,14 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "hn:50962553",
+    "title": "Show HN: ML News – Hacker News for machine learning related content",
+    "url": "https://mlnews.fyi/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
