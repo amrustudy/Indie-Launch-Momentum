@@ -3963,6 +3963,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5314428",
+    "title": "Anthropic Rattle Programming Language: Overview & Agent Guide (2027)",
+    "url": "https://dev.to/abhinavm945/anthropic-rattle-programming-language-overview-agent-guide-2027-3a67",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -7927,6 +7935,15 @@
     "id": "hn:50968780",
     "title": "Show HN: A terminal-native lore game (2026 AI), written in Rust+ratatui",
     "url": "https://gitlab.com/snipedbywifi/trawminal",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 90,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50969201",
+    "title": "Show HN: Jazz Report – Live jazz listings across 100 NYC venues",
+    "url": "https://jazz.report/",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
     "momentum": 90,
@@ -11932,9 +11949,9 @@
     "lastPeak": "2026-12-19"
   },
   {
-    "id": "hn:50969201",
-    "title": "Show HN: Jazz Report – Live jazz listings across 100 NYC venues",
-    "url": "https://jazz.report/",
+    "id": "hn:50968596",
+    "title": "Show HN: Generate clip-art word posters from 2005",
+    "url": "https://postermaker2000.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
     "momentum": 88
