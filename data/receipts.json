@@ -3996,6 +3996,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:50969201",
+    "title": "Show HN: Jazz Report – Live jazz listings across 100 NYC venues",
+    "url": "https://jazz.report/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 91,
+    "lastPeak": "2026-12-19"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -7966,15 +7975,6 @@
     "lastPeak": "2026-12-19"
   },
   {
-    "id": "hn:50969201",
-    "title": "Show HN: Jazz Report – Live jazz listings across 100 NYC venues",
-    "url": "https://jazz.report/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 90,
-    "lastPeak": "2026-12-19"
-  },
-  {
     "id": "hn:50969626",
     "title": "Show HN: GS-Base – high-performance data management tool with minimal footprint",
     "url": "https://citadel5.com/gs-base.html",
@@ -7989,7 +7989,8 @@
     "url": "https://dev.to/mamalubitlal/middleware-in-aiogram-3-order-data-and-common-jobs-4n39",
     "source": "devto_launches",
     "firstPeak": "2026-12-19",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "devto:5314785",
@@ -9941,6 +9942,22 @@
     "firstPeak": "2026-12-19",
     "momentum": 89,
     "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "devto:5314809",
+    "title": "The 90,000-won cycle: rebuilding Korea's 2027 infertility treatment subsidy calculator in an 18-sheet spreadsheet",
+    "url": "https://dev.to/ohsemin78/the-90000-won-cycle-rebuilding-koreas-2027-infertility-treatment-subsidy-calculator-in-an-32a",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5314798",
+    "title": "Matplotlib in Python: A Beginner’s Guide to Data Visualization 📊",
+    "url": "https://dev.to/shwetasingh02/matplotlib-in-python-a-beginners-guide-to-data-visualization-5anh",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -13033,6 +13050,33 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "hn:50970087",
+    "title": "Show HN: Claude Code Chess Tutor",
+    "url": "https://github.com/atomic14/chess-tutor",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 87,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50970312",
+    "title": "Show HN: Hyper-Palace 4D – Real-time 4D walkthrough in one HTML file",
+    "url": "https://github.com/jeboldman-rgb/hyper-palace-4d",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 87,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50970307",
+    "title": "Show HN: Addrbench, a Geocoder Benchmark",
+    "url": "https://github.com/andyfowler/addrbench",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 87,
+    "lastPeak": "2026-12-19"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -14878,15 +14922,6 @@
     "lastPeak": "2026-12-19"
   },
   {
-    "id": "hn:50970087",
-    "title": "Show HN: Claude Code Chess Tutor",
-    "url": "https://github.com/atomic14/chess-tutor",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 86,
-    "lastPeak": "2026-12-19"
-  },
-  {
     "id": "hn:50969807",
     "title": "Show HN: Sideband FM - RSS alternative with signatures and public edit history",
     "url": "https://github.com/skorotkiewicz/sideband-fm",
@@ -14901,7 +14936,8 @@
     "url": "https://fursoy.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50968901",
@@ -14911,22 +14947,6 @@
     "firstPeak": "2026-12-19",
     "momentum": 86,
     "lastPeak": "2026-12-19"
-  },
-  {
-    "id": "hn:50970312",
-    "title": "Show HN: Hyper-Palace 4D – Real-time 4D walkthrough in one HTML file",
-    "url": "https://github.com/jeboldman-rgb/hyper-palace-4d",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 86
-  },
-  {
-    "id": "hn:50970307",
-    "title": "Show HN: Addrbench, a Geocoder Benchmark",
-    "url": "https://github.com/andyfowler/addrbench",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 86
   },
   {
     "id": "hn:50831767",
