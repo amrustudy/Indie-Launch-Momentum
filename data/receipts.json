@@ -7924,6 +7924,14 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "hn:50968780",
+    "title": "Show HN: A terminal-native lore game (2026 AI), written in Rust+ratatui",
+    "url": "https://gitlab.com/snipedbywifi/trawminal",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -9854,6 +9862,14 @@
     "title": "OASIS - my first proper project",
     "url": "https://dev.to/foureyedlunacy/oasis-my-first-proper-project-4on1",
     "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 89
+  },
+  {
+    "id": "hn:50968984",
+    "title": "Show HN: BlueSki – an open-source macOS desktop assistant",
+    "url": "https://github.com/gvbytes/BlueSki",
+    "source": "hn_show",
     "firstPeak": "2026-12-19",
     "momentum": 89
   },
@@ -11900,6 +11916,15 @@
     "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
     "url": "https://news.ycombinator.com/item?id=50968353",
     "source": "hn_front",
+    "firstPeak": "2026-12-19",
+    "momentum": 88,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50967906",
+    "title": "Show HN: Pebblestone – Your DB, displayed in sheets, managed via API and MCP",
+    "url": "https://pebblestonecms.com",
+    "source": "hn_show",
     "firstPeak": "2026-12-19",
     "momentum": 88,
     "lastPeak": "2026-12-19"
@@ -14755,15 +14780,6 @@
     "source": "hn_show",
     "firstPeak": "2026-12-19",
     "momentum": 86
-  },
-  {
-    "id": "hn:50967906",
-    "title": "Show HN: Pebblestone – Your DB, displayed in sheets, managed via API and MCP",
-    "url": "https://pebblestonecms.com",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 86,
-    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50967741",
