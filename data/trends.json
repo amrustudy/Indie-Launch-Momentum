@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:13:22.190Z",
+  "generatedAt": "2026-12-19T06:23:25.010Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 31352,
-      "forks": 5438,
+      "stars": 31375,
+      "forks": 5442,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 7365.2,
+      "starsPerDay": 7358.5,
       "trendScore": 97.3,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -55,11 +55,11 @@
         "ios",
         "ios-on-android"
       ],
-      "stars": 16442,
+      "stars": 16450,
       "forks": 1873,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1691.1,
+      "starsPerDay": 1690.7,
       "trendScore": 92.3,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -77,11 +77,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 11999,
-      "forks": 676,
+      "stars": 12098,
+      "forks": 683,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 7376.2,
+      "starsPerDay": 7405.3,
       "trendScore": 91.4,
       "scoreParts": {
         "velocity": 100,
@@ -108,11 +108,11 @@
         "rust",
         "step"
       ],
-      "stars": 32489,
-      "forks": 2475,
+      "stars": 32494,
+      "forks": 2476,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1968.7,
+      "starsPerDay": 1968.1,
       "trendScore": 90.7,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -130,11 +130,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 14211,
-      "forks": 1686,
+      "stars": 14216,
+      "forks": 1687,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1148.3,
+      "starsPerDay": 1148.1,
       "trendScore": 86.8,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -166,11 +166,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 7992,
+      "stars": 7993,
       "forks": 852,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 932,
+      "starsPerDay": 931.4,
       "trendScore": 81.1,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -209,11 +209,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 5813,
+      "stars": 5817,
       "forks": 814,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 1343.6,
+      "starsPerDay": 1342.3,
       "trendScore": 79.4,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -245,11 +245,11 @@
         "webrtc",
         "windows"
       ],
-      "stars": 11266,
+      "stars": 11270,
       "forks": 971,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 671.5,
+      "starsPerDay": 671.4,
       "trendScore": 77.4,
       "scoreParts": {
         "velocity": 79.59183673469387,
@@ -282,7 +282,7 @@
       "forks": 810,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 645.4,
+      "starsPerDay": 645,
       "trendScore": 74.2,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -300,11 +300,11 @@
       "url": "https://github.com/rokartur/rscode",
       "language": "Rust",
       "topics": [],
-      "stars": 13531,
+      "stars": 13536,
       "forks": 800,
       "createdAt": "2026-11-25T10:08:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 567.6,
+      "starsPerDay": 567.7,
       "trendScore": 71.3,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -786,6 +786,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-19T06:13:22.190Z",
+  "githubFetchedAt": "2026-12-19T06:23:25.010Z",
   "huggingfaceFetchedAt": "2026-12-19T06:13:22.190Z"
 }
