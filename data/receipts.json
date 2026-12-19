@@ -7508,7 +7508,8 @@
     "url": "https://www.producthunt.com/r/QADWXFCJM46P3J?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-19",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50822944",
@@ -9371,6 +9372,15 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-19",
     "momentum": 89
+  },
+  {
+    "id": "hn:50963882",
+    "title": "Show HN: Ottu – a Mac clipboard manager that redacts secrets pasted into AI apps",
+    "url": "https://aruvisoft.in/ottu",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 89,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50825833",
@@ -11362,7 +11372,8 @@
     "url": "https://www.producthunt.com/r/RA7L5PIWUHNREN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-19",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50825398",
@@ -14017,15 +14028,6 @@
     "lastPeak": "2026-12-19"
   },
   {
-    "id": "hn:50963882",
-    "title": "Show HN: Ottu – a Mac clipboard manager that redacts secrets pasted into AI apps",
-    "url": "https://aruvisoft.in/ottu",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 86,
-    "lastPeak": "2026-12-19"
-  },
-  {
     "id": "hn:50963817",
     "title": "Show HN: Total Submission – macOS app for funding applications and creative jobs",
     "url": "https://github.com/dbspin/total-submission",
@@ -14067,7 +14069,8 @@
     "url": "https://www.producthunt.com/r/VNQ5F6XRC6JZBW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-19",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50831767",
