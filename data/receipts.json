@@ -7528,6 +7528,15 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "hn:50962809",
+    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+    "url": "https://news.ycombinator.com/item?id=50962809",
+    "source": "hn_front",
+    "firstPeak": "2026-12-19",
+    "momentum": 90,
+    "lastPeak": "2026-12-19"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -9368,15 +9377,6 @@
     "title": "Show HN: Waxos",
     "url": "https://serprex.github.io/waxos/",
     "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 89,
-    "lastPeak": "2026-12-19"
-  },
-  {
-    "id": "hn:50962809",
-    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-    "url": "https://news.ycombinator.com/item?id=50962809",
-    "source": "hn_front",
     "firstPeak": "2026-12-19",
     "momentum": 89,
     "lastPeak": "2026-12-19"
@@ -11386,6 +11386,15 @@
     "id": "ph:1365425",
     "title": "Agentrail — Analytics, Evals & Gateway for AI Agent Users",
     "url": "https://www.producthunt.com/r/RA7L5PIWUHNREN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-19",
+    "momentum": 88,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "ph:1363885",
+    "title": "polystatus.dev — A free status page for your site in seconds",
+    "url": "https://www.producthunt.com/r/VNQ5F6XRC6JZBW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-19",
     "momentum": 88,
@@ -14080,15 +14089,6 @@
     "lastPeak": "2026-12-19"
   },
   {
-    "id": "ph:1363885",
-    "title": "polystatus.dev — A free status page for your site in seconds",
-    "url": "https://www.producthunt.com/r/VNQ5F6XRC6JZBW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
-    "source": "ph_posts",
-    "firstPeak": "2026-12-19",
-    "momentum": 86,
-    "lastPeak": "2026-12-19"
-  },
-  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -14986,5 +14986,45 @@
     "firstPeak": "2026-12-18",
     "momentum": 85,
     "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "hn:50964416",
+    "title": "Show HN: A live map of what your agents are doing",
+    "url": "https://github.com/ktataa/patchbay",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50964350",
+    "title": "Show HN: Video-CI-gates – Deterministic QA gates for AI and procedural video",
+    "url": "https://github.com/anbulang/video-ci-gates",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50964322",
+    "title": "Show HN: Demoepos – Procedurally generated story, sourced democratically",
+    "url": "https://www.demoepos.online/welcome",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50964253",
+    "title": "Show HN: Sentinel – OSS Authorization Platform for Microservices and AI Agents",
+    "url": "https://narioinc.github.io/sentinel-v2/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50964224",
+    "title": "Show HN: Fate Radio, a browser radio with 12 skins, world FM, and ambient synth",
+    "url": "https://fateradio.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 85
   }
 ]
