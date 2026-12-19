@@ -7478,6 +7478,39 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "hn:50964088",
+    "title": "Show HN: Qtools – pq for processes, dq for disk usage",
+    "url": "https://qtools.sh/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 90,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "devto:5311757",
+    "title": "Callirra vs Kie.ai — ten seconds of PixVerse V7 for about $0.14 at 720p with double credits",
+    "url": "https://dev.to/chet103cc/callirra-vs-kieai-ten-seconds-of-pixverse-v7-for-about-014-at-720p-with-double-credits-2n0c",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5311744",
+    "title": "Port a FLUX.2 Pro poster request between OpenRouter and Callirra for a $0.30 proof run",
+    "url": "https://dev.to/chet103cc/port-a-flux2-pro-poster-request-between-openrouter-and-callirra-for-a-030-proof-run-53o5",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 90
+  },
+  {
+    "id": "ph:1348128",
+    "title": "Helix GTM — Each GTM task as an AI tool",
+    "url": "https://www.producthunt.com/r/QADWXFCJM46P3J?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-19",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -9321,6 +9354,23 @@
     "firstPeak": "2026-12-19",
     "momentum": 89,
     "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50962809",
+    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+    "url": "https://news.ycombinator.com/item?id=50962809",
+    "source": "hn_front",
+    "firstPeak": "2026-12-19",
+    "momentum": 89,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "devto:5311740",
+    "title": "Callirra vs fal for Seedance 2.0 US pricing at 720p",
+    "url": "https://dev.to/chet103cc/callirra-vs-fal-for-seedance-20-us-pricing-at-720p-2ia0",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -11299,6 +11349,22 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "devto:5311689",
+    "title": "CPM - A Cargo Like Build Tool For C",
+    "url": "https://dev.to/csm18/cpm-a-cargo-like-build-tool-for-c-7ml",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 88
+  },
+  {
+    "id": "ph:1365425",
+    "title": "Agentrail — Analytics, Evals & Gateway for AI Agent Users",
+    "url": "https://www.producthunt.com/r/RA7L5PIWUHNREN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-19",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -12211,13 +12277,12 @@
     "lastPeak": "2026-12-19"
   },
   {
-    "id": "hn:50962809",
-    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-    "url": "https://news.ycombinator.com/item?id=50962809",
-    "source": "hn_front",
+    "id": "devto:5296594",
+    "title": "Will 1 GB of Mobile Data Last a Week in Japan?",
+    "url": "https://dev.to/alexar76/will-1-gb-of-mobile-data-last-a-week-in-japan-1klk",
+    "source": "devto_launches",
     "firstPeak": "2026-12-19",
-    "momentum": 87,
-    "lastPeak": "2026-12-19"
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -13993,13 +14058,14 @@
     "url": "https://sanshead.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-19"
   },
   {
-    "id": "hn:50964088",
-    "title": "Show HN: Qtools – pq for processes, dq for disk usage",
-    "url": "https://qtools.sh/",
-    "source": "hn_show",
+    "id": "ph:1363885",
+    "title": "polystatus.dev — A free status page for your site in seconds",
+    "url": "https://www.producthunt.com/r/VNQ5F6XRC6JZBW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
     "firstPeak": "2026-12-19",
     "momentum": 86
   },
