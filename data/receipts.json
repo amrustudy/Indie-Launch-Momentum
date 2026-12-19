@@ -14862,6 +14862,30 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "hn:50970087",
+    "title": "Show HN: Claude Code Chess Tutor",
+    "url": "https://github.com/atomic14/chess-tutor",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50969807",
+    "title": "Show HN: Sideband FM - RSS alternative with signatures and public edit history",
+    "url": "https://github.com/skorotkiewicz/sideband-fm",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50969692",
+    "title": "Show HN: Fursoy – 64-Bit OoO RISC-V CPU Booting Alpine Linux on AWS F2 FPGA",
+    "url": "https://fursoy.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -15819,5 +15843,13 @@
     "firstPeak": "2026-12-19",
     "momentum": 85,
     "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50969600",
+    "title": "Show HN: VeriLine – SoC Approval and LLM gateway attestation for AI code",
+    "url": "https://veriline.org",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 85
   }
 ]
