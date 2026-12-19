@@ -7250,6 +7250,15 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "hn:50961524",
+    "title": "Show HN: Flute Player, Editor and Studio",
+    "url": "https://flutestudio.priyavkaneria.com/?song=1",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 90,
+    "lastPeak": "2026-12-19"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -11884,6 +11893,15 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "hn:50961509",
+    "title": "Show HN: InstaNamez – Instagram Username Generator",
+    "url": "https://instanamez.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 87,
+    "lastPeak": "2026-12-19"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -13578,22 +13596,6 @@
     "firstPeak": "2026-12-18",
     "momentum": 86,
     "lastPeak": "2026-12-19"
-  },
-  {
-    "id": "hn:50961524",
-    "title": "Show HN: Flute Player, Editor and Studio",
-    "url": "https://flutestudio.priyavkaneria.com/?song=1",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 86
-  },
-  {
-    "id": "hn:50961509",
-    "title": "Show HN: InstaNamez – Instagram Username Generator",
-    "url": "https://instanamez.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 86
   },
   {
     "id": "hn:50831767",
