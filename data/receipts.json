@@ -4005,6 +4005,15 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "hn:50970312",
+    "title": "Show HN: Hyper-Palace 4D – Real-time 4D walkthrough in one HTML file",
+    "url": "https://github.com/jeboldman-rgb/hyper-palace-4d",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 91,
+    "lastPeak": "2026-12-19"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -13059,15 +13068,6 @@
     "lastPeak": "2026-12-19"
   },
   {
-    "id": "hn:50970312",
-    "title": "Show HN: Hyper-Palace 4D – Real-time 4D walkthrough in one HTML file",
-    "url": "https://github.com/jeboldman-rgb/hyper-palace-4d",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 87,
-    "lastPeak": "2026-12-19"
-  },
-  {
     "id": "hn:50970307",
     "title": "Show HN: Addrbench, a Geocoder Benchmark",
     "url": "https://github.com/andyfowler/addrbench",
@@ -14949,6 +14949,33 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "hn:50970462",
+    "title": "Show HN: Overhead, AR Flight Spotting for iOS",
+    "url": "https://overhead.cloud/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 86,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50970455",
+    "title": "Show HN: PII Detector – MIT-licensed model for redacting personal data",
+    "url": "https://github.com/arsentev-ai/piiranha-alternative-detect-personal-information",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 86,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50970431",
+    "title": "Show HN: GeoFC – Daily map-based trivia for 42 football clubs",
+    "url": "https://www.playgeofc.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 86,
+    "lastPeak": "2026-12-19"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -15902,30 +15929,6 @@
     "id": "hn:50969600",
     "title": "Show HN: VeriLine – SoC Approval and LLM gateway attestation for AI code",
     "url": "https://veriline.org",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50970462",
-    "title": "Show HN: Overhead, AR Flight Spotting for iOS",
-    "url": "https://overhead.cloud/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50970455",
-    "title": "Show HN: PII Detector – MIT-licensed model for redacting personal data",
-    "url": "https://github.com/arsentev-ai/piiranha-alternative-detect-personal-information",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50970431",
-    "title": "Show HN: GeoFC – Daily map-based trivia for 42 football clubs",
-    "url": "https://www.playgeofc.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
     "momentum": 85
