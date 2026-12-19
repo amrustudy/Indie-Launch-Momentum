@@ -3828,6 +3828,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5247522",
+    "title": "Your Offensive AI Agent Is Easily Distracted, and That's the Best Defense We've Got",
+    "url": "https://dev.to/coridev/your-offensive-ai-agent-is-easily-distracted-and-thats-the-best-defense-weve-got-2n9j",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -7652,6 +7660,14 @@
     "firstPeak": "2026-12-19",
     "momentum": 90,
     "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50965387",
+    "title": "Show HN: Eyro.ai – Open Robotics and Physics-AI Data Index",
+    "url": "https://github.com/samarkandiy/eyro.ai",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
