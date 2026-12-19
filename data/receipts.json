@@ -2883,7 +2883,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-17",
     "momentum": 91,
-    "lastPeak": "2026-12-18"
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "devto:5291964",
@@ -9034,6 +9034,15 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "hn:50959944",
+    "title": "Show HN: Agentsplit.net – open-source agent-native Splitwise alternative",
+    "url": "https://agentsplit.net",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 89,
+    "lastPeak": "2026-12-19"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -10938,9 +10947,9 @@
     "lastPeak": "2026-12-19"
   },
   {
-    "id": "hn:50959944",
-    "title": "Show HN: Agentsplit.net – open-source agent-native Splitwise alternative",
-    "url": "https://agentsplit.net",
+    "id": "hn:50960138",
+    "title": "Show HN: Elsewhere – an online city for solo founders",
+    "url": "https://elsewhere.builders/",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
     "momentum": 88,
@@ -11785,14 +11794,6 @@
     "firstPeak": "2026-12-19",
     "momentum": 87,
     "lastPeak": "2026-12-19"
-  },
-  {
-    "id": "hn:50960138",
-    "title": "Show HN: Elsewhere – an online city for solo founders",
-    "url": "https://elsewhere.builders/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
