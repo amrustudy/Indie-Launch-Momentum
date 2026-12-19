@@ -7667,6 +7667,23 @@
     "url": "https://github.com/samarkandiy/eyro.ai",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
+    "momentum": 90,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "devto:5312788",
+    "title": "7 Website Design Checks That Turn Visitors Into Enquiries",
+    "url": "https://dev.to/hopeoria/7-website-design-checks-that-turn-visitors-into-enquiries-2b2d",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5312777",
+    "title": "Five places AI saves a small business time first",
+    "url": "https://dev.to/manthanbhatt/five-places-ai-saves-a-small-business-time-first-4070",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
     "momentum": 90
   },
   {
