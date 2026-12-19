@@ -7419,6 +7419,22 @@
     "momentum": 90
   },
   {
+    "id": "devto:5292661",
+    "title": "Semantic Kernel vs Microsoft Agent Framework: A C# Migration Test",
+    "url": "https://dev.to/najeebullah/semantic-kernel-vs-microsoft-agent-framework-a-c-migration-test-1p2l",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5311369",
+    "title": "[Boost]",
+    "url": "https://dev.to/raja_rajak/-25m",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -13898,7 +13914,8 @@
     "url": "https://github.com/Jacopo888/italian-draughts-proof",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50831767",
@@ -14798,5 +14815,29 @@
     "firstPeak": "2026-12-18",
     "momentum": 85,
     "lastPeak": "2026-12-18"
+  },
+  {
+    "id": "hn:50963882",
+    "title": "Show HN: Ottu – a Mac clipboard manager that redacts secrets pasted into AI apps",
+    "url": "https://aruvisoft.in/ottu",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50963817",
+    "title": "Show HN: Total Submission – macOS app for funding applications and creative jobs",
+    "url": "https://github.com/dbspin/total-submission",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50963805",
+    "title": "Show HN: Idle Tidy – Hide or quit idle macOS apps without permissions",
+    "url": "https://www.cottonanddickens.com/idletidy/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 85
   }
 ]
