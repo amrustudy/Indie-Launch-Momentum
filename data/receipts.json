@@ -3979,6 +3979,15 @@
     "momentum": 91
   },
   {
+    "id": "devto:5314486",
+    "title": "JSX That Speaks Your Language",
+    "url": "https://dev.to/resti_guay/jsx-that-speaks-your-language-5c6e",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 91,
+    "lastPeak": "2026-12-19"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -7958,14 +7967,6 @@
     "lastPeak": "2026-12-19"
   },
   {
-    "id": "devto:5314486",
-    "title": "JSX That Speaks Your Language",
-    "url": "https://dev.to/resti_guay/jsx-that-speaks-your-language-5c6e",
-    "source": "devto_launches",
-    "firstPeak": "2026-12-19",
-    "momentum": 90
-  },
-  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -9907,6 +9908,14 @@
     "firstPeak": "2026-12-19",
     "momentum": 89,
     "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50969626",
+    "title": "Show HN: GS-Base – high-performance data management tool with minimal footprint",
+    "url": "https://citadel5.com/gs-base.html",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -15784,5 +15793,13 @@
     "firstPeak": "2026-12-19",
     "momentum": 85,
     "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50968602",
+    "title": "It's Time to Declaude",
+    "url": "https://twitter.com/ylecun/status/2134295429923676256",
+    "source": "hn_front",
+    "firstPeak": "2026-12-19",
+    "momentum": 85
   }
 ]
