@@ -3836,6 +3836,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5313003",
+    "title": "Java Coding Practice: 4 Real-World Problems Using ArrayList, HashSet, HashMap & Nested Loops",
+    "url": "https://dev.to/narasimma/java-coding-practice-4-real-world-problems-using-arraylist-hashset-hashmap-nested-loops-l8h",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -9598,6 +9606,22 @@
     "momentum": 89
   },
   {
+    "id": "devto:5312958",
+    "title": "Why I Separated Agent Memory from Conversation History",
+    "url": "https://dev.to/sri_lalita_bhuvaneswari_devara/why-i-separated-agent-memory-from-conversation-history-178a",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5312956",
+    "title": "NoteVault — Chaining Four Web Bugs from Guest to RCE",
+    "url": "https://dev.to/etozryx/notevault-chaining-four-web-bugs-from-guest-to-rce-4bk8",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -11613,6 +11637,15 @@
     "title": "Show HN: Run awslabs/codekb locally without an AWS account",
     "url": "https://github.com/AugustusW/codekb-local-bridge",
     "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 88,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50965083",
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "source": "hn_front",
     "firstPeak": "2026-12-19",
     "momentum": 88,
     "lastPeak": "2026-12-19"
@@ -15313,14 +15346,6 @@
     "title": "Show HN: Browser-only dev tools, each with a guide to the spec it follows",
     "url": "https://www.mysmartcalcs.com/en/categories/developer",
     "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50965083",
-    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-    "url": "https://twitter.com/mark_k/status/2134189805395120497",
-    "source": "hn_front",
     "firstPeak": "2026-12-19",
     "momentum": 85
   }
