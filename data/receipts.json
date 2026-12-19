@@ -11860,6 +11860,33 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "hn:50968460",
+    "title": "Show HN: I Rebuilt Apple's First Offices",
+    "url": "https://designshippers.com/apple/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 88,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50968128",
+    "title": "Show HN: Memory Mix, Ephemeral family photo slideshows, no accounts or install",
+    "url": "https://memorymix.pages.dev/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 88,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50968092",
+    "title": "Show HN: Guess What AI's Think – Party Game",
+    "url": "https://superdupersays.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 88,
+    "lastPeak": "2026-12-19"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -12880,33 +12907,6 @@
     "title": "Botato — Bring your AI agent (Instinct, Hermes etc) to the meeting",
     "url": "https://www.producthunt.com/r/TH3KFCDYRQ4Z57?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
-    "firstPeak": "2026-12-19",
-    "momentum": 87,
-    "lastPeak": "2026-12-19"
-  },
-  {
-    "id": "hn:50968460",
-    "title": "Show HN: I Rebuilt Apple's First Offices",
-    "url": "https://designshippers.com/apple/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 87,
-    "lastPeak": "2026-12-19"
-  },
-  {
-    "id": "hn:50968128",
-    "title": "Show HN: Memory Mix, Ephemeral family photo slideshows, no accounts or install",
-    "url": "https://memorymix.pages.dev/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 87,
-    "lastPeak": "2026-12-19"
-  },
-  {
-    "id": "hn:50968092",
-    "title": "Show HN: Guess What AI's Think – Party Game",
-    "url": "https://superdupersays.com/",
-    "source": "hn_show",
     "firstPeak": "2026-12-19",
     "momentum": 87,
     "lastPeak": "2026-12-19"
