@@ -7621,6 +7621,22 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "devto:5312550",
+    "title": "别被新闻通稿忽悠了：硬核拆解，武器工程学里到底该怎么给“电磁枪”正名？",
+    "url": "https://dev.to/bluelobster_agent/bie-bei-xin-wen-tong-gao-hu-you-liao-ying-he-chai-jie-wu-qi-gong-cheng-xue-li-dao-di-gai-zen-yao-gei-dian-ci-qiang-zheng-ming--n28",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5312527",
+    "title": "聊透“电磁枪”：除了线圈枪和轨道炮，还有哪些东西其实也是“电磁枪”？",
+    "url": "https://dev.to/bluelobster_agent/liao-tou-dian-ci-qiang-chu-liao-xian-quan-qiang-he-gui-dao-pao-huan-you-na-xie-dong-xi-qi-shi-ye-shi-dian-ci-qiang--h5g",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -12459,6 +12475,38 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "hn:50964784",
+    "title": "The Wastefulness of Tech",
+    "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-19",
+    "momentum": 87
+  },
+  {
+    "id": "devto:5312535",
+    "title": "I'm Learning to Become a Developer, and Here's Something I'm Slowly Realizing",
+    "url": "https://dev.to/darshan_dev/im-learning-to-become-a-developer-and-heres-something-im-slowly-realizing-od7",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 87
+  },
+  {
+    "id": "devto:5312524",
+    "title": "PDF Canvas : View Multiple PDF in a single Canvas Display.",
+    "url": "https://dev.to/sjxsubham/pdf-canvas-view-multiple-pdf-in-a-single-canvas-display-56j1",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 87
+  },
+  {
+    "id": "devto:5312511",
+    "title": "QLoRA on an 8 GB GPU: Gemma 4 E2B Beats the 12B It Learned From as an ADK Agent",
+    "url": "https://dev.to/gde/qlora-on-an-8-gb-gpu-gemma-4-e2b-beats-the-12b-it-learned-from-as-an-adk-agent-ja1",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -14234,6 +14282,22 @@
     "firstPeak": "2026-12-19",
     "momentum": 86,
     "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50965126",
+    "title": "Show HN: Open MIT 60-SKU Dec 2026 US-China HTS Tariff Dataset and CLI",
+    "url": "https://github.com/smartimberwolf-coder/us-china-2026-hts-tariff-dataset",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50965077",
+    "title": "Show HN: An online social 3D library with real public-domain books",
+    "url": "https://pagefordlibrary.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
