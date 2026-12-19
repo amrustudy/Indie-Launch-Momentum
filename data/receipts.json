@@ -3804,6 +3804,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5312205",
+    "title": "Your AI Agent Won't Run? Check These Four Layers",
+    "url": "https://dev.to/any_diy/your-ai-agent-wont-run-check-these-four-layers-31ga",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -11417,6 +11425,49 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "hn:50964416",
+    "title": "Show HN: A live map of what your agents are doing",
+    "url": "https://github.com/ktataa/patchbay",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 88,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50964350",
+    "title": "Show HN: Video-CI-gates – Deterministic QA gates for AI and procedural video",
+    "url": "https://github.com/anbulang/video-ci-gates",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 88,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50964481",
+    "title": "Show HN: TillGrid – Your Square Sales and Orders in Google Sheets",
+    "url": "https://tillgrid.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 88,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50964715",
+    "title": "Show HN: 3D model viewer that runs in the terminal",
+    "url": "https://github.com/Murat65536/dcat",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 88
+  },
+  {
+    "id": "gh:bndrwe/bob",
+    "title": "Bndrwe/bob — A 3D modeling, lighting and path-tracing engine for AI agents, in one 1.03 MB file. Up to 220x faster than Blender.",
+    "url": "https://github.com/Bndrwe/bob",
+    "source": "github_new",
+    "firstPeak": "2026-12-19",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -12337,36 +12388,9 @@
     "momentum": 87
   },
   {
-    "id": "hn:50964416",
-    "title": "Show HN: A live map of what your agents are doing",
-    "url": "https://github.com/ktataa/patchbay",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 87,
-    "lastPeak": "2026-12-19"
-  },
-  {
-    "id": "hn:50964350",
-    "title": "Show HN: Video-CI-gates – Deterministic QA gates for AI and procedural video",
-    "url": "https://github.com/anbulang/video-ci-gates",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 87,
-    "lastPeak": "2026-12-19"
-  },
-  {
     "id": "hn:50964322",
     "title": "Show HN: Demoepos – Procedurally generated story, sourced democratically",
     "url": "https://www.demoepos.online/welcome",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 87,
-    "lastPeak": "2026-12-19"
-  },
-  {
-    "id": "hn:50964481",
-    "title": "Show HN: TillGrid – Your Square Sales and Orders in Google Sheets",
-    "url": "https://tillgrid.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
     "momentum": 87,
