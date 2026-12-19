@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:14:51.764Z",
+  "generatedAt": "2026-12-19T16:24:54.127Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 32950,
-      "forks": 5644,
+      "stars": 32977,
+      "forks": 5646,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 7048.9,
+      "starsPerDay": 7044.2,
       "trendScore": 98,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -51,11 +51,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 18160,
-      "forks": 1176,
+      "stars": 18225,
+      "forks": 1181,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 8882.7,
+      "starsPerDay": 8884.2,
       "trendScore": 96,
       "scoreParts": {
         "velocity": 100,
@@ -77,11 +77,11 @@
         "ios",
         "ios-on-android"
       ],
-      "stars": 16878,
-      "forks": 1922,
+      "stars": 16888,
+      "forks": 1923,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1664.5,
+      "starsPerDay": 1664.3,
       "trendScore": 90.9,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -108,11 +108,11 @@
         "rust",
         "step"
       ],
-      "stars": 32904,
+      "stars": 32911,
       "forks": 2510,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1944.6,
+      "starsPerDay": 1944.2,
       "trendScore": 90.1,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -130,11 +130,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 14645,
+      "stars": 14651,
       "forks": 1743,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1144.8,
+      "starsPerDay": 1144.6,
       "trendScore": 86.2,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -170,7 +170,7 @@
       "forks": 876,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 901.5,
+      "starsPerDay": 900.8,
       "trendScore": 80,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -209,11 +209,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 6059,
-      "forks": 854,
+      "stars": 6063,
+      "forks": 855,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 1277.1,
+      "starsPerDay": 1276.1,
       "trendScore": 79.1,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -245,7 +245,7 @@
         "webrtc",
         "windows"
       ],
-      "stars": 11578,
+      "stars": 11582,
       "forks": 994,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
@@ -278,11 +278,11 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 8496,
+      "stars": 8497,
       "forks": 816,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 631.2,
+      "starsPerDay": 631,
       "trendScore": 73.1,
       "scoreParts": {
         "velocity": 75.51020408163265,
@@ -300,11 +300,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 4255,
-      "forks": 430,
+      "stars": 4283,
+      "forks": 432,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 1843.8,
+      "starsPerDay": 1850.4,
       "trendScore": 73.1,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -741,6 +741,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-19T16:14:51.764Z",
+  "githubFetchedAt": "2026-12-19T16:24:54.127Z",
   "huggingfaceFetchedAt": "2026-12-19T16:14:51.764Z"
 }
