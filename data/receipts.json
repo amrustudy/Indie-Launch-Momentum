@@ -11857,6 +11857,22 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "hn:50961495",
+    "title": "Show HN: HackWing – an MCP agent that preps you for hackathons",
+    "url": "https://hackwing.domij.info",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 87
+  },
+  {
+    "id": "hn:50961484",
+    "title": "Show HN: Made the Front – a badge for stories that reached the HN front page",
+    "url": "https://madethefront.com/hn",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -13551,6 +13567,14 @@
     "firstPeak": "2026-12-18",
     "momentum": 86,
     "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50960304",
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "source": "hn_front",
+    "firstPeak": "2026-12-19",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
