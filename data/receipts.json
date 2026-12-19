@@ -131,7 +131,8 @@
     "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
     "source": "github_new",
     "firstPeak": "2026-12-19",
-    "momentum": 95
+    "momentum": 95,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "gh:larpcity/larp",
@@ -3750,6 +3751,14 @@
     "id": "devto:5290446",
     "title": "🐍 ReptClip Users & Contributors, This Org Is Yours. Welcome!",
     "url": "https://dev.to/reptclip/reptclip-users-contributors-this-org-is-yours-welcome-5464",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5294834",
+    "title": "Red light, green light but it's a statue heist :)",
+    "url": "https://dev.to/daniel_ng/red-light-green-light-but-its-a-statue-heist--31e8",
     "source": "devto_launches",
     "firstPeak": "2026-12-19",
     "momentum": 91
@@ -7397,6 +7406,14 @@
     "id": "devto:5310797",
     "title": "DTA Tech: Video tutorials and step-by-step guides on AI tools and web development, made for beginners and experts.",
     "url": "https://dev.to/devtomagency/dta-tech-video-tutorials-and-step-by-step-guides-on-ai-tools-and-web-development-made-for-2k51",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5311246",
+    "title": "MEAAT v1.0 — books where every number traces back to where it came from",
+    "url": "https://dev.to/peacebinflow/meaat-v10-books-where-every-number-traces-back-to-where-it-came-from-4aj3",
     "source": "devto_launches",
     "firstPeak": "2026-12-19",
     "momentum": 90
@@ -13870,6 +13887,15 @@
     "id": "hn:50963623",
     "title": "Show HN: The Open Source Alternative for Open AI Skydive Powered by Cua Driver",
     "url": "https://github.com/elreco/opendive",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 86,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50963730",
+    "title": "Show HN: Proof certificates for a weak solution of Italian draughts (draw)",
+    "url": "https://github.com/Jacopo888/italian-draughts-proof",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
     "momentum": 86
