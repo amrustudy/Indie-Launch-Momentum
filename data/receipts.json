@@ -7984,6 +7984,22 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "devto:5314799",
+    "title": "Middleware in aiogram 3: order, data and common jobs",
+    "url": "https://dev.to/mamalubitlal/middleware-in-aiogram-3-order-data-and-common-jobs-4n39",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5314785",
+    "title": "Our AI Agent Returned HTTP 200 OK While Failing 100% of Its Work: What Sentry Agent Tracing Found",
+    "url": "https://dev.to/truth_crab/our-ai-agent-returned-http-200-ok-while-failing-100-of-its-work-what-sentry-agent-tracing-found-42ob",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -14867,7 +14883,8 @@
     "url": "https://github.com/atomic14/chess-tutor",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50969807",
@@ -14875,12 +14892,38 @@
     "url": "https://github.com/skorotkiewicz/sideband-fm",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50969692",
     "title": "Show HN: Fursoy – 64-Bit OoO RISC-V CPU Booting Alpine Linux on AWS F2 FPGA",
     "url": "https://fursoy.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50968901",
+    "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+    "url": "https://news.ycombinator.com/item?id=50968901",
+    "source": "hn_front",
+    "firstPeak": "2026-12-19",
+    "momentum": 86,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50970312",
+    "title": "Show HN: Hyper-Palace 4D – Real-time 4D walkthrough in one HTML file",
+    "url": "https://github.com/jeboldman-rgb/hyper-palace-4d",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50970307",
+    "title": "Show HN: Addrbench, a Geocoder Benchmark",
+    "url": "https://github.com/andyfowler/addrbench",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
     "momentum": 86
@@ -15834,15 +15877,6 @@
     "source": "hn_front",
     "firstPeak": "2026-12-19",
     "momentum": 85
-  },
-  {
-    "id": "hn:50968901",
-    "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-    "url": "https://news.ycombinator.com/item?id=50968901",
-    "source": "hn_front",
-    "firstPeak": "2026-12-19",
-    "momentum": 85,
-    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50969600",
