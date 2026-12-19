@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:24:17.535Z",
+  "generatedAt": "2026-12-19T12:34:19.140Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 32311,
-      "forks": 5563,
+      "stars": 32343,
+      "forks": 5565,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 7157.3,
+      "starsPerDay": 7153.4,
       "trendScore": 97.3,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -51,11 +51,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 15815,
-      "forks": 964,
+      "stars": 15916,
+      "forks": 971,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 8393,
+      "starsPerDay": 8415.5,
       "trendScore": 94.8,
       "scoreParts": {
         "velocity": 100,
@@ -77,11 +77,11 @@
         "ios",
         "ios-on-android"
       ],
-      "stars": 16702,
+      "stars": 16707,
       "forks": 1900,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1673.5,
+      "starsPerDay": 1672.9,
       "trendScore": 91.5,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -108,11 +108,11 @@
         "rust",
         "step"
       ],
-      "stars": 32735,
-      "forks": 2495,
+      "stars": 32745,
+      "forks": 2496,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1953.1,
+      "starsPerDay": 1952.9,
       "trendScore": 90.7,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -130,11 +130,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 14452,
-      "forks": 1718,
+      "stars": 14461,
+      "forks": 1719,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1144,
+      "starsPerDay": 1144.1,
       "trendScore": 86.2,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -166,11 +166,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 8056,
+      "stars": 8057,
       "forks": 865,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 912.1,
+      "starsPerDay": 911.5,
       "trendScore": 80.8,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -209,11 +209,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 5962,
+      "stars": 5964,
       "forks": 834,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 1300.6,
+      "starsPerDay": 1299,
       "trendScore": 79.1,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -245,11 +245,11 @@
         "webrtc",
         "windows"
       ],
-      "stars": 11446,
+      "stars": 11452,
       "forks": 985,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 671.9,
+      "starsPerDay": 672,
       "trendScore": 77.4,
       "scoreParts": {
         "velocity": 79.59183673469387,
@@ -278,11 +278,11 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 8471,
+      "stars": 8472,
       "forks": 814,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 636.9,
+      "starsPerDay": 636.7,
       "trendScore": 73.1,
       "scoreParts": {
         "velocity": 75.51020408163265,
@@ -300,7 +300,7 @@
       "url": "https://github.com/rokartur/rscode",
       "language": "Rust",
       "topics": [],
-      "stars": 13627,
+      "stars": 13632,
       "forks": 803,
       "createdAt": "2026-11-25T10:08:13Z",
       "newAccountFlag": null,
@@ -786,6 +786,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-19T12:24:17.535Z",
+  "githubFetchedAt": "2026-12-19T12:34:19.140Z",
   "huggingfaceFetchedAt": "2026-12-19T12:14:16.504Z"
 }
