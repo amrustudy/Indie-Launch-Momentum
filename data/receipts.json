@@ -3796,6 +3796,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5312115",
+    "title": "Developers on DEV.to Poked 5 Holes in My AI Coding Agent Guardrail. Here Is What We Fixed in v1.4.3.",
+    "url": "https://dev.to/aaryanrwt/developers-on-devto-poked-5-holes-in-my-ai-coding-agent-guardrail-here-is-what-we-fixed-in-v143-4pd0",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -7540,6 +7548,15 @@
     "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
     "url": "https://news.ycombinator.com/item?id=50962809",
     "source": "hn_front",
+    "firstPeak": "2026-12-19",
+    "momentum": 90,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "ph:1363885",
+    "title": "polystatus.dev — A free status page for your site in seconds",
+    "url": "https://www.producthunt.com/r/VNQ5F6XRC6JZBW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
     "firstPeak": "2026-12-19",
     "momentum": 90,
     "lastPeak": "2026-12-19"
@@ -11400,15 +11417,6 @@
     "lastPeak": "2026-12-19"
   },
   {
-    "id": "ph:1363885",
-    "title": "polystatus.dev — A free status page for your site in seconds",
-    "url": "https://www.producthunt.com/r/VNQ5F6XRC6JZBW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
-    "source": "ph_posts",
-    "firstPeak": "2026-12-19",
-    "momentum": 88,
-    "lastPeak": "2026-12-19"
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -15001,7 +15009,8 @@
     "url": "https://github.com/ktataa/patchbay",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50964350",
@@ -15009,7 +15018,8 @@
     "url": "https://github.com/anbulang/video-ci-gates",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50964322",
@@ -15017,7 +15027,8 @@
     "url": "https://www.demoepos.online/welcome",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50964253",
@@ -15025,12 +15036,22 @@
     "url": "https://narioinc.github.io/sentinel-v2/",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50964224",
     "title": "Show HN: Fate Radio, a browser radio with 12 skins, world FM, and ambient synth",
     "url": "https://fateradio.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 85,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50964481",
+    "title": "Show HN: TillGrid – Your Square Sales and Orders in Google Sheets",
+    "url": "https://tillgrid.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
     "momentum": 85
