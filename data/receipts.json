@@ -9541,6 +9541,30 @@
     "momentum": 89
   },
   {
+    "id": "devto:5312616",
+    "title": "My Time Zone Table Ends in 2016; Nine Bytes Carry the Rest",
+    "url": "https://dev.to/merbayerp/my-time-zone-table-ends-in-2016-nine-bytes-carry-the-rest-4afm",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5312615",
+    "title": "You Deleted Your API Key From Git. It's Still There.",
+    "url": "https://dev.to/ruby_dahal/you-deleted-your-api-key-from-git-its-still-there-7a4",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5312608",
+    "title": "release paralysis",
+    "url": "https://dev.to/shrouwoods/release-paralysis-181a",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -15238,6 +15262,23 @@
     "id": "hn:50965197",
     "title": "Show HN: Kando boards – project board you own (local-first, AGPL self-host free)",
     "url": "https://kando.here",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 85,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50965303",
+    "title": "Show HN: Helps you see where when and how your team scores goals -soccer",
+    "url": "https://match-lens.netlify.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50965297",
+    "title": "Show HN: Browser-only dev tools, each with a guide to the spec it follows",
+    "url": "https://www.mysmartcalcs.com/en/categories/developer",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
     "momentum": 85
