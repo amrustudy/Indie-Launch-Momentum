@@ -3929,6 +3929,14 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "hn:50968089",
+    "title": "Show HN: Bigboard.games – Turn phones into one game board",
+    "url": "https://bigboard.games/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -7863,6 +7871,15 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "hn:50967659",
+    "title": "Show HN: Pkgpls–coding agents fix missing Linux packages without guessing names",
+    "url": "https://github.com/lucas-gonzales-dev/pkgpls",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 90,
+    "lastPeak": "2026-12-19"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -9779,15 +9796,6 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-19",
     "momentum": 89
-  },
-  {
-    "id": "hn:50967659",
-    "title": "Show HN: Pkgpls–coding agents fix missing Linux packages without guessing names",
-    "url": "https://github.com/lucas-gonzales-dev/pkgpls",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 89,
-    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50825833",
@@ -14667,7 +14675,8 @@
     "url": "https://pebblestonecms.com",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50967741",
@@ -14675,7 +14684,8 @@
     "url": "https://emmanouel.itch.io/bricks-and-dynamite",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50967721",
@@ -14683,7 +14693,8 @@
     "url": "https://notedis.com",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50831767",
@@ -15614,6 +15625,14 @@
     "id": "hn:50965297",
     "title": "Show HN: Browser-only dev tools, each with a guide to the spec it follows",
     "url": "https://www.mysmartcalcs.com/en/categories/developer",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50967440",
+    "title": "Show HN: Clumsy's Tensor, A hackable vendor-neutral heterogeneous tensor library",
+    "url": "https://github.com/Wireless4024/clumsy-tensor",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
     "momentum": 85
