@@ -3861,6 +3861,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:4991435",
+    "title": "My Tamper-Evident Log Wasn't. Release Day Caught It.",
+    "url": "https://dev.to/debashish_ghosal/my-tamper-evident-log-wasnt-release-day-caught-it-109f",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -7732,6 +7740,14 @@
     "id": "devto:5191174",
     "title": "Same MCP server, three config formats: how do you keep Claude Code, Cursor and Gemini CLI in sync?",
     "url": "https://dev.to/izgorodin/same-mcp-server-three-config-formats-how-do-you-keep-claude-code-cursor-and-gemini-cli-in-sync-6o9",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5313183",
+    "title": "Open source version control with anonymity, decentralization, Ollama, and more.",
+    "url": "https://dev.to/akim123/open-source-version-control-with-anonymity-decentralization-ollama-and-more-4ddi",
     "source": "devto_launches",
     "firstPeak": "2026-12-19",
     "momentum": 90
@@ -12687,7 +12703,8 @@
     "url": "https://warpdesk.app/console",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50825217",
@@ -14496,6 +14513,30 @@
     "id": "hn:50965426",
     "title": "Show HN: OAra-Instinct 0.68/1.7B local-first single pass decision model",
     "url": "https://huggingface.co/OAraLabs/OAra-Instinct-1.7B",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50966416",
+    "title": "Show HN: AgentDeck – E2EE Mobile Remote for Claude Code, Codex, and ACP Agents",
+    "url": "https://github.com/mantou132/AgentDeck",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50966398",
+    "title": "Show HN: First Person Tales – a roleplay with LLM app",
+    "url": "https://github.com/ElunGR/first-person-tales",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50966361",
+    "title": "Show HN: Make gift wrap with fluid marbling and AI photo remix, pick it up today",
+    "url": "https://WrapPresents.com",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
     "momentum": 86
