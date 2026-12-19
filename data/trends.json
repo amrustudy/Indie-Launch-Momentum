@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:14:07.569Z",
+  "generatedAt": "2026-12-19T11:24:06.488Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 32138,
-      "forks": 5538,
+      "stars": 32159,
+      "forks": 5540,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 7196.7,
+      "starsPerDay": 7190.2,
       "trendScore": 97.3,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -51,11 +51,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 15116,
-      "forks": 917,
+      "stars": 15207,
+      "forks": 921,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 8235,
+      "starsPerDay": 8253.4,
       "trendScore": 94.8,
       "scoreParts": {
         "velocity": 100,
@@ -77,11 +77,11 @@
         "ios",
         "ios-on-android"
       ],
-      "stars": 16639,
+      "stars": 16648,
       "forks": 1894,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1675.4,
+      "starsPerDay": 1675.1,
       "trendScore": 91.5,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -108,11 +108,11 @@
         "rust",
         "step"
       ],
-      "stars": 32684,
-      "forks": 2490,
+      "stars": 32689,
+      "forks": 2491,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1955.7,
+      "starsPerDay": 1955.2,
       "trendScore": 90.7,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -130,11 +130,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 14394,
-      "forks": 1709,
+      "stars": 14399,
+      "forks": 1711,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1143.8,
+      "starsPerDay": 1143.6,
       "trendScore": 86.2,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -166,11 +166,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 8042,
+      "stars": 8045,
       "forks": 864,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 915.5,
+      "starsPerDay": 915.2,
       "trendScore": 80.8,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -209,11 +209,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 5934,
-      "forks": 830,
+      "stars": 5942,
+      "forks": 832,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 1308.4,
+      "starsPerDay": 1308.1,
       "trendScore": 79.1,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -245,11 +245,11 @@
         "webrtc",
         "windows"
       ],
-      "stars": 11400,
+      "stars": 11403,
       "forks": 981,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 671.1,
+      "starsPerDay": 671,
       "trendScore": 77.4,
       "scoreParts": {
         "velocity": 79.59183673469387,
@@ -278,11 +278,11 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 8460,
+      "stars": 8462,
       "forks": 813,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 638.4,
+      "starsPerDay": 638.3,
       "trendScore": 73.1,
       "scoreParts": {
         "velocity": 75.51020408163265,
@@ -300,7 +300,7 @@
       "url": "https://github.com/rokartur/rscode",
       "language": "Rust",
       "topics": [],
-      "stars": 13615,
+      "stars": 13619,
       "forks": 802,
       "createdAt": "2026-11-25T10:08:13Z",
       "newAccountFlag": null,
@@ -786,6 +786,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-19T11:14:07.569Z",
+  "githubFetchedAt": "2026-12-19T11:24:06.488Z",
   "huggingfaceFetchedAt": "2026-12-19T11:14:07.569Z"
 }
