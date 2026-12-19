@@ -3916,7 +3916,17 @@
     "url": "https://arcglass.io/review/",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "gh:bndrwe/bob",
+    "title": "Bndrwe/bob — A 3D modeling, lighting and path-tracing engine for AI agents, in one 1.03 MB file. Up to 220x faster than Blender.",
+    "url": "https://github.com/Bndrwe/bob",
+    "source": "github_new",
+    "firstPeak": "2026-12-19",
+    "momentum": 91,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50825231",
@@ -7770,15 +7780,6 @@
     "momentum": 90
   },
   {
-    "id": "gh:bndrwe/bob",
-    "title": "Bndrwe/bob — A 3D modeling, lighting and path-tracing engine for AI agents, in one 1.03 MB file. Up to 220x faster than Blender.",
-    "url": "https://github.com/Bndrwe/bob",
-    "source": "github_new",
-    "firstPeak": "2026-12-19",
-    "momentum": 90,
-    "lastPeak": "2026-12-19"
-  },
-  {
     "id": "devto:5313033",
     "title": "The sanity check that catches the bug your tests politely miss",
     "url": "https://dev.to/juniorsir/the-sanity-check-that-catches-the-bug-your-tests-politely-miss-56ko",
@@ -7849,7 +7850,8 @@
     "url": "https://github.com/researchbook-team/ResearchBook",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50822944",
