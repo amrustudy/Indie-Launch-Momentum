@@ -3853,6 +3853,14 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "devto:5313134",
+    "title": "Same Model, Same Prompt, 100% Reliability: Stopping AI Agent Failures at Runtime with FailproofAI",
+    "url": "https://dev.to/sandeep_chakravartty_219e/same-model-same-prompt-100-reliability-stopping-ai-agent-failures-at-runtime-with-failproofai-7jb",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -12643,7 +12651,8 @@
     "url": "https://www.aurumapp.org/payday-calculator",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50965726",
@@ -12651,7 +12660,8 @@
     "url": "https://github.com/float64co/TermEarth",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50965599",
@@ -12659,12 +12669,22 @@
     "url": "https://smartestcountry.org/",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50965540",
     "title": "Show HN: Elephant, donate your disk space to your favorite archive",
     "url": "https://elephant.stavros.io/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 87,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50966172",
+    "title": "Show HN: PlayStation and Xbox remote gaming in the web browser",
+    "url": "https://warpdesk.app/console",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
     "momentum": 87
