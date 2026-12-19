@@ -12337,6 +12337,42 @@
     "momentum": 87
   },
   {
+    "id": "hn:50964416",
+    "title": "Show HN: A live map of what your agents are doing",
+    "url": "https://github.com/ktataa/patchbay",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 87,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50964350",
+    "title": "Show HN: Video-CI-gates – Deterministic QA gates for AI and procedural video",
+    "url": "https://github.com/anbulang/video-ci-gates",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 87,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50964322",
+    "title": "Show HN: Demoepos – Procedurally generated story, sourced democratically",
+    "url": "https://www.demoepos.online/welcome",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 87,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50964481",
+    "title": "Show HN: TillGrid – Your Square Sales and Orders in Google Sheets",
+    "url": "https://tillgrid.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 87,
+    "lastPeak": "2026-12-19"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -14105,6 +14141,15 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "hn:50964253",
+    "title": "Show HN: Sentinel – OSS Authorization Platform for Microservices and AI Agents",
+    "url": "https://narioinc.github.io/sentinel-v2/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 86,
+    "lastPeak": "2026-12-19"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -15004,42 +15049,6 @@
     "lastPeak": "2026-12-18"
   },
   {
-    "id": "hn:50964416",
-    "title": "Show HN: A live map of what your agents are doing",
-    "url": "https://github.com/ktataa/patchbay",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 85,
-    "lastPeak": "2026-12-19"
-  },
-  {
-    "id": "hn:50964350",
-    "title": "Show HN: Video-CI-gates – Deterministic QA gates for AI and procedural video",
-    "url": "https://github.com/anbulang/video-ci-gates",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 85,
-    "lastPeak": "2026-12-19"
-  },
-  {
-    "id": "hn:50964322",
-    "title": "Show HN: Demoepos – Procedurally generated story, sourced democratically",
-    "url": "https://www.demoepos.online/welcome",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 85,
-    "lastPeak": "2026-12-19"
-  },
-  {
-    "id": "hn:50964253",
-    "title": "Show HN: Sentinel – OSS Authorization Platform for Microservices and AI Agents",
-    "url": "https://narioinc.github.io/sentinel-v2/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 85,
-    "lastPeak": "2026-12-19"
-  },
-  {
     "id": "hn:50964224",
     "title": "Show HN: Fate Radio, a browser radio with 12 skins, world FM, and ambient synth",
     "url": "https://fateradio.com",
@@ -15047,13 +15056,5 @@
     "firstPeak": "2026-12-19",
     "momentum": 85,
     "lastPeak": "2026-12-19"
-  },
-  {
-    "id": "hn:50964481",
-    "title": "Show HN: TillGrid – Your Square Sales and Orders in Google Sheets",
-    "url": "https://tillgrid.app/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 85
   }
 ]
