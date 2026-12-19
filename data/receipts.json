@@ -3489,7 +3489,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-18",
     "momentum": 91,
-    "lastPeak": "2026-12-18"
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "devto:5304400",
@@ -3610,7 +3610,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-18",
     "momentum": 91,
-    "lastPeak": "2026-12-18"
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50955089",
@@ -3636,7 +3636,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-18",
     "momentum": 91,
-    "lastPeak": "2026-12-18"
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "devto:5306473",
@@ -3654,7 +3654,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-18",
     "momentum": 91,
-    "lastPeak": "2026-12-18"
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "devto:5306681",
@@ -6918,7 +6918,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-18",
     "momentum": 90,
-    "lastPeak": "2026-12-18"
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "devto:5303093",
@@ -7186,7 +7186,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-18",
     "momentum": 90,
-    "lastPeak": "2026-12-18"
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50958797",
@@ -7195,7 +7195,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-18",
     "momentum": 90,
-    "lastPeak": "2026-12-18"
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50822944",
@@ -10899,7 +10899,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-18",
     "momentum": 88,
-    "lastPeak": "2026-12-18"
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "gh:web-casa/divemakeup",
@@ -10909,6 +10909,14 @@
     "firstPeak": "2026-12-18",
     "momentum": 88,
     "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50958822",
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-19",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
@@ -11722,7 +11730,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-18",
     "momentum": 87,
-    "lastPeak": "2026-12-18"
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50956920",
@@ -11730,6 +11738,23 @@
     "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
     "source": "hn_front",
     "firstPeak": "2026-12-18",
+    "momentum": 87
+  },
+  {
+    "id": "hn:50958775",
+    "title": "Show HN: Contextlift, a zero-LLM SQL trap X-ray and eval tool for agents",
+    "url": "https://github.com/moutasemalakkad/context-lift",
+    "source": "hn_show",
+    "firstPeak": "2026-12-18",
+    "momentum": 87,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50959444",
+    "title": "Show HN: SMTP bounce code decoder (client-side, no signup)",
+    "url": "https://sendaro.email/tools/smtp-bounce-code-decoder",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
     "momentum": 87
   },
   {
@@ -13411,20 +13436,13 @@
     "lastPeak": "2026-12-18"
   },
   {
-    "id": "hn:50958775",
-    "title": "Show HN: Contextlift, a zero-LLM SQL trap X-ray and eval tool for agents",
-    "url": "https://github.com/moutasemalakkad/context-lift",
-    "source": "hn_show",
-    "firstPeak": "2026-12-18",
-    "momentum": 86
-  },
-  {
     "id": "hn:50958682",
     "title": "Show HN: AI Music Self Hosted Studio",
     "url": "https://github.com/citizenadam/kingbalancemusic",
     "source": "hn_show",
     "firstPeak": "2026-12-18",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50958671",
@@ -13432,7 +13450,8 @@
     "url": "https://github.com/Dmytroportianka/local-ai-toolkit",
     "source": "hn_show",
     "firstPeak": "2026-12-18",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50831767",
