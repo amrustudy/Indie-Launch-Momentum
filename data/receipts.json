@@ -126,6 +126,14 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "gh:stefaniaeth2/uncensored-ai-photo-video-generator",
+    "title": "stefaniaeth2/uncensored-ai-photo-video-generator — Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+    "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+    "source": "github_new",
+    "firstPeak": "2026-12-19",
+    "momentum": 95
+  },
+  {
     "id": "gh:larpcity/larp",
     "title": "larpcity/larp — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
     "url": "https://github.com/larpcity/larp",
@@ -3725,6 +3733,23 @@
     "id": "devto:5310987",
     "title": "Building Voxa: A Voice-First AI Personal Assistant & Empathetic Companion",
     "url": "https://dev.to/lakshan2003034/building-voxa-a-voice-first-ai-personal-assistant-empathetic-companion-6ci",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-19",
+    "momentum": 91
+  },
+  {
+    "id": "hn:50963261",
+    "title": "Show HN: Context management and coordination for multiagent systems is solved",
+    "url": "https://github.com/ringlochid/polyact-cli",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 91,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "devto:5290446",
+    "title": "🐍 ReptClip Users & Contributors, This Org Is Yours. Welcome!",
+    "url": "https://dev.to/reptclip/reptclip-users-contributors-this-org-is-yours-welcome-5464",
     "source": "devto_launches",
     "firstPeak": "2026-12-19",
     "momentum": 91
@@ -7355,15 +7380,6 @@
     "id": "hn:50962553",
     "title": "Show HN: ML News – Hacker News for machine learning related content",
     "url": "https://mlnews.fyi/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-19",
-    "momentum": 90,
-    "lastPeak": "2026-12-19"
-  },
-  {
-    "id": "hn:50963261",
-    "title": "Show HN: Context management and coordination for multiagent systems is solved",
-    "url": "https://github.com/ringlochid/polyact-cli",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
     "momentum": 90,
@@ -13838,12 +13854,22 @@
     "url": "https://github.com/DollarAkshay/Windows-Skydive",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50963595",
     "title": "Show HN: Car Game (WebGL)",
     "url": "https://nergal.se",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 86,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50963623",
+    "title": "Show HN: The Open Source Alternative for Open AI Skydive Powered by Cua Driver",
+    "url": "https://github.com/elreco/opendive",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
     "momentum": 86
