@@ -10916,7 +10916,8 @@
     "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
     "source": "hn_front",
     "firstPeak": "2026-12-19",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-19"
   },
   {
     "id": "hn:50825398",
@@ -11753,6 +11754,15 @@
     "id": "hn:50959444",
     "title": "Show HN: SMTP bounce code decoder (client-side, no signup)",
     "url": "https://sendaro.email/tools/smtp-bounce-code-decoder",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 87,
+    "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50959499",
+    "title": "Show HN: Ronce – Agent-ready open-source infra inventory and dependency map",
+    "url": "https://github.com/tirai-ai/ronce",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
     "momentum": 87
