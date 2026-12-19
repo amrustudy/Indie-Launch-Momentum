@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T04:13:00.098Z",
+  "generatedAt": "2026-12-19T04:23:01.919Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 31091,
-      "forks": 5384,
+      "stars": 31109,
+      "forks": 5397,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 7450.1,
+      "starsPerDay": 7442,
       "trendScore": 98.5,
       "scoreParts": {
         "velocity": 100,
@@ -59,7 +59,7 @@
       "forks": 1868,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1698.8,
+      "starsPerDay": 1697.6,
       "trendScore": 92.7,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -86,11 +86,11 @@
         "rust",
         "step"
       ],
-      "stars": 32425,
-      "forks": 2471,
+      "stars": 32433,
+      "forks": 2472,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1974.8,
+      "starsPerDay": 1974.5,
       "trendScore": 91,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -108,11 +108,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 10808,
-      "forks": 571,
+      "stars": 10891,
+      "forks": 579,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 7004,
+      "starsPerDay": 7026,
       "trendScore": 89.7,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -130,11 +130,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 14155,
-      "forks": 1675,
+      "stars": 14159,
+      "forks": 1676,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1151.6,
+      "starsPerDay": 1151.2,
       "trendScore": 87.1,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -166,11 +166,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 7975,
+      "stars": 7977,
       "forks": 849,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 939.2,
+      "starsPerDay": 938.7,
       "trendScore": 81.4,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -209,11 +209,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 5752,
+      "stars": 5760,
       "forks": 806,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 1355.7,
+      "starsPerDay": 1355.3,
       "trendScore": 79.4,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -245,11 +245,11 @@
         "webrtc",
         "windows"
       ],
-      "stars": 11215,
+      "stars": 11221,
       "forks": 968,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 671.8,
+      "starsPerDay": 671.9,
       "trendScore": 79.2,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -282,7 +282,7 @@
       "forks": 810,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 648.7,
+      "starsPerDay": 648.3,
       "trendScore": 75.6,
       "scoreParts": {
         "velocity": 79.59183673469387,
@@ -300,11 +300,11 @@
       "url": "https://github.com/rokartur/rscode",
       "language": "Rust",
       "topics": [],
-      "stars": 13502,
-      "forks": 798,
+      "stars": 13507,
+      "forks": 799,
       "createdAt": "2026-11-25T10:08:13Z",
       "newAccountFlag": null,
-      "starsPerDay": 568.4,
+      "starsPerDay": 568.5,
       "trendScore": 72.4,
       "scoreParts": {
         "velocity": 75.51020408163265,
@@ -750,6 +750,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-19T04:13:00.098Z",
+  "githubFetchedAt": "2026-12-19T04:23:01.919Z",
   "huggingfaceFetchedAt": "2026-12-19T04:13:00.098Z"
 }
