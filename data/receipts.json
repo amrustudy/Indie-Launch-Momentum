@@ -12638,6 +12638,38 @@
     "momentum": 87
   },
   {
+    "id": "hn:50965904",
+    "title": "Show HN: Aurum a budgeting app that shows if you will make it to payday",
+    "url": "https://www.aurumapp.org/payday-calculator",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 87
+  },
+  {
+    "id": "hn:50965726",
+    "title": "Show HN: TermEarth – Terminal-Based SimEarth",
+    "url": "https://github.com/float64co/TermEarth",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 87
+  },
+  {
+    "id": "hn:50965599",
+    "title": "Show HN: Smartest Country – Live 1v1 country trivia ranked by accuracy",
+    "url": "https://smartestcountry.org/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 87
+  },
+  {
+    "id": "hn:50965540",
+    "title": "Show HN: Elephant, donate your disk space to your favorite archive",
+    "url": "https://elephant.stavros.io/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -14431,6 +14463,22 @@
     "firstPeak": "2026-12-19",
     "momentum": 86,
     "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50965449",
+    "title": "Show HN: Open source security rules for Opengrep, tested on real CVEs",
+    "url": "https://github.com/CybeDefend/cybedefend-scanners",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50965426",
+    "title": "Show HN: OAra-Instinct 0.68/1.7B local-first single pass decision model",
+    "url": "https://huggingface.co/OAraLabs/OAra-Instinct-1.7B",
+    "source": "hn_show",
+    "firstPeak": "2026-12-19",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
