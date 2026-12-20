@@ -8115,6 +8115,22 @@
     "lastPeak": "2026-12-20"
   },
   {
+    "id": "devto:5316200",
+    "title": "What Is a Context Window in AI? Why ChatGPT Forgets (Tested on My PC)",
+    "url": "https://dev.to/fayyaz_ahmed_59771a838089/what-is-a-context-window-in-ai-why-chatgpt-forgets-tested-on-my-pc-38nj",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5316190",
+    "title": "Add to Home Screen on iOS Safari: what beforeinstallprompt will not tell you",
+    "url": "https://dev.to/driftstack/add-to-home-screen-on-ios-safari-what-beforeinstallprompt-will-not-tell-you-3ljj",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -16188,6 +16204,7 @@
     "url": "https://www.daniellitt.com/research-preview/",
     "source": "hn_front",
     "firstPeak": "2026-12-20",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-20"
   }
 ]
