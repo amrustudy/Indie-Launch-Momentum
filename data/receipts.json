@@ -4384,7 +4384,8 @@
     "url": "https://dev.to/udevart/cara-mencegah-kebocoran-kas-manipulasi-nota-di-toko-922",
     "source": "devto_launches",
     "firstPeak": "2026-12-20",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50825231",
@@ -8635,6 +8636,14 @@
     "title": "How to retry a generation after a lost response",
     "url": "https://dev.to/chet103cc/how-to-retry-a-generation-after-a-lost-response-45j7",
     "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 90
+  },
+  {
+    "id": "hn:50978303",
+    "title": "Show HN: Vespin – a Slack style workspace for coding agents",
+    "url": "https://vespin.dev/",
+    "source": "hn_show",
     "firstPeak": "2026-12-20",
     "momentum": 90
   },
@@ -12995,6 +13004,14 @@
     "firstPeak": "2026-12-20",
     "momentum": 88,
     "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50978073",
+    "title": "Show HN: Playing Mozart with Claude",
+    "url": "https://kennygrant.github.io/mozart/index.html",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
