@@ -4079,7 +4079,8 @@
     "url": "https://github.com/gianklug/esp-dect",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50825231",
@@ -10096,7 +10097,8 @@
     "url": "https://dev.to/telegraph_news/jst-isnt-just-a-token-to-hold-a-smarter-way-to-explore-tron-swaps-44o6",
     "source": "devto_launches",
     "firstPeak": "2026-12-20",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "devto:5316134",
@@ -10104,7 +10106,8 @@
     "url": "https://dev.to/coindesk_news1/before-you-swap-on-tron-the-smart-way-to-choose-buy-and-exchange-crypto-2i5f",
     "source": "devto_launches",
     "firstPeak": "2026-12-20",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "devto:5316131",
@@ -10112,7 +10115,17 @@
     "url": "https://dev.to/tronnews22/beyond-holding-tron-a-smarter-way-to-swap-buy-and-manage-crypto-before-the-new-year-5g5l",
     "source": "devto_launches",
     "firstPeak": "2026-12-20",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50972852",
+    "title": "Show HN: Color Matching Game – How accurately can you mix colors by eye?",
+    "url": "https://colormatchinggame.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 89,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50825833",
@@ -12219,15 +12232,6 @@
     "id": "hn:50972858",
     "title": "Show HN: Par – run many shell commands in one agent tool call, ~98% fewer tokens",
     "url": "https://github.com/ravegoth/agentic-par",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 88,
-    "lastPeak": "2026-12-20"
-  },
-  {
-    "id": "hn:50972852",
-    "title": "Show HN: Color Matching Game – How accurately can you mix colors by eye?",
-    "url": "https://colormatchinggame.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
     "momentum": 88,
@@ -15208,7 +15212,8 @@
     "url": "https://tokenppr.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50831767",
@@ -16176,5 +16181,13 @@
     "firstPeak": "2026-12-20",
     "momentum": 85,
     "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50972693",
+    "title": "Claudnt: A chatbot that refuses every request",
+    "url": "https://www.daniellitt.com/research-preview/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-20",
+    "momentum": 85
   }
 ]
