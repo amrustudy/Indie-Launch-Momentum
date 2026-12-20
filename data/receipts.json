@@ -4091,6 +4091,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5316295",
+    "title": "Adding remote access to my iPad remote-desktop app: what Tailscale taught me about control planes",
+    "url": "https://dev.to/leo_chen_95/adding-remote-access-to-my-ipad-remote-desktop-app-what-tailscale-taught-me-about-control-planes-2e5g",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -8139,6 +8147,23 @@
     "momentum": 90
   },
   {
+    "id": "hn:50972858",
+    "title": "Show HN: Par – run many shell commands in one agent tool call, ~98% fewer tokens",
+    "url": "https://github.com/ravegoth/agentic-par",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 90,
+    "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50973206",
+    "title": "Show HN: Harness that makes multi-agent collaboration the default",
+    "url": "https://github.com/ringlochid/polyact-cli",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -10146,15 +10171,6 @@
     "id": "hn:50972852",
     "title": "Show HN: Color Matching Game – How accurately can you mix colors by eye?",
     "url": "https://colormatchinggame.app/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 89,
-    "lastPeak": "2026-12-20"
-  },
-  {
-    "id": "hn:50972858",
-    "title": "Show HN: Par – run many shell commands in one agent tool call, ~98% fewer tokens",
-    "url": "https://github.com/ravegoth/agentic-par",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
     "momentum": 89,
