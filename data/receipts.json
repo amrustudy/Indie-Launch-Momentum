@@ -8046,6 +8046,15 @@
     "lastPeak": "2026-12-20"
   },
   {
+    "id": "hn:50971914",
+    "title": "Show HN: Google Drive Semantic Search with Spring Boot and Pgvector",
+    "url": "https://github.com/kingofalldevs/Google-Drive-Semantic",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 90,
+    "lastPeak": "2026-12-20"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -10008,15 +10017,6 @@
     "id": "hn:50971567",
     "title": "Show HN: Cargo-Antt – Verify Safe Rust with Aeneas and Anthropic's AnTT",
     "url": "https://github.com/GavinRay97/cargo-antt",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 89,
-    "lastPeak": "2026-12-20"
-  },
-  {
-    "id": "hn:50971914",
-    "title": "Show HN: Google Drive Semantic Search with Spring Boot and Pgvector",
-    "url": "https://github.com/kingofalldevs/Google-Drive-Semantic",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
     "momentum": 89,
@@ -15066,6 +15066,33 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "hn:50971829",
+    "title": "Show HN: Agent Harness for Mobile App Back Ends, Open Source",
+    "url": "https://github.com/odtboun/app-harness",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 86,
+    "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50972067",
+    "title": "Show HN: Rattle-Mac – Run Anthropic's Rattle on macOS Apple Silicon in 1.1s",
+    "url": "https://github.com/saadfikri/rattle-mac",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 86,
+    "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50971943",
+    "title": "Show HN: Lsbmt – Mining Transformer weights from a public pool of random numbers",
+    "url": "https://github.com/aLexzzz430/lsbmt-miner",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 86,
+    "lastPeak": "2026-12-20"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -16024,15 +16051,6 @@
     "momentum": 85
   },
   {
-    "id": "hn:50971829",
-    "title": "Show HN: Agent Harness for Mobile App Back Ends, Open Source",
-    "url": "https://github.com/odtboun/app-harness",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 85,
-    "lastPeak": "2026-12-20"
-  },
-  {
     "id": "hn:50971709",
     "title": "Show HN: I asked 8 LLMs to draw the world one coordinate at a time",
     "url": "https://douwe.com/projects/llm_mapping",
@@ -16045,22 +16063,6 @@
     "id": "hn:50971612",
     "title": "Show HN: MerlonWAF – Self Hosted, AI Assisted WAF",
     "url": "https://merlonwaf.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50972067",
-    "title": "Show HN: Rattle-Mac – Run Anthropic's Rattle on macOS Apple Silicon in 1.1s",
-    "url": "https://github.com/saadfikri/rattle-mac",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50971943",
-    "title": "Show HN: Lsbmt – Mining Transformer weights from a public pool of random numbers",
-    "url": "https://github.com/aLexzzz430/lsbmt-miner",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
     "momentum": 85
