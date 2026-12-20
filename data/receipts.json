@@ -4345,6 +4345,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:50976255",
+    "title": "Block Anthropic traffic from your websites",
+    "url": "https://github.com/LEXUGE/robotic",
+    "source": "hn_front",
+    "firstPeak": "2026-12-20",
+    "momentum": 91,
+    "lastPeak": "2026-12-20"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -8513,15 +8522,6 @@
     "momentum": 90
   },
   {
-    "id": "hn:50976255",
-    "title": "Block Anthropic traffic from your websites",
-    "url": "https://github.com/LEXUGE/robotic",
-    "source": "hn_front",
-    "firstPeak": "2026-12-20",
-    "momentum": 90,
-    "lastPeak": "2026-12-20"
-  },
-  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -10581,6 +10581,23 @@
     "title": "Claude Code Has Delivered Me 80-Odd Morning Lessons, and I Never Built an App",
     "url": "https://dev.to/shimo4228/claude-code-has-delivered-me-80-odd-morning-lessons-and-i-never-built-an-app-5a23",
     "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 89
+  },
+  {
+    "id": "hn:50976252",
+    "title": "Show HN: A local audit of 14 days of AI agent sessions",
+    "url": "https://8hats.ai/checkup",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 89,
+    "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50976579",
+    "title": "Show HN: HN Wrapped 2026 – an LLM reviews your year on HN",
+    "url": "https://hn-wrapped.kadoa.com",
+    "source": "hn_show",
     "firstPeak": "2026-12-20",
     "momentum": 89
   },
@@ -12797,15 +12814,6 @@
     "id": "hn:50975769",
     "title": "Show HN: Zeitenwende, a 3D globe of clock time vs. sun time",
     "url": "https://github.com/fwilhe2/Zeitenwende",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 88,
-    "lastPeak": "2026-12-20"
-  },
-  {
-    "id": "hn:50976252",
-    "title": "Show HN: A local audit of 14 days of AI agent sessions",
-    "url": "https://8hats.ai/checkup",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
     "momentum": 88,
