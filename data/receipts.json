@@ -4288,6 +4288,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5319111",
+    "title": "I Became Admin by Sending the Same Parameter Twice",
+    "url": "https://dev.to/0xstxrless/i-became-admin-by-sending-the-same-parameter-twice-bn9",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -10512,6 +10520,22 @@
     "momentum": 89
   },
   {
+    "id": "devto:5319132",
+    "title": "I Built an Interactive 3D Developer Portfolio to Showcase My Journey",
+    "url": "https://dev.to/shubham_kumar_16/i-built-an-interactive-3d-developer-portfolio-to-showcase-my-journey-4gpn",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5319115",
+    "title": "Claude Code Has Delivered Me 80-Odd Morning Lessons, and I Never Built an App",
+    "url": "https://dev.to/shimo4228/claude-code-has-delivered-me-80-odd-morning-lessons-and-i-never-built-an-app-5a23",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -15883,7 +15907,8 @@
     "url": "https://www.producthunt.com/r/X74QLX244GOPXW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-20",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50831767",
