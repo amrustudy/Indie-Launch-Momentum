@@ -13541,6 +13541,24 @@
     "momentum": 87
   },
   {
+    "id": "hn:50974220",
+    "title": "Show HN: Torus Puzzle",
+    "url": "https://pj-corridor.net/side-six/torus.html?type=Colors",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 87,
+    "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50974250",
+    "title": "Show HN: A physics-based mini me you can throw around my website",
+    "url": "https://mapuchu.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 87,
+    "lastPeak": "2026-12-20"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -15497,24 +15515,6 @@
     "id": "hn:50973935",
     "title": "Show HN: Xibe – a coding agent that starts in 47ms and uses just 21MB RAM",
     "url": "https://github.com/xibe-ai/xibe",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 86,
-    "lastPeak": "2026-12-20"
-  },
-  {
-    "id": "hn:50974220",
-    "title": "Show HN: Torus Puzzle",
-    "url": "https://pj-corridor.net/side-six/torus.html?type=Colors",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 86,
-    "lastPeak": "2026-12-20"
-  },
-  {
-    "id": "hn:50974250",
-    "title": "Show HN: A physics-based mini me you can throw around my website",
-    "url": "https://mapuchu.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
     "momentum": 86,
