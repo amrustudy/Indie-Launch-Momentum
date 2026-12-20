@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:53:12.813Z",
+  "generatedAt": "2026-12-20T05:03:13.344Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 34203,
-      "forks": 5832,
+      "stars": 34218,
+      "forks": 5838,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 6576.1,
+      "starsPerDay": 6570.2,
       "trendScore": 97.7,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -51,11 +51,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 21768,
-      "forks": 1556,
+      "stars": 21797,
+      "forks": 1557,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 8466.6,
+      "starsPerDay": 8455,
       "trendScore": 96.3,
       "scoreParts": {
         "velocity": 100,
@@ -77,11 +77,11 @@
         "ios",
         "ios-on-android"
       ],
-      "stars": 17179,
+      "stars": 17181,
       "forks": 1956,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1610.5,
+      "starsPerDay": 1609.6,
       "trendScore": 89.5,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -108,11 +108,11 @@
         "rust",
         "step"
       ],
-      "stars": 33297,
-      "forks": 2554,
+      "stars": 33303,
+      "forks": 2555,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1908.4,
+      "starsPerDay": 1908,
       "trendScore": 87.9,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -130,11 +130,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 15116,
+      "stars": 15123,
       "forks": 1808,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1134.9,
+      "starsPerDay": 1134.8,
       "trendScore": 85.1,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -152,11 +152,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 5899,
-      "forks": 689,
+      "stars": 5914,
+      "forks": 692,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 2081.3,
+      "starsPerDay": 2081.4,
       "trendScore": 80.1,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -195,11 +195,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 6258,
-      "forks": 890,
+      "stars": 6261,
+      "forks": 892,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 1187.3,
+      "starsPerDay": 1186.3,
       "trendScore": 78.9,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -231,11 +231,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 8159,
+      "stars": 8160,
       "forks": 880,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 857.1,
+      "starsPerDay": 856.6,
       "trendScore": 78.3,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -267,7 +267,7 @@
         "webrtc",
         "windows"
       ],
-      "stars": 11847,
+      "stars": 11851,
       "forks": 1007,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
@@ -300,11 +300,11 @@
         "reinforcement-learning",
         "rl-environment"
       ],
-      "stars": 8579,
+      "stars": 8580,
       "forks": 829,
       "createdAt": "2026-12-06T05:12:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 613.4,
+      "starsPerDay": 613.1,
       "trendScore": 71.6,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -788,6 +788,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-20T04:53:12.813Z",
+  "githubFetchedAt": "2026-12-20T05:03:13.344Z",
   "huggingfaceFetchedAt": "2026-12-20T04:13:12.942Z"
 }
