@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:35:48.612Z",
+  "generatedAt": "2026-12-20T15:36:17.985Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 35478,
+      "stars": 35479,
       "forks": 6036,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 6282.2,
+      "starsPerDay": 6282,
       "trendScore": 96.8,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -51,11 +51,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 24266,
+      "stars": 24267,
       "forks": 1805,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 8042.3,
+      "starsPerDay": 8041.7,
       "trendScore": 96.1,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -81,7 +81,7 @@
       "forks": 1991,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1577.1,
+      "starsPerDay": 1577,
       "trendScore": 89.5,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -152,11 +152,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 9313,
+      "stars": 9318,
       "forks": 250,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 8536.5,
+      "starsPerDay": 8538.4,
       "trendScore": 81.6,
       "scoreParts": {
         "velocity": 100,
@@ -178,7 +178,7 @@
       "forks": 856,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 2125.8,
+      "starsPerDay": 2125.6,
       "trendScore": 81.3,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -221,7 +221,7 @@
       "forks": 931,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 1131.7,
+      "starsPerDay": 1131.6,
       "trendScore": 77.1,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -289,11 +289,11 @@
         "webrtc",
         "windows"
       ],
-      "stars": 12173,
+      "stars": 12174,
       "forks": 1033,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 670,
+      "starsPerDay": 670.1,
       "trendScore": 75.7,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -777,6 +777,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-20T15:35:48.612Z",
+  "githubFetchedAt": "2026-12-20T15:36:17.985Z",
   "huggingfaceFetchedAt": "2026-12-20T15:14:44.553Z"
 }
