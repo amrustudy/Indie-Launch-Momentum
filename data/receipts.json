@@ -4019,7 +4019,8 @@
     "url": "https://github.com/jonclegg/lambda-vpn",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50825231",
@@ -8023,7 +8024,8 @@
     "url": "https://tyne.one/",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50822944",
@@ -9990,7 +9992,17 @@
     "url": "https://antoinemopa.github.io/tree-2026/?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50971567",
+    "title": "Show HN: Cargo-Antt – Verify Safe Rust with Aeneas and Anthropic's AnTT",
+    "url": "https://github.com/GavinRay97/cargo-antt",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 89,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50825833",
@@ -12058,20 +12070,13 @@
     "lastPeak": "2026-12-19"
   },
   {
-    "id": "hn:50971567",
-    "title": "Show HN: Cargo-Antt – Verify Safe Rust with Aeneas and Anthropic's AnTT",
-    "url": "https://github.com/GavinRay97/cargo-antt",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 88
-  },
-  {
     "id": "hn:50971364",
     "title": "Show HN: AI Plan Diff – Compare AI subscription prices and usage limits",
     "url": "https://aiplandiff.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50971152",
@@ -12079,7 +12084,8 @@
     "url": "https://ghostless.whitebeach-f6053e4d.centralindia.azurecontainerapps.io/",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "gh:khanhduytran0/3ufpsync",
@@ -12087,7 +12093,8 @@
     "url": "https://github.com/khanhduytran0/3uFPSync",
     "source": "github_new",
     "firstPeak": "2026-12-20",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50825398",
@@ -13138,7 +13145,8 @@
     "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
     "source": "hn_front",
     "firstPeak": "2026-12-20",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50825217",
@@ -15995,6 +16003,38 @@
     "url": "https://veriline.org",
     "source": "hn_show",
     "firstPeak": "2026-12-19",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50971914",
+    "title": "Show HN: Google Drive Semantic Search with Spring Boot and Pgvector",
+    "url": "https://github.com/kingofalldevs/Google-Drive-Semantic",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50971829",
+    "title": "Show HN: Agent Harness for Mobile App Back Ends, Open Source",
+    "url": "https://github.com/odtboun/app-harness",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50971709",
+    "title": "Show HN: I asked 8 LLMs to draw the world one coordinate at a time",
+    "url": "https://douwe.com/projects/llm_mapping",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50971612",
+    "title": "Show HN: MerlonWAF – Self Hosted, AI Assisted WAF",
+    "url": "https://merlonwaf.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
     "momentum": 85
   }
 ]
