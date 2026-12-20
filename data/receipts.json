@@ -8553,7 +8553,8 @@
     "url": "https://tiberava.online/",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50822944",
@@ -10622,6 +10623,15 @@
     "id": "hn:50976252",
     "title": "Show HN: A local audit of 14 days of AI agent sessions",
     "url": "https://8hats.ai/checkup",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 89,
+    "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50976785",
+    "title": "Show HN: Prune – ablation testing for multi-agent LLM systems",
+    "url": "https://prune-agents.vercel.app/case-studies",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
     "momentum": 89,
@@ -12835,14 +12845,6 @@
     "firstPeak": "2026-12-20",
     "momentum": 88,
     "lastPeak": "2026-12-20"
-  },
-  {
-    "id": "hn:50976785",
-    "title": "Show HN: Prune – ablation testing for multi-agent LLM systems",
-    "url": "https://prune-agents.vercel.app/case-studies",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 88
   },
   {
     "id": "hn:50825398",
