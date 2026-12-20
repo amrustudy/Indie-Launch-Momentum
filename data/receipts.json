@@ -4074,6 +4074,14 @@
     "momentum": 91
   },
   {
+    "id": "hn:50972864",
+    "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+    "url": "https://github.com/gianklug/esp-dect",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -8102,7 +8110,8 @@
     "url": "https://diansou.org/en/check",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50822944",
@@ -10080,6 +10089,30 @@
     "firstPeak": "2026-12-20",
     "momentum": 89,
     "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "devto:5316142",
+    "title": "JST Isn't Just a Token to Hold: A Smarter Way to Explore TRON Swaps",
+    "url": "https://dev.to/telegraph_news/jst-isnt-just-a-token-to-hold-a-smarter-way-to-explore-tron-swaps-44o6",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5316134",
+    "title": "Before You Swap on TRON: The Smart Way to Choose, Buy and Exchange Crypto",
+    "url": "https://dev.to/coindesk_news1/before-you-swap-on-tron-the-smart-way-to-choose-buy-and-exchange-crypto-2i5f",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5316131",
+    "title": "Beyond Holding TRON: A Smarter Way to Swap, Buy, and Manage Crypto Before the New Year",
+    "url": "https://dev.to/tronnews22/beyond-holding-tron-a-smarter-way-to-swap-buy-and-manage-crypto-before-the-new-year-5g5l",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -12188,7 +12221,8 @@
     "url": "https://github.com/ravegoth/agentic-par",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50972852",
@@ -12196,7 +12230,8 @@
     "url": "https://colormatchinggame.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50825398",
@@ -15166,6 +15201,14 @@
     "firstPeak": "2026-12-20",
     "momentum": 86,
     "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50972917",
+    "title": "Show HN: Token Purchasing Parity- a Big Mac Index for AI Lab Credits",
+    "url": "https://tokenppr.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
