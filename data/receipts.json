@@ -15433,6 +15433,33 @@
     "lastPeak": "2026-12-20"
   },
   {
+    "id": "hn:50973988",
+    "title": "Show HN: Perch – a reading app with on-device voices that works offline",
+    "url": "https://perchreader.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 86,
+    "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50973951",
+    "title": "Show HN: Page2MD – web pages to Markdown, with a completeness report",
+    "url": "https://github.com/binbin7418-dotcom/page2md-mcp",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 86,
+    "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50973935",
+    "title": "Show HN: Xibe – a coding agent that starts in 47ms and uses just 21MB RAM",
+    "url": "https://github.com/xibe-ai/xibe",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 86,
+    "lastPeak": "2026-12-20"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -16420,30 +16447,6 @@
     "id": "hn:50973994",
     "title": "Show HN: I Built MonsterX AI",
     "url": "https://www.xoneai.in/home",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50973988",
-    "title": "Show HN: Perch – a reading app with on-device voices that works offline",
-    "url": "https://perchreader.com",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50973951",
-    "title": "Show HN: Page2MD – web pages to Markdown, with a completeness report",
-    "url": "https://github.com/binbin7418-dotcom/page2md-mcp",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50973935",
-    "title": "Show HN: Xibe – a coding agent that starts in 47ms and uses just 21MB RAM",
-    "url": "https://github.com/xibe-ai/xibe",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
     "momentum": 85
