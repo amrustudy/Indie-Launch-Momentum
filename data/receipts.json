@@ -10152,6 +10152,15 @@
     "lastPeak": "2026-12-20"
   },
   {
+    "id": "hn:50972858",
+    "title": "Show HN: Par – run many shell commands in one agent tool call, ~98% fewer tokens",
+    "url": "https://github.com/ravegoth/agentic-par",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 89,
+    "lastPeak": "2026-12-20"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -12253,15 +12262,6 @@
     "lastPeak": "2026-12-20"
   },
   {
-    "id": "hn:50972858",
-    "title": "Show HN: Par – run many shell commands in one agent tool call, ~98% fewer tokens",
-    "url": "https://github.com/ravegoth/agentic-par",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 88,
-    "lastPeak": "2026-12-20"
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -13312,6 +13312,46 @@
     "firstPeak": "2026-12-20",
     "momentum": 87,
     "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "devto:5316284",
+    "title": "Nano Banana 3 Is Free in Google’s Apps. The API Is Not.",
+    "url": "https://dev.to/nexvolu/nano-banana-3-is-free-in-googles-apps-the-api-is-not-3mnf",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 87
+  },
+  {
+    "id": "devto:5316270",
+    "title": "Beyond Holding WIN: A Simpler Way to Explore the WINkLink Token and the TRON Ecosystem",
+    "url": "https://dev.to/cointron/beyond-holding-win-a-simpler-way-to-explore-the-winklink-token-and-the-tron-ecosystem-3gkc",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 87
+  },
+  {
+    "id": "devto:5316267",
+    "title": "Beyond Token Swaps: What Makes a Better TRON Exchange Experience?",
+    "url": "https://dev.to/trontron/beyond-token-swaps-what-makes-a-better-tron-exchange-experience-57pe",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 87
+  },
+  {
+    "id": "devto:5316265",
+    "title": "Beyond Trading: A Simpler Way to Buy JST and Swap Tokens Across the TRON Ecosystem",
+    "url": "https://dev.to/trontop/beyond-trading-a-simpler-way-to-buy-jst-and-swap-tokens-across-the-tron-ecosystem-14nn",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 87
+  },
+  {
+    "id": "devto:5316261",
+    "title": "Beyond Holding TRX: A Smarter Way to Swap, Buy and Manage Crypto in the TRON Ecosystem",
+    "url": "https://dev.to/tronnewspro/beyond-holding-trx-a-smarter-way-to-swap-buy-and-manage-crypto-in-the-tron-ecosystem-52a7",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -16214,5 +16254,13 @@
     "firstPeak": "2026-12-20",
     "momentum": 85,
     "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50973128",
+    "title": "Show HN: AI Singularity Dashboard – A two-track CES bottleneck index",
+    "url": "https://dyz.io/en/singularity/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 85
   }
 ]
