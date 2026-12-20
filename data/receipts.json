@@ -176,7 +176,8 @@
     "url": "https://github.com/LEXUGE/robotic",
     "source": "github_new",
     "firstPeak": "2026-12-20",
-    "momentum": 94
+    "momentum": 94,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "gh:bunnymarcus/nano-banana-3-api",
@@ -10891,6 +10892,14 @@
     "lastPeak": "2026-12-20"
   },
   {
+    "id": "hn:50980501",
+    "title": "Show HN: a plain text presentation/design/animation/simulation app",
+    "url": "https://github.com/Shabang-Systems/elucidate",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -13169,6 +13178,24 @@
     "lastPeak": "2026-12-20"
   },
   {
+    "id": "hn:50979897",
+    "title": "3FS: High Performance Distributed Filesystem",
+    "url": "https://github.com/deepseek-ai/3fs",
+    "source": "hn_front",
+    "firstPeak": "2026-12-20",
+    "momentum": 88,
+    "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50980155",
+    "title": "Show HN: GPT-6.3 Astra guesses typed text from iPhone motion sensors",
+    "url": "https://github.com/pavelloca/taptrace",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 88,
+    "lastPeak": "2026-12-20"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -14358,23 +14385,6 @@
     "firstPeak": "2026-12-20",
     "momentum": 87,
     "lastPeak": "2026-12-20"
-  },
-  {
-    "id": "hn:50979897",
-    "title": "3FS: High Performance Distributed Filesystem",
-    "url": "https://github.com/deepseek-ai/3fs",
-    "source": "hn_front",
-    "firstPeak": "2026-12-20",
-    "momentum": 87,
-    "lastPeak": "2026-12-20"
-  },
-  {
-    "id": "hn:50980155",
-    "title": "Show HN: GPT-6.3 Astra guesses typed text from iPhone motion sensors",
-    "url": "https://github.com/pavelloca/taptrace",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
