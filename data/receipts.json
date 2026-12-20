@@ -4312,6 +4312,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5319267",
+    "title": "Ground-Level 5G Maps Lie to Drones: Building AltiSignal, an Altitude-Aware Coverage Mapper",
+    "url": "https://dev.to/thanvik931/ground-level-5g-maps-lie-to-drones-building-altisignal-an-altitude-aware-coverage-mapper-3jdg",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -12757,7 +12765,8 @@
     "url": "https://news.ycombinator.com/item?id=50976084",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50975769",
@@ -12765,7 +12774,8 @@
     "url": "https://github.com/fwilhe2/Zeitenwende",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50825398",
@@ -15943,6 +15953,22 @@
     "lastPeak": "2026-12-20"
   },
   {
+    "id": "hn:50976252",
+    "title": "Show HN: A local audit of 14 days of AI agent sessions",
+    "url": "https://8hats.ai/checkup",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50976048",
+    "title": "Show HN: Get paid for the best videos shared",
+    "url": "https://4dlab.xyz/get",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -16942,5 +16968,13 @@
     "firstPeak": "2026-12-20",
     "momentum": 85,
     "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50975880",
+    "title": "Show HN: Rudder Browser",
+    "url": "https://cascade.rest",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 85
   }
 ]
