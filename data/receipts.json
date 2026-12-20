@@ -4412,6 +4412,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:50978627",
+    "title": "It's (Already) Too Late",
+    "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+    "source": "hn_front",
+    "firstPeak": "2026-12-20",
+    "momentum": 91,
+    "lastPeak": "2026-12-20"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -8702,15 +8711,6 @@
     "title": "Why EventBridge Scheduler often fails your production data jobs",
     "url": "https://dev.to/aniketsoni/why-eventbridge-scheduler-often-fails-your-production-data-jobs-f6",
     "source": "devto_launches",
-    "firstPeak": "2026-12-20",
-    "momentum": 90,
-    "lastPeak": "2026-12-20"
-  },
-  {
-    "id": "hn:50978627",
-    "title": "It's (Already) Too Late",
-    "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-    "source": "hn_front",
     "firstPeak": "2026-12-20",
     "momentum": 90,
     "lastPeak": "2026-12-20"
