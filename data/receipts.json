@@ -13292,7 +13292,8 @@
     "url": "https://github.com/tchekov/bonsai-mac",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50982500",
@@ -13300,7 +13301,8 @@
     "url": "https://github.com/anthropics/rattle/issues/1445",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50982435",
@@ -13308,7 +13310,8 @@
     "url": "https://dylanlangston.github.io/opds-browser/",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50825398",
