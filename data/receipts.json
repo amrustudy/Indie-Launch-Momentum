@@ -8445,6 +8445,23 @@
     "url": "https://www.producthunt.com/r/UN5GEBSJDW2TUE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-20",
+    "momentum": 90,
+    "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "devto:5319072",
+    "title": "Why My Plant Alarm Agent Stopped Guessing After Adding Hindsight",
+    "url": "https://dev.to/pradeep_dev/why-my-plant-alarm-agent-stopped-guessing-after-adding-hindsight-4gip",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5319055",
+    "title": "The firewall command that locks you out of a new server (and the order that does not)",
+    "url": "https://dev.to/sauberr/the-firewall-command-that-locks-you-out-of-a-new-server-and-the-order-that-does-not-4604",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
     "momentum": 90
   },
   {
@@ -12691,7 +12708,8 @@
     "url": "https://www.producthunt.com/r/3YNG5BKDXI2QEB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-20",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50825398",
@@ -15855,6 +15873,14 @@
     "id": "ph:1338601",
     "title": "Rebound Mixtape — Make a mixtape for someone, or for the whole world",
     "url": "https://www.producthunt.com/r/53GQSIUZMFKVJ7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-20",
+    "momentum": 86
+  },
+  {
+    "id": "ph:1369872",
+    "title": "Aureum — Talk to satellites. Track what’s really happening on Earth.",
+    "url": "https://www.producthunt.com/r/X74QLX244GOPXW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-20",
     "momentum": 86
