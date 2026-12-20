@@ -4354,6 +4354,14 @@
     "lastPeak": "2026-12-20"
   },
   {
+    "id": "devto:5319737",
+    "title": "My 12 AI Predictions for 2027",
+    "url": "https://dev.to/debashish_ghosal/my-12-ai-predictions-for-2027-2kea",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -8538,6 +8546,14 @@
     "firstPeak": "2026-12-20",
     "momentum": 90,
     "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50977137",
+    "title": "Show HN: A City Builder Game",
+    "url": "https://tiberava.online/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -12821,6 +12837,14 @@
     "lastPeak": "2026-12-20"
   },
   {
+    "id": "hn:50976785",
+    "title": "Show HN: Prune – ablation testing for multi-agent LLM systems",
+    "url": "https://prune-agents.vercel.app/case-studies",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -16027,7 +16051,17 @@
     "url": "https://github.com/soci-art/3uFPSync-iOS",
     "source": "github_new",
     "firstPeak": "2026-12-20",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50975635",
+    "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+    "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+    "source": "hn_front",
+    "firstPeak": "2026-12-20",
+    "momentum": 86,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50831767",
@@ -17020,14 +17054,5 @@
     "source": "hn_show",
     "firstPeak": "2026-12-20",
     "momentum": 85
-  },
-  {
-    "id": "hn:50975635",
-    "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-    "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-    "source": "hn_front",
-    "firstPeak": "2026-12-20",
-    "momentum": 85,
-    "lastPeak": "2026-12-20"
   }
 ]
