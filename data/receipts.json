@@ -13743,7 +13743,8 @@
     "url": "https://store.steampowered.com/app/2961120/Shop_Crush/",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50825217",
@@ -15733,6 +15734,22 @@
     "firstPeak": "2026-12-20",
     "momentum": 86,
     "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50975483",
+    "title": "Show HN: SnapVerto – on-device OCR translator for screenshots and camera text",
+    "url": "https://play.google.com/store/apps/details?id=com.devtrollo.snapverto&hl=en_US",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50975462",
+    "title": "Show HN: PokeSuite – Free Pokémon randomizer, 3D pack simulator and spin wheel",
+    "url": "https://www.pokesuite.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
