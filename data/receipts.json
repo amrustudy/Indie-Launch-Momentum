@@ -4172,6 +4172,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5317419",
+    "title": "Understanding Audio Downloads: Formats, Metadata and Browser Compatibility",
+    "url": "https://dev.to/eldenis_draxcliff_ba5ae6c/understanding-audio-downloads-formats-metadata-and-browser-compatibility-3j19",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -8255,6 +8263,24 @@
     "momentum": 90
   },
   {
+    "id": "hn:50974083",
+    "title": "Show HN: LipReading.app – Decode muted video lips without full-file upload",
+    "url": "https://lipreading.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 90,
+    "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50974229",
+    "title": "Show HN: I built a tool to few LinkedIn profiles annonymously",
+    "url": "https://www.onestoplinkedin.com/free/anonymous-linkedin-viewer",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 90,
+    "lastPeak": "2026-12-20"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -10263,6 +10289,15 @@
     "title": "Show HN: Color Matching Game – How accurately can you mix colors by eye?",
     "url": "https://colormatchinggame.app/",
     "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 89,
+    "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "gh:khanhduytran0/3ufpsync",
+    "title": "khanhduytran0/3uFPSync — Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+    "url": "https://github.com/khanhduytran0/3uFPSync",
+    "source": "github_new",
     "firstPeak": "2026-12-20",
     "momentum": 89,
     "lastPeak": "2026-12-20"
@@ -12346,15 +12381,6 @@
     "title": "Show HN: Ghostless – Direct ATS job index with listing-age heuristics and MCP",
     "url": "https://ghostless.whitebeach-f6053e4d.centralindia.azurecontainerapps.io/",
     "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 88,
-    "lastPeak": "2026-12-20"
-  },
-  {
-    "id": "gh:khanhduytran0/3ufpsync",
-    "title": "khanhduytran0/3uFPSync — Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-    "url": "https://github.com/khanhduytran0/3uFPSync",
-    "source": "github_new",
     "firstPeak": "2026-12-20",
     "momentum": 88,
     "lastPeak": "2026-12-20"
@@ -15468,26 +15494,18 @@
     "lastPeak": "2026-12-20"
   },
   {
-    "id": "hn:50974083",
-    "title": "Show HN: LipReading.app – Decode muted video lips without full-file upload",
-    "url": "https://lipreading.app/",
+    "id": "hn:50974220",
+    "title": "Show HN: Torus Puzzle",
+    "url": "https://pj-corridor.net/side-six/torus.html?type=Colors",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
     "momentum": 86,
     "lastPeak": "2026-12-20"
   },
   {
-    "id": "hn:50974229",
-    "title": "Show HN: I built a tool to few LinkedIn profiles annonymously",
-    "url": "https://www.onestoplinkedin.com/free/anonymous-linkedin-viewer",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 86
-  },
-  {
-    "id": "hn:50974220",
-    "title": "Show HN: Torus Puzzle",
-    "url": "https://pj-corridor.net/side-six/torus.html?type=Colors",
+    "id": "hn:50974250",
+    "title": "Show HN: A physics-based mini me you can throw around my website",
+    "url": "https://mapuchu.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
     "momentum": 86
