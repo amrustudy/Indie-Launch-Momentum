@@ -4296,6 +4296,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5319194",
+    "title": "Read any chat in your language: one translation setup for all",
+    "url": "https://dev.to/frankmilvus/read-any-chat-in-your-language-one-translation-setup-for-all-473j",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -16899,6 +16907,14 @@
     "title": "Show HN: I Built MonsterX AI",
     "url": "https://www.xoneai.in/home",
     "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50975635",
+    "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+    "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+    "source": "hn_front",
     "firstPeak": "2026-12-20",
     "momentum": 85
   }
