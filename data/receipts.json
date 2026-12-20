@@ -8290,6 +8290,15 @@
     "lastPeak": "2026-12-20"
   },
   {
+    "id": "gh:khanhduytran0/3ufpsync",
+    "title": "khanhduytran0/3uFPSync — Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+    "url": "https://github.com/khanhduytran0/3uFPSync",
+    "source": "github_new",
+    "firstPeak": "2026-12-20",
+    "momentum": 90,
+    "lastPeak": "2026-12-20"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -10298,15 +10307,6 @@
     "title": "Show HN: Color Matching Game – How accurately can you mix colors by eye?",
     "url": "https://colormatchinggame.app/",
     "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 89,
-    "lastPeak": "2026-12-20"
-  },
-  {
-    "id": "gh:khanhduytran0/3ufpsync",
-    "title": "khanhduytran0/3uFPSync — Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-    "url": "https://github.com/khanhduytran0/3uFPSync",
-    "source": "github_new",
     "firstPeak": "2026-12-20",
     "momentum": 89,
     "lastPeak": "2026-12-20"
@@ -15530,6 +15530,42 @@
     "lastPeak": "2026-12-20"
   },
   {
+    "id": "hn:50974664",
+    "title": "Show HN: Api2mcp-lite – OpenAPI spec to an MCP server, one stdlib file",
+    "url": "https://github.com/cipherxsniper/api2mcp",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 86,
+    "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50974659",
+    "title": "Show HN: MailClean – Open-source inbox cleaner that runs locally over IMAP",
+    "url": "https://www.mailclean.app",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 86,
+    "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50974656",
+    "title": "Show HN: Smallopolis – Low poly browser city builder",
+    "url": "https://smallopolis.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 86,
+    "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50974631",
+    "title": "Show HN: Priority and source tagging for long-running LLM agents",
+    "url": "https://github.com/Rob-Rogers/priority-source-tagging",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 86,
+    "lastPeak": "2026-12-20"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -16517,38 +16553,6 @@
     "id": "hn:50973994",
     "title": "Show HN: I Built MonsterX AI",
     "url": "https://www.xoneai.in/home",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50974664",
-    "title": "Show HN: Api2mcp-lite – OpenAPI spec to an MCP server, one stdlib file",
-    "url": "https://github.com/cipherxsniper/api2mcp",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50974659",
-    "title": "Show HN: MailClean – Open-source inbox cleaner that runs locally over IMAP",
-    "url": "https://www.mailclean.app",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50974656",
-    "title": "Show HN: Smallopolis – Low poly browser city builder",
-    "url": "https://smallopolis.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50974631",
-    "title": "Show HN: Priority and source tagging for long-running LLM agents",
-    "url": "https://github.com/Rob-Rogers/priority-source-tagging",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
     "momentum": 85
