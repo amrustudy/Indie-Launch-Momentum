@@ -10638,6 +10638,30 @@
     "lastPeak": "2026-12-20"
   },
   {
+    "id": "devto:5273364",
+    "title": "Practical Ubuntu Linux CLI & Shell Guide (Ch. 3): Mastering Processes from Traditional to Modern",
+    "url": "https://dev.to/akuroiwa/practical-ubuntu-linux-cli-shell-guide-ch-3-mastering-processes-from-traditional-to-modern-4d8",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5319839",
+    "title": "15 Self-Hosted Apps That Quietly Replaced My Paid Subscriptions",
+    "url": "https://dev.to/haxi/15-self-hosted-apps-that-quietly-replaced-my-paid-subscriptions-302b",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5319837",
+    "title": "Building a Command-Line Task Manager with Python: Applying Stacks, Queues, and Data Structures",
+    "url": "https://dev.to/iszy/building-a-command-line-task-manager-with-python-applying-stacks-queues-and-data-structures-2387",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
