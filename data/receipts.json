@@ -10964,6 +10964,24 @@
     "lastPeak": "2026-12-20"
   },
   {
+    "id": "hn:50982591",
+    "title": "Show HN: Bonsai-Mac – local coding agent on 16+GB Macs for long running tasks",
+    "url": "https://github.com/tchekov/bonsai-mac",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 89,
+    "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50982722",
+    "title": "Show HN: Islamic knowledge digital libraries viewer/reader. Renew",
+    "url": "https://github.com/abdulbadii/elkirtasse-Qt6",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 89,
+    "lastPeak": "2026-12-20"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -13287,15 +13305,6 @@
     "lastPeak": "2026-12-20"
   },
   {
-    "id": "hn:50982591",
-    "title": "Show HN: Bonsai-Mac – local coding agent on 16+GB Macs for long running tasks",
-    "url": "https://github.com/tchekov/bonsai-mac",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 88,
-    "lastPeak": "2026-12-20"
-  },
-  {
     "id": "hn:50982500",
     "title": "Show HN: Request for GPU Support in Ant Rattle",
     "url": "https://github.com/anthropics/rattle/issues/1445",
@@ -13308,15 +13317,6 @@
     "id": "hn:50982435",
     "title": "Show HN: Building a custom OPDS browser for an ESP32 e-reader in a day with AI",
     "url": "https://dylanlangston.github.io/opds-browser/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-20",
-    "momentum": 88,
-    "lastPeak": "2026-12-20"
-  },
-  {
-    "id": "hn:50982722",
-    "title": "Show HN: Islamic knowledge digital libraries viewer/reader. Renew",
-    "url": "https://github.com/abdulbadii/elkirtasse-Qt6",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
     "momentum": 88,
