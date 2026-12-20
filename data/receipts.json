@@ -16022,6 +16022,14 @@
     "lastPeak": "2026-12-20"
   },
   {
+    "id": "gh:soci-art/3ufpsync-ios",
+    "title": "soci-art/3uFPSync-iOS — 移植上游3uFPSync项目，可以在iOS上永久性安装LocalDevVPN，内置回环，安装的时候需要WIFI，连接内置回环 Ported from the upstream 3uFPSync project: permanently install LocalDevVPN on iOS with a built-in loopback; Wi-Fi is required during installation, then connect the built-in loopback.",
+    "url": "https://github.com/soci-art/3uFPSync-iOS",
+    "source": "github_new",
+    "firstPeak": "2026-12-20",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
