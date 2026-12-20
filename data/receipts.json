@@ -8557,6 +8557,22 @@
     "lastPeak": "2026-12-20"
   },
   {
+    "id": "devto:5319910",
+    "title": "What 5,000 Zapier tasks actually cost in 2026 (vs Make, n8n, Pabbly)",
+    "url": "https://dev.to/numbergauge/what-5000-zapier-tasks-actually-cost-in-2026-vs-make-n8n-pabbly-3367",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5319899",
+    "title": "Your Cloud Didn't Get Expensive. Watching It Did. 👀💸",
+    "url": "https://dev.to/aheadkit/your-cloud-didnt-get-expensive-watching-it-did-3b91",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -10658,6 +10674,14 @@
     "title": "Building a Command-Line Task Manager with Python: Applying Stacks, Queues, and Data Structures",
     "url": "https://dev.to/iszy/building-a-command-line-task-manager-with-python-applying-stacks-queues-and-data-structures-2387",
     "source": "devto_launches",
+    "firstPeak": "2026-12-20",
+    "momentum": 89
+  },
+  {
+    "id": "hn:50977073",
+    "title": "Show HN: Cinaeva",
+    "url": "https://cinaeva.xyz/",
+    "source": "hn_show",
     "firstPeak": "2026-12-20",
     "momentum": 89
   },
