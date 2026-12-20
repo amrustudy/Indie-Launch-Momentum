@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:54:03.175Z",
+  "generatedAt": "2026-12-20T11:04:03.544Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 34906,
-      "forks": 5948,
+      "stars": 34923,
+      "forks": 5952,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 6402.8,
+      "starsPerDay": 6397.7,
       "trendScore": 96.8,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -51,11 +51,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 23042,
-      "forks": 1676,
+      "stars": 23073,
+      "forks": 1678,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 8166.2,
+      "starsPerDay": 8157.1,
       "trendScore": 96.3,
       "scoreParts": {
         "velocity": 100,
@@ -77,11 +77,11 @@
         "ios",
         "ios-on-android"
       ],
-      "stars": 17358,
+      "stars": 17366,
       "forks": 1974,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1589.9,
+      "starsPerDay": 1589.7,
       "trendScore": 89.5,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -108,11 +108,11 @@
         "rust",
         "step"
       ],
-      "stars": 33523,
+      "stars": 33529,
       "forks": 2566,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1894.2,
+      "starsPerDay": 1893.8,
       "trendScore": 87.9,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -130,11 +130,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 15329,
-      "forks": 1837,
+      "stars": 15352,
+      "forks": 1840,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1129.6,
+      "starsPerDay": 1130.7,
       "trendScore": 85.1,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -152,17 +152,53 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 6534,
-      "forks": 804,
+      "stars": 6552,
+      "forks": 807,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 2118,
+      "starsPerDay": 2119.1,
       "trendScore": 81.3,
       "scoreParts": {
         "velocity": 93.87755102040816,
         "stars": 65.3061224489796,
         "forks": 65.3061224489796,
         "recency": 95.91836734693877
+      }
+    },
+    {
+      "id": "gh:51bodila/all-uncensored-ai",
+      "name": "51bodila/all-uncensored-ai",
+      "owner": "51bodila",
+      "repo": "all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "language": "Python",
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "offline-ai",
+        "ollama",
+        "privacy",
+        "python",
+        "self-hosted",
+        "uncensored",
+        "uncensored-ai"
+      ],
+      "stars": 8204,
+      "forks": 888,
+      "createdAt": "2026-12-10T16:25:28Z",
+      "newAccountFlag": null,
+      "starsPerDay": 839.1,
+      "trendScore": 78.3,
+      "scoreParts": {
+        "velocity": 81.63265306122449,
+        "stars": 75.51020408163265,
+        "forks": 71.42857142857143,
+        "recency": 81.63265306122449
       }
     },
     {
@@ -195,53 +231,17 @@
         "voice-control",
         "windows"
       ],
-      "stars": 6372,
+      "stars": 6374,
       "forks": 919,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 1154,
-      "trendScore": 78.6,
+      "starsPerDay": 1153,
+      "trendScore": 78,
       "scoreParts": {
         "velocity": 87.75510204081633,
-        "stars": 63.26530612244898,
+        "stars": 61.224489795918366,
         "forks": 75.51020408163265,
         "recency": 87.75510204081633
-      }
-    },
-    {
-      "id": "gh:51bodila/all-uncensored-ai",
-      "name": "51bodila/all-uncensored-ai",
-      "owner": "51bodila",
-      "repo": "all-uncensored-ai",
-      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "language": "Python",
-      "topics": [
-        "abliterated",
-        "cli",
-        "gguf",
-        "llm",
-        "local-ai",
-        "local-llm",
-        "offline-ai",
-        "ollama",
-        "privacy",
-        "python",
-        "self-hosted",
-        "uncensored",
-        "uncensored-ai"
-      ],
-      "stars": 8203,
-      "forks": 887,
-      "createdAt": "2026-12-10T16:25:28Z",
-      "newAccountFlag": null,
-      "starsPerDay": 839.6,
-      "trendScore": 78.3,
-      "scoreParts": {
-        "velocity": 81.63265306122449,
-        "stars": 75.51020408163265,
-        "forks": 71.42857142857143,
-        "recency": 81.63265306122449
       }
     },
     {
@@ -267,7 +267,7 @@
         "webrtc",
         "windows"
       ],
-      "stars": 12014,
+      "stars": 12019,
       "forks": 1017,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
@@ -289,15 +289,15 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 6332,
-      "forks": 165,
+      "stars": 6427,
+      "forks": 166,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 7072.5,
-      "trendScore": 74.1,
+      "starsPerDay": 7123.3,
+      "trendScore": 74.7,
       "scoreParts": {
         "velocity": 97.95918367346938,
-        "stars": 61.224489795918366,
+        "stars": 63.26530612244898,
         "forks": 10.204081632653061,
         "recency": 100
       }
@@ -777,6 +777,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-20T10:54:03.175Z",
+  "githubFetchedAt": "2026-12-20T11:04:03.544Z",
   "huggingfaceFetchedAt": "2026-12-20T10:13:58.297Z"
 }
