@@ -42,7 +42,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-15",
     "momentum": 99,
-    "lastPeak": "2026-12-19"
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "gh:51bodila/quant-trading-math",
@@ -60,7 +60,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-18",
     "momentum": 97,
-    "lastPeak": "2026-12-19"
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "gh:saadkamal/opensky",
@@ -69,7 +69,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-15",
     "momentum": 96,
-    "lastPeak": "2026-12-19"
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "gh:sirillm/siri-llm",
@@ -87,7 +87,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-19",
     "momentum": 96,
-    "lastPeak": "2026-12-19"
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "gh:ritonchain/awesome-claude-trading",
@@ -114,7 +114,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-16",
     "momentum": 95,
-    "lastPeak": "2026-12-19"
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "gh:51bodila/101-percent-of-astra-6.3",
@@ -132,7 +132,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-18",
     "momentum": 95,
-    "lastPeak": "2026-12-19"
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "gh:stefaniaeth2/uncensored-ai-photo-video-generator",
@@ -141,7 +141,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-19",
     "momentum": 95,
-    "lastPeak": "2026-12-19"
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "gh:larpcity/larp",
@@ -195,7 +195,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-16",
     "momentum": 93,
-    "lastPeak": "2026-12-19"
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "gh:xzx34/paperdraw",
@@ -231,7 +231,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-19",
     "momentum": 92,
-    "lastPeak": "2026-12-19"
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50825765",
@@ -3868,7 +3868,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-19",
     "momentum": 91,
-    "lastPeak": "2026-12-19"
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "devto:5313134",
@@ -3926,7 +3926,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-19",
     "momentum": 91,
-    "lastPeak": "2026-12-19"
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50967275",
@@ -4011,7 +4011,15 @@
     "source": "hn_show",
     "firstPeak": "2026-12-19",
     "momentum": 91,
-    "lastPeak": "2026-12-19"
+    "lastPeak": "2026-12-20"
+  },
+  {
+    "id": "hn:50970920",
+    "title": "Show HN: Lambda VPN – A Mac VPN Using AWS Lambda or Google Runner",
+    "url": "https://github.com/jonclegg/lambda-vpn",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 91
   },
   {
     "id": "hn:50825231",
@@ -7769,7 +7777,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-19",
     "momentum": 90,
-    "lastPeak": "2026-12-19"
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50964416",
@@ -8007,6 +8015,14 @@
     "url": "https://dev.to/truth_crab/our-ai-agent-returned-http-200-ok-while-failing-100-of-its-work-what-sentry-agent-tracing-found-42ob",
     "source": "devto_launches",
     "firstPeak": "2026-12-19",
+    "momentum": 90
+  },
+  {
+    "id": "hn:50971499",
+    "title": "Show HN: Tyne",
+    "url": "https://tyne.one/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
     "momentum": 90
   },
   {
@@ -9966,6 +9982,14 @@
     "url": "https://dev.to/shwetasingh02/matplotlib-in-python-a-beginners-guide-to-data-visualization-5anh",
     "source": "devto_launches",
     "firstPeak": "2026-12-19",
+    "momentum": 89
+  },
+  {
+    "id": "hn:50970661",
+    "title": "Show HN: Infinite Christmas Tree Zoom",
+    "url": "https://antoinemopa.github.io/tree-2026/?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
     "momentum": 89
   },
   {
@@ -12013,7 +12037,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-19",
     "momentum": 88,
-    "lastPeak": "2026-12-19"
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50967906",
@@ -12032,6 +12056,38 @@
     "firstPeak": "2026-12-19",
     "momentum": 88,
     "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50971567",
+    "title": "Show HN: Cargo-Antt – Verify Safe Rust with Aeneas and Anthropic's AnTT",
+    "url": "https://github.com/GavinRay97/cargo-antt",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50971364",
+    "title": "Show HN: AI Plan Diff – Compare AI subscription prices and usage limits",
+    "url": "https://aiplandiff.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50971152",
+    "title": "Show HN: Ghostless – Direct ATS job index with listing-age heuristics and MCP",
+    "url": "https://ghostless.whitebeach-f6053e4d.centralindia.azurecontainerapps.io/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 88
+  },
+  {
+    "id": "gh:khanhduytran0/3ufpsync",
+    "title": "khanhduytran0/3uFPSync — Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+    "url": "https://github.com/khanhduytran0/3uFPSync",
+    "source": "github_new",
+    "firstPeak": "2026-12-20",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
@@ -13056,7 +13112,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-19",
     "momentum": 87,
-    "lastPeak": "2026-12-19"
+    "lastPeak": "2026-12-20"
   },
   {
     "id": "hn:50970087",
@@ -13075,6 +13131,14 @@
     "firstPeak": "2026-12-19",
     "momentum": 87,
     "lastPeak": "2026-12-19"
+  },
+  {
+    "id": "hn:50971112",
+    "title": "Don't Pay Claude API Rates",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "source": "hn_front",
+    "firstPeak": "2026-12-20",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
