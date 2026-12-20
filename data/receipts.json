@@ -8770,6 +8770,15 @@
     "lastPeak": "2026-12-20"
   },
   {
+    "id": "hn:50981977",
+    "title": "Show HN: Open Skill.md for Hermes, Claude Code and Cursor (Verified AI Data)",
+    "url": "https://aiunderstanding.org/agents",
+    "source": "hn_show",
+    "firstPeak": "2026-12-20",
+    "momentum": 90,
+    "lastPeak": "2026-12-20"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -10937,13 +10946,12 @@
     "lastPeak": "2026-12-20"
   },
   {
-    "id": "hn:50981977",
-    "title": "Show HN: Open Skill.md for Hermes, Claude Code and Cursor (Verified AI Data)",
-    "url": "https://aiunderstanding.org/agents",
+    "id": "hn:50982348",
+    "title": "Show HN: Billet – Task board for coding agents",
+    "url": "https://mktwsk.com/billet/",
     "source": "hn_show",
     "firstPeak": "2026-12-20",
-    "momentum": 89,
-    "lastPeak": "2026-12-20"
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -14460,6 +14468,15 @@
     "lastPeak": "2026-12-20"
   },
   {
+    "id": "hn:50980867",
+    "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "source": "hn_front",
+    "firstPeak": "2026-12-20",
+    "momentum": 87,
+    "lastPeak": "2026-12-20"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -17562,15 +17579,6 @@
     "source": "hn_show",
     "firstPeak": "2026-12-20",
     "momentum": 85
-  },
-  {
-    "id": "hn:50980867",
-    "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-    "source": "hn_front",
-    "firstPeak": "2026-12-20",
-    "momentum": 85,
-    "lastPeak": "2026-12-20"
   },
   {
     "id": "gh:sudhendra/pretrain-index",
