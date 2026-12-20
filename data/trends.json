@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:27:08.354Z",
+  "generatedAt": "2026-12-20T21:37:06.806Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 35929,
+      "stars": 35940,
       "forks": 6117,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 6098.6,
+      "starsPerDay": 6093.3,
       "trendScore": 96.8,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -51,11 +51,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 25314,
-      "forks": 1926,
+      "stars": 25336,
+      "forks": 1927,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 7762,
+      "starsPerDay": 7752.3,
       "trendScore": 96.4,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -77,11 +77,11 @@
         "ios",
         "ios-on-android"
       ],
-      "stars": 17637,
+      "stars": 17640,
       "forks": 2001,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1553,
+      "starsPerDay": 1552.3,
       "trendScore": 89.5,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -108,11 +108,11 @@
         "rust",
         "step"
       ],
-      "stars": 33947,
-      "forks": 2592,
+      "stars": 33952,
+      "forks": 2593,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1871.6,
+      "starsPerDay": 1871.2,
       "trendScore": 87.9,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -130,7 +130,7 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 15902,
+      "stars": 15909,
       "forks": 1897,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
@@ -152,11 +152,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 11562,
-      "forks": 312,
+      "stars": 11610,
+      "forks": 314,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 8661,
+      "starsPerDay": 8652.1,
       "trendScore": 84.1,
       "scoreParts": {
         "velocity": 100,
@@ -174,11 +174,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 7422,
+      "stars": 7437,
       "forks": 903,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 2105.8,
+      "starsPerDay": 2105.9,
       "trendScore": 82.6,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -217,11 +217,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 6558,
+      "stars": 6559,
       "forks": 946,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 1100.1,
+      "starsPerDay": 1099,
       "trendScore": 77.1,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -253,11 +253,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 8241,
+      "stars": 8243,
       "forks": 893,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 807.2,
+      "starsPerDay": 806.8,
       "trendScore": 75.9,
       "scoreParts": {
         "velocity": 79.59183673469387,
@@ -289,11 +289,11 @@
         "webrtc",
         "windows"
       ],
-      "stars": 12322,
+      "stars": 12325,
       "forks": 1042,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 669.2,
+      "starsPerDay": 669.1,
       "trendScore": 75.7,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -777,6 +777,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-20T21:27:08.354Z",
+  "githubFetchedAt": "2026-12-20T21:37:06.806Z",
   "huggingfaceFetchedAt": "2026-12-20T21:17:05.476Z"
 }
