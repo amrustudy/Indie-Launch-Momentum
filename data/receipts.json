@@ -4661,6 +4661,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5328843",
+    "title": "Send all 100 photos, not just the first 10",
+    "url": "https://dev.to/frankmilvus/send-all-100-photos-not-just-the-first-10-4kgg",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -9315,6 +9323,14 @@
     "id": "devto:5326972",
     "title": "How I Built a 24/7 US Stock Options Terminal on Solana With the CoinGecko API",
     "url": "https://dev.to/emelucrypto/how-i-built-a-247-us-stock-options-terminal-on-solana-with-the-coingecko-api-2474",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5328813",
+    "title": "Build a Facebook Ads Cost-per-Customer Calculator in Google Sheets",
+    "url": "https://dev.to/msaqibdev/build-a-facebook-ads-cost-per-customer-calculator-in-google-sheets-30j6",
     "source": "devto_launches",
     "firstPeak": "2026-12-21",
     "momentum": 90
@@ -14088,7 +14104,8 @@
     "url": "https://www.artificialdeficiency.com/en",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50989647",
@@ -14096,7 +14113,8 @@
     "url": "https://www.camisapedia.com",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50989640",
@@ -14104,7 +14122,8 @@
     "url": "https://github.com/NoyceDev/noyce",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50989471",
@@ -14112,7 +14131,8 @@
     "url": "https://bar.snowtarn.dev/replays",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50825398",
