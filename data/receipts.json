@@ -9752,6 +9752,15 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "hn:50994974",
+    "title": "Show HN: I trained a tiny 99 KB model to extract articles from messy HTML",
+    "url": "https://webxtract.taekim.dev/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 90,
+    "lastPeak": "2026-12-21"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -12168,15 +12177,6 @@
     "id": "hn:50992747",
     "title": "Show HN: Werk by n8n – Open-source desktop app for running coding agents",
     "url": "https://github.com/n8n-io/werk",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 89,
-    "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50994974",
-    "title": "Show HN: I trained a tiny 99 KB model to extract articles from messy HTML",
-    "url": "https://webxtract.taekim.dev/",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 89,
@@ -16002,6 +16002,30 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "hn:50995337",
+    "title": "Show HN: FirstLaw – Red-teaming robot AI in simulation. Some gave a kid a knife",
+    "url": "https://github.com/matank001/firstlaw",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 87
+  },
+  {
+    "id": "hn:50995229",
+    "title": "Show HN: Detect suspicious use of valid credentials from proxy logs",
+    "url": "https://github.com/ultran1te/oddleaf",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 87
+  },
+  {
+    "id": "hn:50994244",
+    "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+    "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -19310,6 +19334,7 @@
     "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
     "source": "hn_front",
     "firstPeak": "2026-12-21",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-21"
   }
 ]
