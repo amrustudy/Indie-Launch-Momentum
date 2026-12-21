@@ -4483,6 +4483,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:50984830",
+    "title": "Show HN: Tuki, an embeddable JavaScript runtime powered by Ladybird's LibJS",
+    "url": "https://github.com/tukijs/tuki",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 91,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "devto:5323797",
+    "title": "Your TRON Wallet Is More Than a Place to Hold USDT: A Smarter Way to Swap, Buy TRX and Explore the TRON Ecosystem",
+    "url": "https://dev.to/trontop/your-tron-wallet-is-more-than-a-place-to-hold-usdt-a-smarter-way-to-swap-buy-trx-and-explore-the-25b6",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -14697,15 +14714,6 @@
     "lastPeak": "2026-12-21"
   },
   {
-    "id": "hn:50984830",
-    "title": "Show HN: Tuki, an embeddable JavaScript runtime powered by Ladybird's LibJS",
-    "url": "https://github.com/tukijs/tuki",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 87,
-    "lastPeak": "2026-12-21"
-  },
-  {
     "id": "hn:50984819",
     "title": "Show HN: AI Risk Repository – Mapping AI cyber risks to controls and frameworks",
     "url": "https://airiskrepo.com/",
@@ -16861,6 +16869,14 @@
     "firstPeak": "2026-12-21",
     "momentum": 86,
     "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50983657",
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
