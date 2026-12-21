@@ -4603,6 +4603,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:50988572",
+    "title": "Show HN: HN Predictions from 2011 to 2027 graded",
+    "url": "https://hn-predictions.franzai.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 91,
+    "lastPeak": "2026-12-21"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -13879,15 +13888,6 @@
     "lastPeak": "2026-12-21"
   },
   {
-    "id": "hn:50988572",
-    "title": "Show HN: HN Predictions from 2011 to 2027 graded",
-    "url": "https://hn-predictions.franzai.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 88,
-    "lastPeak": "2026-12-21"
-  },
-  {
     "id": "hn:50988561",
     "title": "Show HN: pbssr – React SSR in Go, Without Node.js",
     "url": "https://github.com/nedpals/pbssr",
@@ -13901,6 +13901,15 @@
     "title": "Working on Servo and improving the web platform for everyone",
     "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
     "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 88,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50988670",
+    "title": "Show HN: Navidog, a free database client with a native Android tablet app",
+    "url": "https://navidog.pro/download/",
+    "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 88,
     "lastPeak": "2026-12-21"
@@ -15139,14 +15148,6 @@
     "firstPeak": "2026-12-21",
     "momentum": 87,
     "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50988670",
-    "title": "Show HN: Navidog, a free database client with a native Android tablet app",
-    "url": "https://navidog.pro/download/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
