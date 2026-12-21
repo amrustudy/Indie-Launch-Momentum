@@ -4694,6 +4694,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5329643",
+    "title": "The Third Cup: My Build Passed, My First Video Didn't",
+    "url": "https://dev.to/thethirdcup/the-third-cup-my-build-passed-my-first-video-didnt-4fhc",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -9457,6 +9465,15 @@
     "url": "https://crewchief.cc",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
+    "momentum": 90,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50990848",
+    "title": "Show HN: No Dark Corners – Daily Puzzle Game Based on the Art Gallery Problem",
+    "url": "https://nodarkcorners.app",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
     "momentum": 90
   },
   {
@@ -11791,6 +11808,31 @@
     "id": "devto:5329586",
     "title": "Your coding agent is spending half its budget just finding the code",
     "url": "https://dev.to/juniorsir/your-coding-agent-is-spending-half-its-budget-just-finding-the-code-440i",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 89
+  },
+  {
+    "id": "hn:50989599",
+    "title": "Meta Spies on Muse Conversations",
+    "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+    "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 89,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "devto:5329676",
+    "title": "Amazon Ergo: a 1.1T open-weights model for coding agents",
+    "url": "https://dev.to/thirumalaivasangj3/amazon-ergo-a-11t-open-weights-model-for-coding-agents-3lo6",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5329644",
+    "title": "How to Document a Legacy System Nobody Explained",
+    "url": "https://dev.to/auspexstudio/how-to-document-a-legacy-system-nobody-explained-3634",
     "source": "devto_launches",
     "firstPeak": "2026-12-21",
     "momentum": 89
@@ -14285,15 +14327,6 @@
     "title": "Show HN: Rattle-kit – Find the overflow limit in your Rust code",
     "url": "https://rattle.hasanyahsi.com/?lang=en",
     "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 88,
-    "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50989599",
-    "title": "Meta Spies on Muse Conversations",
-    "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-    "source": "hn_front",
     "firstPeak": "2026-12-21",
     "momentum": 88,
     "lastPeak": "2026-12-21"
@@ -18741,5 +18774,13 @@
     "firstPeak": "2026-12-21",
     "momentum": 85,
     "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50989948",
+    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+    "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+    "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 85
   }
 ]
