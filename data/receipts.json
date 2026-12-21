@@ -9395,6 +9395,22 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "devto:5329269",
+    "title": "Understanding Debt: You're Shipping Code Nobody Can Explain 🧠🚨",
+    "url": "https://dev.to/aheadkit/understanding-debt-youre-shipping-code-nobody-can-explain-ck2",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5329260",
+    "title": "How to Choose Printing Options for Branded Packaging: Engineering & Freight Guide",
+    "url": "https://dev.to/peter7865/how-to-choose-printing-options-for-branded-packaging-engineering-freight-guide-49ol",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -18658,6 +18674,7 @@
     "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
     "source": "hn_front",
     "firstPeak": "2026-12-21",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-21"
   }
 ]
