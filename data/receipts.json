@@ -4637,6 +4637,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5328466",
+    "title": "Restock from the top 5, not from memory",
+    "url": "https://dev.to/thienkrik/restock-from-the-top-5-not-from-memory-4bib",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -9257,6 +9265,23 @@
     "title": "Most People Use AI as a Tool. I Am Building It as a System.",
     "url": "https://dev.to/saitejabandaru/most-people-use-ai-as-a-tool-i-am-building-it-as-a-system-1cmg",
     "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
+    "id": "hn:50989230",
+    "title": "Show HN: Skiplight – Send messages by bouncing screen light off a wall",
+    "url": "https://sparkyniner.github.io/skiplight/demo/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 90,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "ph:1363286",
+    "title": "Boski — Text a shopper that buys, tracks and handles your returns",
+    "url": "https://www.producthunt.com/r/FYVWEBLXD424RM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
     "firstPeak": "2026-12-21",
     "momentum": 90
   },
@@ -14015,6 +14040,14 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "ph:1347771",
+    "title": "Take Take Take — Play chess, improve your game, and share your journey",
+    "url": "https://www.producthunt.com/r/IJ44P6CTJC6QTX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-21",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -17398,15 +17431,6 @@
     "lastPeak": "2026-12-21"
   },
   {
-    "id": "hn:50989230",
-    "title": "Show HN: Skiplight – Send messages by bouncing screen light off a wall",
-    "url": "https://sparkyniner.github.io/skiplight/demo/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 86,
-    "lastPeak": "2026-12-21"
-  },
-  {
     "id": "hn:50989228",
     "title": "Show HN: LMSafe, a self-hosted archive for Hugging Face models and datasets",
     "url": "https://github.com/Nsttt/lmsafe",
@@ -17423,6 +17447,14 @@
     "firstPeak": "2026-12-21",
     "momentum": 86,
     "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "ph:1324216",
+    "title": "Pitch MCP — Pull context from your tools and generate on-brand decks",
+    "url": "https://www.producthunt.com/r/ZTU2BVJGGTFB4F?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-21",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
@@ -18447,6 +18479,7 @@
     "url": "https://smartest-country.org/",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-21"
   }
 ]
