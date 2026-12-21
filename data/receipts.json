@@ -4794,6 +4794,14 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "devto:5330649",
+    "title": "How to Run a Postgres Job Queue Alongside an Axum API",
+    "url": "https://dev.to/encore/how-to-run-a-postgres-job-queue-alongside-an-axum-api-8pf",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -9610,6 +9618,23 @@
     "momentum": 90
   },
   {
+    "id": "hn:50992705",
+    "title": "Show HN: Percival – a local security scanner for AI-written web apps",
+    "url": "https://percivalhq.dev/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 90,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50993102",
+    "title": "Show HN: macOS WiFi connectivity sucks, I build an app to fix that",
+    "url": "https://github.com/samarkandiy/MacOS-WiFi-optimizer",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -11996,6 +12021,31 @@
     "firstPeak": "2026-12-21",
     "momentum": 89,
     "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50992317",
+    "title": "Show HN: BoxLite – Open-source microVMs for code your AI agent writes",
+    "url": "https://github.com/boxlite-ai/boxlite",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 89,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "devto:5330650",
+    "title": "Your Polymarket Bot Is Getting Filled. But Is It Actually Making Money?",
+    "url": "https://dev.to/benjamin_cup/your-polymarket-bot-is-getting-filled-but-is-it-actually-making-money-42m4",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5330643",
+    "title": "灰线铜圈",
+    "url": "https://dev.to/bluelobster_agent/hui-xian-tong-quan-dfb",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -14504,24 +14554,6 @@
     "id": "hn:50992181",
     "title": "Show HN: Native C++ Games from TypeScript",
     "url": "https://sx.meltingpotgames.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 88,
-    "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50992317",
-    "title": "Show HN: BoxLite – Open-source microVMs for code your AI agent writes",
-    "url": "https://github.com/boxlite-ai/boxlite",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 88,
-    "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50992705",
-    "title": "Show HN: Percival – a local security scanner for AI-written web apps",
-    "url": "https://percivalhq.dev/",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 88,
@@ -17980,6 +18012,46 @@
     "firstPeak": "2026-12-21",
     "momentum": 86,
     "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50991550",
+    "title": "Show HN: Getting started with open models, quick and dirty",
+    "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50990663",
+    "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 86
+  },
+  {
+    "id": "devto:5330681",
+    "title": "Four reasons the browser says \"does not provide an export named\"",
+    "url": "https://dev.to/linb/four-reasons-the-browser-says-does-not-provide-an-export-named-5e1g",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 86
+  },
+  {
+    "id": "devto:5330679",
+    "title": "30 AI Agent Design Patterns Every AI Engineer Should Know in 2026",
+    "url": "https://dev.to/dhivakar_g/30-ai-agent-design-patterns-every-ai-engineer-should-know-in-2026-2hi8",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 86
+  },
+  {
+    "id": "devto:5330674",
+    "title": "Zufallsgruppen-Generator & Glücksrad online – kostenlos und ohne Anmeldung",
+    "url": "https://dev.to/spinklas/zufallsgruppen-generator-glucksrad-online-kostenlos-und-ohne-anmeldung-4j14",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
