@@ -8944,6 +8944,38 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "hn:50985318",
+    "title": "Show HN: Open-source guardrails for AI coding agents",
+    "url": "https://github.com/sigmashakeinc/sigmashake",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
+    "id": "hn:50985294",
+    "title": "Show HN: Reside 23 – a checked suitcase that converts into a wardrobe",
+    "url": "https://usefulls.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5323840",
+    "title": "Pure Go HTMX Alternative",
+    "url": "https://dev.to/resti_guay/pure-go-htmx-alternative-42ia",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5323830",
+    "title": "Lyn PHP: Typed PHP and JSX, Compiled to Server-First HTML",
+    "url": "https://dev.to/resti_guay/lyn-php-typed-php-and-jsx-compiled-to-server-first-html-42k",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -16876,7 +16908,8 @@
     "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
     "source": "hn_front",
     "firstPeak": "2026-12-21",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50831767",
@@ -17886,5 +17919,13 @@
     "firstPeak": "2026-12-21",
     "momentum": 85,
     "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50985357",
+    "title": "Show HN: I made 7 ways to do NAT traversal without hole punching",
+    "url": "https://github.com/rfc792/nat-traversal",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 85
   }
 ]
