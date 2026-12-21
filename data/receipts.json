@@ -9194,6 +9194,22 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "devto:5327832",
+    "title": "[Boost]",
+    "url": "https://dev.to/avivgerzhue/-dca",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5327825",
+    "title": "TitanSkills: one skill pack for any AI coding agent",
+    "url": "https://dev.to/avivgerzhue/titanskills-one-skill-pack-for-any-ai-coding-agent-4nlf",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -15148,6 +15164,14 @@
     "firstPeak": "2026-12-21",
     "momentum": 87,
     "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50988825",
+    "title": "Show HN: A browser-based Civilization clone I've been working on over 10 years",
+    "url": "https://civ.one/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
