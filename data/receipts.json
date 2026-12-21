@@ -4777,6 +4777,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5330302",
+    "title": "How to Retry a FastAPI Background Job Without Duplicating a Write",
+    "url": "https://dev.to/encore/how-to-retry-a-fastapi-background-job-without-duplicating-a-write-54d2",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -9564,6 +9572,14 @@
     "id": "devto:4978326",
     "title": "My Agent Ran for 3 Hours, Opened 12 Loops, and the Summary Forgot the Commit Hash",
     "url": "https://dev.to/debashish_ghosal/my-agent-ran-for-3-hours-opened-12-loops-and-the-summary-forgot-the-commit-hash-43km",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5330340",
+    "title": "WPadmin.AI: Bringing Claude and Codex Into the WordPress Dashboard",
+    "url": "https://dev.to/gbti-network/wpadminai-bringing-claude-and-codex-into-the-wordpress-dashboard-jm4",
     "source": "devto_launches",
     "firstPeak": "2026-12-21",
     "momentum": 90
@@ -17928,7 +17944,8 @@
     "url": "https://github.com/boxlite-ai/boxlite",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50831767",
@@ -18970,6 +18987,14 @@
     "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
     "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
     "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50992440",
+    "title": "Show HN: BirdModem – Send data between devices as two-voice birdsong",
+    "url": "https://joescanlin.github.io/birdmodem/",
+    "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 85
   }
