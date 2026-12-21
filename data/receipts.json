@@ -13630,6 +13630,33 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "hn:50986114",
+    "title": "Show HN: PDForge – an offline PDF editor for Windows (no cloud, no subscription)",
+    "url": "https://pdforge.nexforgelabs.co.in/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 88,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50986101",
+    "title": "Show HN: Kotha – anonymous 1-on-1 chat in Rust, 2,500 users on 0.1 vCPU",
+    "url": "https://kotha.dpdns.org/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 88,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50986078",
+    "title": "Show HN: Pristine SDK – turn any OpenAPI spec into a pristine SDK",
+    "url": "https://github.com/isaacus-dev/pristine-sdk",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 88,
+    "lastPeak": "2026-12-21"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -14851,33 +14878,6 @@
     "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
     "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
     "source": "hn_front",
-    "firstPeak": "2026-12-21",
-    "momentum": 87,
-    "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50986114",
-    "title": "Show HN: PDForge – an offline PDF editor for Windows (no cloud, no subscription)",
-    "url": "https://pdforge.nexforgelabs.co.in/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 87,
-    "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50986101",
-    "title": "Show HN: Kotha – anonymous 1-on-1 chat in Rust, 2,500 users on 0.1 vCPU",
-    "url": "https://kotha.dpdns.org/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 87,
-    "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50986078",
-    "title": "Show HN: Pristine SDK – turn any OpenAPI spec into a pristine SDK",
-    "url": "https://github.com/isaacus-dev/pristine-sdk",
-    "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 87,
     "lastPeak": "2026-12-21"
