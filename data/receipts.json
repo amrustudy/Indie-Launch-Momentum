@@ -9787,6 +9787,22 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "devto:5331929",
+    "title": "The App Was Slow and Every Test Passed: Profiling a React Native App Like a Backend Engineer",
+    "url": "https://dev.to/wamzii/the-app-was-slow-and-every-test-passed-profiling-a-react-native-app-like-a-backend-engineer-3dcm",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5321765",
+    "title": "Securing Amazon S3 with VPC Endpoints and IAM Resource Policies",
+    "url": "https://dev.to/aniketsoni/securing-amazon-s3-with-vpc-endpoints-and-iam-resource-policies-59j9",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -14802,6 +14818,33 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "hn:50995790",
+    "title": "Show HN: SwarmCNS – A Central Nervous System for Swarms of Agents",
+    "url": "https://github.com/swarmcns/swarmcns",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 88,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50996045",
+    "title": "Show HN: Aloud Library, read out loud for deeper focus",
+    "url": "https://www.aloudlibrary.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 88,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50996353",
+    "title": "Show HN: Redact secrets from logs and shell output before agents read them",
+    "url": "https://github.com/skyhook-io/redact",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 88,
+    "lastPeak": "2026-12-21"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -16053,32 +16096,6 @@
     "firstPeak": "2026-12-21",
     "momentum": 87,
     "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50995790",
-    "title": "Show HN: SwarmCNS – A Central Nervous System for Swarms of Agents",
-    "url": "https://github.com/swarmcns/swarmcns",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 87,
-    "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50996045",
-    "title": "Show HN: Aloud Library, read out loud for deeper focus",
-    "url": "https://www.aloudlibrary.com",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 87,
-    "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50996353",
-    "title": "Show HN: Redact secrets from logs and shell output before agents read them",
-    "url": "https://github.com/skyhook-io/redact",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -19380,6 +19397,14 @@
     "title": "Ask HN: So, where is all the improvement?",
     "url": "https://news.ycombinator.com/item?id=50993690",
     "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50994961",
+    "title": "Show HN: Market Microstructure Toy Problem",
+    "url": "https://optiverus.app.box.com/s/crhymiycbz1xw3mv7iv3pg8iakld9iw7",
+    "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 85
   }
