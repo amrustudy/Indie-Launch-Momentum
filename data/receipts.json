@@ -4645,6 +4645,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5328598",
+    "title": "AI agent teams explained: what a Team Lead does, and when one agent is enough",
+    "url": "https://dev.to/nuclr/ai-agent-teams-explained-what-a-team-lead-does-and-when-one-agent-is-enough-2749",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -9282,6 +9290,24 @@
     "title": "Boski — Text a shopper that buys, tracks and handles your returns",
     "url": "https://www.producthunt.com/r/FYVWEBLXD424RM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
+    "firstPeak": "2026-12-21",
+    "momentum": 90,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "ph:1347771",
+    "title": "Take Take Take — Play chess, improve your game, and share your journey",
+    "url": "https://www.producthunt.com/r/IJ44P6CTJC6QTX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-21",
+    "momentum": 90,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "devto:5326972",
+    "title": "How I Built a 24/7 US Stock Options Terminal on Solana With the CoinGecko API",
+    "url": "https://dev.to/emelucrypto/how-i-built-a-247-us-stock-options-terminal-on-solana-with-the-coingecko-api-2474",
+    "source": "devto_launches",
     "firstPeak": "2026-12-21",
     "momentum": 90
   },
@@ -14040,14 +14066,6 @@
     "lastPeak": "2026-12-21"
   },
   {
-    "id": "ph:1347771",
-    "title": "Take Take Take — Play chess, improve your game, and share your journey",
-    "url": "https://www.producthunt.com/r/IJ44P6CTJC6QTX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
-    "source": "ph_posts",
-    "firstPeak": "2026-12-21",
-    "momentum": 88
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -17452,6 +17470,14 @@
     "id": "ph:1324216",
     "title": "Pitch MCP — Pull context from your tools and generate on-brand decks",
     "url": "https://www.producthunt.com/r/ZTU2BVJGGTFB4F?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-21",
+    "momentum": 86
+  },
+  {
+    "id": "ph:1349448",
+    "title": "Koji — Talk to 100 customers this week without booking one call",
+    "url": "https://www.producthunt.com/r/EVB3FAYS6NG2UD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-21",
     "momentum": 86
