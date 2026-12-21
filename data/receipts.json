@@ -4669,6 +4669,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:50989640",
+    "title": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
+    "url": "https://github.com/NoyceDev/noyce",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 91,
+    "lastPeak": "2026-12-21"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -9331,6 +9340,22 @@
     "id": "devto:5328813",
     "title": "Build a Facebook Ads Cost-per-Customer Calculator in Google Sheets",
     "url": "https://dev.to/msaqibdev/build-a-facebook-ads-cost-per-customer-calculator-in-google-sheets-30j6",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5328897",
+    "title": "How I built a Dynamic Island for Windows as a CS student, and the bugs that taught me the most",
+    "url": "https://dev.to/avinash_bajpaii/how-i-built-a-dynamic-island-for-windows-as-a-cs-student-and-the-bugs-that-taught-me-the-most-2kik",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5328878",
+    "title": "The Transformer split: encoder, decoder, and what people call an LLM",
+    "url": "https://dev.to/rouche01/the-transformer-split-encoder-decoder-and-what-people-call-an-llm-4ink",
     "source": "devto_launches",
     "firstPeak": "2026-12-21",
     "momentum": 90
@@ -14117,15 +14142,6 @@
     "lastPeak": "2026-12-21"
   },
   {
-    "id": "hn:50989640",
-    "title": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
-    "url": "https://github.com/NoyceDev/noyce",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 88,
-    "lastPeak": "2026-12-21"
-  },
-  {
     "id": "hn:50989471",
     "title": "Show HN: Open-source RTS game Beyond All Reason running in the browser",
     "url": "https://bar.snowtarn.dev/replays",
@@ -15368,6 +15384,22 @@
     "firstPeak": "2026-12-21",
     "momentum": 87,
     "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50989853",
+    "title": "Show HN: A system design interview practice platform",
+    "url": "https://scalecraft.opendev.co.in/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 87
+  },
+  {
+    "id": "hn:50989607",
+    "title": "Show HN: Rattle-kit – Find the overflow limit in your Rust code",
+    "url": "https://rattle.hasanyahsi.com/?lang=en",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
