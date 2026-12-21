@@ -4726,6 +4726,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:50990840",
+    "title": "Show HN: Crew Chief – Record a car noise, pull the codes, fix it yourself",
+    "url": "https://crewchief.cc",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 91,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "devto:5330012",
+    "title": "Generation got free, so checking became the real bottleneck",
+    "url": "https://dev.to/itssumitagarwal/generation-got-free-so-checking-became-the-real-bottleneck-2ccm",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -9484,15 +9501,6 @@
     "momentum": 90
   },
   {
-    "id": "hn:50990840",
-    "title": "Show HN: Crew Chief – Record a car noise, pull the codes, fix it yourself",
-    "url": "https://crewchief.cc",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 90,
-    "lastPeak": "2026-12-21"
-  },
-  {
     "id": "hn:50990848",
     "title": "Show HN: No Dark Corners – Daily Puzzle Game Based on the Art Gallery Problem",
     "url": "https://nodarkcorners.app",
@@ -11887,6 +11895,23 @@
     "firstPeak": "2026-12-21",
     "momentum": 89,
     "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50991117",
+    "title": "Show HN: We built a multiplayer party game in one week using AI agents",
+    "url": "https://playwinterpost.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 89,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50991733",
+    "title": "Show HN: Hardalion Nexus MCP – Shadow/Live Mode for Stdio MCP Servers",
+    "url": "https://github.com/Hardalion/nexus-mcp",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -14377,15 +14402,6 @@
     "id": "hn:50989607",
     "title": "Show HN: Rattle-kit – Find the overflow limit in your Rust code",
     "url": "https://rattle.hasanyahsi.com/?lang=en",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 88,
-    "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50991117",
-    "title": "Show HN: We built a multiplayer party game in one week using AI agents",
-    "url": "https://playwinterpost.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 88,
