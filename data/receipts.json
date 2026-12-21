@@ -9660,6 +9660,14 @@
     "momentum": 90
   },
   {
+    "id": "hn:50993488",
+    "title": "Show HN: Chmig – migrate Postgres without WAL access",
+    "url": "https://github.com/ClickHouse/chmig",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -12069,6 +12077,14 @@
     "title": "灰线铜圈",
     "url": "https://dev.to/bluelobster_agent/hui-xian-tong-quan-dfb",
     "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 89
+  },
+  {
+    "id": "hn:50992747",
+    "title": "Show HN: Werk by n8n – Open-source desktop app for running coding agents",
+    "url": "https://github.com/n8n-io/werk",
+    "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 89
   },
