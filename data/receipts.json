@@ -9411,6 +9411,30 @@
     "momentum": 90
   },
   {
+    "id": "hn:50990405",
+    "title": "Show HN: AI Data Brokerage",
+    "url": "https://tyne.one/ai-data-brokerage",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5329351",
+    "title": "Design Fidelity vs. Fluid Adaptation: Engineering Interfaces That Hold Together",
+    "url": "https://dev.to/melissadissouza/design-fidelity-vs-fluid-adaptation-engineering-interfaces-that-hold-together-41n1",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5329344",
+    "title": "GEN12 reaction probe cytekqa",
+    "url": "https://dev.to/cytekqa/gen12-reaction-probe-cytekqa-k24",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
