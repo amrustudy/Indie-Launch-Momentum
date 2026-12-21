@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:00:30.705Z",
+  "generatedAt": "2026-12-21T20:10:32.780Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 38282,
-      "forks": 6454,
+      "stars": 38299,
+      "forks": 6455,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 5604,
+      "starsPerDay": 5600.8,
       "trendScore": 96.5,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -51,11 +51,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 29041,
+      "stars": 29057,
       "forks": 2344,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 6912.7,
+      "starsPerDay": 6905,
       "trendScore": 96.4,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -73,11 +73,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 19146,
-      "forks": 491,
+      "stars": 19155,
+      "forks": 493,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 8416.6,
+      "starsPerDay": 8394.8,
       "trendScore": 90.2,
       "scoreParts": {
         "velocity": 100,
@@ -99,11 +99,11 @@
         "ios",
         "ios-on-android"
       ],
-      "stars": 18198,
+      "stars": 18202,
       "forks": 2071,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1479.9,
+      "starsPerDay": 1479.4,
       "trendScore": 87.7,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -130,11 +130,11 @@
         "rust",
         "step"
       ],
-      "stars": 35139,
-      "forks": 2688,
+      "stars": 35147,
+      "forks": 2689,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1841.9,
+      "starsPerDay": 1841.7,
       "trendScore": 86.9,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -152,11 +152,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 9309,
-      "forks": 1169,
+      "stars": 9317,
+      "forks": 1171,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 2085.2,
+      "starsPerDay": 2083.7,
       "trendScore": 86.8,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -174,8 +174,8 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 17117,
-      "forks": 2015,
+      "stars": 17125,
+      "forks": 2016,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
       "starsPerDay": 1145,
@@ -217,11 +217,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 7003,
+      "stars": 7006,
       "forks": 1012,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 1014.8,
+      "starsPerDay": 1014.2,
       "trendScore": 77.1,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -239,11 +239,11 @@
       "url": "https://github.com/azakhary/humanoit",
       "language": "JavaScript",
       "topics": [],
-      "stars": 6143,
+      "stars": 6146,
       "forks": 906,
       "createdAt": "2026-12-15T16:09:30Z",
       "newAccountFlag": null,
-      "starsPerDay": 997.2,
+      "starsPerDay": 996.5,
       "trendScore": 76,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -279,7 +279,7 @@
       "forks": 915,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 748.1,
+      "starsPerDay": 747.6,
       "trendScore": 74.8,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -734,6 +734,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-21T20:00:30.705Z",
+  "githubFetchedAt": "2026-12-21T20:10:32.780Z",
   "huggingfaceFetchedAt": "2026-12-21T19:20:22.852Z"
 }
