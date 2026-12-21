@@ -19416,5 +19416,13 @@
     "firstPeak": "2026-12-21",
     "momentum": 85,
     "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50995436",
+    "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+    "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+    "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 85
   }
 ]
