@@ -11426,7 +11426,8 @@
     "url": "https://github.com/wantedvikas/rattle-agent",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50825833",
@@ -13873,6 +13874,23 @@
     "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
     "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
     "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 88,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50988572",
+    "title": "Show HN: HN Predictions from 2011 to 2027 graded",
+    "url": "https://hn-predictions.franzai.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50988561",
+    "title": "Show HN: pbssr – React SSR in Go, Without Node.js",
+    "url": "https://github.com/nedpals/pbssr",
+    "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 88
   },
@@ -18272,6 +18290,14 @@
     "id": "hn:50986383",
     "title": "7,500 GitHub repos adopted MITNC in 48 hours",
     "url": "https://mitncpulse.dev/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50988234",
+    "title": "Working on Servo and improving the web platform for everyone",
+    "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
     "source": "hn_front",
     "firstPeak": "2026-12-21",
     "momentum": 85
