@@ -8829,7 +8829,8 @@
     "url": "https://joaotome.com/data-stories/hacker-news-2026/",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50822944",
@@ -11015,6 +11016,14 @@
     "firstPeak": "2026-12-20",
     "momentum": 89,
     "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50983503",
+    "title": "Show HN: Making OpenAI's Skydive Work on Linux",
+    "url": "https://github.com/nakasyou/skydive-niri-and-not-niri",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -17682,6 +17691,22 @@
     "id": "hn:50981846",
     "title": "Show HN: Books mentioned on Hacker News in 2026",
     "url": "https://hn-readings.pages.dev/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50983836",
+    "title": "Show HN: Garmin Wireless Music Sync (a.k.a. 'MinAmp)",
+    "url": "https://github.com/jdechko/gwms",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50983784",
+    "title": "Show HN: Pqaudit – Zero-dependency post-quantum readiness auditor (code and TLS)",
+    "url": "https://github.com/techwithshadab/pqaudit",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 85
