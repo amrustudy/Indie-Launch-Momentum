@@ -9176,6 +9176,15 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "hn:50988103",
+    "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+    "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+    "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 90,
+    "lastPeak": "2026-12-21"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -13870,21 +13879,13 @@
     "lastPeak": "2026-12-21"
   },
   {
-    "id": "hn:50988103",
-    "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-    "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-    "source": "hn_front",
-    "firstPeak": "2026-12-21",
-    "momentum": 88,
-    "lastPeak": "2026-12-21"
-  },
-  {
     "id": "hn:50988572",
     "title": "Show HN: HN Predictions from 2011 to 2027 graded",
     "url": "https://hn-predictions.franzai.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50988561",
@@ -13892,7 +13893,17 @@
     "url": "https://github.com/nedpals/pbssr",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50988234",
+    "title": "Working on Servo and improving the web platform for everyone",
+    "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 88,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50825398",
@@ -15128,6 +15139,14 @@
     "firstPeak": "2026-12-21",
     "momentum": 87,
     "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50988670",
+    "title": "Show HN: Navidog, a free database client with a native Android tablet app",
+    "url": "https://navidog.pro/download/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -18290,14 +18309,6 @@
     "id": "hn:50986383",
     "title": "7,500 GitHub repos adopted MITNC in 48 hours",
     "url": "https://mitncpulse.dev/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-21",
-    "momentum": 85
-  },
-  {
-    "id": "hn:50988234",
-    "title": "Working on Servo and improving the web platform for everyone",
-    "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
     "source": "hn_front",
     "firstPeak": "2026-12-21",
     "momentum": 85
