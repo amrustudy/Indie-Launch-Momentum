@@ -4702,6 +4702,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5329772",
+    "title": "Handling Non-Deterministic LLM Refusals in Production Workflows",
+    "url": "https://dev.to/techamit95ch/handling-non-deterministic-llm-refusals-in-production-workflows-3oik",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -9478,6 +9486,15 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "hn:50990681",
+    "title": "OpenAI Voyager announced",
+    "url": "https://openai.com/index/voyager/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 90,
+    "lastPeak": "2026-12-21"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -11844,7 +11861,8 @@
     "url": "https://stripeguard.brandswarm.io/",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50825833",
@@ -14341,10 +14359,10 @@
     "lastPeak": "2026-12-21"
   },
   {
-    "id": "hn:50990681",
-    "title": "OpenAI Voyager announced",
-    "url": "https://openai.com/index/voyager/",
-    "source": "hn_front",
+    "id": "hn:50991117",
+    "title": "Show HN: We built a multiplayer party game in one week using AI agents",
+    "url": "https://playwinterpost.com/",
+    "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 88
   },
@@ -18798,6 +18816,7 @@
     "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
     "source": "hn_front",
     "firstPeak": "2026-12-21",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-21"
   }
 ]
