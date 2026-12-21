@@ -9820,6 +9820,15 @@
     "momentum": 90
   },
   {
+    "id": "hn:50996045",
+    "title": "Show HN: Aloud Library, read out loud for deeper focus",
+    "url": "https://www.aloudlibrary.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 90,
+    "lastPeak": "2026-12-21"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -12251,10 +12260,10 @@
     "lastPeak": "2026-12-21"
   },
   {
-    "id": "hn:50996045",
-    "title": "Show HN: Aloud Library, read out loud for deeper focus",
-    "url": "https://www.aloudlibrary.com",
-    "source": "hn_show",
+    "id": "hn:50994725",
+    "title": "Claude sabotaged latest Strata 0.2.35 release",
+    "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+    "source": "hn_front",
     "firstPeak": "2026-12-21",
     "momentum": 89,
     "lastPeak": "2026-12-21"
@@ -14839,15 +14848,6 @@
     "title": "Show HN: Detect suspicious use of valid credentials from proxy logs",
     "url": "https://github.com/ultran1te/oddleaf",
     "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 88,
-    "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50994725",
-    "title": "Claude sabotaged latest Strata 0.2.35 release",
-    "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-    "source": "hn_front",
     "firstPeak": "2026-12-21",
     "momentum": 88,
     "lastPeak": "2026-12-21"
