@@ -4827,6 +4827,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5331212",
+    "title": "NEXUS_OS 1.2 BETA",
+    "url": "https://dev.to/gamersilver111blip/nexusos-12-beta-1e12",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -9680,6 +9688,31 @@
     "id": "devto:5331150",
     "title": "NEXUS_OS 1.2 BETA",
     "url": "https://dev.to/gamersilver111blip/nexusos-12-beta-22ao",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
+    "id": "hn:50993391",
+    "title": "Pi Roam",
+    "url": "https://pi.dev/roam",
+    "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 90,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50994108",
+    "title": "Show HN: I got tired of GitHub Actions billing so I implemented GitLab's job API",
+    "url": "https://www.araelespinosa.dev/blog/gciwog-gitlab-ci-without-gitlab",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5331226",
+    "title": "From Static to Interactive: My Journey Into the World of Front-End Development 🔥💯",
+    "url": "https://dev.to/prudence_tamaraebi_11f2fb/from-static-to-interactive-my-journey-into-the-world-of-front-end-development-176n",
     "source": "devto_launches",
     "firstPeak": "2026-12-21",
     "momentum": 90
@@ -14614,15 +14647,6 @@
     "title": "Show HN: Native C++ Games from TypeScript",
     "url": "https://sx.meltingpotgames.com/",
     "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 88,
-    "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50993391",
-    "title": "Pi Roam",
-    "url": "https://pi.dev/roam",
-    "source": "hn_front",
     "firstPeak": "2026-12-21",
     "momentum": 88,
     "lastPeak": "2026-12-21"
