@@ -9644,6 +9644,22 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "devto:5330928",
+    "title": "I kept hitting my Claude Code limit mid-task, so I built a way to carry the chat over to Codex",
+    "url": "https://dev.to/mwahaj36/i-kept-hitting-my-claude-code-limit-mid-task-so-i-built-a-way-to-carry-the-chat-over-to-codex-26g0",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5330924",
+    "title": "Valid JSON, wrong action: I tested AI tool calls",
+    "url": "https://dev.to/kashif_manzer/valid-json-wrong-action-i-tested-ai-tool-calls-5eei",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -19113,6 +19129,7 @@
     "url": "https://www.producthunt.com/r/UKLUJOJJCUGNRZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-21",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-21"
   }
 ]
