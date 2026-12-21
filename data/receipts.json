@@ -16796,6 +16796,14 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "hn:50983207",
+    "title": "Goodbye, Anthropic",
+    "url": "https://verne.sh/goodbye-anthropic/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
