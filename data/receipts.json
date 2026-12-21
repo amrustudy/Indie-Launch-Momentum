@@ -4945,6 +4945,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:50998270",
+    "title": "Show HN: Agent-Minecraft, CLI to control Minecraft",
+    "url": "https://github.com/n1ckoates/agent-minecraft",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 91,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "devto:5332115",
+    "title": "OpenAI Introduces GPT-6.2 Cyber for Vulnerability Discovery and Patch Testing",
+    "url": "https://dev.to/alifar/openai-introduces-gpt-62-cyber-for-vulnerability-discovery-and-patch-testing-12nb",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -9884,15 +9901,6 @@
     "id": "hn:50998181",
     "title": "Show HN: Decomping a compiler family to make the ultimate Dreamcast decomp tool",
     "url": "https://github.com/reshaped/kodachi",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 90,
-    "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50998270",
-    "title": "Show HN: Agent-Minecraft, CLI to control Minecraft",
-    "url": "https://github.com/n1ckoates/agent-minecraft",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 90,
@@ -18453,6 +18461,15 @@
     "momentum": 86
   },
   {
+    "id": "hn:50997451",
+    "title": "Starship Flight 16",
+    "url": "https://www.spacex.com/launches/starship-flight-16",
+    "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 86,
+    "lastPeak": "2026-12-21"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -19528,14 +19545,5 @@
     "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 85
-  },
-  {
-    "id": "hn:50997451",
-    "title": "Starship Flight 16",
-    "url": "https://www.spacex.com/launches/starship-flight-16",
-    "source": "hn_front",
-    "firstPeak": "2026-12-21",
-    "momentum": 85,
-    "lastPeak": "2026-12-21"
   }
 ]
