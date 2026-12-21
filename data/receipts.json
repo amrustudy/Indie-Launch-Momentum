@@ -4678,6 +4678,14 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "devto:5329413",
+    "title": "۸ اشتباه رایج در سئو که رتبه سایت شما را پایین نگه می دارد",
+    "url": "https://dev.to/bugbazdev/8-shtbh-ryj-dr-syw-khh-rtbh-syt-shm-r-pyyn-ngh-my-drd-21p1",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -9416,7 +9424,8 @@
     "url": "https://tyne.one/ai-data-brokerage",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "devto:5329351",
@@ -15484,6 +15493,15 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "hn:50989599",
+    "title": "Meta Spies on Muse Conversations",
+    "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+    "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 87,
+    "lastPeak": "2026-12-21"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -18687,15 +18705,6 @@
     "id": "hn:50989370",
     "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
     "url": "https://actionmeshv2.rsabathier.com/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-21",
-    "momentum": 85,
-    "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50989599",
-    "title": "Meta Spies on Muse Conversations",
-    "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
     "source": "hn_front",
     "firstPeak": "2026-12-21",
     "momentum": 85,
