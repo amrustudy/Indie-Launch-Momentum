@@ -14749,6 +14749,33 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "hn:50995337",
+    "title": "Show HN: FirstLaw – Red-teaming robot AI in simulation. Some gave a kid a knife",
+    "url": "https://github.com/matank001/firstlaw",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 88,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50995229",
+    "title": "Show HN: Detect suspicious use of valid credentials from proxy logs",
+    "url": "https://github.com/ultran1te/oddleaf",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 88,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50994244",
+    "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+    "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 88,
+    "lastPeak": "2026-12-21"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -16000,30 +16027,6 @@
     "firstPeak": "2026-12-21",
     "momentum": 87,
     "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50995337",
-    "title": "Show HN: FirstLaw – Red-teaming robot AI in simulation. Some gave a kid a knife",
-    "url": "https://github.com/matank001/firstlaw",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 87
-  },
-  {
-    "id": "hn:50995229",
-    "title": "Show HN: Detect suspicious use of valid credentials from proxy logs",
-    "url": "https://github.com/ultran1te/oddleaf",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 87
-  },
-  {
-    "id": "hn:50994244",
-    "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-    "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-21",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
