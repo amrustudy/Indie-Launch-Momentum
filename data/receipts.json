@@ -9474,7 +9474,8 @@
     "url": "https://nodarkcorners.app",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50822944",
@@ -11834,6 +11835,14 @@
     "title": "How to Document a Legacy System Nobody Explained",
     "url": "https://dev.to/auspexstudio/how-to-document-a-legacy-system-nobody-explained-3634",
     "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 89
+  },
+  {
+    "id": "hn:50990897",
+    "title": "Show HN: StripeGuard – 500-repo Stripe webhook audit and local replay CLI",
+    "url": "https://stripeguard.brandswarm.io/",
+    "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 89
   },
@@ -14330,6 +14339,14 @@
     "firstPeak": "2026-12-21",
     "momentum": 88,
     "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50990681",
+    "title": "OpenAI Voyager announced",
+    "url": "https://openai.com/index/voyager/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
