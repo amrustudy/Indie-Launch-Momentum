@@ -4844,6 +4844,14 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "devto:5331420",
+    "title": "🎄 I Built a 3D Christmas Tree You Can Control With Your Hands",
+    "url": "https://dev.to/vidakhoshpey22/i-built-a-3d-christmas-tree-you-can-control-with-your-hands-2pdk",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -14703,7 +14711,8 @@
     "url": "https://christmasquarrel.com",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50825398",
