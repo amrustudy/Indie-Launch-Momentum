@@ -4500,6 +4500,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:50985318",
+    "title": "Show HN: Open-source guardrails for AI coding agents",
+    "url": "https://github.com/sigmashakeinc/sigmashake",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 91,
+    "lastPeak": "2026-12-21"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -8939,15 +8948,6 @@
     "title": "Goodbye, Anthropic",
     "url": "https://verne.sh/goodbye-anthropic/",
     "source": "hn_front",
-    "firstPeak": "2026-12-21",
-    "momentum": 90,
-    "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50985318",
-    "title": "Show HN: Open-source guardrails for AI coding agents",
-    "url": "https://github.com/sigmashakeinc/sigmashake",
-    "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 90,
     "lastPeak": "2026-12-21"
