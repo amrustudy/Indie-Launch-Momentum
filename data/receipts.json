@@ -4748,7 +4748,8 @@
     "url": "https://run.httpd.app/bin/gtv7/",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "devto:5330106",
@@ -4757,6 +4758,15 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-21",
     "momentum": 91
+  },
+  {
+    "id": "hn:50991352",
+    "title": "Anthropic Wants to End Humanity's Good Fortunes",
+    "url": "https://simmsreeve.com/blog/lucky/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 91,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50825231",
@@ -14425,14 +14435,6 @@
     "lastPeak": "2026-12-21"
   },
   {
-    "id": "hn:50991352",
-    "title": "Anthropic Wants to End Humanity's Good Fortunes",
-    "url": "https://simmsreeve.com/blog/lucky/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-21",
-    "momentum": 88
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -17849,6 +17851,54 @@
     "firstPeak": "2026-12-21",
     "momentum": 86,
     "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50992187",
+    "title": "Show HN: Zero-upload PDF tools in the browser (merge, split, sign, compress)",
+    "url": "https://pdf.balgyeon.kr/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50992181",
+    "title": "Show HN: Native C++ Games from TypeScript",
+    "url": "https://sx.meltingpotgames.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50992088",
+    "title": "Show HN: Playback – Shake your iOS app to send a bug your coding agent can fix",
+    "url": "https://playback.dev/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50992087",
+    "title": "Show HN: I stitched 4,098 1901–1919 NYC Sanborn maps into a 21-gigapixel map",
+    "url": "https://brownstoneatlas.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50992052",
+    "title": "Show HN: Formally verified AVX2 UTF-8 in Rattle beating C++ simdutf",
+    "url": "https://github.com/maxjski/rattle-utf8",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50992048",
+    "title": "Show HN: HushWise – hold a key, speak, and it types offline on Windows and Mac",
+    "url": "https://hushwise.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
