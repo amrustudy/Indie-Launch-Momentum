@@ -4612,6 +4612,15 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "hn:50988989",
+    "title": "Show HN: Bench Ghost – Tracking which benchmarks LLM launches leave out",
+    "url": "https://bench-ghost.yonkshi.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 91,
+    "lastPeak": "2026-12-21"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -11464,6 +11473,30 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "devto:5328018",
+    "title": "How We Built an Enterprise Security & Compliance Stack in Rust: Pre-LLM PII Scrubbing, FIDO2 Step-Up MFA, and DNS-Pinned SIEM Streaming",
+    "url": "https://dev.to/scalixworld/how-we-built-an-enterprise-security-compliance-stack-in-rust-pre-llm-pii-scrubbing-fido2-o1e",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5328011",
+    "title": "[Boost]",
+    "url": "https://dev.to/nullandvoid_/-3ffd",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5328004",
+    "title": "600+ SaaS Directories to Get Your First Users in 2027 (Top 100 by DR, Free and Paid)",
+    "url": "https://dev.to/shreyvijayvargiya/600-saas-directories-to-get-your-first-users-in-2027-top-100-by-dr-free-and-paid-4n1j",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -17323,17 +17356,18 @@
     "lastPeak": "2026-12-21"
   },
   {
-    "id": "hn:50988989",
-    "title": "Show HN: Bench Ghost – Tracking which benchmarks LLM launches leave out",
-    "url": "https://bench-ghost.yonkshi.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 86
-  },
-  {
     "id": "hn:50988936",
     "title": "Show HN: Browser-local Gridfinity 3D generator using manifold-3D WASM",
     "url": "https://gridfinity3d.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 86,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50989032",
+    "title": "Show HN: Store your mails in S3 – dovecot OSS driver",
+    "url": "https://github.com/wx-one/dovecot-s3box",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 86
