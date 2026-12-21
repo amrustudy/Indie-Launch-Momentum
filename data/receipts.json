@@ -15813,6 +15813,15 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "hn:50991550",
+    "title": "Show HN: Getting started with open models, quick and dirty",
+    "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 87,
+    "lastPeak": "2026-12-21"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -18023,21 +18032,13 @@
     "lastPeak": "2026-12-21"
   },
   {
-    "id": "hn:50991550",
-    "title": "Show HN: Getting started with open models, quick and dirty",
-    "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 86,
-    "lastPeak": "2026-12-21"
-  },
-  {
     "id": "hn:50990663",
     "title": "GPT‑Ada helps physicists make progress on decades-old problems",
     "url": "https://openai.com/index/gpt-ada-physics/",
     "source": "hn_front",
     "firstPeak": "2026-12-21",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "devto:5330681",
@@ -19103,6 +19104,14 @@
     "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
     "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
     "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 85
+  },
+  {
+    "id": "ph:1373303",
+    "title": "Raycast Agents — Run Claude Code and Codex in one Mac app",
+    "url": "https://www.producthunt.com/r/UKLUJOJJCUGNRZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
     "firstPeak": "2026-12-21",
     "momentum": 85
   }
