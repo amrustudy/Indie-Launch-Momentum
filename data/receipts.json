@@ -9076,6 +9076,22 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "devto:5326106",
+    "title": "Most breaches start with something small nobody checked. Here are 10 quick security checks (secrets, headers, MFA, backups, IDOR) with copy-paste commands. Which one is hardest for your team? 🔐",
+    "url": "https://dev.to/sarahvarghese/most-breaches-start-with-something-small-nobody-checked-here-are-10-quick-security-checks-20dm",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5326089",
+    "title": "10 Security Checks You Can Run on Any Web App in 15 Minutes",
+    "url": "https://dev.to/sarahvarghese/10-security-checks-you-can-run-on-any-web-app-in-15-minutes-2ion",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
