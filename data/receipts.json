@@ -4802,6 +4802,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:50993102",
+    "title": "Show HN: macOS WiFi connectivity sucks, I build an app to fix that",
+    "url": "https://github.com/samarkandiy/MacOS-WiFi-optimizer",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 91,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "devto:5330742",
+    "title": "STILL: A stealth game where your breathing gives you away",
+    "url": "https://dev.to/cadets_atease/still-a-stealth-game-where-your-breathing-gives-you-away-328l",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -9625,14 +9642,6 @@
     "firstPeak": "2026-12-21",
     "momentum": 90,
     "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50993102",
-    "title": "Show HN: macOS WiFi connectivity sucks, I build an app to fix that",
-    "url": "https://github.com/samarkandiy/MacOS-WiFi-optimizer",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -18019,7 +18028,8 @@
     "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50990663",
