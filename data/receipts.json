@@ -4518,6 +4518,15 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "hn:50985910",
+    "title": "Show HN: Run any FFmpeg operation in WASM / the browser, now on FFmpeg 9",
+    "url": "https://github.com/ffmpegwasm/ffmpeg.wasm/releases/tag/v0.13.0",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 91,
+    "lastPeak": "2026-12-21"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -13603,15 +13612,6 @@
     "lastPeak": "2026-12-21"
   },
   {
-    "id": "hn:50985910",
-    "title": "Show HN: Run any FFmpeg operation in WASM / the browser, now on FFmpeg 9",
-    "url": "https://github.com/ffmpegwasm/ffmpeg.wasm/releases/tag/v0.13.0",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 88,
-    "lastPeak": "2026-12-21"
-  },
-  {
     "id": "hn:50985858",
     "title": "Show HN: Everyone's building agents. I built a daily sanity checkbox",
     "url": "https://cozyrocks.com/host/ShareChallenge?challengeId=6b28aff4a39507af4b2c0e99",
@@ -16995,6 +16995,42 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "hn:50986114",
+    "title": "Show HN: PDForge – an offline PDF editor for Windows (no cloud, no subscription)",
+    "url": "https://pdforge.nexforgelabs.co.in/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 86,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50986101",
+    "title": "Show HN: Kotha – anonymous 1-on-1 chat in Rust, 2,500 users on 0.1 vCPU",
+    "url": "https://kotha.dpdns.org/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 86,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50986078",
+    "title": "Show HN: Pristine SDK – turn any OpenAPI spec into a pristine SDK",
+    "url": "https://github.com/isaacus-dev/pristine-sdk",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 86,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50986076",
+    "title": "Show HN: Zero-login browser analog AM/FM radio tuner and MIT 32-band EQ presets",
+    "url": "https://hifiradio.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 86,
+    "lastPeak": "2026-12-21"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -17998,42 +18034,6 @@
     "id": "hn:50983784",
     "title": "Show HN: Pqaudit – Zero-dependency post-quantum readiness auditor (code and TLS)",
     "url": "https://github.com/techwithshadab/pqaudit",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 85,
-    "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50986114",
-    "title": "Show HN: PDForge – an offline PDF editor for Windows (no cloud, no subscription)",
-    "url": "https://pdforge.nexforgelabs.co.in/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 85,
-    "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50986101",
-    "title": "Show HN: Kotha – anonymous 1-on-1 chat in Rust, 2,500 users on 0.1 vCPU",
-    "url": "https://kotha.dpdns.org/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 85,
-    "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50986078",
-    "title": "Show HN: Pristine SDK – turn any OpenAPI spec into a pristine SDK",
-    "url": "https://github.com/isaacus-dev/pristine-sdk",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 85,
-    "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50986076",
-    "title": "Show HN: Zero-login browser analog AM/FM radio tuner and MIT 32-band EQ presets",
-    "url": "https://hifiradio.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 85,
