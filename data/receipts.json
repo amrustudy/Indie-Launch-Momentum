@@ -14074,6 +14074,47 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "ph:1349448",
+    "title": "Koji — Talk to 100 customers this week without booking one call",
+    "url": "https://www.producthunt.com/r/EVB3FAYS6NG2UD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-21",
+    "momentum": 88,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50989724",
+    "title": "Show HN: Artificial Deficiency",
+    "url": "https://www.artificialdeficiency.com/en",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50989647",
+    "title": "Show HN: My brother and I are building a Wikipedia for football shirts",
+    "url": "https://www.camisapedia.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50989640",
+    "title": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
+    "url": "https://github.com/NoyceDev/noyce",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50989471",
+    "title": "Show HN: Open-source RTS game Beyond All Reason running in the browser",
+    "url": "https://bar.snowtarn.dev/replays",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -17481,15 +17522,6 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-21",
     "momentum": 86
-  },
-  {
-    "id": "ph:1349448",
-    "title": "Koji — Talk to 100 customers this week without booking one call",
-    "url": "https://www.producthunt.com/r/EVB3FAYS6NG2UD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
-    "source": "ph_posts",
-    "firstPeak": "2026-12-21",
-    "momentum": 86,
-    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50831767",
