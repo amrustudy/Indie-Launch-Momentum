@@ -14523,6 +14523,14 @@
     "lastPeak": "2026-12-20"
   },
   {
+    "id": "hn:50982847",
+    "title": "Unexpected goal drift during use of an internal model",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
