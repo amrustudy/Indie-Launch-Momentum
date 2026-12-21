@@ -4928,6 +4928,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:50997037",
+    "title": "Show HN: Planetary image stacking that runs in the browser with WebGPU",
+    "url": "https://eise.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 91,
+    "lastPeak": "2026-12-21"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -9831,15 +9840,6 @@
     "id": "hn:50996045",
     "title": "Show HN: Aloud Library, read out loud for deeper focus",
     "url": "https://www.aloudlibrary.com",
-    "source": "hn_show",
-    "firstPeak": "2026-12-21",
-    "momentum": 90,
-    "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50997037",
-    "title": "Show HN: Planetary image stacking that runs in the browser with WebGPU",
-    "url": "https://eise.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 90,
@@ -16130,6 +16130,14 @@
     "firstPeak": "2026-12-21",
     "momentum": 87,
     "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50997088",
+    "title": "Don't cancel your subscriptions, open-source your traces",
+    "url": "https://www.jonat.li/writing/share-your-traces",
+    "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
