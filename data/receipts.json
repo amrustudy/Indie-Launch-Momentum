@@ -4819,6 +4819,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5331144",
+    "title": "An ML Researcher Said \"I Can Just RL\" And Ghosted Me. 13 Minutes On A Laptop Prove Him Wrong.",
+    "url": "https://dev.to/sumama-jameel/an-ml-researcher-said-i-can-just-rl-and-ghosted-me-13-minutes-on-a-laptop-prove-him-wrong-33kc",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -9667,6 +9675,14 @@
     "firstPeak": "2026-12-21",
     "momentum": 90,
     "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "devto:5331150",
+    "title": "NEXUS_OS 1.2 BETA",
+    "url": "https://dev.to/gamersilver111blip/nexusos-12-beta-22ao",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -14603,6 +14619,15 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "hn:50993391",
+    "title": "Pi Roam",
+    "url": "https://pi.dev/roam",
+    "source": "hn_front",
+    "firstPeak": "2026-12-21",
+    "momentum": 88,
+    "lastPeak": "2026-12-21"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -15854,14 +15879,6 @@
     "firstPeak": "2026-12-21",
     "momentum": 87,
     "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50993391",
-    "title": "Pi Roam",
-    "url": "https://pi.dev/roam",
-    "source": "hn_front",
-    "firstPeak": "2026-12-21",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
