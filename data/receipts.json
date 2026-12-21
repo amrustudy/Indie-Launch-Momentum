@@ -4769,6 +4769,14 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "devto:5330290",
+    "title": "A tiny checklist for idempotent webhook consumers",
+    "url": "https://dev.to/nadia_kim/a-tiny-checklist-for-idempotent-webhook-consumers-1hdb",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -9548,6 +9556,14 @@
     "id": "devto:5329929",
     "title": "Stop writing rules in AGENTS.md. Write .lp files instead.",
     "url": "https://dev.to/gweiss/stop-writing-rules-in-agentsmd-write-lp-files-instead-ace",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-21",
+    "momentum": 90
+  },
+  {
+    "id": "devto:4978326",
+    "title": "My Agent Ran for 3 Hours, Opened 12 Loops, and the Summary Forgot the Commit Hash",
+    "url": "https://dev.to/debashish_ghosal/my-agent-ran-for-3-hours-opened-12-loops-and-the-summary-forgot-the-commit-hash-43km",
     "source": "devto_launches",
     "firstPeak": "2026-12-21",
     "momentum": 90
@@ -17858,7 +17874,8 @@
     "url": "https://pdf.balgyeon.kr/",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50992181",
@@ -17866,7 +17883,8 @@
     "url": "https://sx.meltingpotgames.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50992088",
@@ -17874,7 +17892,8 @@
     "url": "https://playback.dev/",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50992087",
@@ -17882,7 +17901,8 @@
     "url": "https://brownstoneatlas.com",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50992052",
@@ -17890,12 +17910,22 @@
     "url": "https://github.com/maxjski/rattle-utf8",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50992048",
     "title": "Show HN: HushWise – hold a key, speak, and it types offline on Windows and Mac",
     "url": "https://hushwise.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
+    "momentum": 86,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50992317",
+    "title": "Show HN: BoxLite – Open-source microVMs for code your AI agent writes",
+    "url": "https://github.com/boxlite-ai/boxlite",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 86
