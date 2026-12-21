@@ -8847,6 +8847,15 @@
     "url": "https://github.com/Marshal-GG/seeitfail",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
+    "momentum": 90,
+    "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50984258",
+    "title": "Show HN: SillyBench, A benchmark that tests AI models as cricket tacticians",
+    "url": "https://sillybench.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-21",
     "momentum": 90
   },
   {
@@ -14602,6 +14611,15 @@
     "momentum": 87
   },
   {
+    "id": "gh:sudhendra/pretrain-index",
+    "title": "Sudhendra/pretrain-index — Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+    "url": "https://github.com/Sudhendra/pretrain-index",
+    "source": "github_new",
+    "firstPeak": "2026-12-20",
+    "momentum": 87,
+    "lastPeak": "2026-12-21"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -16712,15 +16730,6 @@
     "firstPeak": "2026-12-20",
     "momentum": 86,
     "lastPeak": "2026-12-20"
-  },
-  {
-    "id": "gh:sudhendra/pretrain-index",
-    "title": "Sudhendra/pretrain-index — Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-    "url": "https://github.com/Sudhendra/pretrain-index",
-    "source": "github_new",
-    "firstPeak": "2026-12-20",
-    "momentum": 86,
-    "lastPeak": "2026-12-21"
   },
   {
     "id": "hn:50983836",
