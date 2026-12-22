@@ -5357,6 +5357,14 @@
     "lastPeak": "2026-12-22"
   },
   {
+    "id": "devto:5342604",
+    "title": "I Built a Zero-Dependency Python Agent Harness That Runs in ~20 MB RAM",
+    "url": "https://dev.to/trixsec/i-built-a-zero-dependency-python-agent-harness-that-runs-in-20-mb-ram-2olm",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -21277,6 +21285,14 @@
     "id": "hn:51012951",
     "title": "OpenRouter Introduces \"Verified ZDR\"",
     "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-22",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51013015",
+    "title": "Blood – Programming Language",
+    "url": "https://github.com/anomalyco/blood",
     "source": "hn_front",
     "firstPeak": "2026-12-22",
     "momentum": 85
