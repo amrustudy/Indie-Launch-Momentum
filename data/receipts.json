@@ -15224,6 +15224,41 @@
     "lastPeak": "2026-12-22"
   },
   {
+    "id": "hn:51001405",
+    "title": "Show HN: Wodenbase – A MySQL-compatible database built from scratch in Rust",
+    "url": "https://github.com/yzsind/wodenbase",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 88,
+    "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:51001491",
+    "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+    "url": "https://github.com/day50-dev/unrefuse",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 88,
+    "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:51001478",
+    "title": "Show HN: Sqlx-Admin – Admin UI for Rust/Axum/Actix Apps, No ORM or Node.js",
+    "url": "https://github.com/dzmitrys-dev/sqlx-admin",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 88,
+    "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:51001503",
+    "title": "Show HN: The Basilisk License",
+    "url": "https://gist.github.com/Posnet/ab7f83d3f8f7afadc2f4efab7fa53fa0",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -16507,15 +16542,6 @@
     "id": "hn:51001205",
     "title": "Show HN: App Pain API – ranked pain points from any app's reviews, via MCP",
     "url": "https://hawkmill.com/?src=show-hn",
-    "source": "hn_show",
-    "firstPeak": "2026-12-22",
-    "momentum": 87,
-    "lastPeak": "2026-12-22"
-  },
-  {
-    "id": "hn:51001405",
-    "title": "Show HN: Wodenbase – A MySQL-compatible database built from scratch in Rust",
-    "url": "https://github.com/yzsind/wodenbase",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
     "momentum": 87,
@@ -19894,17 +19920,17 @@
     "lastPeak": "2026-12-22"
   },
   {
-    "id": "hn:51001491",
-    "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-    "url": "https://github.com/day50-dev/unrefuse",
+    "id": "hn:51001552",
+    "title": "Show HN: Free browser-based 9:16 creator tools (no upload, no login)",
+    "url": "https://reelmemes.app/tools",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
     "momentum": 85
   },
   {
-    "id": "hn:51001478",
-    "title": "Show HN: Sqlx-Admin – Admin UI for Rust/Axum/Actix Apps, No ORM or Node.js",
-    "url": "https://github.com/dzmitrys-dev/sqlx-admin",
+    "id": "hn:51001533",
+    "title": "Show HN: Robot Arm Operations – A self-evolving AI organization for the SO-101",
+    "url": "https://github.com/wes-zheng/ai_institutions/blob/main/examples/robot_arm_ops_team/README.md",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
     "momentum": 85
