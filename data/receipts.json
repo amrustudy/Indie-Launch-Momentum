@@ -17652,6 +17652,23 @@
     "lastPeak": "2026-12-22"
   },
   {
+    "id": "hn:51012662",
+    "title": "Show HN: omina: A Hosting service for selfhosted apps",
+    "url": "https://omina.sh",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 87,
+    "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:51012970",
+    "title": "Show HN: How safe is AI for kids?",
+    "url": "https://github.com/yaotsakpo/barth",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -20032,15 +20049,6 @@
     "id": "hn:51012165",
     "title": "Show HN: Open-source Cursor alternative with one click Cloudflare deployments",
     "url": "https://cryzo.dev/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-22",
-    "momentum": 86,
-    "lastPeak": "2026-12-22"
-  },
-  {
-    "id": "hn:51012662",
-    "title": "Show HN: omina: A Hosting service for selfhosted apps",
-    "url": "https://omina.sh",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
     "momentum": 86,
