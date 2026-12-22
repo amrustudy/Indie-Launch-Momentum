@@ -234,6 +234,15 @@
     "lastPeak": "2026-12-22"
   },
   {
+    "id": "gh:21ar/open-ui",
+    "title": "21ar/open-ui — (no description)",
+    "url": "https://github.com/21ar/open-ui",
+    "source": "github_new",
+    "firstPeak": "2026-12-22",
+    "momentum": 93,
+    "lastPeak": "2026-12-22"
+  },
+  {
     "id": "gh:hkuds/game-anything",
     "title": "HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
@@ -250,15 +259,6 @@
     "firstPeak": "2026-12-12",
     "momentum": 92,
     "lastPeak": "2026-12-13"
-  },
-  {
-    "id": "gh:21ar/open-ui",
-    "title": "21ar/open-ui — (no description)",
-    "url": "https://github.com/21ar/open-ui",
-    "source": "github_new",
-    "firstPeak": "2026-12-22",
-    "momentum": 92,
-    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50825765",
@@ -5138,6 +5138,14 @@
     "firstPeak": "2026-12-22",
     "momentum": 91,
     "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "devto:5337495",
+    "title": "How to Make AI Agents More Reliable in Production",
+    "url": "https://dev.to/glenallen/how-to-make-ai-agents-more-reliable-in-production-lo2",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 91
   },
   {
     "id": "hn:50825231",
@@ -19162,6 +19170,15 @@
     "lastPeak": "2026-12-22"
   },
   {
+    "id": "hn:51004066",
+    "title": "Show HN: Open-Source FinOps Calculators (S3, Datadog/SigNoz, LLMs, AWS, UPI)",
+    "url": "https://github.com/Deepgarg1/finops-calculators",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 86,
+    "lastPeak": "2026-12-22"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -20281,13 +20298,5 @@
     "firstPeak": "2026-12-22",
     "momentum": 85,
     "lastPeak": "2026-12-22"
-  },
-  {
-    "id": "hn:51004066",
-    "title": "Show HN: Open-Source FinOps Calculators (S3, Datadog/SigNoz, LLMs, AWS, UPI)",
-    "url": "https://github.com/Deepgarg1/finops-calculators",
-    "source": "hn_show",
-    "firstPeak": "2026-12-22",
-    "momentum": 85
   }
 ]
