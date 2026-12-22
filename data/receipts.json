@@ -5304,6 +5304,15 @@
     "lastPeak": "2026-12-22"
   },
   {
+    "id": "hn:51008514",
+    "title": "Show HN: Native macOS Immich App",
+    "url": "https://semblense.ricobeck.de",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 91,
+    "lastPeak": "2026-12-22"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -10636,15 +10645,6 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-22",
     "momentum": 90
-  },
-  {
-    "id": "hn:51008514",
-    "title": "Show HN: Native macOS Immich App",
-    "url": "https://semblense.ricobeck.de",
-    "source": "hn_show",
-    "firstPeak": "2026-12-22",
-    "momentum": 90,
-    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50822944",
@@ -16092,6 +16092,14 @@
     "firstPeak": "2026-12-22",
     "momentum": 88,
     "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:51008586",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-22",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
