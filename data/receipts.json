@@ -13414,7 +13414,8 @@
     "url": "https://dev.to/gopigugan/how-i-move-slow-llm-tasks-to-background-jobs-instead-of-blocking-requests-by-gopi-gugan-2960",
     "source": "devto_launches",
     "firstPeak": "2026-12-22",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "devto:5342684",
@@ -13422,7 +13423,8 @@
     "url": "https://dev.to/mstieblov/oxium-open-source-rust-powered-mobile-automation-framework-9gc",
     "source": "devto_launches",
     "firstPeak": "2026-12-22",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "devto:5342681",
@@ -13430,7 +13432,8 @@
     "url": "https://dev.to/kami_butt_69b922ade8de012/how-multi-agent-systems-reach-consensus-when-agents-disagree-172m",
     "source": "devto_launches",
     "firstPeak": "2026-12-22",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50825833",
@@ -17743,7 +17746,17 @@
     "url": "https://github.com/amarcheschi/nedo_agnostic",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:51012951",
+    "title": "OpenRouter Introduces \"Verified ZDR\"",
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-22",
+    "momentum": 87,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50825217",
@@ -20141,6 +20154,14 @@
     "lastPeak": "2026-12-22"
   },
   {
+    "id": "hn:51014379",
+    "title": "Show HN: A 3D block survival game on a Raspberry Pi Pico 2",
+    "url": "https://github.com/IFAKA/lightkeep",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -21330,14 +21351,5 @@
     "source": "hn_show",
     "firstPeak": "2026-12-22",
     "momentum": 85
-  },
-  {
-    "id": "hn:51012951",
-    "title": "OpenRouter Introduces \"Verified ZDR\"",
-    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-22",
-    "momentum": 85,
-    "lastPeak": "2026-12-22"
   }
 ]
