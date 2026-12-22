@@ -144,6 +144,15 @@
     "lastPeak": "2026-12-20"
   },
   {
+    "id": "gh:whstudio123/chipcell",
+    "title": "whstudio123/ChipCell — A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+    "url": "https://github.com/whstudio123/ChipCell",
+    "source": "github_new",
+    "firstPeak": "2026-12-22",
+    "momentum": 95,
+    "lastPeak": "2026-12-22"
+  },
+  {
     "id": "gh:larpcity/larp",
     "title": "larpcity/larp — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
     "url": "https://github.com/larpcity/larp",
@@ -176,15 +185,6 @@
     "url": "https://github.com/LEXUGE/robotic",
     "source": "github_new",
     "firstPeak": "2026-12-20",
-    "momentum": 94,
-    "lastPeak": "2026-12-22"
-  },
-  {
-    "id": "gh:whstudio123/chipcell",
-    "title": "whstudio123/ChipCell — A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
-    "url": "https://github.com/whstudio123/ChipCell",
-    "source": "github_new",
-    "firstPeak": "2026-12-22",
     "momentum": 94,
     "lastPeak": "2026-12-22"
   },
@@ -5007,6 +5007,23 @@
     "id": "devto:5333028",
     "title": "My Gift-Shopping Agent Burned 15x the Tokens It Needed — Sentry Traces Showed Me Why",
     "url": "https://dev.to/shanye/my-gift-shopping-agent-burned-15x-the-tokens-it-needed-sentry-traces-showed-me-why-5b60",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 91
+  },
+  {
+    "id": "hn:50999227",
+    "title": "Opus 5.6 can't write a tokenizer",
+    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+    "source": "hn_front",
+    "firstPeak": "2026-12-22",
+    "momentum": 91,
+    "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "devto:5323823",
+    "title": "Five Libraries for Hand-Drawn Video in Remotion and HyperFrames",
+    "url": "https://dev.to/amananandrai/five-libraries-for-hand-drawn-video-in-remotion-and-hyperframes-56do",
     "source": "devto_launches",
     "firstPeak": "2026-12-22",
     "momentum": 91
@@ -9962,7 +9979,8 @@
     "url": "https://eskibars.github.io/visualizations/retro/pokemon.html",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50999395",
@@ -9970,7 +9988,8 @@
     "url": "https://github.com/lordamdal/davinci3d",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50822944",
@@ -12411,6 +12430,22 @@
     "firstPeak": "2026-12-21",
     "momentum": 89,
     "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "devto:5333065",
+    "title": "My $0 Triage Agent Spent 9 Minutes on One Bug. Sentry Agent Tracing Showed Me Why",
+    "url": "https://dev.to/wamzii/my-0-triage-agent-spent-9-minutes-on-one-bug-sentry-agent-tracing-showed-me-why-307c",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5157983",
+    "title": "Rebuilding the Foundation While in Production: Comparing Everything to Prove Nothing Changed — Agentic Coding Field Notes #7",
+    "url": "https://dev.to/tntetsu/rebuilding-the-foundation-while-in-production-comparing-everything-to-prove-nothing-changed--4khj",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -15002,7 +15037,8 @@
     "url": "https://patchtoday.dev/",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50999462",
@@ -15010,7 +15046,8 @@
     "url": "https://github.com/smk2016-867548/pi-walk-in-the-park",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50999110",
@@ -15018,15 +15055,8 @@
     "url": "https://anticapitalism.christmas/en",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
-    "momentum": 88
-  },
-  {
-    "id": "hn:50999227",
-    "title": "Opus 5.6 can't write a tokenizer",
-    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-    "source": "hn_front",
-    "firstPeak": "2026-12-22",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50825398",
@@ -16289,6 +16319,22 @@
     "firstPeak": "2026-12-21",
     "momentum": 87,
     "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50999724",
+    "title": "Show HN: A directory of daily browser games, with submissions reviewed in 24h",
+    "url": "https://goarcade.games/daily-games/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 87
+  },
+  {
+    "id": "hn:50999705",
+    "title": "Show HN: The Last Token (GPT-6.3 Astra Ultra) [video]",
+    "url": "https://www.youtube.com/watch?v=2ErFHrJO0-c",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
