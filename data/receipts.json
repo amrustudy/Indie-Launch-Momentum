@@ -10062,6 +10062,15 @@
     "lastPeak": "2026-12-22"
   },
   {
+    "id": "hn:51000756",
+    "title": "Kimi K3.2 Flash",
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "source": "hn_front",
+    "firstPeak": "2026-12-22",
+    "momentum": 90,
+    "lastPeak": "2026-12-22"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -15215,15 +15224,6 @@
     "lastPeak": "2026-12-22"
   },
   {
-    "id": "hn:51000756",
-    "title": "Kimi K3.2 Flash",
-    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-    "source": "hn_front",
-    "firstPeak": "2026-12-22",
-    "momentum": 88,
-    "lastPeak": "2026-12-22"
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -18762,6 +18762,22 @@
     "firstPeak": "2026-12-21",
     "momentum": 86,
     "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:51001211",
+    "title": "Show HN: DeepClause Rules – Prolog-Based Policy Layer for Pi",
+    "url": "https://github.com/deepclause/deepclause-rules",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51001205",
+    "title": "Show HN: App Pain API – ranked pain points from any app's reviews, via MCP",
+    "url": "https://hawkmill.com/?src=show-hn",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
