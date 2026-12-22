@@ -10419,6 +10419,31 @@
     "momentum": 90
   },
   {
+    "id": "hn:51005463",
+    "title": "Show HN: Grid Wrangler – keep Britain's power grid at 50 Hz (arcade game)",
+    "url": "https://gridalert.co.uk/grid-wrangler/play/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 90,
+    "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "devto:5339129",
+    "title": "When AI Coding Agents Live on Three Machines, Where Does the Work Run?",
+    "url": "https://dev.to/bargan/when-ai-coding-agents-live-on-three-machines-where-does-the-work-run-35il",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5339111",
+    "title": "Claude Code's New Code Mode Runs JavaScript. Are Your Guardrails Still Checking the Right Thing?",
+    "url": "https://dev.to/bargan/claude-codes-new-code-mode-runs-javascript-are-your-guardrails-still-checking-the-right-thing-2n3e",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -15788,6 +15813,42 @@
     "momentum": 88
   },
   {
+    "id": "hn:51005437",
+    "title": "Show HN: GeoMint – Photon-compatible geocoder in <6ms (428M+ addresses, 10GB)",
+    "url": "https://geomint.net/blog/how-we-built-geomint",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 88,
+    "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:51005555",
+    "title": "Show HN: LightsOff – from GitHub issue to a PR for review",
+    "url": "https://daneb.github.io/lightsOff/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 88,
+    "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:51005843",
+    "title": "Show HN: HeyTimer – A time tracker for AI agents",
+    "url": "https://heytimer.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 88,
+    "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "ph:1375417",
+    "title": "Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
+    "url": "https://www.producthunt.com/r/DEMZLQUENFCALS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-22",
+    "momentum": 88,
+    "lastPeak": "2026-12-22"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -17113,15 +17174,6 @@
     "lastPeak": "2026-12-22"
   },
   {
-    "id": "hn:51005437",
-    "title": "Show HN: GeoMint – Photon-compatible geocoder in <6ms (428M+ addresses, 10GB)",
-    "url": "https://geomint.net/blog/how-we-built-geomint",
-    "source": "hn_show",
-    "firstPeak": "2026-12-22",
-    "momentum": 87,
-    "lastPeak": "2026-12-22"
-  },
-  {
     "id": "hn:51005222",
     "title": "Show HN: Bare-metal macOS 27.3 on OPPO Pad Mini (Snapdragon 8 Gen 5)",
     "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
@@ -17138,32 +17190,6 @@
     "firstPeak": "2026-12-22",
     "momentum": 87,
     "lastPeak": "2026-12-22"
-  },
-  {
-    "id": "hn:51005555",
-    "title": "Show HN: LightsOff – from GitHub issue to a PR for review",
-    "url": "https://daneb.github.io/lightsOff/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-22",
-    "momentum": 87,
-    "lastPeak": "2026-12-22"
-  },
-  {
-    "id": "hn:51005463",
-    "title": "Show HN: Grid Wrangler – keep Britain's power grid at 50 Hz (arcade game)",
-    "url": "https://gridalert.co.uk/grid-wrangler/play/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-22",
-    "momentum": 87,
-    "lastPeak": "2026-12-22"
-  },
-  {
-    "id": "hn:51005843",
-    "title": "Show HN: HeyTimer – A time tracker for AI agents",
-    "url": "https://heytimer.app/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-22",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -19496,14 +19522,6 @@
     "firstPeak": "2026-12-22",
     "momentum": 86,
     "lastPeak": "2026-12-22"
-  },
-  {
-    "id": "ph:1375417",
-    "title": "Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
-    "url": "https://www.producthunt.com/r/DEMZLQUENFCALS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
-    "source": "ph_posts",
-    "firstPeak": "2026-12-22",
-    "momentum": 86
   },
   {
     "id": "hn:50831767",

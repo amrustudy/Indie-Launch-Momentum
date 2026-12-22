@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:53:25.318Z",
+  "generatedAt": "2026-12-22T13:03:28.875Z",
   "github": [
     {
       "id": "gh:anthropics/rattle",
@@ -10,11 +10,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 30888,
-      "forks": 2530,
+      "stars": 30907,
+      "forks": 2532,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 6297.9,
+      "starsPerDay": 6292.8,
       "trendScore": 96.7,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -51,11 +51,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 39486,
-      "forks": 6625,
+      "stars": 39503,
+      "forks": 6628,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 5240.6,
+      "starsPerDay": 5238,
       "trendScore": 96.2,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -73,11 +73,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 21178,
+      "stars": 21202,
       "forks": 573,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 7111,
+      "starsPerDay": 7102.4,
       "trendScore": 91.1,
       "scoreParts": {
         "velocity": 100,
@@ -95,11 +95,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 10256,
-      "forks": 1307,
+      "stars": 10260,
+      "forks": 1310,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 1984.6,
+      "starsPerDay": 1982.7,
       "trendScore": 88.7,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -126,11 +126,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 18529,
+      "stars": 18532,
       "forks": 2104,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1425.3,
+      "starsPerDay": 1424.7,
       "trendScore": 87.7,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -157,11 +157,11 @@
         "rust",
         "step"
       ],
-      "stars": 35737,
+      "stars": 35740,
       "forks": 2743,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1806.7,
+      "starsPerDay": 1806.2,
       "trendScore": 86.6,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -179,7 +179,7 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 17708,
+      "stars": 17716,
       "forks": 2080,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
@@ -205,7 +205,7 @@
       "forks": 951,
       "createdAt": "2026-12-15T16:09:30Z",
       "newAccountFlag": null,
-      "starsPerDay": 957.9,
+      "starsPerDay": 956.9,
       "trendScore": 77.1,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -244,11 +244,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 7266,
+      "stars": 7268,
       "forks": 1049,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 955.5,
+      "starsPerDay": 954.9,
       "trendScore": 76.3,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -284,7 +284,7 @@
       "forks": 919,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 707.6,
+      "starsPerDay": 707.2,
       "trendScore": 74.5,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -737,6 +737,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-22T12:53:25.318Z",
+  "githubFetchedAt": "2026-12-22T13:03:28.875Z",
   "huggingfaceFetchedAt": "2026-12-22T12:23:18.396Z"
 }
