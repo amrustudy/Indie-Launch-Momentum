@@ -5164,6 +5164,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5335081",
+    "title": "Timing Git's new way to fold commits against the old one",
+    "url": "https://dev.to/alexgeorgiev17/timing-gits-new-way-to-fold-commits-against-the-old-one-2848",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -10287,6 +10295,14 @@
     "firstPeak": "2026-12-22",
     "momentum": 90,
     "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "devto:5338165",
+    "title": "Before I sign a lease, I make two AIs argue over it—and neither can change a word alone",
+    "url": "https://dev.to/sagarrathi808/before-i-sign-a-lease-i-make-two-ais-argue-over-it-and-neither-can-change-a-word-alone-31dk",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -15605,6 +15621,14 @@
     "firstPeak": "2026-12-22",
     "momentum": 88,
     "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:51004379",
+    "title": "Show HN: A deterministic anomaly detector for nondeterministic AI agents",
+    "url": "https://kyde.com/demo/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
