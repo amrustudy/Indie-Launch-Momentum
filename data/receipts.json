@@ -16025,6 +16025,31 @@
     "momentum": 88
   },
   {
+    "id": "hn:51007829",
+    "title": "Show HN: TUI-Test – E2E Testing for CLIs,TUIs,AI Harnesses",
+    "url": "https://github.com/microsoft/tui-test",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 88,
+    "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:51008303",
+    "title": "Show HN: Watch TikTok Without an Account",
+    "url": "https://toklurk.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 88
+  },
+  {
+    "id": "hn:51008047",
+    "title": "Show HN: A working Seiko 7009 mechanical watch in Elm and CAD",
+    "url": "https://arkham.github.io/seiko-7009/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -20900,13 +20925,5 @@
     "firstPeak": "2026-12-22",
     "momentum": 85,
     "lastPeak": "2026-12-22"
-  },
-  {
-    "id": "hn:51007829",
-    "title": "Show HN: TUI-Test – E2E Testing for CLIs,TUIs,AI Harnesses",
-    "url": "https://github.com/microsoft/tui-test",
-    "source": "hn_show",
-    "firstPeak": "2026-12-22",
-    "momentum": 85
   }
 ]
