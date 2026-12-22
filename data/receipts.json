@@ -10477,6 +10477,22 @@
     "lastPeak": "2026-12-22"
   },
   {
+    "id": "hn:51006509",
+    "title": "Show HN: Local Chrome/Firefox add-on, zero-dep CLI for EAA/WCAG 2.2 and GDPR",
+    "url": "https://eaafixpack.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 90
+  },
+  {
+    "id": "hn:51006252",
+    "title": "Show HN: Nginr – A web server, reverse proxy and load balancer in Rust",
+    "url": "https://github.com/svviitzerland/nginr",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
