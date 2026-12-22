@@ -10468,6 +10468,15 @@
     "momentum": 90
   },
   {
+    "id": "hn:51005843",
+    "title": "Show HN: HeyTimer – A time tracker for AI agents",
+    "url": "https://heytimer.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 90,
+    "lastPeak": "2026-12-22"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -13079,9 +13088,9 @@
     "momentum": 89
   },
   {
-    "id": "hn:51005843",
-    "title": "Show HN: HeyTimer – A time tracker for AI agents",
-    "url": "https://heytimer.app/",
+    "id": "hn:51005555",
+    "title": "Show HN: LightsOff – from GitHub issue to a PR for review",
+    "url": "https://daneb.github.io/lightsOff/",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
     "momentum": 89,
@@ -15849,15 +15858,6 @@
     "id": "hn:51005437",
     "title": "Show HN: GeoMint – Photon-compatible geocoder in <6ms (428M+ addresses, 10GB)",
     "url": "https://geomint.net/blog/how-we-built-geomint",
-    "source": "hn_show",
-    "firstPeak": "2026-12-22",
-    "momentum": 88,
-    "lastPeak": "2026-12-22"
-  },
-  {
-    "id": "hn:51005555",
-    "title": "Show HN: LightsOff – from GitHub issue to a PR for review",
-    "url": "https://daneb.github.io/lightsOff/",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
     "momentum": 88,
