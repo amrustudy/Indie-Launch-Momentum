@@ -16844,7 +16844,8 @@
     "url": "https://news.ycombinator.com/item?id=51002983",
     "source": "hn_front",
     "firstPeak": "2026-12-22",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50825217",
@@ -19141,6 +19142,14 @@
     "firstPeak": "2026-12-22",
     "momentum": 86,
     "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:51003878",
+    "title": "Show HN: Overheard – Free, open-source meeting recorder for Mac",
+    "url": "https://github.com/anonbeat1/overheard",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
