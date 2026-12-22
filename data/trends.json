@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:51:20.888Z",
+  "generatedAt": "2026-12-22T01:01:23.332Z",
   "github": [
     {
       "id": "gh:anthropics/rattle",
@@ -10,11 +10,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 29733,
+      "stars": 29749,
       "forks": 2407,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 6752.8,
+      "starsPerDay": 6745.7,
       "trendScore": 96.7,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -51,11 +51,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 38538,
-      "forks": 6493,
+      "stars": 38549,
+      "forks": 6494,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 5479.5,
+      "starsPerDay": 5475.6,
       "trendScore": 96.2,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -73,11 +73,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 19547,
+      "stars": 19564,
       "forks": 507,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 7892.2,
+      "starsPerDay": 7876.9,
       "trendScore": 90.5,
       "scoreParts": {
         "velocity": 100,
@@ -95,11 +95,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 9547,
-      "forks": 1197,
+      "stars": 9554,
+      "forks": 1198,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 2045.9,
+      "starsPerDay": 2044.4,
       "trendScore": 87.8,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -121,11 +121,11 @@
         "ios",
         "ios-on-android"
       ],
-      "stars": 18263,
+      "stars": 18265,
       "forks": 2075,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1461.2,
+      "starsPerDay": 1460.5,
       "trendScore": 87.7,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -152,11 +152,11 @@
         "rust",
         "step"
       ],
-      "stars": 35270,
+      "stars": 35275,
       "forks": 2696,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1829.4,
+      "starsPerDay": 1829,
       "trendScore": 86.9,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -174,8 +174,8 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 17280,
-      "forks": 2037,
+      "stars": 17288,
+      "forks": 2038,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
       "starsPerDay": 1140.5,
@@ -217,11 +217,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 7073,
-      "forks": 1019,
+      "stars": 7075,
+      "forks": 1020,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 995.8,
+      "starsPerDay": 995.1,
       "trendScore": 77.1,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -239,11 +239,11 @@
       "url": "https://github.com/azakhary/humanoit",
       "language": "JavaScript",
       "topics": [],
-      "stars": 6244,
+      "stars": 6247,
       "forks": 915,
       "createdAt": "2026-12-15T16:09:30Z",
       "newAccountFlag": null,
-      "starsPerDay": 981.4,
+      "starsPerDay": 980.8,
       "trendScore": 76,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -279,7 +279,7 @@
       "forks": 916,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 735.9,
+      "starsPerDay": 735.4,
       "trendScore": 74.8,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -734,6 +734,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-22T00:51:20.888Z",
+  "githubFetchedAt": "2026-12-22T01:01:23.332Z",
   "huggingfaceFetchedAt": "2026-12-22T00:21:13.726Z"
 }
