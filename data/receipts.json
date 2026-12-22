@@ -5029,6 +5029,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5333101",
+    "title": "Model a cancellation request as separate booking and payment states",
+    "url": "https://dev.to/officialmailkr/model-a-cancellation-request-as-separate-booking-and-payment-states-egj",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -9990,6 +9998,23 @@
     "firstPeak": "2026-12-22",
     "momentum": 90,
     "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:50999724",
+    "title": "Show HN: A directory of daily browser games, with submissions reviewed in 24h",
+    "url": "https://goarcade.games/daily-games/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 90,
+    "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "devto:5333126",
+    "title": "Where does 50,227,000 VND of stock value actually sit?",
+    "url": "https://dev.to/thienkrik/where-does-50227000-vnd-of-stock-value-actually-sit-3en8",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -15059,6 +15084,15 @@
     "lastPeak": "2026-12-22"
   },
   {
+    "id": "hn:50999705",
+    "title": "Show HN: The Last Token (GPT-6.3 Astra Ultra) [video]",
+    "url": "https://www.youtube.com/watch?v=2ErFHrJO0-c",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 88,
+    "lastPeak": "2026-12-22"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -16319,22 +16353,6 @@
     "firstPeak": "2026-12-21",
     "momentum": 87,
     "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50999724",
-    "title": "Show HN: A directory of daily browser games, with submissions reviewed in 24h",
-    "url": "https://goarcade.games/daily-games/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-22",
-    "momentum": 87
-  },
-  {
-    "id": "hn:50999705",
-    "title": "Show HN: The Last Token (GPT-6.3 Astra Ultra) [video]",
-    "url": "https://www.youtube.com/watch?v=2ErFHrJO0-c",
-    "source": "hn_show",
-    "firstPeak": "2026-12-22",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
