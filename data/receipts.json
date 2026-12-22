@@ -5046,6 +5046,15 @@
     "lastPeak": "2026-12-22"
   },
   {
+    "id": "hn:50999939",
+    "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+    "url": "https://ai-arena.dev",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 91,
+    "lastPeak": "2026-12-22"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -12496,7 +12505,8 @@
     "url": "https://dev.to/mmllllzcn/gbase-database-reading-chunk-states-from-syschktab-with-sql-alo",
     "source": "devto_launches",
     "firstPeak": "2026-12-22",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "devto:5333280",
@@ -12504,7 +12514,8 @@
     "url": "https://dev.to/mmllllzcn/gbase-database-logical-log-troubleshooting-understanding-onstat-l-flags-without-the-panic-1598",
     "source": "devto_launches",
     "firstPeak": "2026-12-22",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "devto:5333271",
@@ -12512,7 +12523,8 @@
     "url": "https://dev.to/mmllllzcn/gbase-database-chunk-troubleshooting-understanding-the-onstat-d-fields-that-matter-10df",
     "source": "devto_launches",
     "firstPeak": "2026-12-22",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50825833",
@@ -15172,7 +15184,8 @@
     "url": "https://dev.to/hjangid/my-ai-agent-wanted-to-delete-it-i-made-the-infrastructure-say-no-f6l",
     "source": "devto_launches",
     "firstPeak": "2026-12-22",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50825398",
@@ -16435,15 +16448,6 @@
     "firstPeak": "2026-12-21",
     "momentum": 87,
     "lastPeak": "2026-12-21"
-  },
-  {
-    "id": "hn:50999939",
-    "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
-    "url": "https://ai-arena.dev",
-    "source": "hn_show",
-    "firstPeak": "2026-12-22",
-    "momentum": 87,
-    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50825217",
