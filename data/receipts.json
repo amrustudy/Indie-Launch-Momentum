@@ -10172,6 +10172,31 @@
     "momentum": 90
   },
   {
+    "id": "hn:51002442",
+    "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "source": "hn_front",
+    "firstPeak": "2026-12-22",
+    "momentum": 90,
+    "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "devto:4859636",
+    "title": "I Threw Fake Uploads at My File-Type Check. A PNG With HTML Attached Got Through",
+    "url": "https://dev.to/lycore/i-threw-fake-uploads-at-my-file-type-check-a-png-with-html-attached-got-through-45n3",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5335634",
+    "title": "Kimi K3.2 Flash Is Live: 1M Context, 30 Cent Input and the API Still Closed",
+    "url": "https://dev.to/paullovelace/kimi-k32-flash-is-live-1m-context-30-cent-input-and-the-api-still-closed-4061",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -20092,13 +20117,5 @@
     "firstPeak": "2026-12-22",
     "momentum": 85,
     "lastPeak": "2026-12-22"
-  },
-  {
-    "id": "hn:51002442",
-    "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
-    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-    "source": "hn_front",
-    "firstPeak": "2026-12-22",
-    "momentum": 85
   }
 ]
