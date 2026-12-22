@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:14:51.938Z",
+  "generatedAt": "2026-12-22T18:24:25.687Z",
   "github": [
     {
       "id": "gh:anthropics/rattle",
@@ -10,11 +10,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 31256,
-      "forks": 2567,
+      "stars": 31263,
+      "forks": 2568,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 6095.5,
+      "starsPerDay": 6088.9,
       "trendScore": 96.7,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -51,11 +51,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 39902,
-      "forks": 6698,
+      "stars": 39915,
+      "forks": 6701,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 5143.4,
+      "starsPerDay": 5140.7,
       "trendScore": 96.2,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -73,16 +73,16 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 21632,
+      "stars": 21643,
       "forks": 594,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 6757,
-      "trendScore": 90.8,
+      "starsPerDay": 6746.4,
+      "trendScore": 91.1,
       "scoreParts": {
         "velocity": 100,
         "stars": 93.87755102040816,
-        "forks": 51.02040816326531,
+        "forks": 53.06122448979592,
         "recency": 100
       }
     },
@@ -95,16 +95,16 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 10428,
+      "stars": 10432,
       "forks": 1336,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 1934.3,
-      "trendScore": 88.7,
+      "starsPerDay": 1932.7,
+      "trendScore": 89.6,
       "scoreParts": {
         "velocity": 93.87755102040816,
-        "stars": 81.63265306122449,
-        "forks": 83.6734693877551,
+        "stars": 83.6734693877551,
+        "forks": 85.71428571428571,
         "recency": 93.87755102040816
       }
     },
@@ -126,11 +126,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 18784,
-      "forks": 2121,
+      "stars": 18788,
+      "forks": 2123,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1420.5,
+      "starsPerDay": 1420.1,
       "trendScore": 87.7,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -157,39 +157,17 @@
         "rust",
         "step"
       ],
-      "stars": 35949,
-      "forks": 2760,
+      "stars": 35950,
+      "forks": 2761,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1797.1,
-      "trendScore": 86.6,
+      "starsPerDay": 1796.5,
+      "trendScore": 86.9,
       "scoreParts": {
         "velocity": 91.83673469387756,
         "stars": 97.95918367346938,
         "forks": 97.95918367346938,
-        "recency": 38.775510204081634
-      }
-    },
-    {
-      "id": "gh:skuza-oss/vodka",
-      "name": "skuza-oss/vodka",
-      "owner": "skuza-oss",
-      "repo": "vodka",
-      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "url": "https://github.com/skuza-oss/vodka",
-      "language": "HLSL",
-      "topics": [],
-      "stars": 17947,
-      "forks": 2107,
-      "createdAt": "2026-12-06T21:12:44Z",
-      "newAccountFlag": null,
-      "starsPerDay": 1130.4,
-      "trendScore": 83.8,
-      "scoreParts": {
-        "velocity": 87.75510204081633,
-        "stars": 89.79591836734694,
-        "forks": 91.83673469387756,
-        "recency": 53.06122448979592
+        "recency": 40.816326530612244
       }
     },
     {
@@ -201,16 +179,16 @@
       "url": "https://github.com/azakhary/humanoit",
       "language": "JavaScript",
       "topics": [],
-      "stars": 6705,
-      "forks": 970,
+      "stars": 6707,
+      "forks": 972,
       "createdAt": "2026-12-15T16:09:30Z",
       "newAccountFlag": null,
-      "starsPerDay": 946.1,
-      "trendScore": 77.1,
+      "starsPerDay": 945.5,
+      "trendScore": 78.9,
       "scoreParts": {
-        "velocity": 85.71428571428571,
-        "stars": 61.224489795918366,
-        "forks": 73.46938775510205,
+        "velocity": 87.75510204081633,
+        "stars": 63.26530612244898,
+        "forks": 75.51020408163265,
         "recency": 89.79591836734694
       }
     },
@@ -244,16 +222,16 @@
         "voice-control",
         "windows"
       ],
-      "stars": 7356,
-      "forks": 1063,
+      "stars": 7358,
+      "forks": 1065,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 939.8,
-      "trendScore": 76.3,
+      "starsPerDay": 939.2,
+      "trendScore": 78.1,
       "scoreParts": {
-        "velocity": 83.6734693877551,
-        "stars": 63.26530612244898,
-        "forks": 75.51020408163265,
+        "velocity": 85.71428571428571,
+        "stars": 65.3061224489796,
+        "forks": 77.55102040816327,
         "recency": 83.6734693877551
       }
     },
@@ -280,17 +258,53 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 8404,
+      "stars": 8407,
       "forks": 925,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 695.9,
-      "trendScore": 74.2,
+      "starsPerDay": 695.8,
+      "trendScore": 75.9,
+      "scoreParts": {
+        "velocity": 79.59183673469387,
+        "stars": 73.46938775510205,
+        "forks": 71.42857142857143,
+        "recency": 75.51020408163265
+      }
+    },
+    {
+      "id": "gh:lewisorton/tailremote",
+      "name": "LewisOrton/tailremote",
+      "owner": "LewisOrton",
+      "repo": "tailremote",
+      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "language": "C",
+      "topics": [
+        "hevc",
+        "hyprland",
+        "linux",
+        "low-latency",
+        "macos",
+        "omarchy",
+        "remote-desktop",
+        "screen-sharing",
+        "self-hosted",
+        "tailscale",
+        "virtual-display",
+        "webrtc",
+        "windows"
+      ],
+      "stars": 13420,
+      "forks": 1164,
+      "createdAt": "2026-12-02T11:33:28Z",
+      "newAccountFlag": null,
+      "starsPerDay": 661.6,
+      "trendScore": 75.1,
       "scoreParts": {
         "velocity": 77.55102040816327,
-        "stars": 71.42857142857143,
-        "forks": 69.38775510204081,
-        "recency": 75.51020408163265
+        "stars": 87.75510204081633,
+        "forks": 81.63265306122449,
+        "recency": 36.734693877551024
       }
     }
   ],
@@ -313,7 +327,7 @@
         "deploy:azure",
         "region:us"
       ],
-      "likes": 11223,
+      "likes": 11232,
       "downloads": 475674,
       "trendingScore": 870,
       "createdAt": "2026-12-03T02:45:46.000Z",
@@ -348,9 +362,9 @@
         "deploy:azure",
         "region:us"
       ],
-      "likes": 4654,
+      "likes": 4657,
       "downloads": 152991,
-      "trendingScore": 1273,
+      "trendingScore": 1259,
       "createdAt": "2026-12-12T15:40:56.000Z",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "trendScore": 79.4,
@@ -399,9 +413,9 @@
         "license:other",
         "region:us"
       ],
-      "likes": 16773,
+      "likes": 16780,
       "downloads": 3546168,
-      "trendingScore": 379,
+      "trendingScore": 377,
       "createdAt": "2026-07-23T07:55:24.000Z",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "trendScore": 79.2,
@@ -476,9 +490,9 @@
         "eval-results",
         "region:us"
       ],
-      "likes": 2335,
+      "likes": 2349,
       "downloads": 29753,
-      "trendingScore": 2046,
+      "trendingScore": 2060,
       "createdAt": "2026-12-16T13:29:19.000Z",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "trendScore": 77,
@@ -511,9 +525,9 @@
         "license:apache-2.0",
         "region:us"
       ],
-      "likes": 4685,
+      "likes": 4692,
       "downloads": 17052958,
-      "trendingScore": 396.2,
+      "trendingScore": 394.79999999999995,
       "createdAt": "2026-12-04T06:23:33.000Z",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "trendScore": 76.7,
@@ -544,9 +558,9 @@
         "endpoints_compatible",
         "region:us"
       ],
-      "likes": 1436,
+      "likes": 1439,
       "downloads": 36579,
-      "trendingScore": 1251,
+      "trendingScore": 1254,
       "createdAt": "2026-12-10T21:32:05.000Z",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "trendScore": 73.2,
@@ -577,9 +591,9 @@
         "region:us",
         "conversational"
       ],
-      "likes": 4586,
+      "likes": 4588,
       "downloads": 41164875,
-      "trendingScore": 353,
+      "trendingScore": 355,
       "createdAt": "2026-12-03T04:11:31.000Z",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "trendScore": 73.1,
@@ -616,7 +630,7 @@
       ],
       "likes": 2646,
       "downloads": 6607911,
-      "trendingScore": 288,
+      "trendingScore": 285,
       "createdAt": "2026-12-05T18:27:15.000Z",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "trendScore": 70.7,
@@ -646,9 +660,9 @@
         "license:apple-amlr",
         "region:us"
       ],
-      "likes": 820,
+      "likes": 822,
       "downloads": 68196,
-      "trendingScore": 617,
+      "trendingScore": 619,
       "createdAt": "2026-12-14T20:22:01.000Z",
       "url": "https://huggingface.co/apple/FLiTo",
       "trendScore": 68.7,
@@ -723,9 +737,9 @@
         "eval-results",
         "region:us"
       ],
-      "likes": 844,
+      "likes": 847,
       "downloads": 7771,
-      "trendingScore": 644,
+      "trendingScore": 647,
       "createdAt": "2026-12-16T13:27:53.000Z",
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "trendScore": 68.4,
@@ -737,6 +751,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-22T18:14:51.938Z",
-  "huggingfaceFetchedAt": "2026-12-22T17:24:15.828Z"
+  "githubFetchedAt": "2026-12-22T18:24:25.687Z",
+  "huggingfaceFetchedAt": "2026-12-22T18:24:25.687Z"
 }
