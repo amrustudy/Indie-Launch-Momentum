@@ -12536,6 +12536,15 @@
     "lastPeak": "2026-12-22"
   },
   {
+    "id": "hn:51000396",
+    "title": "Show HN: 3D Time Zones",
+    "url": "https://3dtz.world/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 89,
+    "lastPeak": "2026-12-22"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -15192,15 +15201,6 @@
     "title": "My AI Agent Wanted to Delete It. I Made the Infrastructure Say No",
     "url": "https://dev.to/hjangid/my-ai-agent-wanted-to-delete-it-i-made-the-infrastructure-say-no-f6l",
     "source": "devto_launches",
-    "firstPeak": "2026-12-22",
-    "momentum": 88,
-    "lastPeak": "2026-12-22"
-  },
-  {
-    "id": "hn:51000396",
-    "title": "Show HN: 3D Time Zones",
-    "url": "https://3dtz.world/",
-    "source": "hn_show",
     "firstPeak": "2026-12-22",
     "momentum": 88,
     "lastPeak": "2026-12-22"
@@ -19818,6 +19818,14 @@
     "title": "Show HN: I built Taper, a parametric 3D modeling engine and language for agents",
     "url": "https://github.com/kaitoi-labs/taper",
     "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 85
+  },
+  {
+    "id": "gh:julianpatrick73/anime-ai-image-video-generator",
+    "title": "julianpatrick73/Anime-AI-Image-Video-Generator — Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+    "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+    "source": "github_new",
     "firstPeak": "2026-12-22",
     "momentum": 85
   }
