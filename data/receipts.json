@@ -15093,6 +15093,38 @@
     "lastPeak": "2026-12-22"
   },
   {
+    "id": "devto:5333069",
+    "title": "I built a miles-to-dollars calculator for 17 loyalty programs. The hard part wasn't the code.",
+    "url": "https://dev.to/josephhellmanbenjamin/i-built-a-miles-to-dollars-calculator-for-17-loyalty-programs-the-hard-part-wasnt-the-code-148k",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5333199",
+    "title": "Layered MIME Parsing and Attachment Inspection in Inbound Mail Filtering Pipelines",
+    "url": "https://dev.to/nsecsoft-filelink/layered-mime-parsing-and-attachment-inspection-in-inbound-mail-filtering-pipelines-mil",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5333193",
+    "title": "Taming alert noise and speeding up Docker builds",
+    "url": "https://dev.to/seithx/taming-alert-noise-and-speeding-up-docker-builds-gn5",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5333192",
+    "title": "One setting, two jobs: how a longer-pause option brought back an \"um\" we had already cut",
+    "url": "https://dev.to/mo-cutoraai/one-setting-two-jobs-how-a-longer-pause-option-brought-back-an-um-we-had-already-cut-5cn0",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -18622,6 +18654,22 @@
     "firstPeak": "2026-12-21",
     "momentum": 86,
     "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:51000025",
+    "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+    "url": "https://mesmer.tools/free-tools/tts-generator",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 86
+  },
+  {
+    "id": "hn:50999939",
+    "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+    "url": "https://ai-arena.dev",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
