@@ -185,7 +185,8 @@
     "url": "https://github.com/whstudio123/ChipCell",
     "source": "github_new",
     "firstPeak": "2026-12-22",
-    "momentum": 94
+    "momentum": 94,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "gh:bunnymarcus/nano-banana-3-api",
@@ -4890,7 +4891,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 91,
-    "lastPeak": "2026-12-21"
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50994244",
@@ -4908,7 +4909,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-21",
     "momentum": 91,
-    "lastPeak": "2026-12-21"
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50996353",
@@ -4917,7 +4918,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 91,
-    "lastPeak": "2026-12-21"
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "devto:5331187",
@@ -4959,7 +4960,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 91,
-    "lastPeak": "2026-12-21"
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "devto:5332115",
@@ -5001,6 +5002,14 @@
     "firstPeak": "2026-12-20",
     "momentum": 91,
     "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "devto:5333028",
+    "title": "My Gift-Shopping Agent Burned 15x the Tokens It Needed — Sentry Traces Showed Me Why",
+    "url": "https://dev.to/shanye/my-gift-shopping-agent-burned-15x-the-tokens-it-needed-sentry-traces-showed-me-why-5b60",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 91
   },
   {
     "id": "hn:50825231",
@@ -9858,7 +9867,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-21",
     "momentum": 90,
-    "lastPeak": "2026-12-21"
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "devto:5331226",
@@ -9909,7 +9918,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-21",
     "momentum": 90,
-    "lastPeak": "2026-12-21"
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50997745",
@@ -9936,7 +9945,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-21",
     "momentum": 90,
-    "lastPeak": "2026-12-21"
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50998092",
@@ -9946,6 +9955,22 @@
     "firstPeak": "2026-12-21",
     "momentum": 90,
     "lastPeak": "2026-12-21"
+  },
+  {
+    "id": "hn:50999548",
+    "title": "Show HN: A Pokemon Gameplay Simulator",
+    "url": "https://eskibars.github.io/visualizations/retro/pokemon.html",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 90
+  },
+  {
+    "id": "hn:50999395",
+    "title": "Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm",
+    "url": "https://github.com/lordamdal/davinci3d",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -14972,6 +14997,38 @@
     "lastPeak": "2026-12-21"
   },
   {
+    "id": "hn:50999613",
+    "title": "Show HN: Patch Today – Daily CVE Triage (CISA KEV, EPSS, Exploit Signals)",
+    "url": "https://patchtoday.dev/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50999462",
+    "title": "Show HN: Pi-walk-in-the-park (solves Gemma4 edit/write anchor issues)",
+    "url": "https://github.com/smk2016-867548/pi-walk-in-the-park",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50999110",
+    "title": "Show HN: Anticapitalism Christmas – $0 mystery gifts under a growing tree",
+    "url": "https://anticapitalism.christmas/en",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 88
+  },
+  {
+    "id": "hn:50999227",
+    "title": "Opus 5.6 can't write a tokenizer",
+    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+    "source": "hn_front",
+    "firstPeak": "2026-12-22",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -19577,6 +19634,14 @@
     "url": "https://record-book.com/watch/",
     "source": "hn_show",
     "firstPeak": "2026-12-21",
+    "momentum": 85
+  },
+  {
+    "id": "hn:50998912",
+    "title": "Show HN: I built Taper, a parametric 3D modeling engine and language for agents",
+    "url": "https://github.com/kaitoi-labs/taper",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
     "momentum": 85
   }
 ]
