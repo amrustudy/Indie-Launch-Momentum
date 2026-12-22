@@ -12724,6 +12724,15 @@
     "lastPeak": "2026-12-22"
   },
   {
+    "id": "hn:51002573",
+    "title": "Show HN: Rattle-guard, a static checker for catching weak specs in Rattle code",
+    "url": "https://github.com/Krshs90/rattle-guard",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 89,
+    "lastPeak": "2026-12-22"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -15406,15 +15415,6 @@
     "id": "hn:51001211",
     "title": "Show HN: DeepClause Rules – Prolog-Based Policy Layer for Pi",
     "url": "https://github.com/deepclause/deepclause-rules",
-    "source": "hn_show",
-    "firstPeak": "2026-12-22",
-    "momentum": 88,
-    "lastPeak": "2026-12-22"
-  },
-  {
-    "id": "hn:51002573",
-    "title": "Show HN: Rattle-guard, a static checker for catching weak specs in Rattle code",
-    "url": "https://github.com/Krshs90/rattle-guard",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
     "momentum": 88,
@@ -19013,6 +19013,14 @@
     "firstPeak": "2026-12-22",
     "momentum": 86,
     "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:51002934",
+    "title": "Show HN: Bopbop – 14 satisfying browser toys with synthesized sound",
+    "url": "https://www.bopbop.toys/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
