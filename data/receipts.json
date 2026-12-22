@@ -5262,6 +5262,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5340077",
+    "title": "I Turned Claude Into a 3D Animation Studio Using Blender MCP",
+    "url": "https://dev.to/vivek_shetye/i-turned-claude-into-a-3d-animation-studio-using-blender-mcp-442i",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -10552,6 +10560,15 @@
     "momentum": 90
   },
   {
+    "id": "hn:51006898",
+    "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+    "url": "https://apollo.rokas.dev/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 90,
+    "lastPeak": "2026-12-22"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -13184,15 +13201,6 @@
     "id": "hn:51006663",
     "title": "Show HN: Count what your coding agent sends while it waits",
     "url": "https://github.com/kamalmosadegh/quota-extractor",
-    "source": "hn_show",
-    "firstPeak": "2026-12-22",
-    "momentum": 89,
-    "lastPeak": "2026-12-22"
-  },
-  {
-    "id": "hn:51006898",
-    "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
-    "url": "https://apollo.rokas.dev/",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
     "momentum": 89,
@@ -20871,6 +20879,15 @@
     "title": "Linux on Apple Silicon M1-M6",
     "url": "https://aurorasilicon.org/",
     "source": "hn_front",
+    "firstPeak": "2026-12-22",
+    "momentum": 85,
+    "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:51007339",
+    "title": "Show HN: Find My Size – Convert women's jean sizes across brands",
+    "url": "https://find-my-size.vercel.app/",
+    "source": "hn_show",
     "firstPeak": "2026-12-22",
     "momentum": 85
   }
