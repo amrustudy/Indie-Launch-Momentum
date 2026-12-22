@@ -12833,6 +12833,30 @@
     "momentum": 89
   },
   {
+    "id": "devto:5253391",
+    "title": "Sign and Verify Your Images with Cosign and an Admission Policy That Rejects the Unknown",
+    "url": "https://dev.to/florient/sign-and-verify-your-images-with-cosign-and-an-admission-policy-that-rejects-the-unknown-1dpi",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5246275",
+    "title": "CRD Versioning: Evolving a Kubernetes API Schema Without Breaking Existing Clients",
+    "url": "https://dev.to/florient/crd-versioning-evolving-a-kubernetes-api-schema-without-breaking-existing-clients-1214",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5238269",
+    "title": "Small Language Models vs. Large Language Models: Understanding the Differences",
+    "url": "https://dev.to/laurenhayes1/small-language-models-vs-large-language-models-understanding-the-differences-2el8",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
