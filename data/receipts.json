@@ -10452,6 +10452,22 @@
     "momentum": 90
   },
   {
+    "id": "devto:5339291",
+    "title": "Playwright vs. Pure HTTP for E-Commerce Scraping in 2026: 6.4 Faster, 28 Less Bandwidth — And Where Pure HTTP Fails",
+    "url": "https://dev.to/storeintel/playwright-vs-pure-http-for-e-commerce-scraping-in-2026-64x-faster-28x-less-bandwidth-and-2m2o",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5339259",
+    "title": "SAFE, again: what 18 AI security scanners report when their own analysis fails",
+    "url": "https://dev.to/abdallahag/safe-again-what-18-ai-security-scanners-report-when-their-own-analysis-fails-1ni2",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -13061,6 +13077,15 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-22",
     "momentum": 89
+  },
+  {
+    "id": "hn:51005843",
+    "title": "Show HN: HeyTimer – A time tracker for AI agents",
+    "url": "https://heytimer.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 89,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50825833",
@@ -15833,15 +15858,6 @@
     "id": "hn:51005555",
     "title": "Show HN: LightsOff – from GitHub issue to a PR for review",
     "url": "https://daneb.github.io/lightsOff/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-22",
-    "momentum": 88,
-    "lastPeak": "2026-12-22"
-  },
-  {
-    "id": "hn:51005843",
-    "title": "Show HN: HeyTimer – A time tracker for AI agents",
-    "url": "https://heytimer.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
     "momentum": 88,
