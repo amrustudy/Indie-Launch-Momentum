@@ -5229,6 +5229,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5339881",
+    "title": "I Shipped a Zero-Knowledge AI Note App in 72 Hours (Web & Android). Meet Lekha.",
+    "url": "https://dev.to/harunmanikandan/i-shipped-a-zero-knowledge-ai-note-app-in-72-hours-web-android-meet-lekha-1oci",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -10511,6 +10519,14 @@
     "lastPeak": "2026-12-22"
   },
   {
+    "id": "hn:51007067",
+    "title": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
+    "url": "https://bento.threedots.tech/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -13154,7 +13170,8 @@
     "url": "https://apollo.rokas.dev/",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50825833",
@@ -15933,6 +15950,30 @@
     "lastPeak": "2026-12-22"
   },
   {
+    "id": "devto:5339899",
+    "title": "I'm building a local AI that says \"I don't know\" instead of guessing",
+    "url": "https://dev.to/sojojusthuman/im-building-a-local-ai-that-says-i-dont-know-instead-of-guessing-5cii",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5312441",
+    "title": "Agents From Specs: Generating a Four-Agent ADK Loop With Agents CLI 2.0, Plan and Apply Included",
+    "url": "https://dev.to/gde/agents-from-specs-generating-a-four-agent-adk-loop-with-agents-cli-20-plan-and-apply-included-1l9e",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5339869",
+    "title": "I built MotionKit: website animations in one class",
+    "url": "https://dev.to/nishit_sulaniya/i-built-motionkit-website-animations-in-one-class-3c3d",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -17274,6 +17315,22 @@
     "firstPeak": "2026-12-22",
     "momentum": 87,
     "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:51007114",
+    "title": "Show HN: A Quiet Temple – 10 silent 3D mountain sanctuaries in the browser",
+    "url": "https://aquiettemple.org/?site=banff-lake&room=med&mins=2&utm_source=hn_show&utm_medium=showhn&utm_campaign=q2_dec",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 87
+  },
+  {
+    "id": "hn:51007072",
+    "title": "Show HN: FPC News – a free alternative to Ground News",
+    "url": "https://fpc.news/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
