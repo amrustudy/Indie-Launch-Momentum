@@ -5131,6 +5131,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5336656",
+    "title": "React Native for Foldable iPhones: How UI-Thread Performance Is Changing Mobile App Development",
+    "url": "https://dev.to/galine479/react-native-for-foldable-iphones-how-ui-thread-performance-is-changing-mobile-app-development-1ikc",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -12799,6 +12807,15 @@
     "momentum": 89
   },
   {
+    "id": "hn:51003559",
+    "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+    "url": "https://news.ycombinator.com/item?id=51003559",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 89,
+    "lastPeak": "2026-12-22"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -16812,14 +16829,6 @@
     "lastPeak": "2026-12-22"
   },
   {
-    "id": "hn:51003559",
-    "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
-    "url": "https://news.ycombinator.com/item?id=51003559",
-    "source": "hn_show",
-    "firstPeak": "2026-12-22",
-    "momentum": 87
-  },
-  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -19114,6 +19123,14 @@
     "firstPeak": "2026-12-22",
     "momentum": 86,
     "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:51003682",
+    "title": "Show HN: Kinged – Turkish Dama Online",
+    "url": "https://kinged.jointops.dev/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
