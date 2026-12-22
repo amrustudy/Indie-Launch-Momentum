@@ -5254,6 +5254,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5340127",
+    "title": "CONSULT A LICENSED CRYPTO RECOVERY HACKER, ROYAL ALPHA",
+    "url": "https://dev.to/jones_eric/consult-a-licensed-crypto-recovery-hacker-royal-alpha-38i6",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -20819,7 +20827,8 @@
     "url": "https://deltify.net",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:51007512",
@@ -20827,7 +20836,8 @@
     "url": "https://steroidkit.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:51007477",
@@ -20835,7 +20845,8 @@
     "url": "https://github.com/richlegrand/bitbang-esp32",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:51007466",
@@ -20843,13 +20854,23 @@
     "url": "https://momentlanes.app/?example=hn-predictions-history",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:51007459",
     "title": "Show HN: Landline – local Mac MCP hub for iMessage, WhatsApp, email, and calls",
     "url": "https://github.com/darkshadoww/landline",
     "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 85,
+    "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:51006486",
+    "title": "Linux on Apple Silicon M1-M6",
+    "url": "https://aurorasilicon.org/",
+    "source": "hn_front",
     "firstPeak": "2026-12-22",
     "momentum": 85
   }
