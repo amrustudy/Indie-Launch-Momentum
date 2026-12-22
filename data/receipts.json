@@ -5365,6 +5365,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:51013633",
+    "title": "Show HN: Self-hosted web scraping engine that bypasses any captcha and challenge",
+    "url": "https://github.com/germondai/trawl",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 91,
+    "lastPeak": "2026-12-22"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -13400,13 +13409,28 @@
     "lastPeak": "2026-12-22"
   },
   {
-    "id": "hn:51013633",
-    "title": "Show HN: Self-hosted web scraping engine that bypasses any captcha and challenge",
-    "url": "https://github.com/germondai/trawl",
-    "source": "hn_show",
+    "id": "devto:5342690",
+    "title": "How I Move Slow LLM Tasks to Background Jobs Instead of Blocking Requests - By Gopi Gugan",
+    "url": "https://dev.to/gopigugan/how-i-move-slow-llm-tasks-to-background-jobs-instead-of-blocking-requests-by-gopi-gugan-2960",
+    "source": "devto_launches",
     "firstPeak": "2026-12-22",
-    "momentum": 89,
-    "lastPeak": "2026-12-22"
+    "momentum": 89
+  },
+  {
+    "id": "devto:5342684",
+    "title": "oxium: Open-source, Rust-powered mobile automation framework",
+    "url": "https://dev.to/mstieblov/oxium-open-source-rust-powered-mobile-automation-framework-9gc",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5342681",
+    "title": "How Multi-Agent Systems Reach Consensus When Agents Disagree",
+    "url": "https://dev.to/kami_butt_69b922ade8de012/how-multi-agent-systems-reach-consensus-when-agents-disagree-172m",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-22",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -16286,7 +16310,8 @@
     "url": "https://scamshieldapp.ai/",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50825398",
@@ -17711,6 +17736,14 @@
     "firstPeak": "2026-12-22",
     "momentum": 87,
     "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:51013925",
+    "title": "Show HN: Nedo agnostic, neural cloth deformer ported for any GPU",
+    "url": "https://github.com/amarcheschi/nedo_agnostic",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -21304,6 +21337,7 @@
     "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
     "source": "hn_front",
     "firstPeak": "2026-12-22",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-22"
   }
 ]
