@@ -16317,6 +16317,15 @@
     "lastPeak": "2026-12-22"
   },
   {
+    "id": "hn:51014379",
+    "title": "Show HN: A 3D block survival game on a Raspberry Pi Pico 2",
+    "url": "https://github.com/IFAKA/lightkeep",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 88,
+    "lastPeak": "2026-12-22"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -17754,15 +17763,6 @@
     "title": "OpenRouter Introduces \"Verified ZDR\"",
     "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
     "source": "hn_front",
-    "firstPeak": "2026-12-22",
-    "momentum": 87,
-    "lastPeak": "2026-12-22"
-  },
-  {
-    "id": "hn:51014379",
-    "title": "Show HN: A 3D block survival game on a Raspberry Pi Pico 2",
-    "url": "https://github.com/IFAKA/lightkeep",
-    "source": "hn_show",
     "firstPeak": "2026-12-22",
     "momentum": 87,
     "lastPeak": "2026-12-22"
@@ -20177,7 +20177,8 @@
     "url": "https://drawingpro.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50831767",
@@ -21385,6 +21386,7 @@
     "url": "https://skepticalscience.com/ai-worse-for-climate.html",
     "source": "hn_front",
     "firstPeak": "2026-12-22",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-22"
   }
 ]
