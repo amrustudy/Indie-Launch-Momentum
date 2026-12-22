@@ -5136,7 +5136,8 @@
     "url": "https://dev.to/galine479/react-native-for-foldable-iphones-how-ui-thread-performance-is-changing-mobile-app-development-1ikc",
     "source": "devto_launches",
     "firstPeak": "2026-12-22",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50825231",
@@ -10255,6 +10256,15 @@
     "lastPeak": "2026-12-22"
   },
   {
+    "id": "hn:51003559",
+    "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+    "url": "https://news.ycombinator.com/item?id=51003559",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 90,
+    "lastPeak": "2026-12-22"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -12805,15 +12815,6 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-22",
     "momentum": 89
-  },
-  {
-    "id": "hn:51003559",
-    "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
-    "url": "https://news.ycombinator.com/item?id=51003559",
-    "source": "hn_show",
-    "firstPeak": "2026-12-22",
-    "momentum": 89,
-    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50825833",
@@ -16829,6 +16830,23 @@
     "lastPeak": "2026-12-22"
   },
   {
+    "id": "hn:51003682",
+    "title": "Show HN: Kinged – Turkish Dama Online",
+    "url": "https://kinged.jointops.dev/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 87,
+    "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:51002983",
+    "title": "I'm canceling my Anthropic Max subscription",
+    "url": "https://news.ycombinator.com/item?id=51002983",
+    "source": "hn_front",
+    "firstPeak": "2026-12-22",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -19123,14 +19141,6 @@
     "firstPeak": "2026-12-22",
     "momentum": 86,
     "lastPeak": "2026-12-22"
-  },
-  {
-    "id": "hn:51003682",
-    "title": "Show HN: Kinged – Turkish Dama Online",
-    "url": "https://kinged.jointops.dev/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-22",
-    "momentum": 86
   },
   {
     "id": "hn:50831767",
