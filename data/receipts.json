@@ -10094,7 +10094,8 @@
     "url": "https://github.com/inoion/Human-Reach-500",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-22"
   },
   {
     "id": "hn:50822944",
@@ -19990,5 +19991,21 @@
     "firstPeak": "2026-12-22",
     "momentum": 85,
     "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:51002044",
+    "title": "Show HN: Looking back at 17 years of HN predictions",
+    "url": "https://eagleclaw0075.github.io/hn-oracle/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 85
+  },
+  {
+    "id": "gh:guangyiding/oppo-pad-mini-macos-release",
+    "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release — Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+    "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+    "source": "github_new",
+    "firstPeak": "2026-12-22",
+    "momentum": 85
   }
 ]
