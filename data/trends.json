@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:03:33.348Z",
+  "generatedAt": "2026-12-22T12:13:23.580Z",
   "github": [
     {
       "id": "gh:anthropics/rattle",
@@ -10,11 +10,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 30837,
-      "forks": 2524,
+      "stars": 30846,
+      "forks": 2525,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 6332.2,
+      "starsPerDay": 6325.1,
       "trendScore": 96.7,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -51,11 +51,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 39427,
+      "stars": 39437,
       "forks": 6617,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 5256.9,
+      "starsPerDay": 5253.5,
       "trendScore": 96.2,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -73,11 +73,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 21075,
+      "stars": 21095,
       "forks": 568,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 7159.7,
+      "starsPerDay": 7149.9,
       "trendScore": 90.8,
       "scoreParts": {
         "velocity": 100,
@@ -95,11 +95,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 10210,
+      "stars": 10221,
       "forks": 1301,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 1989,
+      "starsPerDay": 1988.5,
       "trendScore": 88.7,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -121,11 +121,11 @@
         "ios",
         "ios-on-android"
       ],
-      "stars": 18510,
-      "forks": 2103,
+      "stars": 18514,
+      "forks": 2102,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1427.6,
+      "starsPerDay": 1427.2,
       "trendScore": 87.7,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -152,11 +152,11 @@
         "rust",
         "step"
       ],
-      "stars": 35696,
-      "forks": 2740,
+      "stars": 35704,
+      "forks": 2741,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1807.7,
+      "starsPerDay": 1807.5,
       "trendScore": 86.6,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -174,11 +174,11 @@
       "url": "https://github.com/skuza-oss/vodka",
       "language": "HLSL",
       "topics": [],
-      "stars": 17651,
-      "forks": 2076,
+      "stars": 17665,
+      "forks": 2077,
       "createdAt": "2026-12-06T21:12:44Z",
       "newAccountFlag": null,
-      "starsPerDay": 1130.1,
+      "starsPerDay": 1130.5,
       "trendScore": 83.8,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -196,11 +196,11 @@
       "url": "https://github.com/azakhary/humanoit",
       "language": "JavaScript",
       "topics": [],
-      "stars": 6554,
+      "stars": 6560,
       "forks": 945,
       "createdAt": "2026-12-15T16:09:30Z",
       "newAccountFlag": null,
-      "starsPerDay": 959.7,
+      "starsPerDay": 959.6,
       "trendScore": 77.1,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -239,11 +239,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 7260,
-      "forks": 1048,
+      "stars": 7261,
+      "forks": 1049,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 959.1,
+      "starsPerDay": 958.3,
       "trendScore": 76.3,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -275,11 +275,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 8385,
+      "stars": 8387,
       "forks": 919,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 709.5,
+      "starsPerDay": 709.3,
       "trendScore": 74.5,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -734,6 +734,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-22T12:03:33.348Z",
+  "githubFetchedAt": "2026-12-22T12:13:23.580Z",
   "huggingfaceFetchedAt": "2026-12-22T11:23:09.609Z"
 }
