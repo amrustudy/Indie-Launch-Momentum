@@ -12563,6 +12563,24 @@
     "lastPeak": "2026-12-22"
   },
   {
+    "id": "hn:51001478",
+    "title": "Show HN: Sqlx-Admin – Admin UI for Rust/Axum/Actix Apps, No ORM or Node.js",
+    "url": "https://github.com/dzmitrys-dev/sqlx-admin",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 89,
+    "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:51001503",
+    "title": "Show HN: The Basilisk License",
+    "url": "https://gist.github.com/Posnet/ab7f83d3f8f7afadc2f4efab7fa53fa0",
+    "source": "hn_show",
+    "firstPeak": "2026-12-22",
+    "momentum": 89,
+    "lastPeak": "2026-12-22"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -15236,24 +15254,6 @@
     "id": "hn:51001405",
     "title": "Show HN: Wodenbase – A MySQL-compatible database built from scratch in Rust",
     "url": "https://github.com/yzsind/wodenbase",
-    "source": "hn_show",
-    "firstPeak": "2026-12-22",
-    "momentum": 88,
-    "lastPeak": "2026-12-22"
-  },
-  {
-    "id": "hn:51001478",
-    "title": "Show HN: Sqlx-Admin – Admin UI for Rust/Axum/Actix Apps, No ORM or Node.js",
-    "url": "https://github.com/dzmitrys-dev/sqlx-admin",
-    "source": "hn_show",
-    "firstPeak": "2026-12-22",
-    "momentum": 88,
-    "lastPeak": "2026-12-22"
-  },
-  {
-    "id": "hn:51001503",
-    "title": "Show HN: The Basilisk License",
-    "url": "https://gist.github.com/Posnet/ab7f83d3f8f7afadc2f4efab7fa53fa0",
     "source": "hn_show",
     "firstPeak": "2026-12-22",
     "momentum": 88,
@@ -18844,6 +18844,15 @@
     "momentum": 86
   },
   {
+    "id": "hn:51000839",
+    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-22",
+    "momentum": 86,
+    "lastPeak": "2026-12-22"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -19933,15 +19942,6 @@
     "title": "julianpatrick73/Anime-AI-Image-Video-Generator — Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
     "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
     "source": "github_new",
-    "firstPeak": "2026-12-22",
-    "momentum": 85,
-    "lastPeak": "2026-12-22"
-  },
-  {
-    "id": "hn:51000839",
-    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-    "source": "hn_front",
     "firstPeak": "2026-12-22",
     "momentum": 85,
     "lastPeak": "2026-12-22"
