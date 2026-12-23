@@ -22031,6 +22031,14 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "hn:51028780",
+    "title": "Paged Out Issue #10 [pdf]",
+    "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+    "source": "hn_front",
+    "firstPeak": "2026-12-23",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
