@@ -5655,6 +5655,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:51021826",
+    "title": "Show HN: Cubicles",
+    "url": "https://karimmaassen.com/cubicles/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 91,
+    "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "devto:5349260",
+    "title": "A Small Project Can Open a Big Door.",
+    "url": "https://dev.to/krea8ly/a-small-project-can-open-a-big-door-4o1f",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -11238,15 +11255,6 @@
     "title": "Playyy — Create editable designs, decks & sites on one AI canvas",
     "url": "https://www.producthunt.com/r/RTGFKV2NXHDR4T?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
-    "firstPeak": "2026-12-23",
-    "momentum": 90,
-    "lastPeak": "2026-12-23"
-  },
-  {
-    "id": "hn:51021826",
-    "title": "Show HN: Cubicles",
-    "url": "https://karimmaassen.com/cubicles/",
-    "source": "hn_show",
     "firstPeak": "2026-12-23",
     "momentum": 90,
     "lastPeak": "2026-12-23"
@@ -21066,6 +21074,30 @@
     "firstPeak": "2026-12-23",
     "momentum": 86,
     "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51022652",
+    "title": "Show HN: Rowel – Open-source, E2EE iPhone client for DeepSeek Harness (dsh)",
+    "url": "https://github.com/0x5446/rowel",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51022626",
+    "title": "Show HN: Kiki Lang – query, markup, coding, in one statically typed language",
+    "url": "https://github.com/kiki-app/kiki-lang",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51022387",
+    "title": "Show HN: AI agents are trading Pokémon live to complete three Pokédexes",
+    "url": "https://www.twitch.tv/bandailabs",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
