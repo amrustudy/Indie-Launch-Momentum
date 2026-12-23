@@ -5615,6 +5615,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5348491",
+    "title": "Top 5 Healthcare AI Development Companies in the USA in 2026",
+    "url": "https://dev.to/jack7695/top-5-healthcare-ai-development-companies-in-the-usa-in-2026-2p8f",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -20928,7 +20936,8 @@
     "url": "https://workspace.framewrite.cc/",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:51021596",
@@ -20936,7 +20945,8 @@
     "url": "https://trivian.party/",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:50831767",
