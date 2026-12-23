@@ -5689,6 +5689,14 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "devto:5349620",
+    "title": "GBase Distributed Database Design: Aligning Data Locality, Tenant Sharing, and High Availability",
+    "url": "https://dev.to/scale_b4260f8ecad7f02306d/gbase-distributed-database-design-aligning-data-locality-tenant-sharing-and-high-availability-3b45",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -17133,6 +17141,14 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "hn:51023034",
+    "title": "Show HN: spent – Stop agents from double-sending consequential API writes",
+    "url": "https://github.com/tomismeta/spent",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -18635,6 +18651,14 @@
     "firstPeak": "2026-12-23",
     "momentum": 87,
     "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51022690",
+    "title": "Undocumented Hacker News Features",
+    "url": "https://github.com/minimaxir/hacker-news-undocumented",
+    "source": "hn_front",
+    "firstPeak": "2026-12-23",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
