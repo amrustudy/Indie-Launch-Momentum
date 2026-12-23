@@ -5431,6 +5431,15 @@
     "momentum": 91
   },
   {
+    "id": "devto:5343858",
+    "title": "METR Went Inside Anthropic and Found 861 Simulated Attacks, Zero Human Flags",
+    "url": "https://dev.to/976905690/metr-went-inside-anthropic-and-found-861-simulated-attacks-zero-human-flags-3pl5",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 91,
+    "lastPeak": "2026-12-23"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -16459,14 +16468,6 @@
     "lastPeak": "2026-12-23"
   },
   {
-    "id": "devto:5343858",
-    "title": "METR Went Inside Anthropic and Found 861 Simulated Attacks, Zero Human Flags",
-    "url": "https://dev.to/976905690/metr-went-inside-anthropic-and-found-861-simulated-attacks-zero-human-flags-3pl5",
-    "source": "devto_launches",
-    "firstPeak": "2026-12-23",
-    "momentum": 88
-  },
-  {
     "id": "devto:5343852",
     "title": "A 12 GB RTX 3060 Just Ran a 552-Billion-Parameter DeepSeek Model — at 6 Tokens a Second",
     "url": "https://dev.to/976905690/a-12-gb-rtx-3060-just-ran-a-552-billion-parameter-deepseek-model-at-6-tokens-a-second-e57",
@@ -16481,6 +16482,15 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-23",
     "momentum": 88
+  },
+  {
+    "id": "hn:51017091",
+    "title": "Clint Eastwood Dead at 96",
+    "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+    "source": "hn_front",
+    "firstPeak": "2026-12-23",
+    "momentum": 88,
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:50825398",
@@ -17923,14 +17933,6 @@
     "firstPeak": "2026-12-22",
     "momentum": 87,
     "lastPeak": "2026-12-23"
-  },
-  {
-    "id": "hn:51017091",
-    "title": "Clint Eastwood Dead at 96",
-    "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-    "source": "hn_front",
-    "firstPeak": "2026-12-23",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
