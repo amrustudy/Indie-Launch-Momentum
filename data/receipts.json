@@ -21429,7 +21429,8 @@
     "url": "https://libraries.ink",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:51016012",
@@ -21437,7 +21438,8 @@
     "url": "https://arena.salihy.com",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:51015784",
@@ -21445,6 +21447,7 @@
     "url": "https://loopibot.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-23"
   }
 ]
