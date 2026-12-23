@@ -198,6 +198,14 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "gh:houlong-xiong/harmonic-reasoning",
+    "title": "houlong-xiong/Harmonic-Reasoning — Think and act simultaneously — asynchronous continuous-time rolling denoising for reactive VLA policies.",
+    "url": "https://github.com/houlong-xiong/Harmonic-Reasoning",
+    "source": "github_new",
+    "firstPeak": "2026-12-23",
+    "momentum": 94
+  },
+  {
     "id": "gh:bunnymarcus/nano-banana-3-api",
     "title": "bunnymarcus/nano-banana-3-api — 🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
     "url": "https://github.com/bunnymarcus/nano-banana-3-api",
@@ -5732,6 +5740,14 @@
     "id": "devto:5350749",
     "title": "Best Web Scraping Tools for Developers Who Ship to Production",
     "url": "https://dev.to/devstackcommunity/best-web-scraping-tools-for-developers-who-ship-to-production-2mjn",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5350832",
+    "title": "No Deploys Till January: Why Big Engineering Teams Freeze Code Over the Holidays",
+    "url": "https://dev.to/thedevcheatcode/no-deploys-till-january-why-big-engineering-teams-freeze-code-over-the-holidays-49ch",
     "source": "devto_launches",
     "firstPeak": "2026-12-23",
     "momentum": 91
@@ -11408,6 +11424,14 @@
     "firstPeak": "2026-12-23",
     "momentum": 90,
     "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51025515",
+    "title": "Show HN: Chess960v2 – I tested all 921,600 starting positions with Stockfish",
+    "url": "https://github.com/lavren1974/chess960v2",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -21419,7 +21443,8 @@
     "url": "https://anmolkabra.com/blog/2026/phantom-environments/",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:50831767",
