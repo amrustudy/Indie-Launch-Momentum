@@ -5515,6 +5515,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5345449",
+    "title": "How do you structure a CRM in Django without it turning into a monolith mess? Here's the architecture and stack behind Horilla CRM, and the trade-offs we made. 👇",
+    "url": "https://dev.to/mubashira_mubi/how-do-you-structure-a-crm-in-django-without-it-turning-into-a-monolith-mess-heres-the-26f8",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
