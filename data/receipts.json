@@ -17226,6 +17226,15 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "hn:51023701",
+    "title": "GLM-5.4 Weights Released",
+    "url": "https://huggingface.co/zai-org/GLM-5.4",
+    "source": "hn_front",
+    "firstPeak": "2026-12-23",
+    "momentum": 88,
+    "lastPeak": "2026-12-23"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -18737,6 +18746,32 @@
     "firstPeak": "2026-12-23",
     "momentum": 87,
     "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51024126",
+    "title": "Show HN: The state of bootstrapped SaaS nowadays",
+    "url": "https://bluepostr.com/featured",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 87,
+    "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51024065",
+    "title": "Show HN: I vibe coded my dream calculator that I wish I had in uni",
+    "url": "https://antoinemopa.github.io/lunarsolve/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 87,
+    "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51023925",
+    "title": "Show HN: Fine-tune a 397B MoE on an 8 GB laptop GPU at 121 tok/s with Ruskin",
+    "url": "https://github.com/williamkgmartin/ruskin",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -21273,28 +21308,13 @@
     "lastPeak": "2026-12-23"
   },
   {
-    "id": "hn:51024126",
-    "title": "Show HN: The state of bootstrapped SaaS nowadays",
-    "url": "https://bluepostr.com/featured",
-    "source": "hn_show",
-    "firstPeak": "2026-12-23",
-    "momentum": 86
-  },
-  {
-    "id": "hn:51024065",
-    "title": "Show HN: I vibe coded my dream calculator that I wish I had in uni",
-    "url": "https://antoinemopa.github.io/lunarsolve/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-23",
-    "momentum": 86
-  },
-  {
     "id": "hn:51023533",
     "title": "Show HN: Freefall for Windows – Open-source voice and screen AI desktop agent",
     "url": "https://news.ycombinator.com/item?id=51023533",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:50831767",
@@ -22547,14 +22567,7 @@
     "url": "https://www.decodedbuyer.com/2026/11/exif-metadata-gps-stripper.html",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51023701",
-    "title": "GLM-5.4 Weights Released",
-    "url": "https://huggingface.co/zai-org/GLM-5.4",
-    "source": "hn_front",
-    "firstPeak": "2026-12-23",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-23"
   }
 ]
