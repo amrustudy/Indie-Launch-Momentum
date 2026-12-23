@@ -10868,6 +10868,15 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "hn:51017091",
+    "title": "Clint Eastwood Dead at 96",
+    "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+    "source": "hn_front",
+    "firstPeak": "2026-12-23",
+    "momentum": 90,
+    "lastPeak": "2026-12-23"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -16482,15 +16491,6 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-23",
     "momentum": 88
-  },
-  {
-    "id": "hn:51017091",
-    "title": "Clint Eastwood Dead at 96",
-    "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-    "source": "hn_front",
-    "firstPeak": "2026-12-23",
-    "momentum": 88,
-    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:50825398",
