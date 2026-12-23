@@ -5407,6 +5407,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5343299",
+    "title": "Booting Linux 6.12 on a PS3 With full 3D acceleration support",
+    "url": "https://dev.to/debarshis/booting-linux-612-on-a-ps3-with-full-3d-acceleration-support-35pn",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -21488,6 +21496,7 @@
     "url": "https://github.com/qybaihe/skyphone",
     "source": "github_new",
     "firstPeak": "2026-12-23",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-23"
   }
 ]
