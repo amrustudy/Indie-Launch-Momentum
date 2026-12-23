@@ -11015,6 +11015,23 @@
     "url": "https://github.com/Kanai2003/shelp",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
+    "momentum": 90,
+    "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "devto:5345955",
+    "title": "How I Built Nivedya's Bakes: Designing a simple, Elegant Bakery Website",
+    "url": "https://dev.to/nivedya2008/how-i-built-nivedyas-bakes-designing-a-simple-elegant-bakery-website-1cbh",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5345937",
+    "title": "Cloud GPU Computing: Understanding Resources, Workloads, and Performance",
+    "url": "https://dev.to/vikas_thakur_ab8ba72585d5/cloud-gpu-computing-understanding-resources-workloads-and-performance-ioh",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
     "momentum": 90
   },
   {
@@ -13728,6 +13745,15 @@
     "id": "hn:51018984",
     "title": "Show HN: Colleo – run a full AI team on your Mac that uses your real apps",
     "url": "https://colleo.ideastone.tech/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 89,
+    "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51019306",
+    "title": "Show HN: The_vission – AI News for Engineers",
+    "url": "https://jayaragul.github.io/THE_VISSION/",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
     "momentum": 89,
@@ -16715,14 +16741,6 @@
     "firstPeak": "2026-12-23",
     "momentum": 88,
     "lastPeak": "2026-12-23"
-  },
-  {
-    "id": "hn:51019306",
-    "title": "Show HN: The_vission – AI News for Engineers",
-    "url": "https://jayaragul.github.io/THE_VISSION/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-23",
-    "momentum": 88
   },
   {
     "id": "hn:50825398",
