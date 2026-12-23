@@ -5680,6 +5680,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:51022963",
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "url": "https://github.com/erfanzar/inferrex",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 91,
+    "lastPeak": "2026-12-23"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -14036,10 +14045,26 @@
     "lastPeak": "2026-12-23"
   },
   {
-    "id": "hn:51022963",
-    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-    "url": "https://github.com/erfanzar/inferrex",
-    "source": "hn_show",
+    "id": "devto:5349528",
+    "title": "GBase GCDW on Kubernetes: Designing Persistent Storage and Resource Isolation for Analytics",
+    "url": "https://dev.to/scale_b4260f8ecad7f02306d/gbase-gcdw-on-kubernetes-designing-persistent-storage-and-resource-isolation-for-analytics-1a1d",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5349516",
+    "title": "Kubernetes and GBase GCDW: Engineering a Production-Ready Cloud Data Warehouse Platform",
+    "url": "https://dev.to/scale_b4260f8ecad7f02306d/kubernetes-and-gbase-gcdw-engineering-a-production-ready-cloud-data-warehouse-platform-1fkl",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5349507",
+    "title": "GBase GCDW Multi-Tenant Architecture: Designing Secure Data Boundaries at Scale",
+    "url": "https://dev.to/scale_b4260f8ecad7f02306d/gbase-gcdw-multi-tenant-architecture-designing-secure-data-boundaries-at-scale-309i",
+    "source": "devto_launches",
     "firstPeak": "2026-12-23",
     "momentum": 89
   },
@@ -17093,6 +17118,15 @@
     "id": "hn:51022740",
     "title": "Show HN: Pinnacle OS – An OS for phones, written from scratch in Rust",
     "url": "https://pinnacle-os.eu",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 88,
+    "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51022626",
+    "title": "Show HN: Kiki Lang – query, markup, coding, in one statically typed language",
+    "url": "https://github.com/kiki-app/kiki-lang",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
     "momentum": 88,
@@ -21113,15 +21147,6 @@
     "id": "hn:51022652",
     "title": "Show HN: Rowel – Open-source, E2EE iPhone client for DeepSeek Harness (dsh)",
     "url": "https://github.com/0x5446/rowel",
-    "source": "hn_show",
-    "firstPeak": "2026-12-23",
-    "momentum": 86,
-    "lastPeak": "2026-12-23"
-  },
-  {
-    "id": "hn:51022626",
-    "title": "Show HN: Kiki Lang – query, markup, coding, in one statically typed language",
-    "url": "https://github.com/kiki-app/kiki-lang",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
     "momentum": 86,
