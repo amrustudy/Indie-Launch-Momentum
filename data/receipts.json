@@ -16442,6 +16442,15 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "hn:51016998",
+    "title": "Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs",
+    "url": "https://tools.imuxuan.com/agent-leak-scan/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 88,
+    "lastPeak": "2026-12-23"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -17880,15 +17889,6 @@
     "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
     "source": "hn_front",
     "firstPeak": "2026-12-22",
-    "momentum": 87,
-    "lastPeak": "2026-12-23"
-  },
-  {
-    "id": "hn:51016998",
-    "title": "Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs",
-    "url": "https://tools.imuxuan.com/agent-leak-scan/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-23",
     "momentum": 87,
     "lastPeak": "2026-12-23"
   },
