@@ -14408,6 +14408,15 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "hn:51027635",
+    "title": "Show HN: Sumo – A private Chromium browser built for you and your AI agents",
+    "url": "https://github.com/amplifiedarchitect/SumoBrowser",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 89,
+    "lastPeak": "2026-12-23"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -17558,15 +17567,6 @@
     "lastPeak": "2026-12-23"
   },
   {
-    "id": "hn:51027635",
-    "title": "Show HN: Sumo – A private Chromium browser built for you and your AI agents",
-    "url": "https://github.com/amplifiedarchitect/SumoBrowser",
-    "source": "hn_show",
-    "firstPeak": "2026-12-23",
-    "momentum": 88,
-    "lastPeak": "2026-12-23"
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -19123,6 +19123,23 @@
     "firstPeak": "2026-12-23",
     "momentum": 87,
     "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51025260",
+    "title": "Beating optimized CUDA with ordinary Rust",
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-23",
+    "momentum": 87,
+    "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51027369",
+    "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+    "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-23",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -21713,13 +21730,20 @@
     "lastPeak": "2026-12-23"
   },
   {
-    "id": "hn:51025260",
-    "title": "Beating optimized CUDA with ordinary Rust",
-    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-    "source": "hn_front",
+    "id": "hn:51026903",
+    "title": "Show HN: Temmo – Steer sandboxed coding agents from your phone",
+    "url": "https://gitbub.com/bcmyguest/temmo",
+    "source": "hn_show",
     "firstPeak": "2026-12-23",
-    "momentum": 86,
-    "lastPeak": "2026-12-23"
+    "momentum": 86
+  },
+  {
+    "id": "hn:51026864",
+    "title": "Show HN: Find the IR Code for Any TV with a Flipper Zero and Apple Watch",
+    "url": "https://github.com/bcanata/flipper-smart-ir-remote",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
