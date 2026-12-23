@@ -5631,6 +5631,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5349009",
+    "title": "The AI Agent Stack for Ecommerce Stores: From Support to Inventory",
+    "url": "https://dev.to/not_ai_mohit/the-ai-agent-stack-for-ecommerce-stores-from-support-to-inventory-9ja",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -11224,7 +11232,8 @@
     "url": "https://karimmaassen.com/cubicles/",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "devto:5348325",
@@ -13991,7 +14000,8 @@
     "url": "https://github.com/ianchitdas/Jade",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:50825833",
@@ -17008,6 +17018,15 @@
     "title": "RunEvr Collaborative Boards — Interactive Boards for calls, review and collaboration",
     "url": "https://www.producthunt.com/r/RPX4GNXN566CZQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
+    "firstPeak": "2026-12-23",
+    "momentum": 88,
+    "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51021839",
+    "title": "Show HN: VideoShell – turn your terminal session into an MP4 video",
+    "url": "https://github.com/ParzivalHack/VideoShell",
+    "source": "hn_show",
     "firstPeak": "2026-12-23",
     "momentum": 88,
     "lastPeak": "2026-12-23"
@@ -21024,6 +21043,15 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "hn:51021952",
+    "title": "Show HN: Wikimile: Every street hides Wikipedia cards",
+    "url": "https://wikimile.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 86,
+    "lastPeak": "2026-12-23"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -22267,21 +22295,5 @@
     "firstPeak": "2026-12-23",
     "momentum": 85,
     "lastPeak": "2026-12-23"
-  },
-  {
-    "id": "hn:51021952",
-    "title": "Show HN: Wikimile: Every street hides Wikipedia cards",
-    "url": "https://wikimile.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-23",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51021839",
-    "title": "Show HN: VideoShell – turn your terminal session into an MP4 video",
-    "url": "https://github.com/ParzivalHack/VideoShell",
-    "source": "hn_show",
-    "firstPeak": "2026-12-23",
-    "momentum": 85
   }
 ]
