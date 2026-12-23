@@ -5830,6 +5830,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5351622",
+    "title": "Logtide 1.10.0: Sigma Rules That Admit They Can't Match (Plus Regex Search)",
+    "url": "https://dev.to/polliog/logtide-1100-sigma-rules-that-admit-they-cant-match-plus-regex-search-13lb",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -14390,6 +14398,15 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "hn:51022703",
+    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "source": "hn_front",
+    "firstPeak": "2026-12-23",
+    "momentum": 89,
+    "lastPeak": "2026-12-23"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -19035,15 +19052,6 @@
     "lastPeak": "2026-12-23"
   },
   {
-    "id": "hn:51022703",
-    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-    "source": "hn_front",
-    "firstPeak": "2026-12-23",
-    "momentum": 87,
-    "lastPeak": "2026-12-23"
-  },
-  {
     "id": "hn:51023925",
     "title": "Show HN: Fine-tune a 397B MoE on an 8 GB laptop GPU at 121 tok/s with Ruskin",
     "url": "https://github.com/williamkgmartin/ruskin",
@@ -21695,6 +21703,15 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "hn:51025260",
+    "title": "Beating optimized CUDA with ordinary Rust",
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-23",
+    "momentum": 86,
+    "lastPeak": "2026-12-23"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -22965,13 +22982,5 @@
     "firstPeak": "2026-12-23",
     "momentum": 85,
     "lastPeak": "2026-12-23"
-  },
-  {
-    "id": "hn:51025260",
-    "title": "Beating optimized CUDA with ordinary Rust",
-    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-23",
-    "momentum": 85
   }
 ]
