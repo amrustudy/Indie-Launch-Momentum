@@ -5771,6 +5771,14 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "devto:5346209",
+    "title": "I asked for a weather app. I should have asked if I could walk to work.",
+    "url": "https://dev.to/avivgerzhue/i-asked-for-a-weather-app-i-should-have-asked-if-i-could-walk-to-work-23ej",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -14281,6 +14289,14 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "hn:51026102",
+    "title": "Show HN: Ski simulator in the Swiss Alps (real geo data)",
+    "url": "https://games.appbrain.com/game/ski",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -18967,7 +18983,8 @@
     "url": "https://github.com/Wilson1030/RigLock",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:51025861",
@@ -18975,7 +18992,8 @@
     "url": "https://singularityrecord.com",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:50825217",
@@ -21544,7 +21562,8 @@
     "url": "https://rainriot.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:50831767",
