@@ -11035,6 +11035,31 @@
     "momentum": 90
   },
   {
+    "id": "hn:51019306",
+    "title": "Show HN: The_vission – AI News for Engineers",
+    "url": "https://jayaragul.github.io/THE_VISSION/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 90,
+    "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "devto:5345999",
+    "title": "Cloud GPU Cost: Understanding the Factors Behind GPU Computing Expenses",
+    "url": "https://dev.to/vikas_thakur_ab8ba72585d5/cloud-gpu-cost-understanding-the-factors-behind-gpu-computing-expenses-m7h",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5345997",
+    "title": "Laravel Is No Longer Only PHP: Rust and Go Just Got a Built-In AI SDK",
+    "url": "https://dev.to/umartechtalks/laravel-is-no-longer-only-php-rust-and-go-just-got-a-built-in-ai-sdk-2pan",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -13745,15 +13770,6 @@
     "id": "hn:51018984",
     "title": "Show HN: Colleo – run a full AI team on your Mac that uses your real apps",
     "url": "https://colleo.ideastone.tech/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-23",
-    "momentum": 89,
-    "lastPeak": "2026-12-23"
-  },
-  {
-    "id": "hn:51019306",
-    "title": "Show HN: The_vission – AI News for Engineers",
-    "url": "https://jayaragul.github.io/THE_VISSION/",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
     "momentum": 89,
@@ -20658,6 +20674,22 @@
     "firstPeak": "2026-12-23",
     "momentum": 86,
     "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51019523",
+    "title": "Show HN: Xsporty – A social network app for all type of recreational players",
+    "url": "https://news.ycombinator.com/item?id=51019523",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51019226",
+    "title": "Show HN: Airlock – let AI agents query production databases without a password",
+    "url": "https://dbshifts.com/demo",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
