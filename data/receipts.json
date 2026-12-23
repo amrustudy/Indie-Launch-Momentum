@@ -5729,6 +5729,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5350749",
+    "title": "Best Web Scraping Tools for Developers Who Ship to Production",
+    "url": "https://dev.to/devstackcommunity/best-web-scraping-tools-for-developers-who-ship-to-production-2mjn",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -21406,6 +21414,14 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "hn:51025071",
+    "title": "Show HN: PhantomEnvironments - Training Agents in Fictional Worlds",
+    "url": "https://anmolkabra.com/blog/2026/phantom-environments/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -22665,6 +22681,7 @@
     "url": "https://lumiomac.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-23"
   }
 ]
