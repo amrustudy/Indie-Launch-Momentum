@@ -51,7 +51,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-19",
     "momentum": 98,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "gh:51bodila/quant-trading-math",
@@ -69,7 +69,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-18",
     "momentum": 97,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "gh:saadkamal/opensky",
@@ -132,7 +132,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-18",
     "momentum": 95,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "gh:stefaniaeth2/uncensored-ai-photo-video-generator",
@@ -150,7 +150,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-22",
     "momentum": 95,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "gh:larpcity/larp",
@@ -186,7 +186,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-20",
     "momentum": 94,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "gh:21ar/open-ui",
@@ -195,7 +195,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-22",
     "momentum": 94,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "gh:bunnymarcus/nano-banana-3-api",
@@ -240,7 +240,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-19",
     "momentum": 93,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "gh:hkuds/game-anything",
@@ -4353,7 +4353,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-20",
     "momentum": 91,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "devto:5314402",
@@ -5010,7 +5010,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-20",
     "momentum": 91,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "devto:5333028",
@@ -5319,7 +5319,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-22",
     "momentum": 91,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:51009951",
@@ -5354,7 +5354,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-22",
     "momentum": 91,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "devto:5342604",
@@ -5371,7 +5371,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-22",
     "momentum": 91,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "devto:5342690",
@@ -5381,6 +5381,14 @@
     "firstPeak": "2026-12-22",
     "momentum": 91,
     "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "devto:5343216",
+    "title": "We Bought a Rocket Engine & Bolted it to a Horse Carriage",
+    "url": "https://dev.to/debashish_ghosal/we-bought-a-rocket-engine-bolted-it-to-a-horse-carriage-3aei",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 91
   },
   {
     "id": "hn:50825231",
@@ -10547,7 +10555,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-22",
     "momentum": 90,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "devto:5338792",
@@ -10732,7 +10740,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-22",
     "momentum": 90,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:51010356",
@@ -10741,7 +10749,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-22",
     "momentum": 90,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:51011417",
@@ -10750,7 +10758,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-22",
     "momentum": 90,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "devto:5342684",
@@ -10760,6 +10768,14 @@
     "firstPeak": "2026-12-22",
     "momentum": 90,
     "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "devto:5343229",
+    "title": "AT&T Is Paying Over $326 Million for Its Data Breaches—Why Aren't Most Americans Seeing a Dime?",
+    "url": "https://dev.to/peteramosdev5/att-is-paying-over-326-million-for-its-data-breaches-why-arent-most-americans-seeing-a-dime-247c",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -12781,7 +12797,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-20",
     "momentum": 89,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:50975399",
@@ -13424,7 +13440,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-22",
     "momentum": 89,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "devto:5342681",
@@ -16209,7 +16225,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-22",
     "momentum": 88,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "devto:5339899",
@@ -16332,7 +16348,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-22",
     "momentum": 88,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:51015503",
@@ -16341,7 +16357,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-22",
     "momentum": 88,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:50825398",
@@ -17765,7 +17781,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-22",
     "momentum": 87,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:51013925",
@@ -17783,7 +17799,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-22",
     "momentum": 87,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:50825217",
@@ -21290,7 +21306,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-22",
     "momentum": 85,
-    "lastPeak": "2026-12-22"
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:51001808",
@@ -21406,5 +21422,29 @@
     "firstPeak": "2026-12-22",
     "momentum": 85,
     "lastPeak": "2026-12-22"
+  },
+  {
+    "id": "hn:51016073",
+    "title": "Show HN: Libraries.ink – a home for the books you own",
+    "url": "https://libraries.ink",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51016012",
+    "title": "Show HN: Compare AI agents by letting them play the same seeded game over MCP",
+    "url": "https://arena.salihy.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51015784",
+    "title": "Show HN: Loopi, AI/Automation power tools for everyone",
+    "url": "https://loopibot.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 85
   }
 ]
