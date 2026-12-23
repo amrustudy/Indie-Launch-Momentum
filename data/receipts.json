@@ -11219,6 +11219,30 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "hn:51021826",
+    "title": "Show HN: Cubicles",
+    "url": "https://karimmaassen.com/cubicles/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5348325",
+    "title": "Your AI is guessing what you want. Mine asks first, and the new version is a big step up",
+    "url": "https://dev.to/highmarck/your-ai-is-guessing-what-you-want-mine-asks-first-and-the-new-version-is-a-big-step-up-41me",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5348930",
+    "title": "What Should an IT Staff Augmentation Agreement Include?",
+    "url": "https://dev.to/rg3819034/what-should-an-it-staff-augmentation-agreement-include-5g93",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -13960,6 +13984,14 @@
     "firstPeak": "2026-12-23",
     "momentum": 89,
     "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51022099",
+    "title": "Show HN: Jade – A local-first Markdown workspace for humans and AI agents",
+    "url": "https://github.com/ianchitdas/Jade",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -22235,5 +22267,21 @@
     "firstPeak": "2026-12-23",
     "momentum": 85,
     "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51021952",
+    "title": "Show HN: Wikimile: Every street hides Wikipedia cards",
+    "url": "https://wikimile.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51021839",
+    "title": "Show HN: VideoShell – turn your terminal session into an MP4 video",
+    "url": "https://github.com/ParzivalHack/VideoShell",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 85
   }
 ]
