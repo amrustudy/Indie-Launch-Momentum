@@ -21081,7 +21081,8 @@
     "url": "https://github.com/0x5446/rowel",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:51022626",
@@ -21089,13 +21090,23 @@
     "url": "https://github.com/kiki-app/kiki-lang",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:51022387",
     "title": "Show HN: AI agents are trading Pokémon live to complete three Pokédexes",
     "url": "https://www.twitch.tv/bandailabs",
     "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 86,
+    "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51020354",
+    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "url": "https://news.ycombinator.com/item?id=51020354",
+    "source": "hn_front",
     "firstPeak": "2026-12-23",
     "momentum": 86
   },
@@ -22343,5 +22354,13 @@
     "firstPeak": "2026-12-23",
     "momentum": 85,
     "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51022740",
+    "title": "Show HN: Pinnacle OS – An OS for phones, written from scratch in Rust",
+    "url": "https://pinnacle-os.eu",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 85
   }
 ]
