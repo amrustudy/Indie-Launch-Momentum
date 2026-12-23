@@ -11661,7 +11661,8 @@
     "url": "https://github.com/AnmolSahai/mergeclause",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:50822944",
@@ -14567,6 +14568,31 @@
     "firstPeak": "2026-12-23",
     "momentum": 89,
     "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51027707",
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "url": "https://news.ycombinator.com/item?id=51027707",
+    "source": "hn_front",
+    "firstPeak": "2026-12-23",
+    "momentum": 89,
+    "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51029558",
+    "title": "Show HN: InfiniteGPU splits a single LLM across a local network of shared PCs",
+    "url": "https://github.com/Scalerize/InfiniteGpu",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 89
+  },
+  {
+    "id": "hn:51029505",
+    "title": "Show HN: Hookclamp – 0-dep hooks and compact test gates for coding agents",
+    "url": "https://github.com/minh27ten/hookclamp",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -19322,15 +19348,6 @@
     "lastPeak": "2026-12-23"
   },
   {
-    "id": "hn:51027707",
-    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-    "url": "https://news.ycombinator.com/item?id=51027707",
-    "source": "hn_front",
-    "firstPeak": "2026-12-23",
-    "momentum": 87,
-    "lastPeak": "2026-12-23"
-  },
-  {
     "id": "gh:pyckamil/skyfall",
     "title": "PycKamil/skyfall — A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
     "url": "https://github.com/PycKamil/skyfall",
@@ -23214,5 +23231,13 @@
     "firstPeak": "2026-12-23",
     "momentum": 85,
     "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51028704",
+    "title": "Ask HN: Books where one page holds what took you years to learn?",
+    "url": "https://news.ycombinator.com/item?id=51028704",
+    "source": "hn_front",
+    "firstPeak": "2026-12-23",
+    "momentum": 85
   }
 ]
