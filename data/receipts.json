@@ -5561,7 +5561,8 @@
     "url": "https://dev.to/g00ds0ul/shipping-windows-beta-1-what-it-took-to-package-an-aspnet-core-flutter-desktop-app-4il3",
     "source": "devto_launches",
     "firstPeak": "2026-12-23",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-23"
   },
   {
     "id": "hn:50825231",
@@ -16801,6 +16802,15 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "hn:51019822",
+    "title": "Show HN: SaaSHub – Software Alternatives and Reviews",
+    "url": "https://www.adomnia-dev.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 88,
+    "lastPeak": "2026-12-23"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -20727,14 +20737,6 @@
     "lastPeak": "2026-12-23"
   },
   {
-    "id": "hn:51019822",
-    "title": "Show HN: SaaSHub – Software Alternatives and Reviews",
-    "url": "https://www.adomnia-dev.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-23",
-    "momentum": 86
-  },
-  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -21969,5 +21971,13 @@
     "firstPeak": "2026-12-23",
     "momentum": 85,
     "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51019663",
+    "title": "Show HN: Dayplanet a Futuristic Daily Planner",
+    "url": "https://abhinavverma0907.github.io/dayplanet/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 85
   }
 ]
