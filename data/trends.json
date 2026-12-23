@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:46:36.511Z",
+  "generatedAt": "2026-12-23T13:56:33.413Z",
   "github": [
     {
       "id": "gh:anthropics/rattle",
@@ -10,11 +10,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 32061,
-      "forks": 2664,
+      "stars": 32063,
+      "forks": 2666,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 5396.1,
+      "starsPerDay": 5390.2,
       "trendScore": 96.4,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -51,11 +51,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 41155,
-      "forks": 6868,
+      "stars": 41164,
+      "forks": 6872,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 4801.4,
+      "starsPerDay": 4798.5,
       "trendScore": 95.9,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -73,11 +73,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 23071,
+      "stars": 23079,
       "forks": 639,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 5746,
+      "starsPerDay": 5738.1,
       "trendScore": 91.1,
       "scoreParts": {
         "velocity": 100,
@@ -95,11 +95,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 10856,
-      "forks": 1421,
+      "stars": 10857,
+      "forks": 1422,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 1749.6,
+      "starsPerDay": 1747.8,
       "trendScore": 88.8,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -126,11 +126,11 @@
         "rust",
         "step"
       ],
-      "stars": 36571,
-      "forks": 2804,
+      "stars": 36577,
+      "forks": 2807,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1756.7,
+      "starsPerDay": 1756.4,
       "trendScore": 87.4,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -157,8 +157,8 @@
         "tvos",
         "watchos"
       ],
-      "stars": 19583,
-      "forks": 2198,
+      "stars": 19593,
+      "forks": 2201,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
       "starsPerDay": 1395.1,
@@ -200,11 +200,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 7691,
-      "forks": 1139,
+      "stars": 7693,
+      "forks": 1140,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 890,
+      "starsPerDay": 889.5,
       "trendScore": 78.5,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -222,11 +222,11 @@
       "url": "https://github.com/azakhary/humanoit",
       "language": "JavaScript",
       "topics": [],
-      "stars": 7084,
-      "forks": 1033,
+      "stars": 7088,
+      "forks": 1035,
       "createdAt": "2026-12-15T16:09:30Z",
       "newAccountFlag": null,
-      "starsPerDay": 896.6,
+      "starsPerDay": 896.3,
       "trendScore": 78.4,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -258,11 +258,11 @@
         "webrtc",
         "windows"
       ],
-      "stars": 14071,
+      "stars": 14079,
       "forks": 1217,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 667.1,
+      "starsPerDay": 667.3,
       "trendScore": 74.8,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -298,7 +298,7 @@
       "forks": 935,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 657.9,
+      "starsPerDay": 657.5,
       "trendScore": 74.6,
       "scoreParts": {
         "velocity": 75.51020408163265,
@@ -721,6 +721,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-23T13:46:36.511Z",
+  "githubFetchedAt": "2026-12-23T13:56:33.413Z",
   "huggingfaceFetchedAt": "2026-12-23T13:26:27.693Z"
 }
