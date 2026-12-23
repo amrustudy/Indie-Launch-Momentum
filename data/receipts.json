@@ -18060,6 +18060,22 @@
     "momentum": 87
   },
   {
+    "id": "hn:51018468",
+    "title": "Show HN: Frugl a compiler that trains small LLMs on your laptop",
+    "url": "https://github.com/ambujone/frugl",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 87
+  },
+  {
+    "id": "hn:51018456",
+    "title": "Show HN: Meetify.sh – I built a lower-cost Meetup alternative",
+    "url": "https://meetify.sh",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
