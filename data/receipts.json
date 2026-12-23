@@ -5623,6 +5623,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5348567",
+    "title": "Building a Pantry Tracker, Part 6: The First Feature, Built Outside-In",
+    "url": "https://dev.to/hi_iam_chris/-building-a-pantry-tracker-part-6-the-first-feature-built-outside-in-bi6",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -11185,6 +11193,31 @@
     "momentum": 90
   },
   {
+    "id": "hn:51019938",
+    "title": "Tell HN: Claude Is Stopping My Everything",
+    "url": "https://news.ycombinator.com/item?id=51019938",
+    "source": "hn_front",
+    "firstPeak": "2026-12-23",
+    "momentum": 90,
+    "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "devto:5348558",
+    "title": "Reorder from the Top 5, not from memory",
+    "url": "https://dev.to/thienkrik/reorder-from-the-top-5-not-from-memory-5128",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 90
+  },
+  {
+    "id": "ph:1376114",
+    "title": "Playyy — Create editable designs, decks & sites on one AI canvas",
+    "url": "https://www.producthunt.com/r/RTGFKV2NXHDR4T?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-23",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -13914,15 +13947,6 @@
     "title": "Show HN: Building is easy now. Knowing what to build isn't.Shipquest fixes that",
     "url": "https://shipquest.app/",
     "source": "hn_show",
-    "firstPeak": "2026-12-23",
-    "momentum": 89,
-    "lastPeak": "2026-12-23"
-  },
-  {
-    "id": "hn:51019938",
-    "title": "Tell HN: Claude Is Stopping My Everything",
-    "url": "https://news.ycombinator.com/item?id=51019938",
-    "source": "hn_front",
     "firstPeak": "2026-12-23",
     "momentum": 89,
     "lastPeak": "2026-12-23"
@@ -16936,6 +16960,14 @@
     "firstPeak": "2026-12-23",
     "momentum": 88,
     "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "ph:1355655",
+    "title": "RunEvr Collaborative Boards — Interactive Boards for calls, review and collaboration",
+    "url": "https://www.producthunt.com/r/RPX4GNXN566CZQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-23",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
@@ -20947,6 +20979,14 @@
     "firstPeak": "2026-12-23",
     "momentum": 86,
     "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "ph:1375024",
+    "title": "Mistral 5 — Open-weight frontier models for agentic and coding workloads",
+    "url": "https://www.producthunt.com/r/NH72Y3JJNMJAMS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-23",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
