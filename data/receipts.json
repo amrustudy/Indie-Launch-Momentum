@@ -5647,6 +5647,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5349179",
+    "title": "RL Wants A Billion-Dollar Lab. MegaBit Taught Tool Calling In 13 Minutes On A Laptop.",
+    "url": "https://dev.to/sumama-jameel/rl-wants-a-billion-dollar-lab-megabit-taught-tool-calling-in-13-minutes-on-a-laptop-51m3",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -17040,6 +17048,15 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "ph:1375024",
+    "title": "Mistral 5 — Open-weight frontier models for agentic and coding workloads",
+    "url": "https://www.producthunt.com/r/NH72Y3JJNMJAMS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-23",
+    "momentum": 88,
+    "lastPeak": "2026-12-23"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -18529,6 +18546,15 @@
     "id": "hn:51020969",
     "title": "Show HN: Local GTM environment with Claude Code built in",
     "url": "https://www.rowsurf.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 87,
+    "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51021952",
+    "title": "Show HN: Wikimile: Every street hides Wikipedia cards",
+    "url": "https://wikimile.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
     "momentum": 87,
@@ -21036,24 +21062,6 @@
     "id": "hn:51021596",
     "title": "Show HN: Trivian – a fun trivia game to play with the family over the holidays",
     "url": "https://trivian.party/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-23",
-    "momentum": 86,
-    "lastPeak": "2026-12-23"
-  },
-  {
-    "id": "ph:1375024",
-    "title": "Mistral 5 — Open-weight frontier models for agentic and coding workloads",
-    "url": "https://www.producthunt.com/r/NH72Y3JJNMJAMS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
-    "source": "ph_posts",
-    "firstPeak": "2026-12-23",
-    "momentum": 86,
-    "lastPeak": "2026-12-23"
-  },
-  {
-    "id": "hn:51021952",
-    "title": "Show HN: Wikimile: Every street hides Wikipedia cards",
-    "url": "https://wikimile.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
     "momentum": 86,
