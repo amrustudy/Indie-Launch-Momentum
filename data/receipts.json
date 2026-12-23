@@ -5591,6 +5591,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5347941",
+    "title": "The hacker group bmulclan has breached the Dnipro water utility.",
+    "url": "https://dev.to/cyberstories123/the-hacker-group-bmulclan-has-breached-the-dnipro-water-utility-o4a",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -20795,6 +20803,47 @@
     "url": "https://news.ycombinator.com/item?id=51019938",
     "source": "hn_front",
     "firstPeak": "2026-12-23",
+    "momentum": 86,
+    "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "devto:5339882",
+    "title": "HoneypotClaw: An Active Prompt-Injection Trap & Self-Hardening Threat Radar for OpenClaw",
+    "url": "https://dev.to/ayush_shukla_3ca70aea09ec/honeypotclaw-an-active-prompt-injection-trap-self-hardening-threat-radar-for-openclaw-5970",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 86
+  },
+  {
+    "id": "devto:5347939",
+    "title": "Your CVE Feed Is Not Your Risk Register: From Vulnerability Data to Actual Project Risk",
+    "url": "https://dev.to/michaels1011/your-cve-feed-is-not-your-risk-register-from-vulnerability-data-to-actual-project-risk-1god",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 86
+  },
+  {
+    "id": "devto:5347937",
+    "title": "I have successfully built and published FoodAura, a food delivery website frontend, using: 💻 HTML 🎨 CSS ⚡JavaScript",
+    "url": "https://dev.to/pradeep_computersci/i-have-successfully-built-and-published-foodaura-a-food-delivery-website-frontend-using-html-2264",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 86
+  },
+  {
+    "id": "devto:5347922",
+    "title": "How to Calculate Derivatives in Calculus: A Simple Guide for Students",
+    "url": "https://dev.to/atrakit/how-to-calculate-derivatives-in-calculus-a-simple-guide-for-students-8cp",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 86
+  },
+  {
+    "id": "devto:5341693",
+    "title": "Two Guests Were 20 Minutes Late. Only One Made OpenClaw Reorder Dinner.",
+    "url": "https://dev.to/falafel001/two-guests-were-20-minutes-late-only-one-made-openclaw-reorder-dinner-72",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
     "momentum": 86
   },
   {
@@ -22041,5 +22090,13 @@
     "firstPeak": "2026-12-23",
     "momentum": 85,
     "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51020969",
+    "title": "Show HN: Local GTM environment with Claude Code built in",
+    "url": "https://www.rowsurf.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 85
   }
 ]
