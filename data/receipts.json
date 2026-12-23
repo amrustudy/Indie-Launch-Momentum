@@ -5762,6 +5762,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:51025704",
+    "title": "Show HN: WhyMove – Plain-English explanations for chess engine analysis",
+    "url": "https://whymove.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 91,
+    "lastPeak": "2026-12-23"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -11460,15 +11469,6 @@
     "momentum": 90
   },
   {
-    "id": "hn:51025704",
-    "title": "Show HN: WhyMove – Plain-English explanations for chess engine analysis",
-    "url": "https://whymove.app/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-23",
-    "momentum": 90,
-    "lastPeak": "2026-12-23"
-  },
-  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -14266,6 +14266,15 @@
     "id": "hn:51024123",
     "title": "Show HN: FluxDesk – Open-source remote desktop that is fast and better",
     "url": "https://github.com/Fluxdeskk/FluxDesk",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 89,
+    "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51025235",
+    "title": "Show HN: Wavespace – A web-based music-making platform written by hand",
+    "url": "https://wavespace.mondobe.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
     "momentum": 89,
@@ -17372,10 +17381,34 @@
     "lastPeak": "2026-12-23"
   },
   {
-    "id": "hn:51025235",
-    "title": "Show HN: Wavespace – A web-based music-making platform written by hand",
-    "url": "https://wavespace.mondobe.com/",
-    "source": "hn_show",
+    "id": "devto:5351068",
+    "title": "A fake ChatGPT visitor tried to get secret files from our website",
+    "url": "https://dev.to/wildbots/a-fake-chatgpt-visitor-tried-to-get-secret-files-from-our-website-49hd",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5351054",
+    "title": "How to prove a smaller model is as good as your current one",
+    "url": "https://dev.to/tyler007/how-to-prove-a-smaller-model-is-as-good-as-your-current-one-56kk",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5351056",
+    "title": "Building a CSV-Backed Expense Tracker in Python: A Practical Mini-Project",
+    "url": "https://dev.to/kapil_patel_68/building-a-csv-backed-expense-tracker-in-python-a-practical-mini-project-1o3o",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5337664",
+    "title": "is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!",
+    "url": "https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe",
+    "source": "devto_launches",
     "firstPeak": "2026-12-23",
     "momentum": 88
   },
@@ -18927,6 +18960,22 @@
     "firstPeak": "2026-12-23",
     "momentum": 87,
     "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51025884",
+    "title": "Show HN: Cold-start anti-self-approval and 0-token guardrails for coding agents",
+    "url": "https://github.com/Wilson1030/RigLock",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 87
+  },
+  {
+    "id": "hn:51025861",
+    "title": "Show HN: I log AI outages, breaches, CVEs, capability, etc. from 170 sources",
+    "url": "https://singularityrecord.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -21488,6 +21537,14 @@
     "firstPeak": "2026-12-23",
     "momentum": 86,
     "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51025086",
+    "title": "Show HN: Rain Riot – a Road Rash-style browser game in one HTML file",
+    "url": "https://rainriot.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
