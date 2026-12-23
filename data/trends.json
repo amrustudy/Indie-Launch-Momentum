@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:55:08.760Z",
+  "generatedAt": "2026-12-23T06:05:09.763Z",
   "github": [
     {
       "id": "gh:anthropics/rattle",
@@ -10,11 +10,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 31742,
+      "stars": 31749,
       "forks": 2623,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 5654,
+      "starsPerDay": 5648.3,
       "trendScore": 96.4,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -51,11 +51,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 40555,
-      "forks": 6782,
+      "stars": 40574,
+      "forks": 6785,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 4919.3,
+      "starsPerDay": 4917.4,
       "trendScore": 95.9,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -73,11 +73,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 22426,
-      "forks": 620,
+      "stars": 22449,
+      "forks": 621,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 6081.2,
+      "starsPerDay": 6076,
       "trendScore": 91.1,
       "scoreParts": {
         "velocity": 100,
@@ -95,11 +95,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 10691,
+      "stars": 10694,
       "forks": 1379,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 1819,
+      "starsPerDay": 1817.4,
       "trendScore": 89.3,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -126,11 +126,11 @@
         "rust",
         "step"
       ],
-      "stars": 36296,
+      "stars": 36307,
       "forks": 2786,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1771.4,
+      "starsPerDay": 1771.3,
       "trendScore": 86.6,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -157,11 +157,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 19234,
+      "stars": 19240,
       "forks": 2177,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1402.9,
+      "starsPerDay": 1402.7,
       "trendScore": 86.5,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -179,11 +179,11 @@
       "url": "https://github.com/azakhary/humanoit",
       "language": "JavaScript",
       "topics": [],
-      "stars": 6919,
+      "stars": 6921,
       "forks": 1004,
       "createdAt": "2026-12-15T16:09:30Z",
       "newAccountFlag": null,
-      "starsPerDay": 913.6,
+      "starsPerDay": 913,
       "trendScore": 78.4,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -222,11 +222,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 7541,
+      "stars": 7544,
       "forks": 1103,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 907,
+      "starsPerDay": 906.6,
       "trendScore": 78.2,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -259,10 +259,10 @@
         "uncensored-ai"
       ],
       "stars": 8433,
-      "forks": 927,
+      "forks": 928,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 671.3,
+      "starsPerDay": 670.9,
       "trendScore": 75.4,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -294,11 +294,11 @@
         "webrtc",
         "windows"
       ],
-      "stars": 13679,
-      "forks": 1190,
+      "stars": 13683,
+      "forks": 1192,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 658.8,
+      "starsPerDay": 658.7,
       "trendScore": 74,
       "scoreParts": {
         "velocity": 75.51020408163265,
@@ -718,6 +718,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-23T05:55:08.760Z",
+  "githubFetchedAt": "2026-12-23T06:05:09.763Z",
   "huggingfaceFetchedAt": "2026-12-23T05:25:04.405Z"
 }
