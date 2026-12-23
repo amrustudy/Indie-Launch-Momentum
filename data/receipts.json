@@ -10794,6 +10794,22 @@
     "momentum": 90
   },
   {
+    "id": "devto:5343477",
+    "title": "Making a financial file tool that can't phone home: CSP connect-src 'none', local PDF parsing, and safe CSV export",
+    "url": "https://dev.to/usebenchwork/making-a-financial-file-tool-that-cant-phone-home-csp-connect-src-none-local-pdf-parsing-and-1n9f",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5343475",
+    "title": "HTML5 Canvas Comic Book Filter: Real-Time Edge-Ink & Ben-Day Halftones in Pure JS",
+    "url": "https://dev.to/kanetools/html5-canvas-comic-book-filter-real-time-edge-ink-ben-day-halftones-in-pure-js-cpd",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -21465,5 +21481,13 @@
     "firstPeak": "2026-12-23",
     "momentum": 85,
     "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "gh:qybaihe/skyphone",
+    "title": "qybaihe/skyphone — Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+    "url": "https://github.com/qybaihe/skyphone",
+    "source": "github_new",
+    "firstPeak": "2026-12-23",
+    "momentum": 85
   }
 ]
