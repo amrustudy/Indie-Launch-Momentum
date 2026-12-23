@@ -5540,6 +5540,14 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "devto:5291854",
+    "title": "A reusable confirm-password dialog for Rails",
+    "url": "https://dev.to/railsdesigner/a-reusable-confirm-password-dialog-for-rails-2c5l",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -16759,6 +16767,15 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "hn:51019523",
+    "title": "Show HN: Xsporty – A social network app for all type of recreational players",
+    "url": "https://news.ycombinator.com/item?id=51019523",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 88,
+    "lastPeak": "2026-12-23"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -20676,17 +20693,18 @@
     "lastPeak": "2026-12-23"
   },
   {
-    "id": "hn:51019523",
-    "title": "Show HN: Xsporty – A social network app for all type of recreational players",
-    "url": "https://news.ycombinator.com/item?id=51019523",
-    "source": "hn_show",
-    "firstPeak": "2026-12-23",
-    "momentum": 86
-  },
-  {
     "id": "hn:51019226",
     "title": "Show HN: Airlock – let AI agents query production databases without a password",
     "url": "https://dbshifts.com/demo",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 86,
+    "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51019509",
+    "title": "Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell",
+    "url": "https://github.com/otthe/elda",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
     "momentum": 86
