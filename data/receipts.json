@@ -11613,6 +11613,22 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "devto:5352276",
+    "title": "llama.cpp Threads for MoE Offload: 10 Beat 8 on 8 Cores",
+    "url": "https://dev.to/lowvramlab_official/llamacpp-threads-for-moe-offload-10-beat-8-on-8-cores-c73",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5352261",
+    "title": "My portfolio bot was built in 30 minutes.",
+    "url": "https://dev.to/aung_min_oo/my-portfolio-bot-was-built-in-30-minutes-2epd",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-23",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -17659,6 +17675,32 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "hn:51028606",
+    "title": "Show HN: Offdays, a free annual leave planner for any country's public holidays",
+    "url": "https://offdays.io/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 88,
+    "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51028778",
+    "title": "Show HN: See what a magic number, timestamp or cron schedule means in Neovim",
+    "url": "https://github.com/Cole-Godfrey/whatis.nvim",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 88,
+    "lastPeak": "2026-12-23"
+  },
+  {
+    "id": "hn:51028604",
+    "title": "Show HN: Gron Rewritten in Blood",
+    "url": "https://github.com/vzkn/bgron",
+    "source": "hn_show",
+    "firstPeak": "2026-12-23",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -19235,21 +19277,13 @@
     "lastPeak": "2026-12-23"
   },
   {
-    "id": "hn:51028606",
-    "title": "Show HN: Offdays, a free annual leave planner for any country's public holidays",
-    "url": "https://offdays.io/",
-    "source": "hn_show",
+    "id": "hn:51028154",
+    "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
+    "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+    "source": "hn_front",
     "firstPeak": "2026-12-23",
     "momentum": 87,
     "lastPeak": "2026-12-23"
-  },
-  {
-    "id": "hn:51028778",
-    "title": "Show HN: See what a magic number, timestamp or cron schedule means in Neovim",
-    "url": "https://github.com/Cole-Godfrey/whatis.nvim",
-    "source": "hn_show",
-    "firstPeak": "2026-12-23",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -21865,6 +21899,15 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "gh:pyckamil/skyfall",
+    "title": "PycKamil/skyfall — A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+    "url": "https://github.com/PycKamil/skyfall",
+    "source": "github_new",
+    "firstPeak": "2026-12-23",
+    "momentum": 86,
+    "lastPeak": "2026-12-23"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -23126,22 +23169,5 @@
     "firstPeak": "2026-12-23",
     "momentum": 85,
     "lastPeak": "2026-12-23"
-  },
-  {
-    "id": "gh:pyckamil/skyfall",
-    "title": "PycKamil/skyfall — A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-    "url": "https://github.com/PycKamil/skyfall",
-    "source": "github_new",
-    "firstPeak": "2026-12-23",
-    "momentum": 85,
-    "lastPeak": "2026-12-23"
-  },
-  {
-    "id": "hn:51028154",
-    "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
-    "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-    "source": "hn_front",
-    "firstPeak": "2026-12-23",
-    "momentum": 85
   }
 ]
