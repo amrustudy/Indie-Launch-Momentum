@@ -6120,6 +6120,23 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51036170",
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "source": "hn_front",
+    "firstPeak": "2026-12-24",
+    "momentum": 91,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "devto:5358409",
+    "title": "Your Tests Passed Yesterday. Here's How to See What Changed.",
+    "url": "https://dev.to/takkytiggerttt/your-tests-passed-yesterday-heres-how-to-see-what-changed-3k7h",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -12111,7 +12128,8 @@
     "url": "https://www.producthunt.com/r/PIV2M27CX4LS5Y?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-24",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-24"
   },
   {
     "id": "hn:50822944",
@@ -15096,6 +15114,22 @@
     "firstPeak": "2026-12-24",
     "momentum": 89,
     "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "devto:5358422",
+    "title": "Three low-stock flags beat a month-end surprise",
+    "url": "https://dev.to/thienkrik/three-low-stock-flags-beat-a-month-end-surprise-54ck",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5358382",
+    "title": "Why Your GitHub, Portfolio, or Work Samples Matter.",
+    "url": "https://dev.to/krea8ly/why-your-github-portfolio-or-work-samples-matter-436m",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -18372,14 +18406,6 @@
     "firstPeak": "2026-12-24",
     "momentum": 88,
     "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51036170",
-    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-    "source": "hn_front",
-    "firstPeak": "2026-12-24",
-    "momentum": 88
   },
   {
     "id": "hn:50825398",
@@ -22854,7 +22880,8 @@
     "url": "https://thewingthewong.github.io/shredproof/web/",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-24"
   },
   {
     "id": "hn:51036342",
@@ -22862,7 +22889,8 @@
     "url": "https://joshhummel.com/blog/mfvp/",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-24"
   },
   {
     "id": "hn:51036326",
@@ -22870,7 +22898,8 @@
     "url": "https://franzpay.franzai.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-24"
   },
   {
     "id": "ph:1375260",
@@ -22878,7 +22907,8 @@
     "url": "https://www.producthunt.com/r/YU2D62TU5WUUMN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-24",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-24"
   },
   {
     "id": "ph:1379889",
@@ -22886,7 +22916,8 @@
     "url": "https://www.producthunt.com/r/FTD4W55LH324IX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-24",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-24"
   },
   {
     "id": "hn:50831767",
@@ -24200,6 +24231,14 @@
     "title": "Show HN: Running CUDA Docker Images on an AMD Radeon GPU",
     "url": "https://github.com/sunxfancy/radeon-cuda-docker",
     "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51036098",
+    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+    "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+    "source": "hn_front",
     "firstPeak": "2026-12-24",
     "momentum": 85
   }
