@@ -17913,6 +17913,15 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51032133",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-24",
+    "momentum": 88,
+    "lastPeak": "2026-12-24"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -19556,15 +19565,6 @@
     "title": "Show HN: Lithophane maker – image to STL in the browser",
     "url": "https://picrelief.com/",
     "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 87,
-    "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51032133",
-    "title": "A Sonnet for Another Machine",
-    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-    "source": "hn_front",
     "firstPeak": "2026-12-24",
     "momentum": 87,
     "lastPeak": "2026-12-24"
@@ -23548,6 +23548,7 @@
     "url": "https://printf.app/kedo/",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-24"
   }
 ]
