@@ -6336,6 +6336,15 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51041004",
+    "title": "Show HN: Kestrel.gg – Race to solve crosswords or solve co-op with friends",
+    "url": "https://kestrel.gg/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 91,
+    "lastPeak": "2026-12-24"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -12497,15 +12506,6 @@
     "title": "SANTA.EXE: I Built a Christmas Platformer That Feels Like 2003",
     "url": "https://dev.to/sreevatsarajesh/santaexe-i-built-a-christmas-platformer-that-feels-like-2003-3af8",
     "source": "devto_launches",
-    "firstPeak": "2026-12-24",
-    "momentum": 90,
-    "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51041004",
-    "title": "Show HN: Kestrel.gg – Race to solve crosswords or solve co-op with friends",
-    "url": "https://kestrel.gg/",
-    "source": "hn_show",
     "firstPeak": "2026-12-24",
     "momentum": 90,
     "lastPeak": "2026-12-24"
@@ -20848,6 +20848,22 @@
     "firstPeak": "2026-12-24",
     "momentum": 87,
     "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51041483",
+    "title": "Show HN: Kilatis – Agentic OSINT for deep, source-linked people research",
+    "url": "https://kilatis.ai",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 87
+  },
+  {
+    "id": "hn:51041369",
+    "title": "Show HN: 2026 in Headlines",
+    "url": "https://2026inheadlines.online/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
