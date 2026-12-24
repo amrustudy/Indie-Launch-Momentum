@@ -11752,6 +11752,15 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51030873",
+    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-24",
+    "momentum": 90,
+    "lastPeak": "2026-12-24"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -17859,15 +17868,6 @@
     "lastPeak": "2026-12-24"
   },
   {
-    "id": "hn:51030873",
-    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-24",
-    "momentum": 88,
-    "lastPeak": "2026-12-24"
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -19485,7 +19485,8 @@
     "url": "https://devin.ai/blog/neon-vs-opus",
     "source": "hn_front",
     "firstPeak": "2026-12-24",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-24"
   },
   {
     "id": "hn:50825217",
