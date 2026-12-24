@@ -6353,6 +6353,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5361294",
+    "title": "Dowse: ~15 MB Offline Full-Text, Screenshot OCR, and MCP Search for Windows in Rust",
+    "url": "https://dev.to/ltspace/dowse-15-mb-offline-full-text-screenshot-ocr-and-mcp-search-for-windows-in-rust-4cec",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -19111,6 +19119,24 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51041065",
+    "title": "Show HN: Console RDP – Your Linux Desktop. Anywhere",
+    "url": "https://alfanick.github.io/FreeRDP/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 88,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51041369",
+    "title": "Show HN: 2026 in Headlines",
+    "url": "https://2026inheadlines.online/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 88,
+    "lastPeak": "2026-12-24"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -20849,27 +20875,9 @@
     "lastPeak": "2026-12-24"
   },
   {
-    "id": "hn:51041065",
-    "title": "Show HN: Console RDP – Your Linux Desktop. Anywhere",
-    "url": "https://alfanick.github.io/FreeRDP/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 87,
-    "lastPeak": "2026-12-24"
-  },
-  {
     "id": "hn:51041014",
     "title": "Show HN: How well can Opus 5.6 model human anatomy?",
     "url": "https://wooten-labs.com/opus56-anatomy/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 87,
-    "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51041369",
-    "title": "Show HN: 2026 in Headlines",
-    "url": "https://2026inheadlines.online/",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
     "momentum": 87,
