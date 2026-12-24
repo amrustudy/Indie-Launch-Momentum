@@ -6074,12 +6074,21 @@
     "url": "https://offloop.org/",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-24"
   },
   {
     "id": "devto:5357943",
     "title": "How I Fixed a 127 Filtered HNSW Latency Cliff in Rust (23.5 ms 0.38 ms)",
     "url": "https://dev.to/samcodesai/how-i-fixed-a-127x-filtered-hnsw-latency-cliff-in-rust-235-ms-038-ms-49l4",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5358009",
+    "title": "I Built an SEO Chrome Extension That Refuses to Guess",
+    "url": "https://dev.to/yusufkara/i-built-an-seo-chrome-extension-that-refuses-to-guess-5a0d",
     "source": "devto_launches",
     "firstPeak": "2026-12-24",
     "momentum": 91
@@ -18309,7 +18318,8 @@
     "url": "https://mackgrenfell.com/berlin-wall",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-24"
   },
   {
     "id": "hn:50825398",
