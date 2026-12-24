@@ -5942,6 +5942,14 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "devto:5356074",
+    "title": "Turn Your Laptop Into a Server for Your AI Agents",
+    "url": "https://dev.to/lincemathew/turn-your-laptop-into-a-server-for-your-ai-agents-46le",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -18046,6 +18054,50 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51034307",
+    "title": "Show HN: Virtual Fireworks – 2D Canvas physics and acoustic fireworks simulator",
+    "url": "https://virtualfireworks.org/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 88,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51034311",
+    "title": "Show HN: MooseTools – Free page SEO and technical health checker (no signup)",
+    "url": "https://moosetools.app",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 88,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51034420",
+    "title": "Show HN: Provider Usage – AI Quotas and GPU Health for DeepSeek Harness",
+    "url": "https://github.com/krotname/dsh-opencode-go-usage",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 88,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51034443",
+    "title": "Show HN: CalcMint – 14 finance and AI cost calculators (6.3 kB JavaScript)",
+    "url": "https://calcmint-woad.vercel.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 88,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51034592",
+    "title": "Show HN: When should an agent stop polling? (641 traces, live frontier)",
+    "url": "https://brickerp.github.io/agent-progress-guard-study/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -22444,42 +22496,6 @@
     "id": "hn:51033229",
     "title": "Show HN: Psl Scale – a free PSL scale test that measures a photo in the browser",
     "url": "https://psl-scale.online/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 86,
-    "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51034307",
-    "title": "Show HN: Virtual Fireworks – 2D Canvas physics and acoustic fireworks simulator",
-    "url": "https://virtualfireworks.org/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 86,
-    "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51034311",
-    "title": "Show HN: MooseTools – Free page SEO and technical health checker (no signup)",
-    "url": "https://moosetools.app",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 86,
-    "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51034420",
-    "title": "Show HN: Provider Usage – AI Quotas and GPU Health for DeepSeek Harness",
-    "url": "https://github.com/krotname/dsh-opencode-go-usage",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 86,
-    "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51034443",
-    "title": "Show HN: CalcMint – 14 finance and AI cost calculators (6.3 kB JavaScript)",
-    "url": "https://calcmint-woad.vercel.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
     "momentum": 86,
