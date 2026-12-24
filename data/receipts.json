@@ -6236,6 +6236,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5359971",
+    "title": "From Policy Binder to Runtime Trust: A Practical Blueprint for AI Governance in Production",
+    "url": "https://dev.to/urkishika/from-policy-binder-to-runtime-trust-a-practical-blueprint-for-ai-governance-in-production-4ilp",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -18692,7 +18700,8 @@
     "url": "https://news.ycombinator.com/item?id=51038470",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-24"
   },
   {
     "id": "hn:51038456",
@@ -18700,7 +18709,8 @@
     "url": "https://causality-lab.vercel.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-24"
   },
   {
     "id": "hn:50825398",
