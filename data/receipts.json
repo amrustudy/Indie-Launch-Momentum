@@ -6057,12 +6057,29 @@
     "url": "https://github.com/strom-kt/strom",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-24"
   },
   {
     "id": "devto:5357885",
     "title": "Your CI/CD Pipeline Should Fail. That's the Point.",
     "url": "https://dev.to/yash_sonawane25/your-cicd-pipeline-should-fail-thats-the-point-37fh",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 91
+  },
+  {
+    "id": "hn:51035965",
+    "title": "Show HN: Offloop – AI Native Slack",
+    "url": "https://offloop.org/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5357943",
+    "title": "How I Fixed a 127 Filtered HNSW Latency Cliff in Rust (23.5 ms 0.38 ms)",
+    "url": "https://dev.to/samcodesai/how-i-fixed-a-127x-filtered-hnsw-latency-cliff-in-rust-235-ms-038-ms-49l4",
     "source": "devto_launches",
     "firstPeak": "2026-12-24",
     "momentum": 91
@@ -12041,6 +12058,14 @@
     "id": "devto:5357874",
     "title": "Why I stopped uploading files to random online tools (and built client-side utilities instead)",
     "url": "https://dev.to/programmarbrijesh/why-i-stopped-uploading-files-to-random-online-tools-and-built-client-side-utilities-instead-20e0",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5357938",
+    "title": "I built Termposter: poster art for macOS and Windows terminals",
+    "url": "https://dev.to/harshit17x/i-built-termposter-poster-art-for-macos-and-windows-terminals-96c",
     "source": "devto_launches",
     "firstPeak": "2026-12-24",
     "momentum": 90
@@ -18261,6 +18286,32 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51035792",
+    "title": "Show HN: Relais, all agent sessions in one browser tab",
+    "url": "https://github.com/DimitriBouriez/relais",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 88,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51035703",
+    "title": "Show HN: Listen Notes Claude Plugin: Podcast Search and Transcription",
+    "url": "https://claude.ai/customize/plugins/id/3a9c4254-eab6-4eef-b193-2da9209f1d1e%40anthropic-plugin-directory?via=directory",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 88,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51035998",
+    "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+    "url": "https://mackgrenfell.com/berlin-wall",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -24029,22 +24080,6 @@
     "id": "hn:51035807",
     "title": "Show HN: Running CUDA Docker Images on an AMD Radeon GPU",
     "url": "https://github.com/sunxfancy/radeon-cuda-docker",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51035792",
-    "title": "Show HN: Relais, all agent sessions in one browser tab",
-    "url": "https://github.com/DimitriBouriez/relais",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51035703",
-    "title": "Show HN: Listen Notes Claude Plugin: Podcast Search and Transcription",
-    "url": "https://claude.ai/customize/plugins/id/3a9c4254-eab6-4eef-b193-2da9209f1d1e%40anthropic-plugin-directory?via=directory",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
     "momentum": 85
