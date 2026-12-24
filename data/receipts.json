@@ -90,6 +90,14 @@
     "lastPeak": "2026-12-19"
   },
   {
+    "id": "gh:zeeekh35k/deepseek-pojia",
+    "title": "zeeekh35k/deepseek-pojia — deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+    "url": "https://github.com/zeeekh35k/deepseek-pojia",
+    "source": "github_new",
+    "firstPeak": "2026-12-24",
+    "momentum": 96
+  },
+  {
     "id": "gh:ritonchain/awesome-claude-trading",
     "title": "RitOnchain/awesome-claude-trading — Curated list of awesome Claude trading resources.",
     "url": "https://github.com/RitOnchain/awesome-claude-trading",
@@ -11851,6 +11859,22 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "devto:5355813",
+    "title": "Two Months Later You Cannot Read Your SQL. What Now? AI Will Not Save You",
+    "url": "https://dev.to/esproc_spl/two-months-later-you-cannot-read-your-sql-what-now-ai-will-not-save-you-4485",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5355800",
+    "title": "Codex+SQLazy VibeCoding：Create conditional running totals that reset when a condition is met",
+    "url": "https://dev.to/esproc_spl/codexsqlazy-vibecodingcreate-conditional-running-totals-that-reset-when-a-condition-is-met-j0o",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -18012,6 +18036,15 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51033885",
+    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+    "url": "https://www.fermionresearch.com/research/neutrino-2/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-24",
+    "momentum": 88,
+    "lastPeak": "2026-12-24"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -19694,14 +19727,6 @@
     "firstPeak": "2026-12-24",
     "momentum": 87,
     "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51033885",
-    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-    "url": "https://www.fermionresearch.com/research/neutrino-2/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-24",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -22436,6 +22461,15 @@
     "id": "hn:51034311",
     "title": "Show HN: MooseTools – Free page SEO and technical health checker (no signup)",
     "url": "https://moosetools.app",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 86,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51034420",
+    "title": "Show HN: Provider Usage – AI Quotas and GPU Health for DeepSeek Harness",
+    "url": "https://github.com/krotname/dsh-opencode-go-usage",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
     "momentum": 86
