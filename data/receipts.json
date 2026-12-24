@@ -6244,6 +6244,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5356216",
+    "title": "My account got suspended, because of my own tool 😢",
+    "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -12306,6 +12314,14 @@
     "firstPeak": "2026-12-24",
     "momentum": 90,
     "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "devto:5360038",
+    "title": "How We Built an 18KB Zero-LCP 2D Drag Racing Game in Vanilla HTML5 Canvas",
+    "url": "https://dev.to/stella_bai/how-we-built-an-18kb-zero-lcp-2d-drag-racing-game-in-vanilla-html5-canvas-ko7",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -23205,6 +23221,14 @@
     "firstPeak": "2026-12-24",
     "momentum": 86,
     "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51036911",
+    "title": "OpenAI has banned composing music in Codex",
+    "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+    "source": "hn_front",
+    "firstPeak": "2026-12-24",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
