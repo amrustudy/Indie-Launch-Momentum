@@ -20997,6 +20997,15 @@
     "url": "https://news.ycombinator.com/item?id=51042923",
     "source": "hn_front",
     "firstPeak": "2026-12-24",
+    "momentum": 87,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51043481",
+    "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+    "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+    "source": "hn_front",
+    "firstPeak": "2026-12-24",
     "momentum": 87
   },
   {
