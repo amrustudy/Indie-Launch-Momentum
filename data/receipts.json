@@ -6035,6 +6035,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:51035412",
+    "title": "Show HN: I made a browser game where you're a housefly",
+    "url": "https://fly.by.vg/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 91,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "devto:5357184",
+    "title": "My AI detective solved the case. Then it told nobody.",
+    "url": "https://dev.to/ayush_gade/my-ai-detective-solved-the-case-then-it-told-nobody-4gk7",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -11999,15 +12016,6 @@
     "id": "hn:51035293",
     "title": "Show HN: Open Voice Harness, talk to your coding agents from your phone",
     "url": "https://github.com/oborchers/open-voice-harness",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 90,
-    "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51035412",
-    "title": "Show HN: I made a browser game where you're a housefly",
-    "url": "https://fly.by.vg/",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
     "momentum": 90,
@@ -23981,12 +23989,38 @@
     "url": "https://pgdorm.wergstatt.eu/",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-24"
   },
   {
     "id": "hn:51035577",
     "title": "Show HN: Restore old photos and make them future-proof",
     "url": "https://pinin.ai/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 85,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51035807",
+    "title": "Show HN: Running CUDA Docker Images on an AMD Radeon GPU",
+    "url": "https://github.com/sunxfancy/radeon-cuda-docker",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51035792",
+    "title": "Show HN: Relais, all agent sessions in one browser tab",
+    "url": "https://github.com/DimitriBouriez/relais",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51035703",
+    "title": "Show HN: Listen Notes Claude Plugin: Podcast Search and Transcription",
+    "url": "https://claude.ai/customize/plugins/id/3a9c4254-eab6-4eef-b193-2da9209f1d1e%40anthropic-plugin-directory?via=directory",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
     "momentum": 85
