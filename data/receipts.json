@@ -11766,6 +11766,15 @@
     "url": "https://firstsky.siddheshnaik.dev/",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
+    "momentum": 90,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51032168",
+    "title": "Show HN: Trama – A desktop app to review Claude Code plans as a graph",
+    "url": "https://github.com/marciocadev/trama",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
     "momentum": 90
   },
   {
@@ -23491,6 +23500,15 @@
     "id": "hn:51032014",
     "title": "Show HN: Lithophane maker – image to STL in the browser",
     "url": "https://picrelief.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 85,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51032211",
+    "title": "Show HN: Variant Daily – 3D reverse-trivia game where the rarest pick wins",
+    "url": "https://variantdaily.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
     "momentum": 85
