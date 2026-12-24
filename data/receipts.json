@@ -6252,6 +6252,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5360079",
+    "title": "A short note on retrying idempotent API calls",
+    "url": "https://dev.to/nadia_kim/a-short-note-on-retrying-idempotent-api-calls-81p",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -15342,6 +15350,22 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "devto:5360084",
+    "title": "A quick note on whole-job pricing quotes",
+    "url": "https://dev.to/frankie_runs/a-quick-note-on-whole-job-pricing-quotes-5b9g",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5360081",
+    "title": "MCP Says \"complete\". Your Data Might Not Be.",
+    "url": "https://dev.to/yashasvi_misra/mcp-says-complete-your-data-might-not-be-5b3j",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -20467,6 +20491,14 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51039051",
+    "title": "Show HN: Send someone a tangled box of Christmas lights",
+    "url": "https://anikalplabs.vercel.app/tangle",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -23228,7 +23260,8 @@
     "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
     "source": "hn_front",
     "firstPeak": "2026-12-24",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-24"
   },
   {
     "id": "hn:50831767",
