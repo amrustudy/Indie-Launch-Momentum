@@ -12181,6 +12181,15 @@
     "momentum": 90
   },
   {
+    "id": "hn:51036624",
+    "title": "Show HN: Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL",
+    "url": "https://github.com/pg83/str",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 90,
+    "lastPeak": "2026-12-24"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -15179,6 +15188,15 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-24",
     "momentum": 89
+  },
+  {
+    "id": "hn:51036392",
+    "title": "Show HN: I built an RDP server for macOS in Joyeer, a language I wrote",
+    "url": "https://github.com/joyeer-lang/joyeer-remote-desktop",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 89,
+    "lastPeak": "2026-12-24"
   },
   {
     "id": "hn:50825833",
@@ -18502,15 +18520,6 @@
     "lastPeak": "2026-12-24"
   },
   {
-    "id": "hn:51036392",
-    "title": "Show HN: I built an RDP server for macOS in Joyeer, a language I wrote",
-    "url": "https://github.com/joyeer-lang/joyeer-remote-desktop",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 88,
-    "lastPeak": "2026-12-24"
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -20229,14 +20238,6 @@
     "firstPeak": "2026-12-24",
     "momentum": 87,
     "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51036624",
-    "title": "Show HN: Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL",
-    "url": "https://github.com/pg83/str",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
