@@ -15652,6 +15652,22 @@
     "momentum": 89
   },
   {
+    "id": "hn:51041963",
+    "title": "Show HN: IGN featured our trailer [video]",
+    "url": "https://www.youtube.com/watch?v=HmhwPYU-k7U",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 89
+  },
+  {
+    "id": "hn:51041941",
+    "title": "Show HN: A game where Santa punches elves and reindeer using Blood language",
+    "url": "https://santa-vs-everybody.vercel.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -20883,6 +20899,14 @@
     "firstPeak": "2026-12-24",
     "momentum": 87,
     "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51041813",
+    "title": "Show HN: How to fine-tune a model (to D major)",
+    "url": "https://daniel.du-pless.is/how-to-fine-tune-a-model-to-d-major",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
