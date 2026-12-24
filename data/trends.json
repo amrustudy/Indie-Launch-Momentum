@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:08:16.272Z",
+  "generatedAt": "2026-12-24T00:18:19.767Z",
   "github": [
     {
       "id": "gh:anthropics/rattle",
@@ -10,11 +10,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 32402,
-      "forks": 2708,
+      "stars": 32404,
+      "forks": 2709,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 5084.1,
+      "starsPerDay": 5078.9,
       "trendScore": 96.4,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -51,11 +51,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 41593,
+      "stars": 41603,
       "forks": 6951,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 4619.8,
+      "starsPerDay": 4617.3,
       "trendScore": 95.9,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -73,11 +73,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 23442,
+      "stars": 23446,
       "forks": 656,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 5271.6,
+      "starsPerDay": 5264.2,
       "trendScore": 91.1,
       "scoreParts": {
         "velocity": 100,
@@ -95,11 +95,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 11030,
+      "stars": 11032,
       "forks": 1458,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 1662,
+      "starsPerDay": 1660.6,
       "trendScore": 88.8,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -126,11 +126,11 @@
         "rust",
         "step"
       ],
-      "stars": 36840,
+      "stars": 36841,
       "forks": 2827,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1733.7,
+      "starsPerDay": 1733.2,
       "trendScore": 87.4,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -157,11 +157,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 19847,
+      "stars": 19851,
       "forks": 2235,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1371.7,
+      "starsPerDay": 1371.3,
       "trendScore": 87.3,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -201,10 +201,10 @@
         "windows"
       ],
       "stars": 7844,
-      "forks": 1159,
+      "forks": 1158,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 864.5,
+      "starsPerDay": 863.9,
       "trendScore": 79.1,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -222,11 +222,11 @@
       "url": "https://github.com/azakhary/humanoit",
       "language": "JavaScript",
       "topics": [],
-      "stars": 7222,
+      "stars": 7223,
       "forks": 1062,
       "createdAt": "2026-12-15T16:09:30Z",
       "newAccountFlag": null,
-      "starsPerDay": 866.7,
+      "starsPerDay": 866.1,
       "trendScore": 78.4,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -258,11 +258,11 @@
         "webrtc",
         "windows"
       ],
-      "stars": 15093,
-      "forks": 1269,
+      "stars": 15109,
+      "forks": 1271,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 701.2,
+      "starsPerDay": 701.7,
       "trendScore": 76.4,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -298,7 +298,7 @@
       "forks": 945,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 640.3,
+      "starsPerDay": 640,
       "trendScore": 74.6,
       "scoreParts": {
         "velocity": 75.51020408163265,
@@ -716,6 +716,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-24T00:08:16.272Z",
+  "githubFetchedAt": "2026-12-24T00:18:19.767Z",
   "huggingfaceFetchedAt": "2026-12-23T23:28:11.372Z"
 }
