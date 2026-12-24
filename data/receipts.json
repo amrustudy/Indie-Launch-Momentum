@@ -5975,6 +5975,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5356374",
+    "title": "Chess Kingdom: Building a Zero-CDN Offline PWA to Teach Kids (5–12) Chess Tactics",
+    "url": "https://dev.to/datalaria/chess-kingdom-building-a-zero-cdn-offline-pwa-to-teach-kids-5-12-chess-tactics-3oeb",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -14875,6 +14883,24 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51034592",
+    "title": "Show HN: When should an agent stop polling? (641 traces, live frontier)",
+    "url": "https://brickerp.github.io/agent-progress-guard-study/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 89,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51034664",
+    "title": "Show HN: Share Your AI Projects",
+    "url": "https://megachef.ai",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 89,
+    "lastPeak": "2026-12-24"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -18109,24 +18135,6 @@
     "id": "hn:51034443",
     "title": "Show HN: CalcMint – 14 finance and AI cost calculators (6.3 kB JavaScript)",
     "url": "https://calcmint-woad.vercel.app/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 88,
-    "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51034592",
-    "title": "Show HN: When should an agent stop polling? (641 traces, live frontier)",
-    "url": "https://brickerp.github.io/agent-progress-guard-study/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 88,
-    "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51034664",
-    "title": "Show HN: Share Your AI Projects",
-    "url": "https://megachef.ai",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
     "momentum": 88,
@@ -22535,6 +22543,14 @@
     "firstPeak": "2026-12-24",
     "momentum": 86,
     "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "gh:khang99kl/ai-pentest",
+    "title": "khang99kl/ai-pentest — AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+    "url": "https://github.com/khang99kl/ai-pentest",
+    "source": "github_new",
+    "firstPeak": "2026-12-24",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
