@@ -6228,6 +6228,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5359843",
+    "title": "Modernizing Legacy Estates: Governed Agentic Transformation vs. Full-Scale Rewrites",
+    "url": "https://dev.to/melissadissouza/modernizing-legacy-estates-governed-agentic-transformation-vs-full-scale-rewrites-4a1n",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -18675,6 +18683,22 @@
     "title": "GBase Database Observability: Using onstat Diagnostics to Move from Symptoms to Root Causes",
     "url": "https://dev.to/scale_b4260f8ecad7f02306d/gbase-database-observability-using-onstat-diagnostics-to-move-from-symptoms-to-root-causes-3m00",
     "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 88
+  },
+  {
+    "id": "hn:51038470",
+    "title": "Show HN: I made a vintage camera simulator because holding them was the point",
+    "url": "https://news.ycombinator.com/item?id=51038470",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 88
+  },
+  {
+    "id": "hn:51038456",
+    "title": "Show HN: Causality – A System Design Simulator",
+    "url": "https://causality-lab.vercel.app/",
+    "source": "hn_show",
     "firstPeak": "2026-12-24",
     "momentum": 88
   },
