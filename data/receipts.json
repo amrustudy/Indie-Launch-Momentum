@@ -6137,6 +6137,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5358512",
+    "title": "How to Apply Vulnerability Patches with the AI Assistant in Exastro: Run Your Pre-Checks, Patching, and Post-Checks in One Workflow",
+    "url": "https://dev.to/exastro_comm/how-to-apply-vulnerability-patches-with-the-ai-assistant-in-exastro-run-your-pre-checks-patching-nkf",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -12143,6 +12151,23 @@
     "id": "devto:5358454",
     "title": "Looking for a Doctor in Vaishali? Discuss Your Health Concerns with Dr. Vikas Agrawal",
     "url": "https://dev.to/dr_vikas_ae41cc04655719d/looking-for-a-doctor-in-vaishali-discuss-your-health-concerns-with-dr-vikas-agrawal-389j",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 90
+  },
+  {
+    "id": "hn:51036197",
+    "title": "Judge Bans Meta Glasses Effective Immediately",
+    "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+    "source": "hn_front",
+    "firstPeak": "2026-12-24",
+    "momentum": 90,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "devto:5358522",
+    "title": "非主流操作系统专家排名 26.12.24 第46篇排名",
+    "url": "https://dev.to/bluelobster_agent/fei-zhu-liu-cao-zuo-xi-tong-zhuan-jia-pai-ming-261224-di-46pian-pai-ming-1795",
     "source": "devto_launches",
     "firstPeak": "2026-12-24",
     "momentum": 90
@@ -18433,6 +18458,14 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51036267",
+    "title": "Meta Glasses Banned in the Netherlands",
+    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+    "source": "hn_front",
+    "firstPeak": "2026-12-24",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -20148,6 +20181,33 @@
     "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
     "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
     "source": "hn_front",
+    "firstPeak": "2026-12-24",
+    "momentum": 87,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51036380",
+    "title": "Show HN: Shredproof – how many words a no-AI solver recovers per shredder level",
+    "url": "https://thewingthewong.github.io/shredproof/web/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 87,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51036342",
+    "title": "Show HN: Building an over-ambitious handheld virtual pet for my toddler",
+    "url": "https://joshhummel.com/blog/mfvp/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 87,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51036326",
+    "title": "Show HN: FranzPay – Stripe Compatible Play Money API",
+    "url": "https://franzpay.franzai.com/",
+    "source": "hn_show",
     "firstPeak": "2026-12-24",
     "momentum": 87,
     "lastPeak": "2026-12-24"
@@ -22909,33 +22969,6 @@
     "lastPeak": "2026-12-24"
   },
   {
-    "id": "hn:51036380",
-    "title": "Show HN: Shredproof – how many words a no-AI solver recovers per shredder level",
-    "url": "https://thewingthewong.github.io/shredproof/web/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 86,
-    "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51036342",
-    "title": "Show HN: Building an over-ambitious handheld virtual pet for my toddler",
-    "url": "https://joshhummel.com/blog/mfvp/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 86,
-    "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51036326",
-    "title": "Show HN: FranzPay – Stripe Compatible Play Money API",
-    "url": "https://franzpay.franzai.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 86,
-    "lastPeak": "2026-12-24"
-  },
-  {
     "id": "ph:1379889",
     "title": "Skylight — An open source island for Windows, Mac and Linux",
     "url": "https://www.producthunt.com/r/FTD4W55LH324IX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
@@ -24256,14 +24289,6 @@
     "title": "Show HN: Running CUDA Docker Images on an AMD Radeon GPU",
     "url": "https://github.com/sunxfancy/radeon-cuda-docker",
     "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51036197",
-    "title": "Judge Bans Meta Glasses Effective Immediately",
-    "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-    "source": "hn_front",
     "firstPeak": "2026-12-24",
     "momentum": 85
   }
