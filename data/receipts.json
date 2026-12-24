@@ -6204,6 +6204,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5359504",
+    "title": "I scanned 27,936 MCP servers. The scary part wasn't the code.",
+    "url": "https://dev.to/jackhole/i-scanned-27936-mcp-servers-the-scary-part-wasnt-the-code-8mm",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -15259,6 +15267,15 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51037658",
+    "title": "Show HN: Sentinel-2 deforestation scanner running in browser Web Workers",
+    "url": "https://deforestation-scanner.tech/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 89,
+    "lastPeak": "2026-12-24"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -18580,15 +18597,6 @@
     "lastPeak": "2026-12-24"
   },
   {
-    "id": "hn:51037658",
-    "title": "Show HN: Sentinel-2 deforestation scanner running in browser Web Workers",
-    "url": "https://deforestation-scanner.tech/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 88,
-    "lastPeak": "2026-12-24"
-  },
-  {
     "id": "hn:51037499",
     "title": "Show HN: Freefall for Windows – Hands-Free Voice+screen AI Agent in Rust/Tauriv2",
     "url": "https://github.com/voyager67/freefall-windows",
@@ -18596,6 +18604,30 @@
     "firstPeak": "2026-12-24",
     "momentum": 88,
     "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "devto:5359555",
+    "title": "GBase 8a Performance Engineering: Tuning Sort Buffers Without Creating Memory Pressure",
+    "url": "https://dev.to/scale_b4260f8ecad7f02306d/gbase-8a-performance-engineering-tuning-sort-buffers-without-creating-memory-pressure-36ld",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5359530",
+    "title": "GBase 8a Data Export Security: Applying Least-Privilege Access to OUTFILE Operations",
+    "url": "https://dev.to/scale_b4260f8ecad7f02306d/gbase-8a-data-export-security-applying-least-privilege-access-to-outfile-operations-g6n",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5359521",
+    "title": "GBase and Kafka: Building Reliable Data Export Pipelines with Partition-Aware Design",
+    "url": "https://dev.to/scale_b4260f8ecad7f02306d/gbase-and-kafka-building-reliable-data-export-pipelines-with-partition-aware-design-4191",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
