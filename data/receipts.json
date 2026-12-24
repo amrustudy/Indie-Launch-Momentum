@@ -6212,6 +6212,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5359623",
+    "title": "[Boost]",
+    "url": "https://dev.to/eidcoder28/-9c3",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -12258,6 +12266,24 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51037658",
+    "title": "Show HN: Sentinel-2 deforestation scanner running in browser Web Workers",
+    "url": "https://deforestation-scanner.tech/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 90,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51037499",
+    "title": "Show HN: Freefall for Windows – Hands-Free Voice+screen AI Agent in Rust/Tauriv2",
+    "url": "https://github.com/voyager67/freefall-windows",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 90,
+    "lastPeak": "2026-12-24"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -15261,15 +15287,6 @@
     "id": "hn:51036392",
     "title": "Show HN: I built an RDP server for macOS in Joyeer, a language I wrote",
     "url": "https://github.com/joyeer-lang/joyeer-remote-desktop",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 89,
-    "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51037658",
-    "title": "Show HN: Sentinel-2 deforestation scanner running in browser Web Workers",
-    "url": "https://deforestation-scanner.tech/",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
     "momentum": 89,
@@ -18597,15 +18614,6 @@
     "lastPeak": "2026-12-24"
   },
   {
-    "id": "hn:51037499",
-    "title": "Show HN: Freefall for Windows – Hands-Free Voice+screen AI Agent in Rust/Tauriv2",
-    "url": "https://github.com/voyager67/freefall-windows",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 88,
-    "lastPeak": "2026-12-24"
-  },
-  {
     "id": "devto:5359555",
     "title": "GBase 8a Performance Engineering: Tuning Sort Buffers Without Creating Memory Pressure",
     "url": "https://dev.to/scale_b4260f8ecad7f02306d/gbase-8a-performance-engineering-tuning-sort-buffers-without-creating-memory-pressure-36ld",
@@ -18625,6 +18633,30 @@
     "id": "devto:5359521",
     "title": "GBase and Kafka: Building Reliable Data Export Pipelines with Partition-Aware Design",
     "url": "https://dev.to/scale_b4260f8ecad7f02306d/gbase-and-kafka-building-reliable-data-export-pipelines-with-partition-aware-design-4191",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5359626",
+    "title": "GBase 8s Extensibility: Engineering C and Java UDRs for Controlled Database-Side Execution",
+    "url": "https://dev.to/scale_b4260f8ecad7f02306d/gbase-8s-extensibility-engineering-c-and-java-udrs-for-controlled-database-side-execution-1ip4",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5359613",
+    "title": "GBase 8a Lifecycle Management: Designing a Safe and Auditable Database Removal Process",
+    "url": "https://dev.to/scale_b4260f8ecad7f02306d/gbase-8a-lifecycle-management-designing-a-safe-and-auditable-database-removal-process-3pb7",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5359606",
+    "title": "GBase Database Observability: Using onstat Diagnostics to Move from Symptoms to Root Causes",
+    "url": "https://dev.to/scale_b4260f8ecad7f02306d/gbase-database-observability-using-onstat-diagnostics-to-move-from-symptoms-to-root-causes-3m00",
     "source": "devto_launches",
     "firstPeak": "2026-12-24",
     "momentum": 88
@@ -20345,6 +20377,15 @@
     "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
     "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
     "source": "hn_front",
+    "firstPeak": "2026-12-24",
+    "momentum": 87,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51036966",
+    "title": "Show HN: Local zero-cloud control and Home Assistant bridge for EZVIZ RS2",
+    "url": "https://github.com/Rinascimento-Digitale/ezviz-rs2-local",
+    "source": "hn_show",
     "firstPeak": "2026-12-24",
     "momentum": 87,
     "lastPeak": "2026-12-24"
@@ -23110,15 +23151,6 @@
     "title": "Skylight — An open source island for Windows, Mac and Linux",
     "url": "https://www.producthunt.com/r/FTD4W55LH324IX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
-    "firstPeak": "2026-12-24",
-    "momentum": 86,
-    "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51036966",
-    "title": "Show HN: Local zero-cloud control and Home Assistant bridge for EZVIZ RS2",
-    "url": "https://github.com/Rinascimento-Digitale/ezviz-rs2-local",
-    "source": "hn_show",
     "firstPeak": "2026-12-24",
     "momentum": 86,
     "lastPeak": "2026-12-24"
