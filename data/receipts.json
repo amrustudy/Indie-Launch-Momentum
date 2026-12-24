@@ -6362,6 +6362,15 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51041963",
+    "title": "Show HN: IGN featured our trailer [video]",
+    "url": "https://www.youtube.com/watch?v=HmhwPYU-k7U",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 91,
+    "lastPeak": "2026-12-24"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -12537,6 +12546,15 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51041941",
+    "title": "Show HN: A game where Santa punches elves and reindeer using Blood language",
+    "url": "https://santa-vs-everybody.vercel.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 90,
+    "lastPeak": "2026-12-24"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -15648,22 +15666,6 @@
     "title": "My AI Agents Ran 62 Rounds and Shipped Nothing. Here's the Circuit Breaker I Added",
     "url": "https://dev.to/youngsol_kim/my-ai-agents-ran-62-rounds-and-shipped-nothing-heres-the-circuit-breaker-i-added-1fa6",
     "source": "devto_launches",
-    "firstPeak": "2026-12-24",
-    "momentum": 89
-  },
-  {
-    "id": "hn:51041963",
-    "title": "Show HN: IGN featured our trailer [video]",
-    "url": "https://www.youtube.com/watch?v=HmhwPYU-k7U",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 89
-  },
-  {
-    "id": "hn:51041941",
-    "title": "Show HN: A game where Santa punches elves and reindeer using Blood language",
-    "url": "https://santa-vs-everybody.vercel.app/",
-    "source": "hn_show",
     "firstPeak": "2026-12-24",
     "momentum": 89
   },
@@ -20906,7 +20908,8 @@
     "url": "https://daniel.du-pless.is/how-to-fine-tune-a-model-to-d-major",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-24"
   },
   {
     "id": "hn:50825217",
