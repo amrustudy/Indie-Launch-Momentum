@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:11:31.317Z",
+  "generatedAt": "2026-12-24T20:21:33.013Z",
   "github": [
     {
       "id": "gh:anthropics/rattle",
@@ -10,11 +10,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 32889,
+      "stars": 32890,
       "forks": 2750,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 4562.4,
+      "starsPerDay": 4558.1,
       "trendScore": 97.2,
       "scoreParts": {
         "velocity": 100,
@@ -51,11 +51,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 42596,
-      "forks": 7106,
+      "stars": 42603,
+      "forks": 7108,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 4329.4,
+      "starsPerDay": 4327,
       "trendScore": 95.9,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -73,11 +73,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 24041,
+      "stars": 24043,
       "forks": 677,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 4551.1,
+      "starsPerDay": 4545.5,
       "trendScore": 90.3,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -95,11 +95,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 11256,
+      "stars": 11258,
       "forks": 1497,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 1506.4,
+      "starsPerDay": 1505.3,
       "trendScore": 88.8,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -126,11 +126,11 @@
         "rust",
         "step"
       ],
-      "stars": 37476,
+      "stars": 37479,
       "forks": 2882,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1696.9,
+      "starsPerDay": 1696.5,
       "trendScore": 87.4,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -157,11 +157,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 20573,
+      "stars": 20576,
       "forks": 2312,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1344.2,
+      "starsPerDay": 1343.8,
       "trendScore": 87.3,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -200,11 +200,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 8105,
+      "stars": 8106,
       "forks": 1210,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 818,
+      "starsPerDay": 817.5,
       "trendScore": 78.5,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -222,11 +222,11 @@
       "url": "https://github.com/azakhary/humanoit",
       "language": "JavaScript",
       "topics": [],
-      "stars": 7544,
+      "stars": 7545,
       "forks": 1109,
       "createdAt": "2026-12-15T16:09:30Z",
       "newAccountFlag": null,
-      "starsPerDay": 822.9,
+      "starsPerDay": 822.3,
       "trendScore": 77.8,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -258,7 +258,7 @@
         "webrtc",
         "windows"
       ],
-      "stars": 16156,
+      "stars": 16160,
       "forks": 1355,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
@@ -294,11 +294,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 8596,
+      "stars": 8597,
       "forks": 963,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 607.2,
+      "starsPerDay": 607,
       "trendScore": 72.9,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -724,6 +724,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-24T20:11:31.317Z",
+  "githubFetchedAt": "2026-12-24T20:21:33.013Z",
   "huggingfaceFetchedAt": "2026-12-24T19:31:23.807Z"
 }
