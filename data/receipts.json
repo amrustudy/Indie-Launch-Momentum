@@ -5924,6 +5924,15 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51033937",
+    "title": "Show HN: LazyIDE – A non-modal terminal IDE in Rust built for coding agents",
+    "url": "https://github.com/TysonLabs/lazyide",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 91,
+    "lastPeak": "2026-12-24"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -18003,14 +18012,6 @@
     "lastPeak": "2026-12-24"
   },
   {
-    "id": "hn:51033937",
-    "title": "Show HN: LazyIDE – A non-modal terminal IDE in Rust built for coding agents",
-    "url": "https://github.com/TysonLabs/lazyide",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 88
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -19654,6 +19655,15 @@
     "title": "Show HN: Lithophane maker – image to STL in the browser",
     "url": "https://picrelief.com/",
     "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 87,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51033607",
+    "title": "OpenAI just banned Codex from composing music through code",
+    "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+    "source": "hn_front",
     "firstPeak": "2026-12-24",
     "momentum": 87,
     "lastPeak": "2026-12-24"
@@ -23657,13 +23667,5 @@
     "firstPeak": "2026-12-24",
     "momentum": 85,
     "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51033607",
-    "title": "OpenAI just banned Codex from composing music through code",
-    "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-24",
-    "momentum": 85
   }
 ]
