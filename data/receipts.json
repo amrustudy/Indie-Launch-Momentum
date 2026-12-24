@@ -18871,6 +18871,32 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51039562",
+    "title": "Show HN: Most Obsidian second brains are just notebooks. I tried to fix mine",
+    "url": "https://github.com/A79-ai/ampup-memory-obsidian",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 88,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51039774",
+    "title": "Show HN: Quack – A free, tiny, fast code editor. Vim/Emacs modes. Written in Go",
+    "url": "https://github.com/QuackEditor/Quack",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 88,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51039800",
+    "title": "Show HN: 8Bstrangers: you can talk to world and vote on every msg",
+    "url": "https://8billionstrangers.pages.dev",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -23383,15 +23409,6 @@
     "lastPeak": "2026-12-24"
   },
   {
-    "id": "hn:51039562",
-    "title": "Show HN: Most Obsidian second brains are just notebooks. I tried to fix mine",
-    "url": "https://github.com/A79-ai/ampup-memory-obsidian",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 86,
-    "lastPeak": "2026-12-24"
-  },
-  {
     "id": "hn:51039128",
     "title": "Show HN: Oncebitten – helps agents learn from errors and corrections",
     "url": "https://github.com/bcmyguest/oncebitten",
@@ -23399,14 +23416,6 @@
     "firstPeak": "2026-12-24",
     "momentum": 86,
     "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51039774",
-    "title": "Show HN: Quack – A free, tiny, fast code editor. Vim/Emacs modes. Written in Go",
-    "url": "https://github.com/QuackEditor/Quack",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 86
   },
   {
     "id": "hn:50831767",
