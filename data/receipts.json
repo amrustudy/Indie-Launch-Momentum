@@ -22107,6 +22107,14 @@
     "momentum": 86
   },
   {
+    "id": "gh:erfanzar/inferrax",
+    "title": "erfanzar/inferrax — Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+    "url": "https://github.com/erfanzar/inferrax",
+    "source": "github_new",
+    "firstPeak": "2026-12-24",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
