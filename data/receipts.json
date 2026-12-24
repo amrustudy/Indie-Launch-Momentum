@@ -11988,6 +11988,15 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "gh:vunokfertoas/codex-jailbreak",
+    "title": "vunokfertoas/codex-jailbreak — Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+    "url": "https://github.com/vunokfertoas/codex-jailbreak",
+    "source": "github_new",
+    "firstPeak": "2026-12-24",
+    "momentum": 90,
+    "lastPeak": "2026-12-24"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -18203,15 +18212,6 @@
     "lastPeak": "2026-12-24"
   },
   {
-    "id": "gh:vunokfertoas/codex-jailbreak",
-    "title": "vunokfertoas/codex-jailbreak — Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
-    "url": "https://github.com/vunokfertoas/codex-jailbreak",
-    "source": "github_new",
-    "firstPeak": "2026-12-24",
-    "momentum": 88,
-    "lastPeak": "2026-12-24"
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -22643,6 +22643,38 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51035412",
+    "title": "Show HN: I made a browser game where you're a housefly",
+    "url": "https://fly.by.vg/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51035359",
+    "title": "Show HN: Little Mungbean • Simple AI Gateway Router",
+    "url": "https://github.com/znnz-api/Little-Mungbean",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51035345",
+    "title": "Show HN: BackTape: A fast, small compiler whose programs turn back to source",
+    "url": "https://github.com/BackTape-Language/backtape",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51035335",
+    "title": "Show HN: Biski64 v0.4.0 – Fast PRNG (.40ns), 2^64 Period, 128TB PractRand",
+    "url": "https://github.com/danielcota/biski64",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -23928,6 +23960,7 @@
     "url": "https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid",
     "source": "hn_front",
     "firstPeak": "2026-12-24",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-24"
   }
 ]
