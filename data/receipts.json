@@ -126,6 +126,14 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "gh:yetone/alma",
+    "title": "yetone/alma — AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "url": "https://github.com/yetone/alma",
+    "source": "github_new",
+    "firstPeak": "2026-12-24",
+    "momentum": 96
+  },
+  {
     "id": "gh:ritonchain/awesome-claude-trading",
     "title": "RitOnchain/awesome-claude-trading — Curated list of awesome Claude trading resources.",
     "url": "https://github.com/RitOnchain/awesome-claude-trading",
@@ -6305,6 +6313,14 @@
     "id": "devto:5360961",
     "title": "How I Built a 1ms Cloudflare Worker to Audit AI Search Visibility (GEO) & Conversion Leaks",
     "url": "https://dev.to/naza_franco/how-i-built-a-1ms-cloudflare-worker-to-audit-ai-search-visibility-geo-conversion-leaks-42om",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5361019",
+    "title": "AI Wrote 33.5% of My Backend. Am I Actually Shipping Faster?",
+    "url": "https://dev.to/frezyx/ai-wrote-335-of-my-backend-am-i-actually-shipping-faster-3lb9",
     "source": "devto_launches",
     "firstPeak": "2026-12-24",
     "momentum": 91
@@ -20766,12 +20782,22 @@
     "url": "https://crickets.256.fi/guerrilla-radio/",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-24"
   },
   {
     "id": "hn:51040361",
     "title": "Show HN: I built a game to smash GPUs",
     "url": "https://play.google.com/store/apps/details?id=com.gpusmash.game&hl=en_US",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 87,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51040808",
+    "title": "Show HN: MacLock – a free, open-source timer to lock your Mac",
+    "url": "https://mor.llc/apps/maclock",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
     "momentum": 87
