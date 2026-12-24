@@ -5888,6 +5888,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:51032534",
+    "title": "Show HN: AI agents paid wrong invoices, then told us the prices matched",
+    "url": "https://github.com/duelpointai/duelpoint-bench",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 91,
+    "lastPeak": "2026-12-24"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -11782,15 +11791,6 @@
     "id": "hn:51032211",
     "title": "Show HN: Variant Daily – 3D reverse-trivia game where the rarest pick wins",
     "url": "https://variantdaily.app/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 90,
-    "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51032534",
-    "title": "Show HN: AI agents paid wrong invoices, then told us the prices matched",
-    "url": "https://github.com/duelpointai/duelpoint-bench",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
     "momentum": 90,
@@ -17922,6 +17922,40 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51032544",
+    "title": "Show HN: PostHistory – On-device X view history via iOS Safari Web Extension",
+    "url": "https://apps.apple.com/us/app/x-view-history-posthistory/id6822289290",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 88,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51032620",
+    "title": "Show HN: Kedo – open-source Gantt planner and time tracker",
+    "url": "https://printf.app/kedo/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 88,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51032754",
+    "title": "Show HN: 6-Model 100-Case Solar-Term Benchmark and <2ms Zero-Auth BaZi MCP (MIT)",
+    "url": "https://github.com/liu17513567-blip/bazi-solar-term-mcp",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 88
+  },
+  {
+    "id": "hn:51032743",
+    "title": "Show HN: AddressProofs – Prove who controls a crypto address",
+    "url": "https://addressproofs.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -22263,15 +22297,6 @@
     "lastPeak": "2026-12-24"
   },
   {
-    "id": "hn:51032544",
-    "title": "Show HN: PostHistory – On-device X view history via iOS Safari Web Extension",
-    "url": "https://apps.apple.com/us/app/x-view-history-posthistory/id6822289290",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 86,
-    "lastPeak": "2026-12-24"
-  },
-  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -23541,14 +23566,5 @@
     "source": "hn_show",
     "firstPeak": "2026-12-23",
     "momentum": 85
-  },
-  {
-    "id": "hn:51032620",
-    "title": "Show HN: Kedo – open-source Gantt planner and time tracker",
-    "url": "https://printf.app/kedo/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 85,
-    "lastPeak": "2026-12-24"
   }
 ]
