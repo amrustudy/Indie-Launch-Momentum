@@ -18564,6 +18564,14 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51037658",
+    "title": "Show HN: Sentinel-2 deforestation scanner running in browser Web Workers",
+    "url": "https://deforestation-scanner.tech/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
