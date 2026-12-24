@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:11:42.419Z",
+  "generatedAt": "2026-12-24T21:21:42.556Z",
   "github": [
     {
       "id": "gh:anthropics/rattle",
@@ -10,11 +10,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 32899,
-      "forks": 2750,
+      "stars": 32903,
+      "forks": 2751,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 4537.4,
+      "starsPerDay": 4533.7,
       "trendScore": 97.2,
       "scoreParts": {
         "velocity": 100,
@@ -51,11 +51,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 42615,
+      "stars": 42619,
       "forks": 7113,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 4313,
+      "starsPerDay": 4310.4,
       "trendScore": 95.9,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -73,11 +73,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 24051,
-      "forks": 677,
+      "stars": 24053,
+      "forks": 678,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 4517.3,
+      "starsPerDay": 4511.8,
       "trendScore": 90.3,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -95,11 +95,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 11267,
+      "stars": 11272,
       "forks": 1499,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 1499.5,
+      "starsPerDay": 1498.8,
       "trendScore": 88.8,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -126,11 +126,11 @@
         "rust",
         "step"
       ],
-      "stars": 37493,
-      "forks": 2884,
+      "stars": 37494,
+      "forks": 2886,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1694.5,
+      "starsPerDay": 1694,
       "trendScore": 87.4,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -157,11 +157,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 20587,
+      "stars": 20588,
       "forks": 2314,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1341.5,
+      "starsPerDay": 1340.9,
       "trendScore": 87.3,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -200,11 +200,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 8116,
+      "stars": 8117,
       "forks": 1210,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 815.6,
+      "starsPerDay": 815.2,
       "trendScore": 78.5,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -226,7 +226,7 @@
       "forks": 1109,
       "createdAt": "2026-12-15T16:09:30Z",
       "newAccountFlag": null,
-      "starsPerDay": 820.3,
+      "starsPerDay": 819.7,
       "trendScore": 77.8,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -258,8 +258,8 @@
         "webrtc",
         "windows"
       ],
-      "stars": 16179,
-      "forks": 1358,
+      "stars": 16183,
+      "forks": 1359,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
       "starsPerDay": 722.2,
@@ -294,11 +294,11 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 8600,
+      "stars": 8601,
       "forks": 963,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 605.7,
+      "starsPerDay": 605.5,
       "trendScore": 72.9,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -724,6 +724,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-24T21:11:42.419Z",
+  "githubFetchedAt": "2026-12-24T21:21:42.556Z",
   "huggingfaceFetchedAt": "2026-12-24T20:31:34.656Z"
 }
