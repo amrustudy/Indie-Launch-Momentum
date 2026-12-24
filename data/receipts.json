@@ -15457,6 +15457,24 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51039562",
+    "title": "Show HN: Most Obsidian second brains are just notebooks. I tried to fix mine",
+    "url": "https://github.com/A79-ai/ampup-memory-obsidian",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 89,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51039774",
+    "title": "Show HN: Quack – A free, tiny, fast code editor. Vim/Emacs modes. Written in Go",
+    "url": "https://github.com/QuackEditor/Quack",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 89,
+    "lastPeak": "2026-12-24"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -18871,30 +18889,13 @@
     "lastPeak": "2026-12-24"
   },
   {
-    "id": "hn:51039562",
-    "title": "Show HN: Most Obsidian second brains are just notebooks. I tried to fix mine",
-    "url": "https://github.com/A79-ai/ampup-memory-obsidian",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 88,
-    "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51039774",
-    "title": "Show HN: Quack – A free, tiny, fast code editor. Vim/Emacs modes. Written in Go",
-    "url": "https://github.com/QuackEditor/Quack",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 88,
-    "lastPeak": "2026-12-24"
-  },
-  {
     "id": "hn:51039800",
     "title": "Show HN: 8Bstrangers: you can talk to world and vote on every msg",
     "url": "https://8billionstrangers.pages.dev",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-24"
   },
   {
     "id": "hn:50825398",
@@ -23416,6 +23417,22 @@
     "firstPeak": "2026-12-24",
     "momentum": 86,
     "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51039979",
+    "title": "Show HN: Bank Statement Converter – Text PDF Bank Statements to CSV and Excel",
+    "url": "https://bankstatementconverteronline.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51039948",
+    "title": "Show HN: Patchinko, a local-first, peer-to-peer collaborative audio editor",
+    "url": "https://patchinko.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
