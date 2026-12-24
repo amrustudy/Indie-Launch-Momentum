@@ -6268,6 +6268,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5360270",
+    "title": "See what used up your tokens in Antigravity and Cursor",
+    "url": "https://dev.to/theagentplane/see-what-used-up-your-tokens-in-antigravity-and-cursor-1bod",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -12356,6 +12364,14 @@
     "momentum": 90
   },
   {
+    "id": "devto:5360248",
+    "title": "How I Built Zero-Server Creator Tools in Next.js Using HTML5 Canvas (No Uploads, $0 Backend Cost)",
+    "url": "https://dev.to/ahmad_faraz_9c96e3a44b64e/how-i-built-zero-server-creator-tools-in-nextjs-using-html5-canvas-no-uploads-0-backend-cost-2bim",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -15385,6 +15401,14 @@
     "id": "devto:5360081",
     "title": "MCP Says \"complete\". Your Data Might Not Be.",
     "url": "https://dev.to/yashasvi_misra/mcp-says-complete-your-data-might-not-be-5b3j",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5360252",
+    "title": "Pausing other Android timers while a full-screen prompt is up: an event channel, DataStore snapshots, and crash recovery",
+    "url": "https://dev.to/tryreclaim/pausing-other-android-timers-while-a-full-screen-prompt-is-up-an-event-channel-datastore-1p48",
     "source": "devto_launches",
     "firstPeak": "2026-12-24",
     "momentum": 89
@@ -18791,7 +18815,8 @@
     "url": "https://tokengobbler.vercel.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-24"
   },
   {
     "id": "hn:51038833",
@@ -18799,7 +18824,8 @@
     "url": "https://github.com/weijianzhg/edgeforager",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-24"
   },
   {
     "id": "hn:50825398",
@@ -20538,6 +20564,22 @@
     "firstPeak": "2026-12-24",
     "momentum": 87,
     "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51039406",
+    "title": "Show HN: Skylight – An open source dynamic island for desktops",
+    "url": "https://github.com/COPPSARY/skylight",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 87
+  },
+  {
+    "id": "hn:51039008",
+    "title": "The Hackintosh Is Back",
+    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-24",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
