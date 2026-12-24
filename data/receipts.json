@@ -6188,6 +6188,14 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "devto:5359318",
+    "title": "I Built PinNote: A Lightweight Linux Sticky Notes App with C++20, Qt 6, and CLI",
+    "url": "https://dev.to/abdughafur_khujzoda/i-built-pinnote-a-lightweight-linux-sticky-notes-app-with-c20-qt-6-and-cli-2n6b",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-24",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -18569,6 +18577,15 @@
     "url": "https://deforestation-scanner.tech/",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
+    "momentum": 88,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51037499",
+    "title": "Show HN: Freefall for Windows – Hands-Free Voice+screen AI Agent in Rust/Tauriv2",
+    "url": "https://github.com/voyager67/freefall-windows",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
     "momentum": 88
   },
   {
@@ -24367,6 +24384,22 @@
     "id": "hn:51035807",
     "title": "Show HN: Running CUDA Docker Images on an AMD Radeon GPU",
     "url": "https://github.com/sunxfancy/radeon-cuda-docker",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51037735",
+    "title": "Show HN: Astronomical Magi Journey",
+    "url": "https://magijourney.replit.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51037437",
+    "title": "Show HN: Similar.cat Map your photos by look, in-browser",
+    "url": "https://Similar.cat",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
     "momentum": 85
