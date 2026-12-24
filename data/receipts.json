@@ -15423,6 +15423,15 @@
     "momentum": 89
   },
   {
+    "id": "hn:51039292",
+    "title": "Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms",
+    "url": "https://github.com/anthod0/fast-prompt-guard",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 89,
+    "lastPeak": "2026-12-24"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -23354,12 +23363,22 @@
     "url": "https://github.com/A79-ai/ampup-memory-obsidian",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-24"
   },
   {
-    "id": "hn:51039292",
-    "title": "Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms",
-    "url": "https://github.com/anthod0/fast-prompt-guard",
+    "id": "hn:51039205",
+    "title": "Merry Christmas!",
+    "url": "https://news.ycombinator.com/item?id=51039205",
+    "source": "hn_front",
+    "firstPeak": "2026-12-24",
+    "momentum": 86,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51039128",
+    "title": "Show HN: Oncebitten – helps agents learn from errors and corrections",
+    "url": "https://github.com/bcmyguest/oncebitten",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
     "momentum": 86
@@ -24692,14 +24711,6 @@
     "title": "Show HN: Similar.cat Map your photos by look, in-browser",
     "url": "https://Similar.cat",
     "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51039205",
-    "title": "Merry Christmas!",
-    "url": "https://news.ycombinator.com/item?id=51039205",
-    "source": "hn_front",
     "firstPeak": "2026-12-24",
     "momentum": 85
   }
