@@ -11775,7 +11775,8 @@
     "url": "https://github.com/marciocadev/trama",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-24"
   },
   {
     "id": "hn:50822944",
@@ -19524,6 +19525,24 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51032014",
+    "title": "Show HN: Lithophane maker – image to STL in the browser",
+    "url": "https://picrelief.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 87,
+    "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "hn:51032211",
+    "title": "Show HN: Variant Daily – 3D reverse-trivia game where the rarest pick wins",
+    "url": "https://variantdaily.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-24",
+    "momentum": 87,
+    "lastPeak": "2026-12-24"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -23494,23 +23513,6 @@
     "url": "https://glascii.dev/",
     "source": "hn_show",
     "firstPeak": "2026-12-23",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51032014",
-    "title": "Show HN: Lithophane maker – image to STL in the browser",
-    "url": "https://picrelief.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
-    "momentum": 85,
-    "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "hn:51032211",
-    "title": "Show HN: Variant Daily – 3D reverse-trivia game where the rarest pick wins",
-    "url": "https://variantdaily.app/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-24",
     "momentum": 85
   }
 ]
