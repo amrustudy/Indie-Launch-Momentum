@@ -90,6 +90,15 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "gh:yetone/alma",
+    "title": "yetone/alma — AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "url": "https://github.com/yetone/alma",
+    "source": "github_new",
+    "firstPeak": "2026-12-24",
+    "momentum": 97,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "gh:saadkamal/opensky",
     "title": "saadkamal/opensky — An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.",
     "url": "https://github.com/saadkamal/opensky",
@@ -120,15 +129,6 @@
     "id": "gh:adaptyteam/paywall-expert",
     "title": "adaptyteam/paywall-expert — Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
     "url": "https://github.com/adaptyteam/paywall-expert",
-    "source": "github_new",
-    "firstPeak": "2026-12-24",
-    "momentum": 96,
-    "lastPeak": "2026-12-25"
-  },
-  {
-    "id": "gh:yetone/alma",
-    "title": "yetone/alma — AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-    "url": "https://github.com/yetone/alma",
     "source": "github_new",
     "firstPeak": "2026-12-24",
     "momentum": 96,
@@ -6473,7 +6473,8 @@
     "url": "https://dev.to/zhe_fu/10-better-alternatives-to-bitly-you-should-try-in-2026-pnf",
     "source": "devto_launches",
     "firstPeak": "2026-12-25",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "hn:50825231",
