@@ -19574,7 +19574,8 @@
     "url": "https://comalice.github.io/sector-drift/",
     "source": "hn_show",
     "firstPeak": "2026-12-25",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "hn:50825398",
@@ -21366,6 +21367,14 @@
     "firstPeak": "2026-12-25",
     "momentum": 87,
     "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51047056",
+    "title": "Show HN: Ytimesy – open-source Devin. Use your existing subscription",
+    "url": "https://github.com/y-times-y/ytimesy",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
