@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:34:27.220Z",
+  "generatedAt": "2026-12-25T15:44:26.763Z",
   "github": [
     {
       "id": "gh:anthropics/rattle",
@@ -10,11 +10,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 33180,
+      "stars": 33185,
       "forks": 2795,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 4139,
+      "starsPerDay": 4136.1,
       "trendScore": 96.6,
       "scoreParts": {
         "velocity": 100,
@@ -51,11 +51,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 43415,
-      "forks": 7223,
+      "stars": 43421,
+      "forks": 7225,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 4077.9,
+      "starsPerDay": 4075.8,
       "trendScore": 95.5,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -73,11 +73,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 24599,
+      "stars": 24600,
       "forks": 690,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 4039.2,
+      "starsPerDay": 4034.8,
       "trendScore": 90.1,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -95,11 +95,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 11552,
+      "stars": 11556,
       "forks": 1557,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 1395.2,
+      "starsPerDay": 1394.5,
       "trendScore": 88.3,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -126,11 +126,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 20970,
+      "stars": 20974,
       "forks": 2358,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1301.5,
+      "starsPerDay": 1301.2,
       "trendScore": 85.3,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -157,7 +157,7 @@
         "rust",
         "step"
       ],
-      "stars": 38086,
+      "stars": 38098,
       "forks": 2928,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
@@ -200,11 +200,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 8362,
+      "stars": 8365,
       "forks": 1249,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 780.3,
+      "starsPerDay": 780.1,
       "trendScore": 78.3,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -222,11 +222,11 @@
       "url": "https://github.com/azakhary/humanoit",
       "language": "JavaScript",
       "topics": [],
-      "stars": 7741,
+      "stars": 7742,
       "forks": 1134,
       "createdAt": "2026-12-15T16:09:30Z",
       "newAccountFlag": null,
-      "starsPerDay": 776,
+      "starsPerDay": 775.5,
       "trendScore": 76.8,
       "scoreParts": {
         "velocity": 79.59183673469387,
@@ -244,15 +244,15 @@
       "url": "https://github.com/yetone/alma",
       "language": "Go",
       "topics": [],
-      "stars": 4180,
-      "forks": 684,
+      "stars": 4211,
+      "forks": 689,
       "createdAt": "2026-12-24T12:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 3658.8,
-      "trendScore": 75.2,
+      "starsPerDay": 3663.7,
+      "trendScore": 76.4,
       "scoreParts": {
         "velocity": 93.87755102040816,
-        "stars": 44.89795918367347,
+        "stars": 48.97959183673469,
         "forks": 61.224489795918366,
         "recency": 100
       }
@@ -273,11 +273,11 @@
         "refinement-types",
         "systems-programming"
       ],
-      "stars": 10805,
+      "stars": 10828,
       "forks": 382,
       "createdAt": "2026-12-12T01:26:58Z",
       "newAccountFlag": null,
-      "starsPerDay": 795.2,
+      "starsPerDay": 796.4,
       "trendScore": 75.1,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -703,6 +703,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-25T15:34:27.220Z",
+  "githubFetchedAt": "2026-12-25T15:44:26.763Z",
   "huggingfaceFetchedAt": "2026-12-25T15:34:27.220Z"
 }

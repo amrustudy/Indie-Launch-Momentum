@@ -21860,6 +21860,15 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "hn:51050196",
+    "title": "Found a backdoor on my NixOS laptop",
+    "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+    "source": "hn_front",
+    "firstPeak": "2026-12-25",
+    "momentum": 87,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -24713,6 +24722,24 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "hn:51050450",
+    "title": "Show HN: Pinterest for Sideprojects",
+    "url": "https://hacklab.so",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 86,
+    "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51050103",
+    "title": "Show HN: Free STL to SVG and PDF Converter",
+    "url": "https://drafting-table.justice.engineering/stl-to-svg/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 86,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -26110,29 +26137,5 @@
     "firstPeak": "2026-12-25",
     "momentum": 85,
     "lastPeak": "2026-12-25"
-  },
-  {
-    "id": "hn:51050450",
-    "title": "Show HN: Pinterest for Sideprojects",
-    "url": "https://hacklab.so",
-    "source": "hn_show",
-    "firstPeak": "2026-12-25",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51050103",
-    "title": "Show HN: Free STL to SVG and PDF Converter",
-    "url": "https://drafting-table.justice.engineering/stl-to-svg/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-25",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51050196",
-    "title": "Found a backdoor on my NixOS laptop",
-    "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-    "source": "hn_front",
-    "firstPeak": "2026-12-25",
-    "momentum": 85
   }
 ]
