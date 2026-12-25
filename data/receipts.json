@@ -15826,7 +15826,8 @@
     "url": "https://apps.apple.com/us/app/screen-face-cam/id6651829482?mt=12",
     "source": "hn_show",
     "firstPeak": "2026-12-25",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "hn:50825833",
@@ -21097,6 +21098,15 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "hn:51044950",
+    "title": "Show HN: I asked the AI agents who built my heart of the lake to go live in it",
+    "url": "https://eim1verse.com/#raft",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 87,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -23889,15 +23899,6 @@
     "lastPeak": "2026-12-24"
   },
   {
-    "id": "hn:51044950",
-    "title": "Show HN: I asked the AI agents who built my heart of the lake to go live in it",
-    "url": "https://eim1verse.com/#raft",
-    "source": "hn_show",
-    "firstPeak": "2026-12-25",
-    "momentum": 86,
-    "lastPeak": "2026-12-25"
-  },
-  {
     "id": "hn:51044701",
     "title": "Show HN: A spec-verified desk and ergonomic chair fit calculator",
     "url": "https://homeofficepicks.com/tools/ergonomic-fit-calculator",
@@ -25269,7 +25270,8 @@
     "url": "https://isleofagents.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "hn:51044033",
