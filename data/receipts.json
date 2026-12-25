@@ -6739,6 +6739,15 @@
     "momentum": 91
   },
   {
+    "id": "devto:5369673",
+    "title": "How do you set up observability for an AI agent in production? Signals, OpenTelemetry spans, alerts and a launch checklist",
+    "url": "https://dev.to/vivekdaily_1122/how-do-you-set-up-observability-for-an-ai-agent-in-production-signals-opentelemetry-spans-alerts-51hh",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-25",
+    "momentum": 91,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -13271,6 +13280,15 @@
     "momentum": 90
   },
   {
+    "id": "devto:5360847",
+    "title": "DoubleAgent: A Tale of Traces - Can AI agents catch the traitor & learn to judge fairly?",
+    "url": "https://dev.to/adityashukla/doubleagent-a-tale-of-traces-can-ai-agents-catch-the-traitor-learn-to-judge-fairly-2gb5",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-25",
+    "momentum": 90,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -16469,6 +16487,24 @@
     "id": "hn:51050915",
     "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
     "url": "https://github.com/cr0sh/leo-public",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 89,
+    "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "devto:5369483",
+    "title": "I moved a Claude Code project to Codex and OpenCode. Both read the file I had blocked.",
+    "url": "https://dev.to/aifromu/i-moved-a-claude-code-project-to-codex-and-opencode-both-read-the-file-i-had-blocked-4bmc",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-25",
+    "momentum": 89,
+    "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51051388",
+    "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+    "url": "https://microsprite.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-25",
     "momentum": 89,
@@ -20120,33 +20156,6 @@
     "lastPeak": "2026-12-25"
   },
   {
-    "id": "devto:5369673",
-    "title": "How do you set up observability for an AI agent in production? Signals, OpenTelemetry spans, alerts and a launch checklist",
-    "url": "https://dev.to/vivekdaily_1122/how-do-you-set-up-observability-for-an-ai-agent-in-production-signals-opentelemetry-spans-alerts-51hh",
-    "source": "devto_launches",
-    "firstPeak": "2026-12-25",
-    "momentum": 88,
-    "lastPeak": "2026-12-25"
-  },
-  {
-    "id": "devto:5360847",
-    "title": "DoubleAgent: A Tale of Traces - Can AI agents catch the traitor & learn to judge fairly?",
-    "url": "https://dev.to/adityashukla/doubleagent-a-tale-of-traces-can-ai-agents-catch-the-traitor-learn-to-judge-fairly-2gb5",
-    "source": "devto_launches",
-    "firstPeak": "2026-12-25",
-    "momentum": 88,
-    "lastPeak": "2026-12-25"
-  },
-  {
-    "id": "devto:5369483",
-    "title": "I moved a Claude Code project to Codex and OpenCode. Both read the file I had blocked.",
-    "url": "https://dev.to/aifromu/i-moved-a-claude-code-project-to-codex-and-opencode-both-read-the-file-i-had-blocked-4bmc",
-    "source": "devto_launches",
-    "firstPeak": "2026-12-25",
-    "momentum": 88,
-    "lastPeak": "2026-12-25"
-  },
-  {
     "id": "devto:5369598",
     "title": "How do you red team a voice agent? A complete plan for spoken prompt injection, social engineering and data leakage",
     "url": "https://dev.to/vivekdaily_1122/how-do-you-red-team-a-voice-agent-a-complete-plan-for-spoken-prompt-injection-social-engineering-clf",
@@ -21972,14 +21981,6 @@
     "firstPeak": "2026-12-25",
     "momentum": 87,
     "lastPeak": "2026-12-25"
-  },
-  {
-    "id": "hn:51051388",
-    "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-    "url": "https://microsprite.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-25",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -24851,6 +24852,14 @@
     "firstPeak": "2026-12-25",
     "momentum": 86,
     "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51051252",
+    "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+    "url": "https://rejigged.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
