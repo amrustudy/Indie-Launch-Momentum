@@ -12840,7 +12840,17 @@
     "url": "https://github.com/sameer-manek/neutrino2-pascal-cuda",
     "source": "hn_show",
     "firstPeak": "2026-12-25",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51046440",
+    "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+    "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+    "source": "hn_front",
+    "firstPeak": "2026-12-25",
+    "momentum": 90,
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "hn:50822944",
@@ -19514,14 +19524,6 @@
     "firstPeak": "2026-12-25",
     "momentum": 88,
     "lastPeak": "2026-12-25"
-  },
-  {
-    "id": "hn:51046440",
-    "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-    "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-    "source": "hn_front",
-    "firstPeak": "2026-12-25",
-    "momentum": 88
   },
   {
     "id": "hn:50825398",
