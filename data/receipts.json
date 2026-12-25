@@ -252,6 +252,15 @@
     "lastPeak": "2026-12-23"
   },
   {
+    "id": "gh:farmerjiang/cyber-museum-zihan-meng",
+    "title": "farmerjiang/Cyber-Museum-Zihan-Meng — 赛博博物馆展品——孟子涵",
+    "url": "https://github.com/farmerjiang/Cyber-Museum-Zihan-Meng",
+    "source": "github_new",
+    "firstPeak": "2026-12-25",
+    "momentum": 94,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "gh:bunnymarcus/nano-banana-3-api",
     "title": "bunnymarcus/nano-banana-3-api — 🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
     "url": "https://github.com/bunnymarcus/nano-banana-3-api",
@@ -295,15 +304,6 @@
     "firstPeak": "2026-12-19",
     "momentum": 93,
     "lastPeak": "2026-12-24"
-  },
-  {
-    "id": "gh:farmerjiang/cyber-museum-zihan-meng",
-    "title": "farmerjiang/Cyber-Museum-Zihan-Meng — 赛博博物馆展品——孟子涵",
-    "url": "https://github.com/farmerjiang/Cyber-Museum-Zihan-Meng",
-    "source": "github_new",
-    "firstPeak": "2026-12-25",
-    "momentum": 93,
-    "lastPeak": "2026-12-25"
   },
   {
     "id": "gh:hkuds/game-anything",
@@ -25402,12 +25402,22 @@
     "url": "https://krshs90.github.io/rattle-guard/",
     "source": "hn_show",
     "firstPeak": "2026-12-25",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "hn:51045983",
     "title": "Show HN: Catch trackers a site still calls after you click \"Reject all\"",
     "url": "https://github.com/ajvikram/caught",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 85,
+    "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51046058",
+    "title": "Show HN: Punchline – A browser-based Quiplash-style party game",
+    "url": "https://punchline.softwaredesign.ing/",
     "source": "hn_show",
     "firstPeak": "2026-12-25",
     "momentum": 85
