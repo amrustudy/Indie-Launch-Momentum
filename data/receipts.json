@@ -6450,6 +6450,15 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "hn:51044922",
+    "title": "Show HN: PatchProof, an open-source tool for verifying regression tests",
+    "url": "https://github.com/JayadityaVetsa/PatchProof",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 91,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -12661,12 +12670,13 @@
     "lastPeak": "2026-12-25"
   },
   {
-    "id": "hn:51044922",
-    "title": "Show HN: PatchProof, an open-source tool for verifying regression tests",
-    "url": "https://github.com/JayadityaVetsa/PatchProof",
+    "id": "hn:51044805",
+    "title": "Show HN: Opus 5.6 turned my music mixer into a browser arcade",
+    "url": "https://faderportarcade.com",
     "source": "hn_show",
     "firstPeak": "2026-12-25",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "hn:50822944",
@@ -23871,6 +23881,33 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51044950",
+    "title": "Show HN: I asked the AI agents who built my heart of the lake to go live in it",
+    "url": "https://eim1verse.com/#raft",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 86,
+    "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51044701",
+    "title": "Show HN: A spec-verified desk and ergonomic chair fit calculator",
+    "url": "https://homeofficepicks.com/tools/ergonomic-fit-calculator",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 86,
+    "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51044579",
+    "title": "Show HN: The Population of Space",
+    "url": "https://populationofspace.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 86,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -25240,38 +25277,6 @@
     "url": "https://youcanevalthat.ai/",
     "source": "hn_show",
     "firstPeak": "2026-12-24",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51044950",
-    "title": "Show HN: I asked the AI agents who built my heart of the lake to go live in it",
-    "url": "https://eim1verse.com/#raft",
-    "source": "hn_show",
-    "firstPeak": "2026-12-25",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51044805",
-    "title": "Show HN: Opus 5.6 turned my music mixer into a browser arcade",
-    "url": "https://faderportarcade.com",
-    "source": "hn_show",
-    "firstPeak": "2026-12-25",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51044701",
-    "title": "Show HN: A spec-verified desk and ergonomic chair fit calculator",
-    "url": "https://homeofficepicks.com/tools/ergonomic-fit-calculator",
-    "source": "hn_show",
-    "firstPeak": "2026-12-25",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51044579",
-    "title": "Show HN: The Population of Space",
-    "url": "https://populationofspace.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-25",
     "momentum": 85
   },
   {
