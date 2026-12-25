@@ -6605,6 +6605,14 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "devto:5366765",
+    "title": "Show DEV: readme-common-sense v1.4.0 — Claude.ai Web, OpenCode/jcode Installer & Community Upgrades",
+    "url": "https://dev.to/necoz/show-dev-readme-common-sense-v140-claudeai-web-opencodejcode-installer-community-upgrades-4ic2",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-25",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -19687,6 +19695,30 @@
     "firstPeak": "2026-12-25",
     "momentum": 88,
     "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "devto:5366760",
+    "title": "Day 47 — Two Requests, 100 Credits: I Tested 5 Ways to Handle a Race Condition",
+    "url": "https://dev.to/rimsha_kanwal/day-47-two-requests-100-credits-i-tested-5-ways-to-handle-a-race-condition-37f6",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-25",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5366749",
+    "title": "# How to Give Useful Feedback to an Open-Source Developer Tool",
+    "url": "https://dev.to/bibek200619/-how-to-give-useful-feedback-to-an-open-source-developer-tool-50bl",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-25",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5366739",
+    "title": "Day 1 of Sarvam Year-End Hackathon: Building StudyFlow with 4 Sarvam AI Models",
+    "url": "https://dev.to/omkarop0808/day-1-of-sarvam-year-end-hackathon-building-studyflow-with-4-sarvam-ai-models-3kco",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-25",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
