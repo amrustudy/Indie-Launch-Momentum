@@ -21503,6 +21503,24 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "hn:51047734",
+    "title": "Show HN: DataFluxor – SEO, Etsy research and scraping tools with an MCP server",
+    "url": "https://datafluxor.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 87,
+    "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51047908",
+    "title": "Show HN: IncidentLab-Break and fix thundering herd, retry storms and split-brain",
+    "url": "https://github.com/SreeNaresh1/IncidentLab",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 87,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -24316,24 +24334,6 @@
     "id": "hn:51046113",
     "title": "Show HN: Quarry – an open-source native database client with an AI helper",
     "url": "https://github.com/Dipendra-creator/quarry",
-    "source": "hn_show",
-    "firstPeak": "2026-12-25",
-    "momentum": 86,
-    "lastPeak": "2026-12-25"
-  },
-  {
-    "id": "hn:51047734",
-    "title": "Show HN: DataFluxor – SEO, Etsy research and scraping tools with an MCP server",
-    "url": "https://datafluxor.com",
-    "source": "hn_show",
-    "firstPeak": "2026-12-25",
-    "momentum": 86,
-    "lastPeak": "2026-12-25"
-  },
-  {
-    "id": "hn:51047908",
-    "title": "Show HN: IncidentLab-Break and fix thundering herd, retry storms and split-brain",
-    "url": "https://github.com/SreeNaresh1/IncidentLab",
     "source": "hn_show",
     "firstPeak": "2026-12-25",
     "momentum": 86,
