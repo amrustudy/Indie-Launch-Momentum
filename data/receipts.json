@@ -13307,6 +13307,22 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "devto:5370439",
+    "title": "Building for the People I Miss: My Year-End Hackathon Journey",
+    "url": "https://dev.to/zenrad_7/building-for-the-people-i-miss-my-year-end-hackathon-journey-1b2j",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-25",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5370433",
+    "title": "Make a Transparent Animation of Your OC (Original Character) in 3 Steps",
+    "url": "https://dev.to/rmrm_g/make-a-transparent-animation-of-your-oc-original-character-in-3-steps-13n9",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-25",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -24888,6 +24904,14 @@
     "firstPeak": "2026-12-25",
     "momentum": 86,
     "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51051890",
+    "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
+    "url": "https://github.com/italianconcerto/roguelm",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
