@@ -6588,6 +6588,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5359385",
+    "title": "What's Your Favorite Animal, and Why? (Mine Is the Black Panther 🐆)",
+    "url": "https://dev.to/akhourianmolkumar/whats-your-favorite-animal-and-why-mine-is-the-black-panther--2lgj",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-25",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -25663,5 +25671,13 @@
     "firstPeak": "2026-12-25",
     "momentum": 85,
     "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51047734",
+    "title": "Show HN: DataFluxor – SEO, Etsy research and scraping tools with an MCP server",
+    "url": "https://datafluxor.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 85
   }
 ]
