@@ -6571,6 +6571,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:51047293",
+    "title": "Show HN: Ravens - Start a task in one AI, pick it up in another",
+    "url": "https://ravens.run/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 91,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -16072,6 +16081,15 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "hn:51047305",
+    "title": "Show HN: BaZi chart engine, solar terms to the minute, 1901–2099",
+    "url": "https://bazipattern.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 89,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -19616,24 +19634,6 @@
     "title": "xingrui7878-crypto/LokoSpace-AI-Desktop — LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins with Claude Code, Codex and MCP. On-premises deployment & R7 edge AI appliance. 企业级 FDE 落地方案、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。",
     "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
     "source": "github_new",
-    "firstPeak": "2026-12-25",
-    "momentum": 88,
-    "lastPeak": "2026-12-25"
-  },
-  {
-    "id": "hn:51047305",
-    "title": "Show HN: BaZi chart engine, solar terms to the minute, 1901–2099",
-    "url": "https://bazipattern.com",
-    "source": "hn_show",
-    "firstPeak": "2026-12-25",
-    "momentum": 88,
-    "lastPeak": "2026-12-25"
-  },
-  {
-    "id": "hn:51047293",
-    "title": "Show HN: Ravens - Start a task in one AI, pick it up in another",
-    "url": "https://ravens.run/",
-    "source": "hn_show",
     "firstPeak": "2026-12-25",
     "momentum": 88,
     "lastPeak": "2026-12-25"
@@ -24245,7 +24245,8 @@
     "url": "https://firatcelik.tech/writing/six-languages-one-messy-pipeline-part-2-grand-finale",
     "source": "hn_show",
     "firstPeak": "2026-12-25",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "hn:50831767",
@@ -25645,5 +25646,13 @@
     "firstPeak": "2026-12-25",
     "momentum": 85,
     "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51047520",
+    "title": "Show HN: Christmas-tree.sh – Animated ANSI tree in pure Bash",
+    "url": "https://gist.github.com/riccione/796c6b1540f576f9669e42e61c8ade7d",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 85
   }
 ]
