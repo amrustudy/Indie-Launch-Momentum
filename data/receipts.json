@@ -13289,6 +13289,15 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "hn:51051388",
+    "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+    "url": "https://microsprite.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 90,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -16497,15 +16506,6 @@
     "title": "I moved a Claude Code project to Codex and OpenCode. Both read the file I had blocked.",
     "url": "https://dev.to/aifromu/i-moved-a-claude-code-project-to-codex-and-opencode-both-read-the-file-i-had-blocked-4bmc",
     "source": "devto_launches",
-    "firstPeak": "2026-12-25",
-    "momentum": 89,
-    "lastPeak": "2026-12-25"
-  },
-  {
-    "id": "hn:51051388",
-    "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-    "url": "https://microsprite.com/",
-    "source": "hn_show",
     "firstPeak": "2026-12-25",
     "momentum": 89,
     "lastPeak": "2026-12-25"
@@ -21983,6 +21983,23 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "hn:51051252",
+    "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+    "url": "https://rejigged.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 87,
+    "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51051442",
+    "title": "Show HN: Clothes Swap – browser-based AI clothes swapping, on-device and private",
+    "url": "https://swaptryon.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -24854,9 +24871,17 @@
     "lastPeak": "2026-12-25"
   },
   {
-    "id": "hn:51051252",
-    "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-    "url": "https://rejigged.app/",
+    "id": "hn:51051509",
+    "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+    "url": "https://github.com/ErikHellman/kiri/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51051425",
+    "title": "Show HN: NOdP2P – P2P encrypted chat, no phone number, native Tor, ML-KEM-768",
+    "url": "https://nodp2p.eu/",
     "source": "hn_show",
     "firstPeak": "2026-12-25",
     "momentum": 86
