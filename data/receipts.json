@@ -13365,6 +13365,15 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "hn:51052051",
+    "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
+    "url": "https://freenet.org/about/news/freenet-1-0/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-25",
+    "momentum": 90,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -20259,15 +20268,6 @@
     "lastPeak": "2026-12-25"
   },
   {
-    "id": "hn:51052051",
-    "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
-    "url": "https://freenet.org/about/news/freenet-1-0/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-25",
-    "momentum": 88,
-    "lastPeak": "2026-12-25"
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -26398,5 +26398,13 @@
     "firstPeak": "2026-12-25",
     "momentum": 85,
     "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51052794",
+    "title": "Jev 1.16",
+    "url": "https://typesafe.ai/blog/jev-1-16",
+    "source": "hn_front",
+    "firstPeak": "2026-12-25",
+    "momentum": 85
   }
 ]
