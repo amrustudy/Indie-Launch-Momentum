@@ -13374,6 +13374,15 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "hn:51051890",
+    "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
+    "url": "https://github.com/italianconcerto/roguelm",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 90,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -16582,15 +16591,6 @@
     "title": "I moved a Claude Code project to Codex and OpenCode. Both read the file I had blocked.",
     "url": "https://dev.to/aifromu/i-moved-a-claude-code-project-to-codex-and-opencode-both-read-the-file-i-had-blocked-4bmc",
     "source": "devto_launches",
-    "firstPeak": "2026-12-25",
-    "momentum": 89,
-    "lastPeak": "2026-12-25"
-  },
-  {
-    "id": "hn:51051890",
-    "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
-    "url": "https://github.com/italianconcerto/roguelm",
-    "source": "hn_show",
     "firstPeak": "2026-12-25",
     "momentum": 89,
     "lastPeak": "2026-12-25"
@@ -25005,6 +25005,15 @@
     "id": "hn:51053866",
     "title": "Show HN: Billy Ray:guess the movie with people removed from the shot",
     "url": "https://billy.tilt.computer",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 86,
+    "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51054102",
+    "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+    "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
     "source": "hn_show",
     "firstPeak": "2026-12-25",
     "momentum": 86
