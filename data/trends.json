@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:52:04.277Z",
+  "generatedAt": "2026-12-25T00:02:03.094Z",
   "github": [
     {
       "id": "gh:anthropics/rattle",
@@ -10,17 +10,17 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 32936,
+      "stars": 32937,
       "forks": 2757,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 4473.8,
-      "trendScore": 97.2,
+      "starsPerDay": 4469.8,
+      "trendScore": 96.9,
       "scoreParts": {
         "velocity": 100,
         "stars": 95.91836734693877,
         "forks": 95.91836734693877,
-        "recency": 93.87755102040816
+        "recency": 91.83673469387756
       }
     },
     {
@@ -51,17 +51,17 @@
         "voice-control",
         "windows"
       ],
-      "stars": 42687,
+      "stars": 42690,
       "forks": 7128,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 4272.1,
-      "trendScore": 95.9,
+      "starsPerDay": 4269.5,
+      "trendScore": 95,
       "scoreParts": {
         "velocity": 95.91836734693877,
         "stars": 100,
         "forks": 100,
-        "recency": 83.6734693877551
+        "recency": 77.55102040816327
       }
     },
     {
@@ -77,13 +77,13 @@
       "forks": 679,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 4431,
-      "trendScore": 90.3,
+      "starsPerDay": 4425.3,
+      "trendScore": 91.2,
       "scoreParts": {
         "velocity": 97.95918367346938,
         "stars": 93.87755102040816,
-        "forks": 55.10204081632652,
-        "recency": 97.95918367346938
+        "forks": 63.26530612244898,
+        "recency": 95.91836734693877
       }
     },
     {
@@ -99,44 +99,13 @@
       "forks": 1510,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 1484.2,
-      "trendScore": 88.8,
+      "starsPerDay": 1482.8,
+      "trendScore": 89.4,
       "scoreParts": {
         "velocity": 91.83673469387756,
-        "stars": 83.6734693877551,
-        "forks": 87.75510204081633,
-        "recency": 91.83673469387756
-      }
-    },
-    {
-      "id": "gh:wrong-nebula/sculta",
-      "name": "wrong-nebula/sculta",
-      "owner": "wrong-nebula",
-      "repo": "sculta",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "language": "Rust",
-      "topics": [
-        "3d",
-        "3mf",
-        "ai-agents",
-        "cad",
-        "gltf",
-        "mcp",
-        "rust",
-        "step"
-      ],
-      "stars": 37523,
-      "forks": 2891,
-      "createdAt": "2026-12-02T18:09:07Z",
-      "newAccountFlag": null,
-      "starsPerDay": 1687.3,
-      "trendScore": 87.4,
-      "scoreParts": {
-        "velocity": 93.87755102040816,
-        "stars": 97.95918367346938,
-        "forks": 97.95918367346938,
-        "recency": 38.775510204081634
+        "stars": 85.71428571428571,
+        "forks": 89.79591836734694,
+        "recency": 89.79591836734694
       }
     },
     {
@@ -157,17 +126,70 @@
         "tvos",
         "watchos"
       ],
-      "stars": 20618,
+      "stars": 20621,
       "forks": 2316,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1333.8,
-      "trendScore": 87.3,
+      "starsPerDay": 1333.4,
+      "trendScore": 86.4,
       "scoreParts": {
         "velocity": 89.79591836734694,
         "stars": 91.83673469387756,
         "forks": 93.87755102040816,
-        "recency": 65.3061224489796
+        "recency": 59.183673469387756
+      }
+    },
+    {
+      "id": "gh:wrong-nebula/sculta",
+      "name": "wrong-nebula/sculta",
+      "owner": "wrong-nebula",
+      "repo": "sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "stars": 37529,
+      "forks": 2891,
+      "createdAt": "2026-12-02T18:09:07Z",
+      "newAccountFlag": null,
+      "starsPerDay": 1687.1,
+      "trendScore": 86.2,
+      "scoreParts": {
+        "velocity": 93.87755102040816,
+        "stars": 97.95918367346938,
+        "forks": 97.95918367346938,
+        "recency": 30.612244897959183
+      }
+    },
+    {
+      "id": "gh:azakhary/humanoit",
+      "name": "azakhary/humanoit",
+      "owner": "azakhary",
+      "repo": "humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "url": "https://github.com/azakhary/humanoit",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 7579,
+      "forks": 1110,
+      "createdAt": "2026-12-15T16:09:30Z",
+      "newAccountFlag": null,
+      "starsPerDay": 812.5,
+      "trendScore": 79.6,
+      "scoreParts": {
+        "velocity": 85.71428571428571,
+        "stars": 69.38775510204081,
+        "forks": 81.63265306122449,
+        "recency": 81.63265306122449
       }
     },
     {
@@ -200,39 +222,17 @@
         "voice-control",
         "windows"
       ],
-      "stars": 8143,
+      "stars": 8146,
       "forks": 1213,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 809.3,
-      "trendScore": 78.5,
+      "starsPerDay": 809,
+      "trendScore": 79.4,
       "scoreParts": {
         "velocity": 83.6734693877551,
-        "stars": 69.38775510204081,
-        "forks": 79.59183673469387,
-        "recency": 81.63265306122449
-      }
-    },
-    {
-      "id": "gh:azakhary/humanoit",
-      "name": "azakhary/humanoit",
-      "owner": "azakhary",
-      "repo": "humanoit",
-      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "url": "https://github.com/azakhary/humanoit",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 7579,
-      "forks": 1111,
-      "createdAt": "2026-12-15T16:09:30Z",
-      "newAccountFlag": null,
-      "starsPerDay": 813.1,
-      "trendScore": 77.8,
-      "scoreParts": {
-        "velocity": 85.71428571428571,
-        "stars": 63.26530612244898,
-        "forks": 75.51020408163265,
-        "recency": 87.75510204081633
+        "stars": 73.46938775510205,
+        "forks": 83.6734693877551,
+        "recency": 75.51020408163265
       }
     },
     {
@@ -258,17 +258,17 @@
         "webrtc",
         "windows"
       ],
-      "stars": 16227,
-      "forks": 1362,
+      "stars": 16231,
+      "forks": 1363,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 720.8,
-      "trendScore": 76.5,
+      "starsPerDay": 720.7,
+      "trendScore": 75.9,
       "scoreParts": {
         "velocity": 79.59183673469387,
         "stars": 89.79591836734694,
-        "forks": 83.6734693877551,
-        "recency": 34.69387755102041
+        "forks": 87.75510204081633,
+        "recency": 26.53061224489796
       }
     },
     {
@@ -298,13 +298,13 @@
       "forks": 962,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 601.3,
-      "trendScore": 72.9,
+      "starsPerDay": 601,
+      "trendScore": 74.4,
       "scoreParts": {
         "velocity": 73.46938775510205,
-        "stars": 73.46938775510205,
-        "forks": 69.38775510204081,
-        "recency": 73.46938775510205
+        "stars": 77.55102040816327,
+        "forks": 77.55102040816327,
+        "recency": 67.3469387755102
       }
     }
   ],
@@ -724,6 +724,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-24T23:52:04.277Z",
+  "githubFetchedAt": "2026-12-25T00:02:03.094Z",
   "huggingfaceFetchedAt": "2026-12-24T23:32:01.427Z"
 }

@@ -51,7 +51,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-24",
     "momentum": 99,
-    "lastPeak": "2026-12-24"
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "gh:the-shop/mitnc",
@@ -60,7 +60,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-19",
     "momentum": 98,
-    "lastPeak": "2026-12-24"
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "gh:51bodila/quant-trading-math",
@@ -87,7 +87,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-24",
     "momentum": 97,
-    "lastPeak": "2026-12-24"
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "gh:saadkamal/opensky",
@@ -123,7 +123,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-24",
     "momentum": 96,
-    "lastPeak": "2026-12-24"
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "gh:yetone/alma",
@@ -132,7 +132,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-24",
     "momentum": 96,
-    "lastPeak": "2026-12-24"
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "gh:ritonchain/awesome-claude-trading",
@@ -204,7 +204,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-22",
     "momentum": 95,
-    "lastPeak": "2026-12-24"
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "gh:houlong-xiong/harmonic-reasoning",
@@ -321,7 +321,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-24",
     "momentum": 92,
-    "lastPeak": "2026-12-24"
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "hn:50825765",
@@ -6153,7 +6153,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-24",
     "momentum": 91,
-    "lastPeak": "2026-12-24"
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "devto:5358409",
@@ -6300,7 +6300,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-24",
     "momentum": 91,
-    "lastPeak": "2026-12-24"
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "devto:5360841",
@@ -6377,7 +6377,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-24",
     "momentum": 91,
-    "lastPeak": "2026-12-24"
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "devto:5361634",
@@ -6413,6 +6413,14 @@
     "firstPeak": "2026-12-24",
     "momentum": 91,
     "lastPeak": "2026-12-24"
+  },
+  {
+    "id": "devto:5046111",
+    "title": "Why Is Recursive Fibonacci So Slow? Seeing the Repeated Work as a Tree",
+    "url": "https://dev.to/tntetsu/why-is-recursive-fibonacci-so-slow-seeing-the-repeated-work-as-a-tree-227l",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-25",
+    "momentum": 91
   },
   {
     "id": "hn:50825231",
@@ -12267,7 +12275,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-23",
     "momentum": 90,
-    "lastPeak": "2026-12-24"
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "hn:51031362",
@@ -12373,7 +12381,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-24",
     "momentum": 90,
-    "lastPeak": "2026-12-24"
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "hn:51035293",
@@ -12407,7 +12415,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-24",
     "momentum": 90,
-    "lastPeak": "2026-12-24"
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "devto:5358473",
@@ -19049,7 +19057,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-24",
     "momentum": 88,
-    "lastPeak": "2026-12-24"
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "hn:51036267",
@@ -23823,7 +23831,8 @@
     "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
     "source": "hn_front",
     "firstPeak": "2026-12-24",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "hn:50831767",
