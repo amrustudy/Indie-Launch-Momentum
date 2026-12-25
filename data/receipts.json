@@ -6503,6 +6503,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5364444",
+    "title": "You Received USDT. But Do You Know Where It Came From? A Practical Guide to TRON AML Checks",
+    "url": "https://dev.to/trontron/you-received-usdt-but-do-you-know-where-it-came-from-a-practical-guide-to-tron-aml-checks-443p",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-25",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -12779,6 +12787,14 @@
     "id": "devto:5364221",
     "title": "MonkeyAI Model Editor: When an Empty List Is a Default",
     "url": "https://dev.to/yukipham89/monkeyai-model-editor-when-an-empty-list-is-a-default-105b",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-25",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5364429",
+    "title": "Your Website Idea Deserves to Go Live!",
+    "url": "https://dev.to/esteemway-ai/your-website-idea-deserves-to-go-live-2hij",
     "source": "devto_launches",
     "firstPeak": "2026-12-25",
     "momentum": 90
@@ -19457,6 +19473,15 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "hn:51046332",
+    "title": "Show HN: 9-language systems benchmark – PRPL uses 2 MB where others use 600",
+    "url": "https://prpl.sndv.xyz/benchmarks/lang-bench-360/VISUALIZATIONS/report.html",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 88,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -24061,15 +24086,6 @@
     "id": "hn:51046113",
     "title": "Show HN: Quarry – an open-source native database client with an AI helper",
     "url": "https://github.com/Dipendra-creator/quarry",
-    "source": "hn_show",
-    "firstPeak": "2026-12-25",
-    "momentum": 86,
-    "lastPeak": "2026-12-25"
-  },
-  {
-    "id": "hn:51046332",
-    "title": "Show HN: 9-language systems benchmark – PRPL uses 2 MB where others use 600",
-    "url": "https://prpl.sndv.xyz/benchmarks/lang-bench-360/VISUALIZATIONS/report.html",
     "source": "hn_show",
     "firstPeak": "2026-12-25",
     "momentum": 86,
