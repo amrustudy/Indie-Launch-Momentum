@@ -6773,6 +6773,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5370784",
+    "title": "Post-Quantum Planning Starts Before the Threat Is Visible",
+    "url": "https://dev.to/echakiri/post-quantum-planning-starts-before-the-threat-is-visible-4452",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-25",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -20241,6 +20249,15 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "hn:51051890",
+    "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
+    "url": "https://github.com/italianconcerto/roguelm",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 88,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -22044,15 +22061,6 @@
     "id": "hn:51051442",
     "title": "Show HN: Clothes Swap – browser-based AI clothes swapping, on-device and private",
     "url": "https://swaptryon.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-25",
-    "momentum": 87,
-    "lastPeak": "2026-12-25"
-  },
-  {
-    "id": "hn:51051890",
-    "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
-    "url": "https://github.com/italianconcerto/roguelm",
     "source": "hn_show",
     "firstPeak": "2026-12-25",
     "momentum": 87,

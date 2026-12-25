@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:55:01.035Z",
+  "generatedAt": "2026-12-25T19:04:58.097Z",
   "github": [
     {
       "id": "gh:anthropics/rattle",
@@ -10,11 +10,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 33212,
+      "stars": 33213,
       "forks": 2805,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 4072.3,
+      "starsPerDay": 4069,
       "trendScore": 96.6,
       "scoreParts": {
         "velocity": 100,
@@ -51,11 +51,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 43523,
+      "stars": 43526,
       "forks": 7240,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 4035.2,
+      "starsPerDay": 4032.9,
       "trendScore": 95.5,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -73,11 +73,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 24649,
+      "stars": 24652,
       "forks": 693,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 3956.9,
+      "starsPerDay": 3953,
       "trendScore": 89.8,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -95,11 +95,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 11604,
+      "stars": 11605,
       "forks": 1563,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 1378.3,
+      "starsPerDay": 1377.3,
       "trendScore": 88.3,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -126,11 +126,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 21023,
+      "stars": 21024,
       "forks": 2362,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1293.6,
+      "starsPerDay": 1293.1,
       "trendScore": 85.3,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -157,11 +157,11 @@
         "rust",
         "step"
       ],
-      "stars": 38251,
+      "stars": 38257,
       "forks": 2937,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1660.8,
+      "starsPerDay": 1660.5,
       "trendScore": 84.8,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -179,11 +179,11 @@
       "url": "https://github.com/yetone/alma",
       "language": "Go",
       "topics": [],
-      "stars": 4631,
-      "forks": 756,
+      "stars": 4639,
+      "forks": 758,
       "createdAt": "2026-12-24T12:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 3613.1,
+      "starsPerDay": 3599.9,
       "trendScore": 79.2,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -222,11 +222,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 8448,
+      "stars": 8451,
       "forks": 1262,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 778.2,
+      "starsPerDay": 778,
       "trendScore": 78.3,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -248,7 +248,7 @@
       "forks": 1138,
       "createdAt": "2026-12-15T16:09:30Z",
       "newAccountFlag": null,
-      "starsPerDay": 768.3,
+      "starsPerDay": 767.7,
       "trendScore": 76.8,
       "scoreParts": {
         "velocity": 79.59183673469387,
@@ -273,11 +273,11 @@
         "refinement-types",
         "systems-programming"
       ],
-      "stars": 11184,
+      "stars": 11205,
       "forks": 403,
       "createdAt": "2026-12-12T01:26:58Z",
       "newAccountFlag": null,
-      "starsPerDay": 814.7,
+      "starsPerDay": 815.8,
       "trendScore": 75.7,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -703,6 +703,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-25T18:55:01.035Z",
+  "githubFetchedAt": "2026-12-25T19:04:58.097Z",
   "huggingfaceFetchedAt": "2026-12-25T18:34:57.016Z"
 }
