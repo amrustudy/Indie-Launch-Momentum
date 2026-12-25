@@ -6663,6 +6663,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5367769",
+    "title": "One reference date updates every payment status",
+    "url": "https://dev.to/thienkrik/one-reference-date-updates-every-payment-status-3i0p",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-25",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -13054,6 +13062,14 @@
     "firstPeak": "2026-12-25",
     "momentum": 90,
     "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "ph:1381076",
+    "title": "Bun 1.5 — Compile TypeScript and JavaScript to native executables",
+    "url": "https://www.producthunt.com/r/Z4FEIDLOGHYLUO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-25",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -19812,6 +19828,23 @@
     "url": "https://github.com/ZainYoussef/Ephem",
     "source": "hn_show",
     "firstPeak": "2026-12-25",
+    "momentum": 88,
+    "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51048594",
+    "title": "Show HN: HighClaws – sandboxes for Hermes agents, on Proxmox, rent out",
+    "url": "https://highclaws.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 88
+  },
+  {
+    "id": "ph:1361145",
+    "title": "Pushary — Bring users back when your AI agent needs their OK",
+    "url": "https://www.producthunt.com/r/VIFKRAWX54CR6M?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-25",
     "momentum": 88
   },
   {
@@ -24423,6 +24456,14 @@
     "firstPeak": "2026-12-25",
     "momentum": 86,
     "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "ph:1363400",
+    "title": "Hunted Space 3 — Your Product Hunt HQ: early stats, insights and dashboards",
+    "url": "https://www.producthunt.com/r/XZ3HS2UCPHZCBG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-25",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
