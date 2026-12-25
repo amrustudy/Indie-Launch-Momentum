@@ -15884,6 +15884,24 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "hn:51045757",
+    "title": "Show HN: GPU cloud rental prices as open JSON and a keyless MCP server",
+    "url": "https://github.com/connormatthewdouglas/agent-work-stack-deals",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 89,
+    "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51045912",
+    "title": "Show HN: YOLO-AI – One prefix for every AI CLI's skip-permissions flag",
+    "url": "https://github.com/2501224066/yolo-ai",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 89,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -19391,15 +19409,6 @@
     "id": "hn:51045614",
     "title": "Show HN: Have your AI create a plan to",
     "url": "https://news.ycombinator.com/item?id=51045614",
-    "source": "hn_show",
-    "firstPeak": "2026-12-25",
-    "momentum": 88,
-    "lastPeak": "2026-12-25"
-  },
-  {
-    "id": "hn:51045757",
-    "title": "Show HN: GPU cloud rental prices as open JSON and a keyless MCP server",
-    "url": "https://github.com/connormatthewdouglas/agent-work-stack-deals",
     "source": "hn_show",
     "firstPeak": "2026-12-25",
     "momentum": 88,
@@ -23998,10 +24007,10 @@
     "lastPeak": "2026-12-25"
   },
   {
-    "id": "hn:51045912",
-    "title": "Show HN: YOLO-AI – One prefix for every AI CLI's skip-permissions flag",
-    "url": "https://github.com/2501224066/yolo-ai",
-    "source": "hn_show",
+    "id": "gh:xingrui7878-crypto/lokospace-ai-desktop",
+    "title": "xingrui7878-crypto/LokoSpace-AI-Desktop — LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins with Claude Code, Codex and MCP. On-premises deployment & R7 edge AI appliance. 企业级 FDE 落地方案、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。",
+    "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+    "source": "github_new",
     "firstPeak": "2026-12-25",
     "momentum": 86,
     "lastPeak": "2026-12-25"
@@ -25388,10 +25397,18 @@
     "momentum": 85
   },
   {
-    "id": "gh:xingrui7878-crypto/lokospace-ai-desktop",
-    "title": "xingrui7878-crypto/LokoSpace-AI-Desktop — LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins with Claude Code, Codex and MCP. On-premises deployment & R7 edge AI appliance. 企业级 FDE 落地方案、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。",
-    "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
-    "source": "github_new",
+    "id": "hn:51046027",
+    "title": "Show HN: Rattle-guard v0.5:Show the wrong answers a Rattle contract would accept",
+    "url": "https://krshs90.github.io/rattle-guard/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51045983",
+    "title": "Show HN: Catch trackers a site still calls after you click \"Reject all\"",
+    "url": "https://github.com/ajvikram/caught",
+    "source": "hn_show",
     "firstPeak": "2026-12-25",
     "momentum": 85
   }
