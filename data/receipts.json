@@ -6555,6 +6555,14 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "devto:5366209",
+    "title": "T3 Code vs Orca, Paseo, Conductor, Claude Code Desktop and Codex: Where Does It Stand?",
+    "url": "https://dev.to/arshtechpro/t3-code-vs-orca-paseo-conductor-claude-code-desktop-and-codex-where-does-it-stand-of0",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-25",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -19605,6 +19613,24 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "hn:51047305",
+    "title": "Show HN: BaZi chart engine, solar terms to the minute, 1901–2099",
+    "url": "https://bazipattern.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 88,
+    "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51047293",
+    "title": "Show HN: Ravens - Start a task in one AI, pick it up in another",
+    "url": "https://ravens.run/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 88,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -21383,24 +21409,6 @@
     "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
     "source": "hn_front",
     "firstPeak": "2026-12-24",
-    "momentum": 87,
-    "lastPeak": "2026-12-25"
-  },
-  {
-    "id": "hn:51047305",
-    "title": "Show HN: BaZi chart engine, solar terms to the minute, 1901–2099",
-    "url": "https://bazipattern.com",
-    "source": "hn_show",
-    "firstPeak": "2026-12-25",
-    "momentum": 87,
-    "lastPeak": "2026-12-25"
-  },
-  {
-    "id": "hn:51047293",
-    "title": "Show HN: Ravens - Start a task in one AI, pick it up in another",
-    "url": "https://ravens.run/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-25",
     "momentum": 87,
     "lastPeak": "2026-12-25"
   },
