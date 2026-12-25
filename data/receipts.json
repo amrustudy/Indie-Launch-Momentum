@@ -6580,6 +6580,14 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "devto:5366461",
+    "title": "How I handled comment edits in Axion",
+    "url": "https://dev.to/startupcafe/how-i-handled-comment-edits-in-axion-51fk",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-25",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -16099,6 +16107,24 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "hn:51047481",
+    "title": "Show HN: 6 languages on Unicode CDC, OOM spill, SIGKILL recovery, S3 and p99",
+    "url": "https://firatcelik.tech/writing/six-languages-one-messy-pipeline-part-2-grand-finale",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 89,
+    "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51047520",
+    "title": "Show HN: Christmas-tree.sh – Animated ANSI tree in pure Bash",
+    "url": "https://gist.github.com/riccione/796c6b1540f576f9669e42e61c8ade7d",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 89,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -19633,24 +19659,6 @@
     "id": "hn:51047122",
     "title": "Show HN: Aryansaxena.fyi – make your own camera, play with ideas",
     "url": "https://aryansaxena.fyi/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-25",
-    "momentum": 88,
-    "lastPeak": "2026-12-25"
-  },
-  {
-    "id": "hn:51047481",
-    "title": "Show HN: 6 languages on Unicode CDC, OOM spill, SIGKILL recovery, S3 and p99",
-    "url": "https://firatcelik.tech/writing/six-languages-one-messy-pipeline-part-2-grand-finale",
-    "source": "hn_show",
-    "firstPeak": "2026-12-25",
-    "momentum": 88,
-    "lastPeak": "2026-12-25"
-  },
-  {
-    "id": "hn:51047520",
-    "title": "Show HN: Christmas-tree.sh – Animated ANSI tree in pure Bash",
-    "url": "https://gist.github.com/riccione/796c6b1540f576f9669e42e61c8ade7d",
     "source": "hn_show",
     "firstPeak": "2026-12-25",
     "momentum": 88,
