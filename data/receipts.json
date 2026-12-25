@@ -16466,6 +16466,15 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "hn:51050915",
+    "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
+    "url": "https://github.com/cr0sh/leo-public",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 89,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -20147,18 +20156,18 @@
     "lastPeak": "2026-12-25"
   },
   {
-    "id": "hn:51050915",
-    "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
-    "url": "https://github.com/cr0sh/leo-public",
+    "id": "hn:51051091",
+    "title": "Show HN: Fable Playing Wow",
+    "url": "https://www.twitch.tv/agentwowbench",
     "source": "hn_show",
     "firstPeak": "2026-12-25",
     "momentum": 88,
     "lastPeak": "2026-12-25"
   },
   {
-    "id": "hn:51051091",
-    "title": "Show HN: Fable Playing Wow",
-    "url": "https://www.twitch.tv/agentwowbench",
+    "id": "hn:51051095",
+    "title": "Show HN: Canard, a Zulip client written in Rust with iced",
+    "url": "https://canard.airstrike.fyi/",
     "source": "hn_show",
     "firstPeak": "2026-12-25",
     "momentum": 88
