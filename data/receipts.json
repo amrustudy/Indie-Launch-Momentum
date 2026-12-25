@@ -13339,6 +13339,15 @@
     "momentum": 90
   },
   {
+    "id": "hn:51051252",
+    "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+    "url": "https://rejigged.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 90,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -16547,15 +16556,6 @@
     "title": "I moved a Claude Code project to Codex and OpenCode. Both read the file I had blocked.",
     "url": "https://dev.to/aifromu/i-moved-a-claude-code-project-to-codex-and-opencode-both-read-the-file-i-had-blocked-4bmc",
     "source": "devto_launches",
-    "firstPeak": "2026-12-25",
-    "momentum": 89,
-    "lastPeak": "2026-12-25"
-  },
-  {
-    "id": "hn:51051252",
-    "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-    "url": "https://rejigged.app/",
-    "source": "hn_show",
     "firstPeak": "2026-12-25",
     "momentum": 89,
     "lastPeak": "2026-12-25"
@@ -22042,6 +22042,15 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "hn:51051890",
+    "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
+    "url": "https://github.com/italianconcerto/roguelm",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 87,
+    "lastPeak": "2026-12-25"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -24922,21 +24931,13 @@
     "lastPeak": "2026-12-25"
   },
   {
-    "id": "hn:51051890",
-    "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
-    "url": "https://github.com/italianconcerto/roguelm",
-    "source": "hn_show",
-    "firstPeak": "2026-12-25",
-    "momentum": 86,
-    "lastPeak": "2026-12-25"
-  },
-  {
     "id": "hn:51052289",
     "title": "Show HN: Codeverify.dev detected 6 H, 23 Med and 16L priority bugs in Bun for $7",
     "url": "https://github.com/oven-sh/bun/issues/51786",
     "source": "hn_show",
     "firstPeak": "2026-12-25",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "hn:51052190",
@@ -24944,7 +24945,8 @@
     "url": "https://cleverlang.org/clevernet/",
     "source": "hn_show",
     "firstPeak": "2026-12-25",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "hn:50831767",
