@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T05:42:56.358Z",
+  "generatedAt": "2026-12-25T05:52:53.346Z",
   "github": [
     {
       "id": "gh:anthropics/rattle",
@@ -10,11 +10,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 33038,
-      "forks": 2774,
+      "stars": 33039,
+      "forks": 2775,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 4343.9,
+      "starsPerDay": 4340.1,
       "trendScore": 96.9,
       "scoreParts": {
         "velocity": 100,
@@ -51,11 +51,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 42934,
+      "stars": 42942,
       "forks": 7170,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 4194.5,
+      "starsPerDay": 4192.5,
       "trendScore": 95,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -73,11 +73,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 24268,
+      "stars": 24278,
       "forks": 683,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 4273.1,
+      "starsPerDay": 4269.7,
       "trendScore": 91.2,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -96,10 +96,10 @@
       "language": "C",
       "topics": [],
       "stars": 11393,
-      "forks": 1525,
+      "forks": 1526,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 1447.9,
+      "starsPerDay": 1446.6,
       "trendScore": 89.4,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -126,11 +126,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 20746,
-      "forks": 2328,
+      "stars": 20750,
+      "forks": 2329,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1321.3,
+      "starsPerDay": 1321,
       "trendScore": 86.4,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -157,17 +157,17 @@
         "rust",
         "step"
       ],
-      "stars": 37721,
-      "forks": 2902,
+      "stars": 37730,
+      "forks": 2903,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1677.8,
-      "trendScore": 86.2,
+      "starsPerDay": 1677.7,
+      "trendScore": 85.9,
       "scoreParts": {
         "velocity": 93.87755102040816,
         "stars": 97.95918367346938,
         "forks": 97.95918367346938,
-        "recency": 30.612244897959183
+        "recency": 28.57142857142857
       }
     },
     {
@@ -200,11 +200,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 8229,
+      "stars": 8232,
       "forks": 1230,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 798.5,
+      "starsPerDay": 798.3,
       "trendScore": 80.2,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -226,7 +226,7 @@
       "forks": 1121,
       "createdAt": "2026-12-15T16:09:30Z",
       "newAccountFlag": null,
-      "starsPerDay": 798.4,
+      "starsPerDay": 797.9,
       "trendScore": 78.8,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -258,17 +258,17 @@
         "webrtc",
         "windows"
       ],
-      "stars": 16385,
+      "stars": 16391,
       "forks": 1382,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 720,
-      "trendScore": 75.9,
+      "starsPerDay": 720.1,
+      "trendScore": 75.6,
       "scoreParts": {
         "velocity": 79.59183673469387,
         "stars": 89.79591836734694,
         "forks": 87.75510204081633,
-        "recency": 26.53061224489796
+        "recency": 24.489795918367346
       }
     },
     {
@@ -295,10 +295,10 @@
         "uncensored-ai"
       ],
       "stars": 8614,
-      "forks": 965,
+      "forks": 966,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 591.9,
+      "starsPerDay": 591.6,
       "trendScore": 74.4,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -724,6 +724,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-25T05:42:56.358Z",
+  "githubFetchedAt": "2026-12-25T05:52:53.346Z",
   "huggingfaceFetchedAt": "2026-12-25T05:32:55.419Z"
 }
