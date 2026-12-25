@@ -266,7 +266,8 @@
     "url": "https://github.com/fursonek/smooth",
     "source": "github_new",
     "firstPeak": "2026-12-25",
-    "momentum": 94
+    "momentum": 94,
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "gh:bunnymarcus/nano-banana-3-api",
