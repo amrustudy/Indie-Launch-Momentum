@@ -6757,6 +6757,14 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "devto:5370552",
+    "title": "🚀 16 Free C# & .NET Projects for Beginners and Freshers to Practice, Learn & Build Real-World Skills",
+    "url": "https://dev.to/sapanapal6/16-free-c-net-projects-for-beginners-and-freshers-to-practice-learn-build-real-world-skills-55o1",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-25",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -13318,6 +13326,14 @@
     "id": "devto:5370433",
     "title": "Make a Transparent Animation of Your OC (Original Character) in 3 Steps",
     "url": "https://dev.to/rmrm_g/make-a-transparent-animation-of-your-oc-original-character-in-3-steps-13n9",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-25",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5370577",
+    "title": "Dev Opportunity Radar #31: $50K Nebius AI Hackathon, Hack-Nation Global AI Hackathon, and Entrepreneurs First Residency",
+    "url": "https://dev.to/devengers/dev-opportunity-radar-31-50k-nebius-ai-hackathon-hack-nation-global-ai-hackathon-and-4eab",
     "source": "devto_launches",
     "firstPeak": "2026-12-25",
     "momentum": 90
@@ -24913,6 +24929,22 @@
     "firstPeak": "2026-12-25",
     "momentum": 86,
     "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51052289",
+    "title": "Show HN: Codeverify.dev detected 6 H, 23 Med and 16L priority bugs in Bun for $7",
+    "url": "https://github.com/oven-sh/bun/issues/51786",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51052190",
+    "title": "Show HN: Zero-dependency network stack (HTTP/3, TLS 1.3, io_uring), 2.5x Nginx",
+    "url": "https://cleverlang.org/clevernet/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
