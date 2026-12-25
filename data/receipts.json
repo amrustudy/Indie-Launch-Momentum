@@ -16596,6 +16596,14 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "gh:abomination81/magic-scraper",
+    "title": "Abomination81/magic-scraper — A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
+    "url": "https://github.com/Abomination81/magic-scraper",
+    "source": "github_new",
+    "firstPeak": "2026-12-25",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -26461,5 +26469,13 @@
     "firstPeak": "2026-12-25",
     "momentum": 85,
     "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51053961",
+    "title": "/visualize (open-source skill to visualize anything)",
+    "url": "https://aaryan1524.github.io/Visualize/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-25",
+    "momentum": 85
   }
 ]
