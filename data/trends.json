@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:53:03.880Z",
+  "generatedAt": "2026-12-25T07:03:06.126Z",
   "github": [
     {
       "id": "gh:anthropics/rattle",
@@ -10,11 +10,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 33064,
-      "forks": 2778,
+      "stars": 33065,
+      "forks": 2779,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 4319.7,
+      "starsPerDay": 4315.9,
       "trendScore": 96.6,
       "scoreParts": {
         "velocity": 100,
@@ -51,11 +51,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 42989,
+      "stars": 42998,
       "forks": 7176,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 4180,
+      "starsPerDay": 4178.1,
       "trendScore": 94.7,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -73,11 +73,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 24319,
+      "stars": 24325,
       "forks": 684,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 4245.7,
+      "starsPerDay": 4241.6,
       "trendScore": 90.9,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -95,11 +95,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 11402,
-      "forks": 1526,
+      "stars": 11405,
+      "forks": 1527,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 1440.1,
+      "starsPerDay": 1439.2,
       "trendScore": 88.3,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -126,11 +126,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 20775,
-      "forks": 2329,
+      "stars": 20778,
+      "forks": 2330,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1319,
+      "starsPerDay": 1318.6,
       "trendScore": 85.3,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -157,11 +157,11 @@
         "rust",
         "step"
       ],
-      "stars": 37762,
-      "forks": 2905,
+      "stars": 37770,
+      "forks": 2906,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1676,
+      "starsPerDay": 1675.9,
       "trendScore": 84.8,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -200,11 +200,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 8247,
+      "stars": 8252,
       "forks": 1232,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 796.5,
+      "starsPerDay": 796.4,
       "trendScore": 79.1,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -222,11 +222,11 @@
       "url": "https://github.com/azakhary/humanoit",
       "language": "JavaScript",
       "topics": [],
-      "stars": 7647,
+      "stars": 7651,
       "forks": 1123,
       "createdAt": "2026-12-15T16:09:30Z",
       "newAccountFlag": null,
-      "starsPerDay": 795.4,
+      "starsPerDay": 795.3,
       "trendScore": 77.7,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -258,11 +258,11 @@
         "webrtc",
         "windows"
       ],
-      "stars": 16421,
-      "forks": 1386,
+      "stars": 16425,
+      "forks": 1387,
       "createdAt": "2026-12-02T11:33:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 720.1,
+      "starsPerDay": 720,
       "trendScore": 74.5,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -298,7 +298,7 @@
       "forks": 967,
       "createdAt": "2026-12-10T16:25:28Z",
       "newAccountFlag": null,
-      "starsPerDay": 590.2,
+      "starsPerDay": 589.9,
       "trendScore": 73.3,
       "scoreParts": {
         "velocity": 71.42857142857143,
@@ -724,6 +724,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-25T06:53:03.880Z",
+  "githubFetchedAt": "2026-12-25T07:03:06.126Z",
   "huggingfaceFetchedAt": "2026-12-25T06:33:00.171Z"
 }
