@@ -6477,6 +6477,14 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "hn:51045916",
+    "title": "Show HN: Ohmywired helps coding agents talk to each other",
+    "url": "https://github.com/ohmywired/omw",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -19393,7 +19401,8 @@
     "url": "https://github.com/bojanrajkovic/tyrian4duo",
     "source": "hn_show",
     "firstPeak": "2026-12-25",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-25"
   },
   {
     "id": "hn:50825398",
@@ -23977,6 +23986,22 @@
     "firstPeak": "2026-12-25",
     "momentum": 86,
     "lastPeak": "2026-12-25"
+  },
+  {
+    "id": "hn:51045919",
+    "title": "Show HN: A free, customizable toy line for 3D printing",
+    "url": "https://printmytoy.app",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51045912",
+    "title": "Show HN: YOLO-AI – One prefix for every AI CLI's skip-permissions flag",
+    "url": "https://github.com/2501224066/yolo-ai",
+    "source": "hn_show",
+    "firstPeak": "2026-12-25",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
