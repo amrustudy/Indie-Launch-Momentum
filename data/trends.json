@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:46:38.206Z",
+  "generatedAt": "2026-12-26T05:56:38.303Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 43811,
-      "forks": 7280,
+      "stars": 43816,
+      "forks": 7281,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 3898.4,
+      "starsPerDay": 3896.4,
       "trendScore": 96,
       "scoreParts": {
         "velocity": 100,
@@ -55,7 +55,7 @@
       "forks": 2820,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 3869.9,
+      "starsPerDay": 3866.8,
       "trendScore": 95.5,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -73,11 +73,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 24809,
-      "forks": 698,
+      "stars": 24817,
+      "forks": 699,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 3712.9,
+      "starsPerDay": 3710.3,
       "trendScore": 89.5,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -95,11 +95,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 11725,
-      "forks": 1586,
+      "stars": 11729,
+      "forks": 1587,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 1321.7,
+      "starsPerDay": 1321.1,
       "trendScore": 87.1,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -126,11 +126,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 21191,
+      "stars": 21193,
       "forks": 2370,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1268.6,
+      "starsPerDay": 1268.2,
       "trendScore": 84.2,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -157,11 +157,11 @@
         "rust",
         "step"
       ],
-      "stars": 38689,
+      "stars": 38694,
       "forks": 2988,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1647.4,
+      "starsPerDay": 1647.2,
       "trendScore": 83.7,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -179,11 +179,11 @@
       "url": "https://github.com/yetone/alma",
       "language": "Go",
       "topics": [],
-      "stars": 5307,
-      "forks": 853,
+      "stars": 5323,
+      "forks": 856,
       "createdAt": "2026-12-24T12:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 3060.1,
+      "starsPerDay": 3057.1,
       "trendScore": 80.7,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -222,11 +222,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 8585,
+      "stars": 8588,
       "forks": 1297,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 759.2,
+      "starsPerDay": 759,
       "trendScore": 78.4,
       "scoreParts": {
         "velocity": 79.59183673469387,
@@ -251,11 +251,11 @@
         "refinement-types",
         "systems-programming"
       ],
-      "stars": 12086,
-      "forks": 442,
+      "stars": 12095,
+      "forks": 443,
       "createdAt": "2026-12-12T01:26:58Z",
       "newAccountFlag": null,
-      "starsPerDay": 852.3,
+      "starsPerDay": 852.5,
       "trendScore": 76.7,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -277,7 +277,7 @@
       "forks": 1149,
       "createdAt": "2026-12-15T16:09:30Z",
       "newAccountFlag": null,
-      "starsPerDay": 744.6,
+      "starsPerDay": 744.1,
       "trendScore": 76.3,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -703,6 +703,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-26T05:46:38.206Z",
+  "githubFetchedAt": "2026-12-26T05:56:38.303Z",
   "huggingfaceFetchedAt": "2026-12-26T05:36:36.287Z"
 }
