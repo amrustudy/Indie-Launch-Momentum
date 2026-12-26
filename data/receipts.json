@@ -14006,6 +14006,15 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "hn:51061881",
+    "title": "Everyone is building something and no one is using anything",
+    "url": "https://news.ycombinator.com/item?id=51061881",
+    "source": "hn_front",
+    "firstPeak": "2026-12-26",
+    "momentum": 90,
+    "lastPeak": "2026-12-26"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -17342,7 +17351,8 @@
     "url": "https://www.webdocument.org/",
     "source": "hn_show",
     "firstPeak": "2026-12-26",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-26"
   },
   {
     "id": "devto:5378166",
@@ -21235,6 +21245,14 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "hn:51062844",
+    "title": "Show HN: SNMP Browser for Windows with a built-in MCP server",
+    "url": "https://apps.microsoft.com/detail/9nhbn8pj63ff?hl=en-US&gl=US",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -23152,9 +23170,25 @@
     "lastPeak": "2026-12-26"
   },
   {
-    "id": "hn:51061881",
-    "title": "Everyone is building something and no one is using anything",
-    "url": "https://news.ycombinator.com/item?id=51061881",
+    "id": "hn:51062617",
+    "title": "Show HN: MCP Supply Chain Check for the top NPM servers",
+    "url": "https://factorium.network/mcp-check",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 87
+  },
+  {
+    "id": "hn:51062251",
+    "title": "Show HN: RedactZero – Local screenshot and prompt redactor for AI chats",
+    "url": "https://chromewebstore.google.com/detail/redactzero-%E2%80%94-hide-secrets/koaojgkkeaellfngaohbljmahchkjaap",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 87
+  },
+  {
+    "id": "hn:51062162",
+    "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
     "source": "hn_front",
     "firstPeak": "2026-12-26",
     "momentum": 87
