@@ -7139,6 +7139,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5378021",
+    "title": "A Hands-On Free AI Agent Workflow: Turn a GitHub Issue Into Draft PR Notes",
+    "url": "https://dev.to/aitoolsdaily/a-hands-on-free-ai-agent-workflow-turn-a-github-issue-into-draft-pr-notes-2gmo",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -17298,7 +17306,8 @@
     "url": "https://github.com/rysana-os/ftlc",
     "source": "github_new",
     "firstPeak": "2026-12-26",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-26"
   },
   {
     "id": "hn:50825833",
@@ -23093,6 +23102,14 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "hn:51062008",
+    "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+    "source": "hn_front",
+    "firstPeak": "2026-12-26",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -27651,6 +27668,7 @@
     "url": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/",
     "source": "hn_front",
     "firstPeak": "2026-12-26",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-26"
   }
 ]
