@@ -6824,6 +6824,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5368063",
+    "title": "Your Cache Expired for Everyone at the Same Second 🐘",
+    "url": "https://dev.to/aheadkit/your-cache-expired-for-everyone-at-the-same-second-28he",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -26599,5 +26607,13 @@
     "firstPeak": "2026-12-26",
     "momentum": 85,
     "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51056347",
+    "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+    "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+    "source": "hn_front",
+    "firstPeak": "2026-12-26",
+    "momentum": 85
   }
 ]
