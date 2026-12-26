@@ -7082,6 +7082,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5373655",
+    "title": "One Sentry, Four Architectures: What Traces Revealed About Agents, Extensions, and Hidden Failures",
+    "url": "https://dev.to/ujja/one-sentry-four-architectures-what-traces-revealed-about-agents-extensions-and-hidden-failures-10n0",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -25971,6 +25979,33 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "hn:51060870",
+    "title": "Show HN: Goal Bingo Maker – 2027 goal bingo PDFs and 4K wallpapers in browser",
+    "url": "https://goalbingomaker.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 86,
+    "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51060849",
+    "title": "Show HN: AlderKiln Env Vault – Local-first .env secret guard for VS Code/Cursor",
+    "url": "https://marketplace.visualstudio.com/items?itemName=alderkiln.alderkiln-env-vault",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 86,
+    "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51060821",
+    "title": "Show HN: Otomo – A cooperative music game for the browser",
+    "url": "https://www.ionstage.org/otomo/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 86,
+    "lastPeak": "2026-12-26"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -27433,30 +27468,6 @@
     "id": "hn:51057531",
     "title": "Show HN: Paron – A cross-platform, Xcode-compatible build tool",
     "url": "https://github.com/matinzd/paron",
-    "source": "hn_show",
-    "firstPeak": "2026-12-26",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51060870",
-    "title": "Show HN: Goal Bingo Maker – 2027 goal bingo PDFs and 4K wallpapers in browser",
-    "url": "https://goalbingomaker.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-26",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51060849",
-    "title": "Show HN: AlderKiln Env Vault – Local-first .env secret guard for VS Code/Cursor",
-    "url": "https://marketplace.visualstudio.com/items?itemName=alderkiln.alderkiln-env-vault",
-    "source": "hn_show",
-    "firstPeak": "2026-12-26",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51060821",
-    "title": "Show HN: Otomo – A cooperative music game for the browser",
-    "url": "https://www.ionstage.org/otomo/",
     "source": "hn_show",
     "firstPeak": "2026-12-26",
     "momentum": 85
