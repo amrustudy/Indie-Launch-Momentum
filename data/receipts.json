@@ -302,7 +302,8 @@
     "url": "https://github.com/Revealer-team/Terminus",
     "source": "github_new",
     "firstPeak": "2026-12-26",
-    "momentum": 94
+    "momentum": 94,
+    "lastPeak": "2026-12-26"
   },
   {
     "id": "gh:bunnymarcus/nano-banana-3-api",
@@ -13623,6 +13624,22 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "devto:5375442",
+    "title": "The end-to-end tests are still planned for the holidays",
+    "url": "https://dev.to/flimtix/the-end-to-end-tests-are-still-planned-for-the-holidays-4eji",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5375415",
+    "title": "The second invoice on a vibe-coded app is the one nobody budgets for",
+    "url": "https://dev.to/tawfiktv/the-second-invoice-on-a-vibe-coded-app-is-the-one-nobody-budgets-for-oeh",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -22553,6 +22570,24 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "hn:51054158",
+    "title": "End of an Era",
+    "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+    "source": "hn_front",
+    "firstPeak": "2026-12-26",
+    "momentum": 87,
+    "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51059071",
+    "title": "Show HN: SIRM-Studio",
+    "url": "https://github.com/RFT-SIRM/SIRM-Studio",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 87,
+    "lastPeak": "2026-12-26"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -25514,15 +25549,6 @@
     "lastPeak": "2026-12-26"
   },
   {
-    "id": "hn:51054158",
-    "title": "End of an Era",
-    "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-    "source": "hn_front",
-    "firstPeak": "2026-12-26",
-    "momentum": 86,
-    "lastPeak": "2026-12-26"
-  },
-  {
     "id": "hn:51056867",
     "title": "Show HN: LabWired is an open HW simulator. Design electronics in the browser",
     "url": "https://github.com/w1ne/labwired-core",
@@ -25553,14 +25579,6 @@
     "id": "hn:51058208",
     "title": "Show HN: Twohand – Switch and snap macOS windows with the trackpad",
     "url": "https://github.com/pa/twohand",
-    "source": "hn_show",
-    "firstPeak": "2026-12-26",
-    "momentum": 86
-  },
-  {
-    "id": "hn:51059071",
-    "title": "Show HN: SIRM-Studio",
-    "url": "https://github.com/RFT-SIRM/SIRM-Studio",
     "source": "hn_show",
     "firstPeak": "2026-12-26",
     "momentum": 86
