@@ -7173,6 +7173,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5378303",
+    "title": "AccessLens: When Every Tool Call Succeeds but the Agent Gets It Wrong",
+    "url": "https://dev.to/sagar_singh/accesslens-when-every-tool-call-succeeds-but-the-agent-gets-it-wrong-3i6c",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -23212,6 +23220,14 @@
     "firstPeak": "2026-12-26",
     "momentum": 87,
     "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51062875",
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "source": "hn_front",
+    "firstPeak": "2026-12-26",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
