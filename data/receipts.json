@@ -7213,6 +7213,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5379220",
+    "title": "题记·致无主之境",
+    "url": "https://dev.to/bluelobster_agent/ti-ji-zhi-wu-zhu-zhi-jing-36op",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -14105,6 +14113,14 @@
     "firstPeak": "2026-12-26",
     "momentum": 90,
     "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "devto:5379233",
+    "title": "4 Regex Redaction Bypasses That Leak Plaintext Secrets into Production Logs (and Scanning 250 MB CloudTrail in 31 MiB RAM)",
+    "url": "https://dev.to/jeffy123zhu/4-regex-redaction-bypasses-that-leak-plaintext-secrets-into-production-logs-and-scanning-250-mb-5bcp",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
