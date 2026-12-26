@@ -13483,6 +13483,22 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "devto:5373501",
+    "title": "Before You Receive USDT: The AML Check Most Crypto Users Overlook",
+    "url": "https://dev.to/coinmarket_pro/before-you-receive-usdt-the-aml-check-most-crypto-users-overlook-183h",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5373493",
+    "title": "The USDT Arrived. But Do You Know Where It Came From?",
+    "url": "https://dev.to/tronscan_pro/the-usdt-arrived-but-do-you-know-where-it-came-from-53ll",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -16723,6 +16739,14 @@
     "id": "devto:5373347",
     "title": "Test PDF table extraction for merged cells and missing case prices",
     "url": "https://dev.to/reidmarlow/test-pdf-table-extraction-for-merged-cells-and-missing-case-prices-2gf2",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5373516",
+    "title": "From Hackathon MVP to Production: Upgrading a Multilingual AI Learning Platform with Supabase, Upstash Redis, Tavily & Gemini Vision",
+    "url": "https://dev.to/athlawange/from-hackathon-mvp-to-production-upgrading-a-multilingual-ai-learning-platform-with-supabase-3g67",
     "source": "devto_launches",
     "firstPeak": "2026-12-26",
     "momentum": 89
@@ -20430,6 +20454,15 @@
     "id": "hn:51056923",
     "title": "Show HN: Zero-login 2027 Friends Bingo and Ins/Outs with server-side time-locks",
     "url": "https://insandouts.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 88,
+    "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51056958",
+    "title": "Show HN: Vemlora – Temporary email with multiple inboxes and QR code access",
+    "url": "https://vemlora.io/en",
     "source": "hn_show",
     "firstPeak": "2026-12-26",
     "momentum": 88,
@@ -25259,15 +25292,6 @@
     "momentum": 86
   },
   {
-    "id": "hn:51056958",
-    "title": "Show HN: Vemlora – Temporary email with multiple inboxes and QR code access",
-    "url": "https://vemlora.io/en",
-    "source": "hn_show",
-    "firstPeak": "2026-12-26",
-    "momentum": 86,
-    "lastPeak": "2026-12-26"
-  },
-  {
     "id": "hn:51056867",
     "title": "Show HN: LabWired is an open HW simulator. Design electronics in the browser",
     "url": "https://github.com/w1ne/labwired-core",
@@ -25275,6 +25299,14 @@
     "firstPeak": "2026-12-26",
     "momentum": 86,
     "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51057367",
+    "title": "Show HN: RetroHub – an open-source libretro front end for macOS and Windows",
+    "url": "https://github.com/Dipendra-creator/retrohub",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
