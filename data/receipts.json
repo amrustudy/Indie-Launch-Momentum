@@ -81,6 +81,14 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "gh:user-fpj/-nsfw-ai-image-video-generator",
+    "title": "User-fpj/-NSFW-AI-Image-Video-Generator —  2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+    "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+    "source": "github_new",
+    "firstPeak": "2026-12-26",
+    "momentum": 98
+  },
+  {
     "id": "gh:51bodila/quant-trading-math",
     "title": "51bodila/quant-trading-math — The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
     "url": "https://github.com/51bodila/quant-trading-math",
@@ -7238,6 +7246,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:51066633",
+    "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+    "url": "https://github.com/RavenscarAI/WholeChip",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 91,
+    "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "devto:5380184",
+    "title": "When AI Agents Stop Following the Script: What Developers Need to Know Now",
+    "url": "https://dev.to/anne_jacobs_ac166227aa92b/when-ai-agents-stop-following-the-script-what-developers-need-to-know-now-9d",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -14188,15 +14213,6 @@
     "id": "hn:51066875",
     "title": "Show HN: Aetheria – Wrapping QUIC in RFC 7983 WebRTC (Stun/DTLS/SRTP)",
     "url": "https://github.com/nxvr443/Aetheria",
-    "source": "hn_show",
-    "firstPeak": "2026-12-26",
-    "momentum": 90,
-    "lastPeak": "2026-12-26"
-  },
-  {
-    "id": "hn:51066633",
-    "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
-    "url": "https://github.com/RavenscarAI/WholeChip",
     "source": "hn_show",
     "firstPeak": "2026-12-26",
     "momentum": 90,
@@ -28042,6 +28058,7 @@
     "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
     "source": "hn_front",
     "firstPeak": "2026-12-26",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-26"
   }
 ]
