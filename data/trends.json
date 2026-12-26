@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:17:46.660Z",
+  "generatedAt": "2026-12-26T13:27:48.816Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 44078,
-      "forks": 7317,
+      "stars": 44086,
+      "forks": 7318,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 3815.8,
+      "starsPerDay": 3814.2,
       "trendScore": 96,
       "scoreParts": {
         "velocity": 100,
@@ -51,11 +51,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 33417,
+      "stars": 33419,
       "forks": 2831,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 3745.7,
+      "starsPerDay": 3743,
       "trendScore": 95.5,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -73,11 +73,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 24974,
-      "forks": 707,
+      "stars": 24979,
+      "forks": 708,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 3570.2,
+      "starsPerDay": 3567.4,
       "trendScore": 89.5,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -95,11 +95,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 11782,
+      "stars": 11783,
       "forks": 1601,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 1282.8,
+      "starsPerDay": 1281.9,
       "trendScore": 87.1,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -126,11 +126,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 21357,
+      "stars": 21364,
       "forks": 2384,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1255,
+      "starsPerDay": 1254.9,
       "trendScore": 84.2,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -157,11 +157,11 @@
         "rust",
         "step"
       ],
-      "stars": 39051,
+      "stars": 39062,
       "forks": 3018,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1641,
+      "starsPerDay": 1640.9,
       "trendScore": 83.7,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -179,11 +179,11 @@
       "url": "https://github.com/yetone/alma",
       "language": "Go",
       "topics": [],
-      "stars": 5821,
-      "forks": 923,
+      "stars": 5832,
+      "forks": 924,
       "createdAt": "2026-12-24T12:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 2842.9,
+      "starsPerDay": 2838.6,
       "trendScore": 80.8,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -222,11 +222,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 8685,
+      "stars": 8689,
       "forks": 1315,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 747.3,
+      "starsPerDay": 747.2,
       "trendScore": 78.4,
       "scoreParts": {
         "velocity": 79.59183673469387,
@@ -251,11 +251,11 @@
         "refinement-types",
         "systems-programming"
       ],
-      "stars": 12788,
+      "stars": 12804,
       "forks": 480,
       "createdAt": "2026-12-12T01:26:58Z",
       "newAccountFlag": null,
-      "starsPerDay": 882.3,
+      "starsPerDay": 883,
       "trendScore": 77.3,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -265,25 +265,25 @@
       }
     },
     {
-      "id": "gh:azakhary/humanoit",
-      "name": "azakhary/humanoit",
-      "owner": "azakhary",
-      "repo": "humanoit",
-      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "url": "https://github.com/azakhary/humanoit",
-      "language": "JavaScript",
+      "id": "gh:fursonek/smooth",
+      "name": "fursonek/smooth",
+      "owner": "fursonek",
+      "repo": "smooth",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "url": "https://github.com/fursonek/smooth",
+      "language": "Rust",
       "topics": [],
-      "stars": 7952,
-      "forks": 1158,
-      "createdAt": "2026-12-15T16:09:30Z",
+      "stars": 4846,
+      "forks": 464,
+      "createdAt": "2026-12-24T22:29:12Z",
       "newAccountFlag": null,
-      "starsPerDay": 730.8,
-      "trendScore": 76.3,
+      "starsPerDay": 2983.9,
+      "trendScore": 77,
       "scoreParts": {
-        "velocity": 77.55102040816327,
-        "stars": 71.42857142857143,
-        "forks": 81.63265306122449,
-        "recency": 77.55102040816327
+        "velocity": 93.87755102040816,
+        "stars": 57.14285714285714,
+        "forks": 48.97959183673469,
+        "recency": 100
       }
     }
   ],
@@ -698,6 +698,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-26T13:17:46.660Z",
+  "githubFetchedAt": "2026-12-26T13:27:48.816Z",
   "huggingfaceFetchedAt": "2026-12-26T12:37:38.588Z"
 }
