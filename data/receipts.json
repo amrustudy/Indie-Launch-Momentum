@@ -6865,6 +6865,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5373358",
+    "title": "Cipher & Ash: Part 1 - The Signal in the Static",
+    "url": "https://dev.to/harunmanikandan/cipher-ash-part-1-the-signal-in-the-static-177b",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -16695,6 +16703,22 @@
     "momentum": 89
   },
   {
+    "id": "devto:5373350",
+    "title": "Shipped a svix one-click deploy template on Railway",
+    "url": "https://dev.to/imapphelp/shipped-a-svix-one-click-deploy-template-on-railway-422o",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5373347",
+    "title": "Test PDF table extraction for merged cells and missing case prices",
+    "url": "https://dev.to/reidmarlow/test-pdf-table-extraction-for-merged-cells-and-missing-case-prices-2gf2",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -25222,12 +25246,22 @@
     "url": "https://vemlora.io/en",
     "source": "hn_show",
     "firstPeak": "2026-12-26",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-26"
   },
   {
     "id": "hn:51056923",
     "title": "Show HN: Zero-login 2027 Friends Bingo and Ins/Outs with server-side time-locks",
     "url": "https://insandouts.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 86,
+    "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51056867",
+    "title": "Show HN: LabWired is an open HW simulator. Design electronics in the browser",
+    "url": "https://github.com/w1ne/labwired-core",
     "source": "hn_show",
     "firstPeak": "2026-12-26",
     "momentum": 86
