@@ -6832,6 +6832,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5373056",
+    "title": "Why one verified link is better than ten scattered profiles",
+    "url": "https://dev.to/eprofiles/why-one-verified-link-is-better-than-ten-scattered-profiles-24j9",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -22172,6 +22180,15 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "hn:51056347",
+    "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+    "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+    "source": "hn_front",
+    "firstPeak": "2026-12-26",
+    "momentum": 87,
+    "lastPeak": "2026-12-26"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -26607,13 +26624,5 @@
     "firstPeak": "2026-12-26",
     "momentum": 85,
     "lastPeak": "2026-12-26"
-  },
-  {
-    "id": "hn:51056347",
-    "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-    "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-    "source": "hn_front",
-    "firstPeak": "2026-12-26",
-    "momentum": 85
   }
 ]
