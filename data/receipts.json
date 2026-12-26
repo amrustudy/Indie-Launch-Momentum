@@ -14098,6 +14098,15 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "hn:51064377",
+    "title": "Show HN: TinyDebuts – A directory of product launches by indie developers",
+    "url": "https://tinydebuts.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 90,
+    "lastPeak": "2026-12-26"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -21346,15 +21355,6 @@
     "lastPeak": "2026-12-26"
   },
   {
-    "id": "hn:51064377",
-    "title": "Show HN: TinyDebuts – A directory of product launches by indie developers",
-    "url": "https://tinydebuts.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-26",
-    "momentum": 88,
-    "lastPeak": "2026-12-26"
-  },
-  {
     "id": "hn:51064212",
     "title": "Show HN: A web terminal made for touchscreens written in blood",
     "url": "https://cleto.dev/bloodterm/",
@@ -27866,6 +27866,7 @@
     "url": "https://news.ycombinator.com/item?id=51063238",
     "source": "hn_front",
     "firstPeak": "2026-12-26",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-26"
   }
 ]
