@@ -13971,6 +13971,15 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "hn:51061996",
+    "title": "Show HN: Manifatura – A composable Rust library for building agents",
+    "url": "https://github.com/manifatura/manifatura",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 90,
+    "lastPeak": "2026-12-26"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -17282,6 +17291,14 @@
     "firstPeak": "2026-12-26",
     "momentum": 89,
     "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "gh:rysana-os/ftlc",
+    "title": "rysana-os/ftlc — FTLC is a C and C++ compiler",
+    "url": "https://github.com/rysana-os/ftlc",
+    "source": "github_new",
+    "firstPeak": "2026-12-26",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -21157,14 +21174,6 @@
     "firstPeak": "2026-12-26",
     "momentum": 88,
     "lastPeak": "2026-12-26"
-  },
-  {
-    "id": "hn:51061996",
-    "title": "Show HN: Manifatura – A composable Rust library for building agents",
-    "url": "https://github.com/manifatura/manifatura",
-    "source": "hn_show",
-    "firstPeak": "2026-12-26",
-    "momentum": 88
   },
   {
     "id": "hn:50825398",
@@ -27635,5 +27644,13 @@
     "firstPeak": "2026-12-26",
     "momentum": 85,
     "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51061973",
+    "title": "US warship spotted off Cuba as fears of military strike mount",
+    "url": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-26",
+    "momentum": 85
   }
 ]
