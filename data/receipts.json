@@ -6882,6 +6882,14 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "devto:5373555",
+    "title": "I directed AI agents to build a transfer dispatch system. Here is what I verified, and what I haven't.",
+    "url": "https://dev.to/diyor-ai/i-directed-ai-agents-to-build-a-transfer-dispatch-system-here-is-what-i-verified-and-what-i-gki",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -22323,6 +22331,15 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "hn:51057367",
+    "title": "Show HN: RetroHub – an open-source libretro front end for macOS and Windows",
+    "url": "https://github.com/Dipendra-creator/retrohub",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 87,
+    "lastPeak": "2026-12-26"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -25299,14 +25316,6 @@
     "firstPeak": "2026-12-26",
     "momentum": 86,
     "lastPeak": "2026-12-26"
-  },
-  {
-    "id": "hn:51057367",
-    "title": "Show HN: RetroHub – an open-source libretro front end for macOS and Windows",
-    "url": "https://github.com/Dipendra-creator/retrohub",
-    "source": "hn_show",
-    "firstPeak": "2026-12-26",
-    "momentum": 86
   },
   {
     "id": "hn:50831767",
