@@ -14040,6 +14040,15 @@
     "momentum": 90
   },
   {
+    "id": "hn:51062162",
+    "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-26",
+    "momentum": 90,
+    "lastPeak": "2026-12-26"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -23200,15 +23209,6 @@
     "title": "Show HN: RedactZero – Local screenshot and prompt redactor for AI chats",
     "url": "https://chromewebstore.google.com/detail/redactzero-%E2%80%94-hide-secrets/koaojgkkeaellfngaohbljmahchkjaap",
     "source": "hn_show",
-    "firstPeak": "2026-12-26",
-    "momentum": 87,
-    "lastPeak": "2026-12-26"
-  },
-  {
-    "id": "hn:51062162",
-    "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
-    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-    "source": "hn_front",
     "firstPeak": "2026-12-26",
     "momentum": 87,
     "lastPeak": "2026-12-26"
