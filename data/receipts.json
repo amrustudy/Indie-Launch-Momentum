@@ -7230,6 +7230,14 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "devto:5380132",
+    "title": "Is 112 Million Output Tokens a Week Wasteful? It Depends on Who Verifies the Output",
+    "url": "https://dev.to/recca0120/is-112-million-output-tokens-a-week-wasteful-it-depends-on-who-verifies-the-output-5ejj",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -28027,5 +28035,13 @@
     "firstPeak": "2026-12-26",
     "momentum": 85,
     "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51066798",
+    "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "source": "hn_front",
+    "firstPeak": "2026-12-26",
+    "momentum": 85
   }
 ]
