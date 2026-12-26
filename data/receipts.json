@@ -6924,6 +6924,14 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "devto:5374556",
+    "title": "Stream 0.5.0: a procedural 3D node workspace in Rust, and what it cannot do yet",
+    "url": "https://dev.to/creagonlabs/stream-050-a-procedural-3d-node-workspace-in-rust-and-what-it-cannot-do-yet-31bj",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -22438,7 +22446,8 @@
     "url": "https://github.com/brocketdesign/cat-cursor",
     "source": "github_new",
     "firstPeak": "2026-12-26",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-26"
   },
   {
     "id": "hn:50825217",
@@ -25417,6 +25426,46 @@
     "firstPeak": "2026-12-26",
     "momentum": 86,
     "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51058393",
+    "title": "Show HN: Klatka – Turn your NAS photos/videos into films cut to music (MAC)",
+    "url": "https://github.com/bishonen/klatka",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51058330",
+    "title": "Show HN: Agata Proxima – Tenant isolation across 13 database systems",
+    "url": "https://github.com/Proxima-Engine/proxima-engine",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51058315",
+    "title": "Show HN: Finance Resume Checker – Free ATS check for finance resumes",
+    "url": "https://financeresumechecker.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51058282",
+    "title": "Show HN: FinAudit-Benchmark, global filing agent eval where XBRL tools hurt",
+    "url": "https://github.com/robertmtolan/FinAudit-Benchmark",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51058208",
+    "title": "Show HN: Twohand – Switch and snap macOS windows with the trackpad",
+    "url": "https://github.com/pa/twohand",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
