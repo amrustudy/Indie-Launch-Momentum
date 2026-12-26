@@ -252,6 +252,14 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "gh:context-dot-dev/blood-browser",
+    "title": "context-dot-dev/blood-browser — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "source": "github_new",
+    "firstPeak": "2026-12-26",
+    "momentum": 95
+  },
+  {
     "id": "gh:larpcity/larp",
     "title": "larpcity/larp — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
     "url": "https://github.com/larpcity/larp",
@@ -6835,6 +6843,14 @@
     "id": "devto:5373056",
     "title": "Why one verified link is better than ten scattered profiles",
     "url": "https://dev.to/eprofiles/why-one-verified-link-is-better-than-ten-scattered-profiles-24j9",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5326203",
+    "title": "Four Third-Party Breaches in December 2026 and the Vendor Security Checklist They Teach",
+    "url": "https://dev.to/sarahvarghese/four-third-party-breaches-in-december-2026-and-the-vendor-security-checklist-they-teach-1p91",
     "source": "devto_launches",
     "firstPeak": "2026-12-26",
     "momentum": 91
