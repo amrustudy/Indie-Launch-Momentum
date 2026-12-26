@@ -21103,6 +21103,15 @@
     "url": "https://github.com/iliyavalchanov/rex-agent",
     "source": "hn_show",
     "firstPeak": "2026-12-26",
+    "momentum": 88,
+    "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51061491",
+    "title": "Show HN: ES3D – Making 3D files up to 700 times smaller",
+    "url": "https://news.ycombinator.com/item?id=51061491",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
     "momentum": 88
   },
   {
@@ -27572,6 +27581,7 @@
     "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
     "source": "hn_front",
     "firstPeak": "2026-12-26",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-26"
   }
 ]
