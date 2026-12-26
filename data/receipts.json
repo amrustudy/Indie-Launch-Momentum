@@ -7090,6 +7090,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5377200",
+    "title": "07 . Beyond One Dimension — Introduction to 2D , DP",
+    "url": "https://dev.to/ishika_dumeer/07-beyond-one-dimension-introduction-to-2d-dp-3cpn",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -13856,6 +13864,22 @@
     "title": "Kafka partitions: 24 consumers, 12 partitions, half sit idle",
     "url": "https://dev.to/systemdesignsimple/kafka-partitions-24-consumers-12-partitions-half-sit-idle-3j4n",
     "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 90
+  },
+  {
+    "id": "hn:51061019",
+    "title": "Show HN: Parallel grep, cat and stats for rotated gzip and plain logs, in Rust",
+    "url": "https://github.com/kanutocd/pipelane-tools",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 90
+  },
+  {
+    "id": "hn:51060641",
+    "title": "Simpler, Faster, Alternative to Nix",
+    "url": "https://namios.dev/#",
+    "source": "hn_front",
     "firstPeak": "2026-12-26",
     "momentum": 90
   },
