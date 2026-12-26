@@ -6898,6 +6898,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5373791",
+    "title": "Your USDT May Look Clean. But What Does Its TRON Transaction History Reveal?",
+    "url": "https://dev.to/trontron/your-usdt-may-look-clean-but-what-does-its-tron-transaction-history-reveal-38i1",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -22348,6 +22356,14 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "hn:51057482",
+    "title": "Goodbye, Indie Hacking",
+    "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-26",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -25324,6 +25340,14 @@
     "firstPeak": "2026-12-26",
     "momentum": 86,
     "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51057166",
+    "title": "Show HN: Sparkish – a Mac-native control plane for DGX Sparks",
+    "url": "https://github.com/ajensenwaud/sparkish",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
