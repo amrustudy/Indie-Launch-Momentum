@@ -13997,6 +13997,15 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "hn:51062125",
+    "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+    "url": "https://github.com/CyberTofue/Superintelligence-1",
+    "source": "hn_front",
+    "firstPeak": "2026-12-26",
+    "momentum": 90,
+    "lastPeak": "2026-12-26"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -17326,6 +17335,38 @@
     "firstPeak": "2026-12-26",
     "momentum": 89,
     "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51062196",
+    "title": "Show HN: Web Document – A web-native alternative to PDF",
+    "url": "https://www.webdocument.org/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5378166",
+    "title": "How Do You Follow Up on Quotes and Estimates Automatically?",
+    "url": "https://dev.to/totaltrustconsulting/how-do-you-follow-up-on-quotes-and-estimates-automatically-2p28",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5371641",
+    "title": "How can I perform cross-account data analysis without moving raw files?",
+    "url": "https://dev.to/aniketsoni/how-can-i-perform-cross-account-data-analysis-without-moving-raw-files-3a9j",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5378157",
+    "title": "Running a 26B MoE on a 4GB GPU at 34 tok/s: What Building Zwaan Taught Me About Adaptive Inference",
+    "url": "https://dev.to/zwannfrederick/running-a-26b-moe-on-a-4gb-gpu-at-34-toks-what-building-zwaan-taught-me-about-adaptive-inference-3onm",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -23111,9 +23152,9 @@
     "lastPeak": "2026-12-26"
   },
   {
-    "id": "hn:51062125",
-    "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-    "url": "https://github.com/CyberTofue/Superintelligence-1",
+    "id": "hn:51061881",
+    "title": "Everyone is building something and no one is using anything",
+    "url": "https://news.ycombinator.com/item?id=51061881",
     "source": "hn_front",
     "firstPeak": "2026-12-26",
     "momentum": 87
