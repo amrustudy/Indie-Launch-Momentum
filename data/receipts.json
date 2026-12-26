@@ -6857,6 +6857,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5373296",
+    "title": "Your USDT Transaction Is Confirmed. But Would You Trust the Money Behind It?",
+    "url": "https://dev.to/tron_dao_news/your-usdt-transaction-is-confirmed-but-would-you-trust-the-money-behind-it-42kl",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -16671,6 +16679,22 @@
     "lastPeak": "2026-12-25"
   },
   {
+    "id": "devto:5373291",
+    "title": "Four silent context failures we caught in a 2-day release loop",
+    "url": "https://dev.to/kestrelrircuf/four-silent-context-failures-we-caught-in-a-2-day-release-loop-li",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5373271",
+    "title": "I made a downhill bike game with Claude, and the demo is out",
+    "url": "https://dev.to/tecnomanu/i-made-a-downhill-bike-game-with-claude-and-the-demo-is-out-1mlb",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -22220,7 +22244,8 @@
     "url": "https://github.com/answerwisedev/MailIsle",
     "source": "hn_show",
     "firstPeak": "2026-12-26",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-26"
   },
   {
     "id": "hn:50825217",
@@ -25188,6 +25213,22 @@
     "title": "End of an Era",
     "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
     "source": "hn_front",
+    "firstPeak": "2026-12-26",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51056958",
+    "title": "Show HN: Vemlora – Temporary email with multiple inboxes and QR code access",
+    "url": "https://vemlora.io/en",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51056923",
+    "title": "Show HN: Zero-login 2027 Friends Bingo and Ins/Outs with server-side time-locks",
+    "url": "https://insandouts.app/",
+    "source": "hn_show",
     "firstPeak": "2026-12-26",
     "momentum": 86
   },
