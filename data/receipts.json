@@ -17611,6 +17611,15 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "hn:51067778",
+    "title": "Show HN: Snoqualmie Pass Simulator 2027",
+    "url": "https://thinkeng.netlify.app/games/countersteer",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 89,
+    "lastPeak": "2026-12-26"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -21536,15 +21545,8 @@
     "url": "https://github.com/ziolko/yolo",
     "source": "hn_show",
     "firstPeak": "2026-12-26",
-    "momentum": 88
-  },
-  {
-    "id": "hn:51067778",
-    "title": "Show HN: Snoqualmie Pass Simulator 2027",
-    "url": "https://thinkeng.netlify.app/games/countersteer",
-    "source": "hn_show",
-    "firstPeak": "2026-12-26",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-26"
   },
   {
     "id": "hn:51067716",
@@ -21552,7 +21554,8 @@
     "url": "https://hillraisers.milespember.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-26",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-26"
   },
   {
     "id": "hn:50825398",
