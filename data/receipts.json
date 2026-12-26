@@ -7114,6 +7114,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:51060623",
+    "title": "Lost our home in Georgia to eminent domain for a data center",
+    "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+    "source": "hn_front",
+    "firstPeak": "2026-12-26",
+    "momentum": 91,
+    "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "devto:5377638",
+    "title": "Introducing Tokli: Free No Code ERC-20 Token Creator, Smart Contract Audits & Post-Quantum TLS Scanner",
+    "url": "https://dev.to/tokli/introducing-tokli-free-no-code-erc-20-token-creator-smart-contract-audits-post-quantum-tls-43a6",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -13910,6 +13927,24 @@
     "momentum": 90
   },
   {
+    "id": "hn:51061284",
+    "title": "Show HN: Last Page",
+    "url": "https://last-page-game.vercel.app",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 90,
+    "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51061491",
+    "title": "Show HN: ES3D – Making 3D files up to 700 times smaller",
+    "url": "https://news.ycombinator.com/item?id=51061491",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 90,
+    "lastPeak": "2026-12-26"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -17209,15 +17244,6 @@
     "title": "Google Flow Agent — Make a 60-second video with voice and music in one chat",
     "url": "https://www.producthunt.com/r/SZLKGLG27G25TI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
-    "firstPeak": "2026-12-26",
-    "momentum": 89,
-    "lastPeak": "2026-12-26"
-  },
-  {
-    "id": "hn:51061284",
-    "title": "Show HN: Last Page",
-    "url": "https://last-page-game.vercel.app",
-    "source": "hn_show",
     "firstPeak": "2026-12-26",
     "momentum": 89,
     "lastPeak": "2026-12-26"
@@ -21089,15 +21115,6 @@
     "lastPeak": "2026-12-26"
   },
   {
-    "id": "hn:51060623",
-    "title": "Lost our home in Georgia to eminent domain for a data center",
-    "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
-    "source": "hn_front",
-    "firstPeak": "2026-12-26",
-    "momentum": 88,
-    "lastPeak": "2026-12-26"
-  },
-  {
     "id": "hn:51061441",
     "title": "Show HN: Rex-agent – 1 orchestrator for Claude Code and Codex on Rex terminal",
     "url": "https://github.com/iliyavalchanov/rex-agent",
@@ -21105,14 +21122,6 @@
     "firstPeak": "2026-12-26",
     "momentum": 88,
     "lastPeak": "2026-12-26"
-  },
-  {
-    "id": "hn:51061491",
-    "title": "Show HN: ES3D – Making 3D files up to 700 times smaller",
-    "url": "https://news.ycombinator.com/item?id=51061491",
-    "source": "hn_show",
-    "firstPeak": "2026-12-26",
-    "momentum": 88
   },
   {
     "id": "hn:50825398",
@@ -23030,6 +23039,14 @@
     "firstPeak": "2026-12-26",
     "momentum": 87,
     "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51061624",
+    "title": "Show HN: Lodge – Open-source alternative to Palantir Foundry",
+    "url": "https://github.com/lodge-data/lodge",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
