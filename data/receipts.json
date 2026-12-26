@@ -7098,6 +7098,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5170390",
+    "title": "Retry-Safe Tool Calls with SQLite",
+    "url": "https://dev.to/pavelespitia/retry-safe-tool-calls-with-sqlite-3kcn",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -13873,7 +13881,8 @@
     "url": "https://github.com/kanutocd/pipelane-tools",
     "source": "hn_show",
     "firstPeak": "2026-12-26",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-26"
   },
   {
     "id": "hn:51060641",
@@ -13881,7 +13890,8 @@
     "url": "https://namios.dev/#",
     "source": "hn_front",
     "firstPeak": "2026-12-26",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-26"
   },
   {
     "id": "hn:50822944",
