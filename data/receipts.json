@@ -7016,6 +7016,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5375932",
+    "title": "I Built a Fail-Closed CI/CD Pipeline: Trivy, AWS OIDC, Vault, SBOMs and Signed Image Digests",
+    "url": "https://dev.to/tanayjdev/i-built-a-fail-closed-cicd-pipeline-trivy-aws-oidc-vault-sboms-and-signed-image-digests-14pn",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -16964,6 +16972,23 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "hn:51059526",
+    "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 89,
+    "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51059567",
+    "title": "Show HN: Kosh UI – Motion-First React and Tailwind Components via Shadcn CLI",
+    "url": "https://koshui.dev",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -20742,6 +20767,15 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "hn:51059071",
+    "title": "Show HN: SIRM-Studio",
+    "url": "https://github.com/RFT-SIRM/SIRM-Studio",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 88,
+    "lastPeak": "2026-12-26"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -22618,15 +22652,6 @@
     "title": "End of an Era",
     "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
     "source": "hn_front",
-    "firstPeak": "2026-12-26",
-    "momentum": 87,
-    "lastPeak": "2026-12-26"
-  },
-  {
-    "id": "hn:51059071",
-    "title": "Show HN: SIRM-Studio",
-    "url": "https://github.com/RFT-SIRM/SIRM-Studio",
-    "source": "hn_show",
     "firstPeak": "2026-12-26",
     "momentum": 87,
     "lastPeak": "2026-12-26"
@@ -25653,14 +25678,6 @@
     "firstPeak": "2026-12-26",
     "momentum": 86,
     "lastPeak": "2026-12-26"
-  },
-  {
-    "id": "hn:51059526",
-    "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-    "source": "hn_show",
-    "firstPeak": "2026-12-26",
-    "momentum": 86
   },
   {
     "id": "hn:50831767",
