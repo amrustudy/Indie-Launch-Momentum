@@ -7062,7 +7062,8 @@
     "url": "https://dev.to/vikas_thakur_ab8ba72585d5/nvidia-geforce-rtx-understanding-modern-gpu-capabilities-1827",
     "source": "devto_launches",
     "firstPeak": "2026-12-26",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-26"
   },
   {
     "id": "hn:50825231",
@@ -13790,7 +13791,8 @@
     "url": "https://news.ycombinator.com/item?id=51060203",
     "source": "hn_show",
     "firstPeak": "2026-12-26",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-26"
   },
   {
     "id": "hn:50822944",
@@ -22799,6 +22801,24 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "hn:51059976",
+    "title": "Show HN: 402guard-SDK (MIT) – Guardrails before AI agents pay HTTP 402 APIs",
+    "url": "https://github.com/oliveiratc/402guard",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 87,
+    "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51060243",
+    "title": "Show HN: Vibebrake – Claude Code hooks that catch A→B→A→B file-edit loops",
+    "url": "https://github.com/Rynia/vibebrake",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 87,
+    "lastPeak": "2026-12-26"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -25840,15 +25860,6 @@
     "lastPeak": "2026-12-26"
   },
   {
-    "id": "hn:51059976",
-    "title": "Show HN: 402guard-SDK (MIT) – Guardrails before AI agents pay HTTP 402 APIs",
-    "url": "https://github.com/oliveiratc/402guard",
-    "source": "hn_show",
-    "firstPeak": "2026-12-26",
-    "momentum": 86,
-    "lastPeak": "2026-12-26"
-  },
-  {
     "id": "ph:1379261",
     "title": "Loglane — Free Open Source observability for you and your agents",
     "url": "https://www.producthunt.com/r/RNEQ26IRLMFZSD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
@@ -25856,14 +25867,6 @@
     "firstPeak": "2026-12-26",
     "momentum": 86,
     "lastPeak": "2026-12-26"
-  },
-  {
-    "id": "hn:51060243",
-    "title": "Show HN: Vibebrake – Claude Code hooks that catch A→B→A→B file-edit loops",
-    "url": "https://github.com/Rynia/vibebrake",
-    "source": "hn_show",
-    "firstPeak": "2026-12-26",
-    "momentum": 86
   },
   {
     "id": "hn:50831767",
@@ -27329,6 +27332,14 @@
     "title": "Show HN: Paron – A cross-platform, Xcode-compatible build tool",
     "url": "https://github.com/matinzd/paron",
     "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51059804",
+    "title": "London's facial recognition cameras blur the lines between security and privacy",
+    "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+    "source": "hn_front",
     "firstPeak": "2026-12-26",
     "momentum": 85
   }
