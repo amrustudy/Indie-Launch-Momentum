@@ -7032,6 +7032,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5376038",
+    "title": "I Saved the Same Photo 100 Times and My Mac Added Purple Squares",
+    "url": "https://dev.to/merbayerp/i-saved-the-same-photo-100-times-and-my-mac-added-purple-squares-37gi",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -25709,7 +25717,8 @@
     "url": "https://gigbot.work",
     "source": "hn_show",
     "firstPeak": "2026-12-26",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-26"
   },
   {
     "id": "hn:51059589",
@@ -25717,7 +25726,8 @@
     "url": "https://github.com/a2o-labs/zipsr-mlx",
     "source": "hn_show",
     "firstPeak": "2026-12-26",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-26"
   },
   {
     "id": "hn:50831767",
