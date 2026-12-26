@@ -7066,6 +7066,14 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "devto:5376830",
+    "title": "06 . House Robber II",
+    "url": "https://dev.to/ishika_dumeer/06-house-robber-ii-5chh",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -13793,6 +13801,22 @@
     "firstPeak": "2026-12-26",
     "momentum": 90,
     "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51060530",
+    "title": "Show HN: Hammer Time – De-stress by breaking glassware",
+    "url": "https://muv.io/hammer",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5376858",
+    "title": "Decepticon: an open-source AI red-team agent, checked",
+    "url": "https://dev.to/thirumalaivasangj3/decepticon-an-open-source-ai-red-team-agent-checked-1fdh",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -20916,7 +20940,8 @@
     "url": "https://aiclippingtool.org",
     "source": "hn_show",
     "firstPeak": "2026-12-26",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-26"
   },
   {
     "id": "ph:1382296",
@@ -20924,7 +20949,8 @@
     "url": "https://www.producthunt.com/r/SZLKGLG27G25TI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-26",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-26"
   },
   {
     "id": "hn:50825398",
