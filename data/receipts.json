@@ -7131,6 +7131,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5377844",
+    "title": "Mass and Energy in Quantum Physics",
+    "url": "https://dev.to/qp/mass-and-energy-in-quantum-physics-57ii",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-26",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -13945,6 +13953,23 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "hn:51061624",
+    "title": "Show HN: Lodge – Open-source alternative to Palantir Foundry",
+    "url": "https://github.com/lodge-data/lodge",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 90,
+    "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "gh:arezoumarita2-spec/ai-image-video-generators-no-filter",
+    "title": "arezoumarita2-spec/ai-image-video-generators-no-filter — Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+    "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+    "source": "github_new",
+    "firstPeak": "2026-12-26",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -17252,15 +17277,6 @@
     "id": "hn:51061110",
     "title": "Show HN: ReiShI – Open-Source Autonomous RSI and Training Research Harness",
     "url": "https://github.com/osailabs/ReiShI",
-    "source": "hn_show",
-    "firstPeak": "2026-12-26",
-    "momentum": 89,
-    "lastPeak": "2026-12-26"
-  },
-  {
-    "id": "hn:51061624",
-    "title": "Show HN: Lodge – Open-source alternative to Palantir Foundry",
-    "url": "https://github.com/lodge-data/lodge",
     "source": "hn_show",
     "firstPeak": "2026-12-26",
     "momentum": 89,
@@ -21131,6 +21147,14 @@
     "firstPeak": "2026-12-26",
     "momentum": 88,
     "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51061879",
+    "title": "Show HN: Moshammer – FOSS Mosh and SSH Client for iOS",
+    "url": "https://github.com/grlbrwrg/moshammer",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
