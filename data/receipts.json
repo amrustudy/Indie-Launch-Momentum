@@ -14164,7 +14164,8 @@
     "url": "https://github.com/everettjf/PocketNT",
     "source": "github_new",
     "firstPeak": "2026-12-26",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-26"
   },
   {
     "id": "hn:50822944",
@@ -21451,6 +21452,30 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "hn:51066875",
+    "title": "Show HN: Aetheria – Wrapping QUIC in RFC 7983 WebRTC (Stun/DTLS/SRTP)",
+    "url": "https://github.com/nxvr443/Aetheria",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 88
+  },
+  {
+    "id": "hn:51066835",
+    "title": "Show HN: Graphite, a Markdown app that dims all but the sentence you're on",
+    "url": "https://write.aroice.in/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 88
+  },
+  {
+    "id": "hn:51066633",
+    "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+    "url": "https://github.com/RavenscarAI/WholeChip",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -27963,5 +27988,13 @@
     "firstPeak": "2026-12-26",
     "momentum": 85,
     "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51066416",
+    "title": "UK Pirate Radio – the archive of British pirate radio stations",
+    "url": "https://ukpirateradio.co.uk/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-26",
+    "momentum": 85
   }
 ]
