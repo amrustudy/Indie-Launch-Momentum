@@ -7568,6 +7568,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5385349",
+    "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+    "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -18182,6 +18190,22 @@
     "momentum": 89
   },
   {
+    "id": "devto:5385357",
+    "title": "GBase Database Operations: Building an On-Call Runbook for Faster Incident Response",
+    "url": "https://dev.to/scale_b4260f8ecad7f02306d/gbase-database-operations-building-an-on-call-runbook-for-faster-incident-response-2ad1",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5385342",
+    "title": "GBase Database Holiday Readiness: Engineering a Production Freeze and Stability Plan",
+    "url": "https://dev.to/scale_b4260f8ecad7f02306d/gbase-database-holiday-readiness-engineering-a-production-freeze-and-stability-plan-1i45",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -22236,6 +22260,23 @@
     "id": "hn:51073855",
     "title": "Show HN: An open 3D model of London you can walk, drive and fly around",
     "url": "https://open-3d-london.maxharrison.me",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 88,
+    "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "hn:51073836",
+    "title": "Show HN: Quevvy – All-in-one AI app builder, BaaS, Auth, and hosting (free beta)",
+    "url": "https://quevvy.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 88
+  },
+  {
+    "id": "hn:51073777",
+    "title": "Show HN: Bootstrap your development baseline via chezmoi and mise",
+    "url": "https://github.com/kangmingxuan/oh-my-devenv",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
     "momentum": 88
@@ -28999,6 +29040,7 @@
     "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
     "source": "hn_front",
     "firstPeak": "2026-12-27",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-27"
   }
 ]
