@@ -7676,6 +7676,15 @@
     "lastPeak": "2026-12-27"
   },
   {
+    "id": "hn:51075992",
+    "title": "Show HN: Look up automaker warranty extensions buried in NHTSA filings",
+    "url": "https://crewchief.cc/tools/warranty-extensions",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 91,
+    "lastPeak": "2026-12-27"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -18482,13 +18491,28 @@
     "lastPeak": "2026-12-27"
   },
   {
-    "id": "hn:51075992",
-    "title": "Show HN: Look up automaker warranty extensions buried in NHTSA filings",
-    "url": "https://crewchief.cc/tools/warranty-extensions",
-    "source": "hn_show",
+    "id": "devto:5386762",
+    "title": "Editable AI Video Arrives: Chop, KiteStudio and OpenHeyGen Let You Hand-Finish the Agent Cut",
+    "url": "https://dev.to/paullovelace/editable-ai-video-arrives-chop-kitestudio-and-openheygen-let-you-hand-finish-the-agent-cut-2i7o",
+    "source": "devto_launches",
     "firstPeak": "2026-12-27",
-    "momentum": 89,
-    "lastPeak": "2026-12-27"
+    "momentum": 89
+  },
+  {
+    "id": "devto:5386751",
+    "title": "From Filmmaking to AI: Why We Chose a Cloudflare-Native Architecture",
+    "url": "https://dev.to/dhooms_kanna/from-filmmaking-to-ai-why-we-chose-a-cloudflare-native-architecture-5ai6",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5386748",
+    "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+    "url": "https://dev.to/lse-group-corporation/f5-bets-agent-intent-will-become-a-critical-security-control-4ln8",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -22625,7 +22649,8 @@
     "url": "https://github.com/ankurCES/astrid-os",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:51076193",
@@ -22633,7 +22658,8 @@
     "url": "https://madlab1.gumroad.com/l/ubjuik",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:51076163",
@@ -22641,7 +22667,8 @@
     "url": "https://twitter.com/mahimaica/status/2136670868042326197",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:50825398",
