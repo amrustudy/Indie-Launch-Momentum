@@ -7445,6 +7445,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5383692",
+    "title": "7 UI Animation Patterns and When to Use Each One",
+    "url": "https://dev.to/tamim_44/7-ui-animation-patterns-and-when-to-use-each-one-1go",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -14510,6 +14518,15 @@
     "title": "Show HN: OpenSurgery – practice surgery in your browser",
     "url": "https://www.opensurgery.com",
     "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 90,
+    "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "devto:5383689",
+    "title": "How do you decide a project is finished enough to leave alone?",
+    "url": "https://dev.to/userxnom/how-do-you-decide-a-project-is-finished-enough-to-leave-alone-21m",
+    "source": "devto_launches",
     "firstPeak": "2026-12-27",
     "momentum": 90
   },
@@ -21946,6 +21963,14 @@
     "lastPeak": "2026-12-27"
   },
   {
+    "id": "hn:51072023",
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "source": "hn_front",
+    "firstPeak": "2026-12-27",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -27055,6 +27080,24 @@
     "momentum": 86
   },
   {
+    "id": "hn:51072037",
+    "title": "Show HN: Build a open source TUI base typing speed tester",
+    "url": "https://github.com/12errh/key",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 86,
+    "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "hn:51071983",
+    "title": "Show HN: WorknProof – 3,247 startups, 1,156 with no careers page",
+    "url": "https://www.worknproof.online/companies?no_careers=1",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 86,
+    "lastPeak": "2026-12-27"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -28626,21 +28669,5 @@
     "firstPeak": "2026-12-27",
     "momentum": 85,
     "lastPeak": "2026-12-27"
-  },
-  {
-    "id": "hn:51072037",
-    "title": "Show HN: Build a open source TUI base typing speed tester",
-    "url": "https://github.com/12errh/key",
-    "source": "hn_show",
-    "firstPeak": "2026-12-27",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51071983",
-    "title": "Show HN: WorknProof – 3,247 startups, 1,156 with no careers page",
-    "url": "https://www.worknproof.online/companies?no_careers=1",
-    "source": "hn_show",
-    "firstPeak": "2026-12-27",
-    "momentum": 85
   }
 ]
