@@ -7378,6 +7378,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5382654",
+    "title": "Inside the New Lekha Update: Local-First Crypto, Key Versioning, and Network Resilience",
+    "url": "https://dev.to/hynaweb/inside-the-new-lekha-update-local-first-crypto-key-versioning-and-network-resilience-4k48",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -14410,7 +14418,8 @@
     "url": "https://geturtext.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "devto:5382606",
