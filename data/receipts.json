@@ -26665,6 +26665,14 @@
     "lastPeak": "2026-12-27"
   },
   {
+    "id": "hn:51068225",
+    "title": "US bill would require identity checks to download certain AI models",
+    "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+    "source": "hn_front",
+    "firstPeak": "2026-12-27",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
