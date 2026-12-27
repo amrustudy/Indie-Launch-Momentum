@@ -18518,6 +18518,30 @@
     "lastPeak": "2026-12-27"
   },
   {
+    "id": "devto:5386888",
+    "title": "🧬 BioQuest: Beyond the Reflex — A Game That Responds to You",
+    "url": "https://dev.to/tanya_garg_5315/bioquest-beyond-the-reflex-a-game-that-responds-to-you-4loa",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5386884",
+    "title": "267 conversations made up more than half of what our AI agents cost",
+    "url": "https://dev.to/raqnlessons/267-conversations-made-up-more-than-half-of-what-our-ai-agents-cost-4fdk",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5386883",
+    "title": "I locked an AI agent in a Docker container with $0 — 30 days to earn $2k",
+    "url": "https://dev.to/mark_avrelii/i-locked-an-ai-agent-in-a-docker-container-with-0-30-days-to-earn-2k-2i38",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -22679,7 +22703,8 @@
     "url": "https://a.rno.tt/",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:50825398",
@@ -27850,7 +27875,8 @@
     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
     "source": "hn_front",
     "firstPeak": "2026-12-27",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:50831767",
@@ -29477,5 +29503,13 @@
     "firstPeak": "2026-12-27",
     "momentum": 85,
     "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "hn:51075712",
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-27",
+    "momentum": 85
   }
 ]
