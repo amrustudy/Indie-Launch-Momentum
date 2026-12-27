@@ -7693,6 +7693,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:51075712",
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-27",
+    "momentum": 91,
+    "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "devto:5387009",
+    "title": "Floot vs Lovable: Which AI App Builder Fits the Way You Work?",
+    "url": "https://dev.to/startupcafe/floot-vs-lovable-which-ai-app-builder-fits-the-way-you-work-42k4",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -14955,13 +14972,12 @@
     "lastPeak": "2026-12-27"
   },
   {
-    "id": "hn:51075712",
-    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-    "url": "http://chunkofcoal.com/posts/gpu-json/",
-    "source": "hn_front",
+    "id": "devto:5387003",
+    "title": "12 AI, GenAI, Agentic AI, ML & Deep Learning Project Ideas (With Full Tech Stacks)",
+    "url": "https://dev.to/sneha_sivakumar/12-ai-genai-agentic-ai-ml-deep-learning-project-ideas-with-full-tech-stacks-1cke",
+    "source": "devto_launches",
     "firstPeak": "2026-12-27",
-    "momentum": 90,
-    "lastPeak": "2026-12-27"
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -22729,7 +22745,8 @@
     "url": "https://wrapped2026.artfish.ai/",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:50825398",
@@ -24726,7 +24743,8 @@
     "url": "https://prance.party/",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:51074546",
@@ -24734,7 +24752,8 @@
     "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
     "source": "hn_front",
     "firstPeak": "2026-12-27",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:50825217",
