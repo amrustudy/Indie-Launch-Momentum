@@ -14223,7 +14223,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-26",
     "momentum": 90,
-    "lastPeak": "2026-12-26"
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:51066624",
@@ -14267,6 +14267,15 @@
     "url": "https://kerrick.blog/articles/2026/cutter-github-actions-workflows-for-trunk-based-development/",
     "source": "hn_show",
     "firstPeak": "2026-12-26",
+    "momentum": 90,
+    "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "hn:51068497",
+    "title": "Show HN: StartScreen – share your vibe coded games",
+    "url": "https://startscreen.gg/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
     "momentum": 90,
     "lastPeak": "2026-12-27"
   },
@@ -17667,15 +17676,6 @@
     "url": "https://nycoverworld.volkopat.me",
     "source": "hn_show",
     "firstPeak": "2026-12-26",
-    "momentum": 89,
-    "lastPeak": "2026-12-27"
-  },
-  {
-    "id": "hn:51068497",
-    "title": "Show HN: StartScreen – share your vibe coded games",
-    "url": "https://startscreen.gg/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-27",
     "momentum": 89,
     "lastPeak": "2026-12-27"
   },
@@ -26670,7 +26670,8 @@
     "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
     "source": "hn_front",
     "firstPeak": "2026-12-27",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:50831767",
