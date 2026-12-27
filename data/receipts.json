@@ -7852,6 +7852,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5388499",
+    "title": "I turned Gemini Web into a local-first learning workspace with an Obsidian-style knowledge graph (Zero extra API keys)",
+    "url": "https://dev.to/tontonni/i-turned-gemini-web-into-a-local-first-learning-workspace-with-an-obsidian-style-knowledge-graph-17gc",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -15208,6 +15216,14 @@
     "firstPeak": "2026-12-27",
     "momentum": 90,
     "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "hn:51079472",
+    "title": "Show HN: Hello.txt a plain text file for people, agents, and the Future",
+    "url": "https://hellotxt.org/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -28290,6 +28306,32 @@
     "lastPeak": "2026-12-27"
   },
   {
+    "id": "hn:51079270",
+    "title": "Show HN: I made a tool to get better preview cards because I was sick of it",
+    "url": "https://shipcard.blendlines.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 86,
+    "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "hn:51079151",
+    "title": "Show HN: gpucc – A C compiler that runs on the GPU",
+    "url": "https://github.com/kklemon/gpucc",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 86,
+    "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "hn:51079527",
+    "title": "Show HN: VersyxDesk – Remote desktop, built for humans and AI",
+    "url": "https://versyx.digital/versyxdesk/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -29914,21 +29956,5 @@
     "firstPeak": "2026-12-27",
     "momentum": 85,
     "lastPeak": "2026-12-27"
-  },
-  {
-    "id": "hn:51079270",
-    "title": "Show HN: I made a tool to get better preview cards because I was sick of it",
-    "url": "https://shipcard.blendlines.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-27",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51079151",
-    "title": "Show HN: gpucc – A C compiler that runs on the GPU",
-    "url": "https://github.com/kklemon/gpucc",
-    "source": "hn_show",
-    "firstPeak": "2026-12-27",
-    "momentum": 85
   }
 ]
