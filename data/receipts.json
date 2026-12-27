@@ -7552,6 +7552,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5384868",
+    "title": "My Heartbeat Made a Trap Beat (So I Turned My Webcam Into a Music Studio) 🎼",
+    "url": "https://dev.to/sarvesh_3bcf0f427a27e1849/my-heartbeat-made-a-trap-beat-so-i-turned-my-webcam-into-a-music-studio-1oac",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -22213,7 +22221,8 @@
     "url": "https://www.1emit.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:50825398",
