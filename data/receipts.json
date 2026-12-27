@@ -21778,6 +21778,15 @@
     "momentum": 88
   },
   {
+    "id": "hn:51070096",
+    "title": "Show HN: LabStock – a marketplace for used and surplus lab equipment",
+    "url": "https://www.labstock.shop/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 88,
+    "lastPeak": "2026-12-27"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -23736,15 +23745,6 @@
     "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
     "source": "hn_front",
     "firstPeak": "2026-12-26",
-    "momentum": 87,
-    "lastPeak": "2026-12-27"
-  },
-  {
-    "id": "hn:51070096",
-    "title": "Show HN: LabStock – a marketplace for used and surplus lab equipment",
-    "url": "https://www.labstock.shop/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-27",
     "momentum": 87,
     "lastPeak": "2026-12-27"
   },
@@ -26888,6 +26888,23 @@
     "lastPeak": "2026-12-27"
   },
   {
+    "id": "hn:51070907",
+    "title": "Show HN: A black hole you can orbit, ray-traced in the browser",
+    "url": "https://ruhrbin.site/Science/Physics/black-hole/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 86,
+    "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "hn:51071076",
+    "title": "Show HN: Hertz Sync – Offline sample, MIDI and preset manager with VST3 DAW sync",
+    "url": "https://hertzsync.unsetlab.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -28432,15 +28449,6 @@
     "source": "hn_front",
     "firstPeak": "2026-12-27",
     "momentum": 85
-  },
-  {
-    "id": "hn:51070907",
-    "title": "Show HN: A black hole you can orbit, ray-traced in the browser",
-    "url": "https://ruhrbin.site/Science/Physics/black-hole/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-27",
-    "momentum": 85,
-    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:51070856",
