@@ -18496,7 +18496,8 @@
     "url": "https://dev.to/paullovelace/editable-ai-video-arrives-chop-kitestudio-and-openheygen-let-you-hand-finish-the-agent-cut-2i7o",
     "source": "devto_launches",
     "firstPeak": "2026-12-27",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "devto:5386751",
@@ -18504,7 +18505,8 @@
     "url": "https://dev.to/dhooms_kanna/from-filmmaking-to-ai-why-we-chose-a-cloudflare-native-architecture-5ai6",
     "source": "devto_launches",
     "firstPeak": "2026-12-27",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "devto:5386748",
@@ -18512,7 +18514,8 @@
     "url": "https://dev.to/lse-group-corporation/f5-bets-agent-intent-will-become-a-critical-security-control-4ln8",
     "source": "devto_launches",
     "firstPeak": "2026-12-27",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:50825833",
@@ -22669,6 +22672,14 @@
     "firstPeak": "2026-12-27",
     "momentum": 88,
     "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "hn:51076409",
+    "title": "Show HN: Rubiks cube on my portfolio site, synced between everyone with WebRTC",
+    "url": "https://a.rno.tt/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
@@ -27832,6 +27843,14 @@
     "firstPeak": "2026-12-27",
     "momentum": 86,
     "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "hn:51073598",
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "source": "hn_front",
+    "firstPeak": "2026-12-27",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
