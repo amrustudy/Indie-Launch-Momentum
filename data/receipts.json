@@ -7289,6 +7289,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5380553",
+    "title": "Split unpaid amounts into two sides before year-end",
+    "url": "https://dev.to/thienkrik/split-unpaid-amounts-into-two-sides-before-year-end-56p6",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -28122,5 +28130,21 @@
     "firstPeak": "2026-12-26",
     "momentum": 85,
     "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "hn:51068527",
+    "title": "Show HN: Hydra – Pi-Roam transport over iroh",
+    "url": "https://rcarmo.github.io/pi-roam-plugins/plugins/hydra/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51068497",
+    "title": "Show HN: StartScreen – share your vibe coded games",
+    "url": "https://startscreen.gg/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 85
   }
 ]
