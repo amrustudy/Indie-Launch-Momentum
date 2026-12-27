@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:02:17.062Z",
+  "generatedAt": "2026-12-27T19:12:18.396Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 45257,
+      "stars": 45261,
       "forks": 7463,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 3538.3,
+      "starsPerDay": 3536.6,
       "trendScore": 95.4,
       "scoreParts": {
         "velocity": 100,
@@ -55,7 +55,7 @@
       "forks": 2883,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 3322.5,
+      "starsPerDay": 3320.2,
       "trendScore": 94.9,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -73,11 +73,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 25458,
+      "stars": 25459,
       "forks": 730,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 3091.7,
+      "starsPerDay": 3089.2,
       "trendScore": 89.2,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -95,11 +95,11 @@
       "url": "https://github.com/fursonek/smooth",
       "language": "Rust",
       "topics": [],
-      "stars": 8340,
+      "stars": 8354,
       "forks": 870,
       "createdAt": "2026-12-24T22:29:12Z",
       "newAccountFlag": null,
-      "starsPerDay": 2919.9,
+      "starsPerDay": 2917.6,
       "trendScore": 85.3,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -117,11 +117,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 12043,
+      "stars": 12045,
       "forks": 1649,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 1155.3,
+      "starsPerDay": 1154.7,
       "trendScore": 84.1,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -148,11 +148,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 21991,
+      "stars": 21998,
       "forks": 2467,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1204.6,
+      "starsPerDay": 1204.5,
       "trendScore": 82.8,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -179,11 +179,11 @@
         "rust",
         "step"
       ],
-      "stars": 40235,
+      "stars": 40244,
       "forks": 3099,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1607,
+      "starsPerDay": 1606.9,
       "trendScore": 81.7,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -201,11 +201,11 @@
       "url": "https://github.com/yetone/alma",
       "language": "Go",
       "topics": [],
-      "stars": 6773,
+      "stars": 6777,
       "forks": 1052,
       "createdAt": "2026-12-24T12:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 2060.7,
+      "starsPerDay": 2057.5,
       "trendScore": 81.5,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -229,11 +229,11 @@
         "programming-language",
         "refinement-types"
       ],
-      "stars": 15642,
+      "stars": 15670,
       "forks": 636,
       "createdAt": "2026-12-12T01:26:58Z",
       "newAccountFlag": null,
-      "starsPerDay": 994.2,
+      "starsPerDay": 995.6,
       "trendScore": 76.8,
       "scoreParts": {
         "velocity": 79.59183673469387,
@@ -272,11 +272,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 9132,
+      "stars": 9133,
       "forks": 1371,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 710.1,
+      "starsPerDay": 709.8,
       "trendScore": 76.8,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -703,6 +703,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-27T19:02:17.062Z",
+  "githubFetchedAt": "2026-12-27T19:12:18.396Z",
   "huggingfaceFetchedAt": "2026-12-27T18:42:12.059Z"
 }
