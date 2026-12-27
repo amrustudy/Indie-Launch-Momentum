@@ -14762,6 +14762,22 @@
     "momentum": 90
   },
   {
+    "id": "devto:5385638",
+    "title": "Firecrawl Local: Turn Any Website Into Markdown on Your Own Machine",
+    "url": "https://dev.to/thirumalaivasangj3/firecrawl-local-turn-any-website-into-markdown-on-your-own-machine-1n5g",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5385628",
+    "title": "Lemon Squeezy alternatives: which one fits your app, and what moves with you",
+    "url": "https://dev.to/suhailbuilds/lemon-squeezy-alternatives-which-one-fits-your-app-and-what-moves-with-you-5dbo",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -22324,6 +22340,23 @@
     "lastPeak": "2026-12-27"
   },
   {
+    "id": "hn:51074000",
+    "title": "Show HN: Hago – Home Assistant Core Reimplemented in Go",
+    "url": "https://github.com/gonzalop/hago",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 88,
+    "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "hn:51074292",
+    "title": "Show HN: Enterprise-D · An independent 3D walkthrough",
+    "url": "https://christian-stangier.com/tng/walk/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -24304,20 +24337,13 @@
     "lastPeak": "2026-12-27"
   },
   {
-    "id": "hn:51074000",
-    "title": "Show HN: Hago – Home Assistant Core Reimplemented in Go",
-    "url": "https://github.com/gonzalop/hago",
-    "source": "hn_show",
-    "firstPeak": "2026-12-27",
-    "momentum": 87
-  },
-  {
     "id": "hn:51073744",
     "title": "Show HN: IconModel – Programmable vector icons (11.5k concepts, 25 operators)",
     "url": "https://icon.cooking/demo",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:50825217",
@@ -27483,6 +27509,14 @@
     "firstPeak": "2026-12-27",
     "momentum": 86,
     "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "hn:51073713",
+    "title": "Show HN: A fun chess game I made for my kid",
+    "url": "https://chess-in-the-park.crisp-rain-5916.chatgpt.site",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",

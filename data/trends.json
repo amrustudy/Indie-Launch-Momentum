@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:41:33.584Z",
+  "generatedAt": "2026-12-27T14:51:32.980Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 45095,
-      "forks": 7438,
+      "stars": 45102,
+      "forks": 7440,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 3576.2,
+      "starsPerDay": 3574.8,
       "trendScore": 95.7,
       "scoreParts": {
         "velocity": 100,
@@ -51,11 +51,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 33701,
+      "stars": 33705,
       "forks": 2878,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 3377,
+      "starsPerDay": 3375,
       "trendScore": 95.2,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -73,11 +73,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 25406,
+      "stars": 25409,
       "forks": 728,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 3154.7,
+      "starsPerDay": 3152.4,
       "trendScore": 89.5,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -96,10 +96,10 @@
       "language": "C",
       "topics": [],
       "stars": 12008,
-      "forks": 1646,
+      "forks": 1647,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 1172.3,
+      "starsPerDay": 1171.5,
       "trendScore": 85.2,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -126,11 +126,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 21902,
-      "forks": 2457,
+      "stars": 21908,
+      "forks": 2456,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1211.7,
+      "starsPerDay": 1211.6,
       "trendScore": 83.9,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -148,11 +148,11 @@
       "url": "https://github.com/fursonek/smooth",
       "language": "Rust",
       "topics": [],
-      "stars": 7824,
-      "forks": 806,
+      "stars": 7847,
+      "forks": 809,
       "createdAt": "2026-12-24T22:29:12Z",
       "newAccountFlag": null,
-      "starsPerDay": 2924.6,
+      "starsPerDay": 2925.6,
       "trendScore": 83.8,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -179,11 +179,11 @@
         "rust",
         "step"
       ],
-      "stars": 40067,
-      "forks": 3091,
+      "stars": 40077,
+      "forks": 3093,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1612,
+      "starsPerDay": 1611.9,
       "trendScore": 82.6,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -201,17 +201,45 @@
       "url": "https://github.com/yetone/alma",
       "language": "Go",
       "topics": [],
-      "stars": 6606,
-      "forks": 1036,
+      "stars": 6618,
+      "forks": 1038,
       "createdAt": "2026-12-24T12:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 2127,
+      "starsPerDay": 2126.2,
       "trendScore": 81.2,
       "scoreParts": {
         "velocity": 89.79591836734694,
         "stars": 63.26530612244898,
         "forks": 79.59183673469387,
         "recency": 95.91836734693877
+      }
+    },
+    {
+      "id": "gh:anomalyco/blood",
+      "name": "anomalyco/blood",
+      "owner": "anomalyco",
+      "repo": "blood",
+      "description": "A stupidly fast language for building anything.",
+      "url": "https://github.com/anomalyco/blood",
+      "language": "C",
+      "topics": [
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types"
+      ],
+      "stars": 15137,
+      "forks": 623,
+      "createdAt": "2026-12-12T01:26:58Z",
+      "newAccountFlag": null,
+      "starsPerDay": 972.9,
+      "trendScore": 78,
+      "scoreParts": {
+        "velocity": 81.63265306122449,
+        "stars": 87.75510204081633,
+        "forks": 59.183673469387756,
+        "recency": 67.3469387755102
       }
     },
     {
@@ -244,45 +272,17 @@
         "voice-control",
         "windows"
       ],
-      "stars": 9066,
-      "forks": 1363,
+      "stars": 9068,
+      "forks": 1364,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 715,
-      "trendScore": 78.8,
+      "starsPerDay": 714.8,
+      "trendScore": 78,
       "scoreParts": {
-        "velocity": 77.55102040816327,
+        "velocity": 75.51020408163265,
         "stars": 81.63265306122449,
         "forks": 85.71428571428571,
         "recency": 69.38775510204081
-      }
-    },
-    {
-      "id": "gh:anomalyco/blood",
-      "name": "anomalyco/blood",
-      "owner": "anomalyco",
-      "repo": "blood",
-      "description": "A stupidly fast language for building anything.",
-      "url": "https://github.com/anomalyco/blood",
-      "language": "C",
-      "topics": [
-        "blood",
-        "cli",
-        "compiler",
-        "programming-language",
-        "refinement-types"
-      ],
-      "stars": 15116,
-      "forks": 623,
-      "createdAt": "2026-12-12T01:26:58Z",
-      "newAccountFlag": null,
-      "starsPerDay": 972,
-      "trendScore": 78,
-      "scoreParts": {
-        "velocity": 81.63265306122449,
-        "stars": 87.75510204081633,
-        "forks": 59.183673469387756,
-        "recency": 67.3469387755102
       }
     }
   ],
@@ -703,6 +703,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-27T14:41:33.584Z",
+  "githubFetchedAt": "2026-12-27T14:51:32.980Z",
   "huggingfaceFetchedAt": "2026-12-27T14:41:33.584Z"
 }
