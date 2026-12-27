@@ -14364,6 +14364,15 @@
     "lastPeak": "2026-12-27"
   },
   {
+    "id": "hn:51070859",
+    "title": "Show HN: Axiomlet – Deterministic policy checks for Git patches",
+    "url": "https://github.com/dranzer98/axiomlet",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 90,
+    "lastPeak": "2026-12-27"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -23732,6 +23741,15 @@
     "lastPeak": "2026-12-27"
   },
   {
+    "id": "hn:51070499",
+    "title": "Show HN: Thava, a compiler that emits Windows and Linux executables directly",
+    "url": "https://github.com/v2pro1990-proto/Thava-Complier",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 87,
+    "lastPeak": "2026-12-27"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -26858,7 +26876,8 @@
     "url": "https://osaidefense.org/",
     "source": "hn_front",
     "firstPeak": "2026-12-27",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:50831767",
@@ -28381,15 +28400,6 @@
     "momentum": 85
   },
   {
-    "id": "hn:51070499",
-    "title": "Show HN: Thava, a compiler that emits Windows and Linux executables directly",
-    "url": "https://github.com/v2pro1990-proto/Thava-Complier",
-    "source": "hn_show",
-    "firstPeak": "2026-12-27",
-    "momentum": 85,
-    "lastPeak": "2026-12-27"
-  },
-  {
     "id": "hn:51070458",
     "title": "Show HN: HvyMETL – SQL to MongoDB schema design using document design patterns",
     "url": "https://github.com/7erry/hvyMETL",
@@ -28419,15 +28429,6 @@
     "id": "hn:51070907",
     "title": "Show HN: A black hole you can orbit, ray-traced in the browser",
     "url": "https://ruhrbin.site/Science/Physics/black-hole/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-27",
-    "momentum": 85,
-    "lastPeak": "2026-12-27"
-  },
-  {
-    "id": "hn:51070859",
-    "title": "Show HN: Axiomlet – Deterministic policy checks for Git patches",
-    "url": "https://github.com/dranzer98/axiomlet",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
     "momentum": 85,
