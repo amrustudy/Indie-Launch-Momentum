@@ -14902,6 +14902,24 @@
     "momentum": 90
   },
   {
+    "id": "hn:51075217",
+    "title": "Show HN: How are materials made with atomic precision? A 3D MBE explorer",
+    "url": "https://playground.thrice.me/mbe/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 90,
+    "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "hn:51075411",
+    "title": "Show HN: Inkbead an NotchApp which does everything",
+    "url": "https://inkbead.app/download",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 90,
+    "lastPeak": "2026-12-27"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -18413,13 +18431,28 @@
     "lastPeak": "2026-12-27"
   },
   {
-    "id": "hn:51075217",
-    "title": "Show HN: How are materials made with atomic precision? A 3D MBE explorer",
-    "url": "https://playground.thrice.me/mbe/",
-    "source": "hn_show",
+    "id": "devto:5386369",
+    "title": "What do you let your AI agent do without asking?",
+    "url": "https://dev.to/notoriouscanvas/what-do-you-let-your-ai-agent-do-without-asking-1cm0",
+    "source": "devto_launches",
     "firstPeak": "2026-12-27",
-    "momentum": 89,
-    "lastPeak": "2026-12-27"
+    "momentum": 89
+  },
+  {
+    "id": "devto:5386367",
+    "title": "Our MCP tests passed. The real client said no",
+    "url": "https://dev.to/notoriouscanvas/our-mcp-tests-passed-the-real-client-said-no-4jm8",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5386375",
+    "title": "AI crawlers hit 404s about four times as often as Googlebot. Here's a URL hygiene checklist",
+    "url": "https://dev.to/rin_miyazaki/ai-crawlers-hit-404s-about-four-times-as-often-as-googlebot-heres-a-url-hygiene-checklist-ld5",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -24547,14 +24580,6 @@
     "firstPeak": "2026-12-27",
     "momentum": 87,
     "lastPeak": "2026-12-27"
-  },
-  {
-    "id": "hn:51075411",
-    "title": "Show HN: Inkbead an NotchApp which does everything",
-    "url": "https://inkbead.app/download",
-    "source": "hn_show",
-    "firstPeak": "2026-12-27",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
