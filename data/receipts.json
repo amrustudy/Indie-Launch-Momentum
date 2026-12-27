@@ -7391,12 +7391,21 @@
     "url": "https://deeptrainer.com",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "devto:5382787",
     "title": "I Couldn't Tell Which of My LinkedIn Posts Work, So I Built a Free Tool",
     "url": "https://dev.to/debashish_ghosal/i-couldnt-tell-which-of-my-linkedin-posts-work-so-i-built-a-free-tool-4im2",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5382863",
+    "title": "How to automate Desktop tasks with Think-Act and verify the results",
+    "url": "https://dev.to/unqlite_db/how-to-automate-desktop-tasks-with-think-act-and-verify-the-results-2e1e",
     "source": "devto_launches",
     "firstPeak": "2026-12-27",
     "momentum": 91
@@ -14450,6 +14459,15 @@
     "title": "Show HN: Hacker News with the missing slop button",
     "url": "https://sloppy.news",
     "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 90,
+    "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "devto:5209229",
+    "title": "New to AI? Local or Cloud Models, and the Security Side",
+    "url": "https://dev.to/der_dba/new-to-ai-local-or-cloud-models-and-the-security-side-2nal",
+    "source": "devto_launches",
     "firstPeak": "2026-12-27",
     "momentum": 90
   },
