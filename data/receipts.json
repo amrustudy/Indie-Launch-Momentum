@@ -7487,6 +7487,14 @@
     "lastPeak": "2026-12-27"
   },
   {
+    "id": "devto:5384292",
+    "title": "The Failure Mode Nobody Tests For: Agents That Lie About Success",
+    "url": "https://dev.to/charles2ke/the-failure-mode-nobody-tests-for-agents-that-lie-about-success-3o90",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -22032,6 +22040,15 @@
     "lastPeak": "2026-12-27"
   },
   {
+    "id": "hn:51072633",
+    "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+    "url": "https://eprint.iacr.org/2026/3595",
+    "source": "hn_front",
+    "firstPeak": "2026-12-27",
+    "momentum": 88,
+    "lastPeak": "2026-12-27"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -27159,6 +27176,15 @@
     "lastPeak": "2026-12-27"
   },
   {
+    "id": "hn:51072529",
+    "title": "Show HN: A purchase bench for shopping agents",
+    "url": "https://thewavly.com/grade",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 86,
+    "lastPeak": "2026-12-27"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -28745,22 +28771,6 @@
     "title": "Show HN: Current OpenWrt 6.18 on the D-Link G416 A1 4G router",
     "url": "https://github.com/imathanasia/G416-OpenWrt",
     "source": "hn_show",
-    "firstPeak": "2026-12-27",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51072529",
-    "title": "Show HN: A purchase bench for shopping agents",
-    "url": "https://thewavly.com/grade",
-    "source": "hn_show",
-    "firstPeak": "2026-12-27",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51072633",
-    "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-    "url": "https://eprint.iacr.org/2026/3595",
-    "source": "hn_front",
     "firstPeak": "2026-12-27",
     "momentum": 85
   }
