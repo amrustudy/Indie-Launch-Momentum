@@ -7584,6 +7584,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5385719",
+    "title": "Building BookBuddy AI: Bringing Reading, Multilingual AI and Voice Technology Together",
+    "url": "https://dev.to/shruyuna/building-bookbuddy-ai-bringing-reading-multilingual-ai-and-voice-technology-together-26id",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -18262,6 +18270,32 @@
     "momentum": 89
   },
   {
+    "id": "hn:51074000",
+    "title": "Show HN: Hago – Home Assistant Core Reimplemented in Go",
+    "url": "https://github.com/gonzalop/hago",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 89,
+    "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "hn:51074292",
+    "title": "Show HN: Enterprise-D · An independent 3D walkthrough",
+    "url": "https://christian-stangier.com/tng/walk/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 89,
+    "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "hn:51074287",
+    "title": "Show HN: A FOSS professional video editor on Linux, Windows and macOS",
+    "url": "https://github.com/OakVideoEditorCommunity/oak-editor",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -22338,23 +22372,6 @@
     "firstPeak": "2026-12-27",
     "momentum": 88,
     "lastPeak": "2026-12-27"
-  },
-  {
-    "id": "hn:51074000",
-    "title": "Show HN: Hago – Home Assistant Core Reimplemented in Go",
-    "url": "https://github.com/gonzalop/hago",
-    "source": "hn_show",
-    "firstPeak": "2026-12-27",
-    "momentum": 88,
-    "lastPeak": "2026-12-27"
-  },
-  {
-    "id": "hn:51074292",
-    "title": "Show HN: Enterprise-D · An independent 3D walkthrough",
-    "url": "https://christian-stangier.com/tng/walk/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-27",
-    "momentum": 88
   },
   {
     "id": "hn:50825398",
@@ -27516,7 +27533,8 @@
     "url": "https://chess-in-the-park.crisp-rain-5916.chatgpt.site",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:50831767",
