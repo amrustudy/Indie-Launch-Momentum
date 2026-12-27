@@ -7819,6 +7819,15 @@
     "lastPeak": "2026-12-27"
   },
   {
+    "id": "hn:51078585",
+    "title": "Show HN: AgentRules and MCP Guard – Catch hidden Unicode and unpinned npx",
+    "url": "https://github.com/yannabadie/agentrules-mcp-guard",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 91,
+    "lastPeak": "2026-12-27"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -15157,14 +15166,6 @@
     "firstPeak": "2026-12-27",
     "momentum": 90,
     "lastPeak": "2026-12-27"
-  },
-  {
-    "id": "hn:51078585",
-    "title": "Show HN: AgentRules and MCP Guard – Catch hidden Unicode and unpinned npx",
-    "url": "https://github.com/yannabadie/agentrules-mcp-guard",
-    "source": "hn_show",
-    "firstPeak": "2026-12-27",
-    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -28208,7 +28209,8 @@
     "url": "https://majelpen.github.io/coil/books/",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:50831767",
