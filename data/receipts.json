@@ -7651,6 +7651,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5386255",
+    "title": "08 . Ninja's Training",
+    "url": "https://dev.to/ishika_dumeer/08-ninjas-training-7h0",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -18402,7 +18410,8 @@
     "url": "https://playground.thrice.me/mbe/",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:50825833",
@@ -22521,6 +22530,22 @@
     "title": "The morning brief: one page that replaces 40 notifications",
     "url": "https://dev.to/wyaaops/the-morning-brief-one-page-that-replaces-40-notifications-2pg6",
     "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 88
+  },
+  {
+    "id": "hn:51074976",
+    "title": "Show HN: Change tempo and pitch independently and export a WAV in the browser",
+    "url": "https://app.soniqo.audio/?operation=analyze_harmony&lang=en",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 88
+  },
+  {
+    "id": "hn:51074862",
+    "title": "Show HN: Jatayu – a private, self-hosted suite of apps with an assistant",
+    "url": "https://getjatayu.app/",
+    "source": "hn_show",
     "firstPeak": "2026-12-27",
     "momentum": 88
   },
