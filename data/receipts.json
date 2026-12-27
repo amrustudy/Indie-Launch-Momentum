@@ -14632,6 +14632,22 @@
     "momentum": 90
   },
   {
+    "id": "devto:5378096",
+    "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
+    "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5377151",
+    "title": "Portfolio Museum Night 🌙🏛️",
+    "url": "https://dev.to/necoz/portfolio-museum-night-4jhp",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -18074,6 +18090,14 @@
     "firstPeak": "2026-12-27",
     "momentum": 89,
     "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "devto:5384525",
+    "title": "FIFO vs FEFO: What I Learned Building an Offline-First Inventory Tool",
+    "url": "https://dev.to/avinashshukla/fifo-vs-fefo-what-i-learned-building-an-offline-first-inventory-tool-39jm",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -22096,7 +22120,8 @@
     "url": "https://posyfeed.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:50825398",
@@ -28839,7 +28864,8 @@
     "url": "https://macbeth.10kilobyte.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:51072928",
@@ -28847,7 +28873,8 @@
     "url": "https://michidk.github.io/undroid/",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:51072926",
@@ -28855,6 +28882,7 @@
     "url": "https://stringzhao.life/lullkin",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-27"
   }
 ]
