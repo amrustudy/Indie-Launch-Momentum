@@ -7536,6 +7536,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5384875",
+    "title": "5 Open-Source Alternatives to OpenAI Skydive, and What Each One Is Good At",
+    "url": "https://dev.to/amananandrai/5-open-source-alternatives-to-openai-skydive-and-what-each-one-is-good-at-1gnh",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-27",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -22177,6 +22185,15 @@
     "id": "hn:51073338",
     "title": "Show HN: Tapeclub – Match with a stranger, swap one song, rate each other",
     "url": "https://tapeclub.vercel.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 88,
+    "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "hn:51073256",
+    "title": "Show HN: Mimamsa – 8.8B-token Indic SFT and first open RL dataset (Apache 2.0)",
+    "url": "https://huggingface.co/collections/compactintelligence-ai/mimamsa-multilingual-indic-instruction-and-reasoning-data",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
     "momentum": 88
