@@ -14170,7 +14170,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-26",
     "momentum": 90,
-    "lastPeak": "2026-12-26"
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:51062875",
@@ -17656,6 +17656,15 @@
     "id": "hn:51067716",
     "title": "Show HN: Hill Raisers, an open-world dirt bike game set in San Francisco",
     "url": "https://hillraisers.milespember.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-26",
+    "momentum": 89,
+    "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "hn:51065080",
+    "title": "Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser",
+    "url": "https://nycoverworld.volkopat.me",
     "source": "hn_show",
     "firstPeak": "2026-12-26",
     "momentum": 89,
@@ -21553,15 +21562,6 @@
     "firstPeak": "2026-12-26",
     "momentum": 88,
     "lastPeak": "2026-12-26"
-  },
-  {
-    "id": "hn:51065080",
-    "title": "Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser",
-    "url": "https://nycoverworld.volkopat.me",
-    "source": "hn_show",
-    "firstPeak": "2026-12-26",
-    "momentum": 88,
-    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:51066835",
@@ -28137,7 +28137,8 @@
     "url": "https://rcarmo.github.io/pi-roam-plugins/plugins/hydra/",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:51068497",
@@ -28145,6 +28146,7 @@
     "url": "https://startscreen.gg/",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-27"
   }
 ]
