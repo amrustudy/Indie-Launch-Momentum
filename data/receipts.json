@@ -7428,6 +7428,15 @@
     "lastPeak": "2026-12-27"
   },
   {
+    "id": "hn:51071355",
+    "title": "Show HN: Hacker News with the missing slop button",
+    "url": "https://sloppy.news",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 91,
+    "lastPeak": "2026-12-27"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -14472,15 +14481,6 @@
     "momentum": 90
   },
   {
-    "id": "hn:51071355",
-    "title": "Show HN: Hacker News with the missing slop button",
-    "url": "https://sloppy.news",
-    "source": "hn_show",
-    "firstPeak": "2026-12-27",
-    "momentum": 90,
-    "lastPeak": "2026-12-27"
-  },
-  {
     "id": "devto:5209229",
     "title": "New to AI? Local or Cloud Models, and the Security Side",
     "url": "https://dev.to/der_dba/new-to-ai-local-or-cloud-models-and-the-security-side-2nal",
@@ -17931,6 +17931,15 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-27",
     "momentum": 89
+  },
+  {
+    "id": "hn:51071146",
+    "title": "Dav1d 1.6.0 Concorde",
+    "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-27",
+    "momentum": 89,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:50825833",
@@ -23901,15 +23910,6 @@
     "lastPeak": "2026-12-27"
   },
   {
-    "id": "hn:51071146",
-    "title": "Dav1d 1.6.0 Concorde",
-    "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-27",
-    "momentum": 87,
-    "lastPeak": "2026-12-27"
-  },
-  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -28592,5 +28592,13 @@
     "firstPeak": "2026-12-27",
     "momentum": 85,
     "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "hn:51071862",
+    "title": "Show HN: Dooc – Orchestrate any file as a lemma of software for any intelligence",
+    "url": "https://dooc.dev/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 85
   }
 ]
