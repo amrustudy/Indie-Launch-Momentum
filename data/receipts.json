@@ -7483,7 +7483,8 @@
     "url": "https://dev.to/shruyuna/introducing-bookbuddy-ai-a-multilingual-reading-companion-3bpm",
     "source": "devto_launches",
     "firstPeak": "2026-12-27",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-27"
   },
   {
     "id": "hn:50825231",
@@ -24000,6 +24001,14 @@
     "firstPeak": "2026-12-27",
     "momentum": 87,
     "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "hn:51072336",
+    "title": "Asahi Linux Progress Linux 7.4",
+    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-27",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
