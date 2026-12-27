@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T10:20:54.847Z",
+  "generatedAt": "2026-12-27T10:30:55.273Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 44915,
-      "forks": 7411,
+      "stars": 44917,
+      "forks": 7414,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 3613.8,
+      "starsPerDay": 3612,
       "trendScore": 95.7,
       "scoreParts": {
         "velocity": 100,
@@ -51,11 +51,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 33646,
-      "forks": 2865,
+      "stars": 33651,
+      "forks": 2866,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 3433.7,
+      "starsPerDay": 3431.8,
       "trendScore": 95.2,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -73,11 +73,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 25348,
+      "stars": 25349,
       "forks": 726,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 3219.9,
+      "starsPerDay": 3217.2,
       "trendScore": 89.5,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -95,11 +95,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 11976,
-      "forks": 1637,
+      "stars": 11978,
+      "forks": 1638,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 1190.2,
+      "starsPerDay": 1189.6,
       "trendScore": 85.2,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -126,11 +126,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 21812,
+      "stars": 21816,
       "forks": 2448,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1218.9,
+      "starsPerDay": 1218.7,
       "trendScore": 83.9,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -148,11 +148,11 @@
       "url": "https://github.com/fursonek/smooth",
       "language": "Rust",
       "topics": [],
-      "stars": 7211,
-      "forks": 732,
+      "stars": 7231,
+      "forks": 737,
       "createdAt": "2026-12-24T22:29:12Z",
       "newAccountFlag": null,
-      "starsPerDay": 2891.1,
+      "starsPerDay": 2891,
       "trendScore": 83.5,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -179,8 +179,8 @@
         "rust",
         "step"
       ],
-      "stars": 39888,
-      "forks": 3078,
+      "stars": 39897,
+      "forks": 3079,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
       "starsPerDay": 1616.5,
@@ -201,15 +201,15 @@
       "url": "https://github.com/yetone/alma",
       "language": "Go",
       "topics": [],
-      "stars": 6414,
-      "forks": 1023,
+      "stars": 6421,
+      "forks": 1024,
       "createdAt": "2026-12-24T12:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 2193,
-      "trendScore": 80.6,
+      "starsPerDay": 2190.2,
+      "trendScore": 81.2,
       "scoreParts": {
         "velocity": 89.79591836734694,
-        "stars": 61.224489795918366,
+        "stars": 63.26530612244898,
         "forks": 79.59183673469387,
         "recency": 95.91836734693877
       }
@@ -244,11 +244,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 9005,
+      "stars": 9007,
       "forks": 1353,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 720.5,
+      "starsPerDay": 720.2,
       "trendScore": 78.8,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -272,11 +272,11 @@
         "programming-language",
         "refinement-types"
       ],
-      "stars": 14584,
-      "forks": 583,
+      "stars": 14605,
+      "forks": 584,
       "createdAt": "2026-12-12T01:26:58Z",
       "newAccountFlag": null,
-      "starsPerDay": 948.8,
+      "starsPerDay": 949.7,
       "trendScore": 77.7,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -703,6 +703,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-27T10:20:54.847Z",
+  "githubFetchedAt": "2026-12-27T10:30:55.273Z",
   "huggingfaceFetchedAt": "2026-12-27T09:40:46.690Z"
 }
