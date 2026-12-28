@@ -31037,5 +31037,13 @@
     "firstPeak": "2026-12-28",
     "momentum": 85,
     "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "hn:51087429",
+    "title": "OpenSSH 10.7 Released",
+    "url": "https://www.openssh.org/releasenotes.html",
+    "source": "hn_front",
+    "firstPeak": "2026-12-28",
+    "momentum": 85
   }
 ]
