@@ -8129,6 +8129,15 @@
     "lastPeak": "2026-12-28"
   },
   {
+    "id": "hn:51085525",
+    "title": "Show HN: UPL+ v3.4 – C99/WASM polyglot layer with 51–77 KB zero-SDK GPU demos",
+    "url": "https://github.com/cyberenigma-lgtm/UNIVERSAL-POLYGLOT-LAYER-UPL",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 91,
+    "lastPeak": "2026-12-28"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -15734,15 +15743,6 @@
     "lastPeak": "2026-12-28"
   },
   {
-    "id": "hn:51085525",
-    "title": "Show HN: UPL+ v3.4 – C99/WASM polyglot layer with 51–77 KB zero-SDK GPU demos",
-    "url": "https://github.com/cyberenigma-lgtm/UNIVERSAL-POLYGLOT-LAYER-UPL",
-    "source": "hn_show",
-    "firstPeak": "2026-12-28",
-    "momentum": 90,
-    "lastPeak": "2026-12-28"
-  },
-  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -19403,7 +19403,8 @@
     "url": "https://www.onestoplinkedin.com/free/youtube-transcript-extractor",
     "source": "hn_show",
     "firstPeak": "2026-12-28",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "hn:50825833",
@@ -23716,6 +23717,14 @@
     "lastPeak": "2026-12-28"
   },
   {
+    "id": "hn:51085858",
+    "title": "Show HN: Compare countries' latitudes, longitudes, and sizes on many projections",
+    "url": "https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -25810,6 +25819,14 @@
     "firstPeak": "2026-12-28",
     "momentum": 87,
     "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "hn:51085372",
+    "title": "I Give Up on Games",
+    "url": "https://ivysly.com/blog/i-give-up-on-games",
+    "source": "hn_front",
+    "firstPeak": "2026-12-28",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
