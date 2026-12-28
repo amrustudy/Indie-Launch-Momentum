@@ -7929,6 +7929,23 @@
     "lastPeak": "2026-12-28"
   },
   {
+    "id": "hn:51080730",
+    "title": "Show HN: Obscreen, self-hosted digital signage in a single rust binary",
+    "url": "https://github.com/obscreen/obscreen",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 91,
+    "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "devto:5389773",
+    "title": "CRM Workflow Automation: Automate Repetitive Sales Tasks with Triggers and Conditions",
+    "url": "https://dev.to/mubashira_mubi/crm-workflow-automation-automate-repetitive-sales-tasks-with-triggers-and-conditions-8oe",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -23165,13 +23182,12 @@
     "lastPeak": "2026-12-28"
   },
   {
-    "id": "hn:51080730",
-    "title": "Show HN: Obscreen, self-hosted digital signage in a single rust binary",
-    "url": "https://github.com/obscreen/obscreen",
+    "id": "hn:51081184",
+    "title": "Show HN: Broland – Planetary simulation engine in the browser",
+    "url": "https://github.com/adamveld12/broland",
     "source": "hn_show",
     "firstPeak": "2026-12-28",
-    "momentum": 88,
-    "lastPeak": "2026-12-28"
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
@@ -25233,6 +25249,14 @@
     "firstPeak": "2026-12-28",
     "momentum": 87,
     "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "hn:51080837",
+    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "source": "hn_front",
+    "firstPeak": "2026-12-28",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
