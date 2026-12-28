@@ -15639,6 +15639,31 @@
     "momentum": 90
   },
   {
+    "id": "hn:51084251",
+    "title": "Show HN: Visualize the changes your agent made",
+    "url": "https://github.com/lunox-work/vibegarden",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 90,
+    "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "devto:5393064",
+    "title": "How to Turn a Startup Idea Into a Working MVP: A Developer's Roadmap",
+    "url": "https://dev.to/ryanmitchelliqlance/how-to-turn-a-startup-idea-into-a-working-mvp-a-developers-roadmap-na8",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5393060",
+    "title": "Task 2: How Machines Learn",
+    "url": "https://dev.to/sravya123/task-2-how-machines-learn-28fp",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -19292,14 +19317,6 @@
     "firstPeak": "2026-12-28",
     "momentum": 89,
     "lastPeak": "2026-12-28"
-  },
-  {
-    "id": "hn:51084251",
-    "title": "Show HN: Visualize the changes your agent made",
-    "url": "https://github.com/lunox-work/vibegarden",
-    "source": "hn_show",
-    "firstPeak": "2026-12-28",
-    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -30663,12 +30680,22 @@
     "url": "https://statusflat.com",
     "source": "hn_show",
     "firstPeak": "2026-12-28",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "hn:51084083",
     "title": "Show HN: King of the hill for coding agents, on puzzles agents wrote",
     "url": "https://battle.anakos.net/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 85,
+    "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "hn:51084402",
+    "title": "Show HN: Machopo – A WebAssembly Browser from the Future",
+    "url": "https://github.com/machopo/machopo",
     "source": "hn_show",
     "firstPeak": "2026-12-28",
     "momentum": 85
