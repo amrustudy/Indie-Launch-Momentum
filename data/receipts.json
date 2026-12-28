@@ -15906,6 +15906,15 @@
     "lastPeak": "2026-12-28"
   },
   {
+    "id": "hn:51089691",
+    "title": "Show HN: MemoWagon – Share local project history across Claude Code and Codex",
+    "url": "https://github.com/bruce601080102/MemoWagon",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 90,
+    "lastPeak": "2026-12-28"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -26152,6 +26161,41 @@
     "lastPeak": "2026-12-28"
   },
   {
+    "id": "hn:51089416",
+    "title": "Show HN: Matters More – rank a list by answering \"which matters more?\"",
+    "url": "https://mattersmore.hostedinthebarn.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 87,
+    "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "hn:51089376",
+    "title": "Show HN: Google Docs for chord charts, over Bluetooth",
+    "url": "https://chordcast.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 87,
+    "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "hn:51089478",
+    "title": "Show HN: A Playable \"The Swimmer\" Parody",
+    "url": "https://talker.work",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 87,
+    "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "hn:51089914",
+    "title": "Show HN: SparrowGate – LLM proxy that caches repeats and routes easy prompts",
+    "url": "https://sparrowgate.xyz/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -29475,41 +29519,6 @@
     "firstPeak": "2026-12-28",
     "momentum": 86,
     "lastPeak": "2026-12-28"
-  },
-  {
-    "id": "hn:51089691",
-    "title": "Show HN: MemoWagon – Share local project history across Claude Code and Codex",
-    "url": "https://github.com/bruce601080102/MemoWagon",
-    "source": "hn_show",
-    "firstPeak": "2026-12-28",
-    "momentum": 86,
-    "lastPeak": "2026-12-28"
-  },
-  {
-    "id": "hn:51089416",
-    "title": "Show HN: Matters More – rank a list by answering \"which matters more?\"",
-    "url": "https://mattersmore.hostedinthebarn.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-28",
-    "momentum": 86,
-    "lastPeak": "2026-12-28"
-  },
-  {
-    "id": "hn:51089376",
-    "title": "Show HN: Google Docs for chord charts, over Bluetooth",
-    "url": "https://chordcast.app/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-28",
-    "momentum": 86,
-    "lastPeak": "2026-12-28"
-  },
-  {
-    "id": "hn:51089478",
-    "title": "Show HN: A Playable \"The Swimmer\" Parody",
-    "url": "https://talker.work",
-    "source": "hn_show",
-    "firstPeak": "2026-12-28",
-    "momentum": 86
   },
   {
     "id": "hn:50831767",
