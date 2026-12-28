@@ -15280,6 +15280,31 @@
     "lastPeak": "2026-12-28"
   },
   {
+    "id": "hn:51080048",
+    "title": "M4 Max on Linux: up to 2.8× the battery life",
+    "url": "https://axxzywastaken.github.io/aurora-feed/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-28",
+    "momentum": 90,
+    "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "devto:5389235",
+    "title": "Google DeepMind Adds Dedicated Cryptanalysis Guardrails to Gemini",
+    "url": "https://dev.to/976905690/google-deepmind-adds-dedicated-cryptanalysis-guardrails-to-gemini-3jke",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5389228",
+    "title": "Musk Claims xAI's 1.8T Looped Grok Candidate Tops Public Models in Chip Design",
+    "url": "https://dev.to/976905690/musk-claims-xais-18t-looped-grok-candidate-tops-public-models-in-chip-design-34dl",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -23090,14 +23115,6 @@
     "lastPeak": "2026-12-28"
   },
   {
-    "id": "hn:51080048",
-    "title": "M4 Max on Linux: up to 2.8× the battery life",
-    "url": "https://axxzywastaken.github.io/aurora-feed/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-28",
-    "momentum": 88
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -25144,6 +25161,15 @@
     "id": "hn:51080338",
     "title": "Show HN: Dory 2-4B 10k tok/s on RTX 5090",
     "url": "https://ologan.com/blog/dory2-4b-blackwell-sleek/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 87,
+    "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "hn:51080451",
+    "title": "Show HN: TranscribePod – Editable podcast transcripts from links or MP3s",
+    "url": "https://transcribepod.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-28",
     "momentum": 87
