@@ -26143,6 +26143,15 @@
     "lastPeak": "2026-12-28"
   },
   {
+    "id": "gh:canaone-ca/canada-one",
+    "title": "canaone-ca/canada-one — Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+    "url": "https://github.com/canaone-ca/canada-one",
+    "source": "github_new",
+    "firstPeak": "2026-12-28",
+    "momentum": 87,
+    "lastPeak": "2026-12-28"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -29459,15 +29468,6 @@
     "lastPeak": "2026-12-28"
   },
   {
-    "id": "gh:canaone-ca/canada-one",
-    "title": "canaone-ca/canada-one — Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
-    "url": "https://github.com/canaone-ca/canada-one",
-    "source": "github_new",
-    "firstPeak": "2026-12-28",
-    "momentum": 86,
-    "lastPeak": "2026-12-28"
-  },
-  {
     "id": "ph:1386770",
     "title": "ZigZag — Modern tools for machine embroidery",
     "url": "https://www.producthunt.com/r/XEV7VMXSHEOQ6F?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
@@ -29482,7 +29482,8 @@
     "url": "https://github.com/bruce601080102/MemoWagon",
     "source": "hn_show",
     "firstPeak": "2026-12-28",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "hn:51089416",
@@ -29490,12 +29491,22 @@
     "url": "https://mattersmore.hostedinthebarn.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-28",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "hn:51089376",
     "title": "Show HN: Google Docs for chord charts, over Bluetooth",
     "url": "https://chordcast.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 86,
+    "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "hn:51089478",
+    "title": "Show HN: A Playable \"The Swimmer\" Parody",
+    "url": "https://talker.work",
     "source": "hn_show",
     "firstPeak": "2026-12-28",
     "momentum": 86
