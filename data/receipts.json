@@ -15897,6 +15897,15 @@
     "lastPeak": "2026-12-28"
   },
   {
+    "id": "hn:51088681",
+    "title": "Show HN: Dines - A formally verified recursive DNS resolver",
+    "url": "https://github.com/MathieuBordere/dines",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 90,
+    "lastPeak": "2026-12-28"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -19599,6 +19608,15 @@
     "title": "AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
     "url": "https://www.producthunt.com/r/5GQDS7FAUM3QKJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
+    "firstPeak": "2026-12-28",
+    "momentum": 89,
+    "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "hn:51086611",
+    "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "source": "hn_front",
     "firstPeak": "2026-12-28",
     "momentum": 89,
     "lastPeak": "2026-12-28"
@@ -26125,24 +26143,6 @@
     "lastPeak": "2026-12-28"
   },
   {
-    "id": "hn:51086611",
-    "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
-    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-    "source": "hn_front",
-    "firstPeak": "2026-12-28",
-    "momentum": 87,
-    "lastPeak": "2026-12-28"
-  },
-  {
-    "id": "hn:51088681",
-    "title": "Show HN: Dines - A formally verified recursive DNS resolver",
-    "url": "https://github.com/MathieuBordere/dines",
-    "source": "hn_show",
-    "firstPeak": "2026-12-28",
-    "momentum": 87,
-    "lastPeak": "2026-12-28"
-  },
-  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -29475,6 +29475,30 @@
     "firstPeak": "2026-12-28",
     "momentum": 86,
     "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "hn:51089691",
+    "title": "Show HN: MemoWagon – Share local project history across Claude Code and Codex",
+    "url": "https://github.com/bruce601080102/MemoWagon",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51089416",
+    "title": "Show HN: Matters More – rank a list by answering \"which matters more?\"",
+    "url": "https://mattersmore.hostedinthebarn.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51089376",
+    "title": "Show HN: Google Docs for chord charts, over Bluetooth",
+    "url": "https://chordcast.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
