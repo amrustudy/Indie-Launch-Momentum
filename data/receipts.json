@@ -8138,6 +8138,14 @@
     "lastPeak": "2026-12-28"
   },
   {
+    "id": "devto:5394390",
+    "title": "Best Private Community Platforms 2027",
+    "url": "https://dev.to/divdivya/best-private-community-platforms-2027-2cc",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -15741,6 +15749,14 @@
     "firstPeak": "2026-12-28",
     "momentum": 90,
     "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "devto:5394372",
+    "title": "SQL JOINs Explained Visually: INNER, LEFT, RIGHT, FULL & CROSS",
+    "url": "https://dev.to/visualeaf/sql-joins-explained-visually-inner-left-right-full-cross-22cj",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -23722,6 +23738,31 @@
     "url": "https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1",
     "source": "hn_show",
     "firstPeak": "2026-12-28",
+    "momentum": 88,
+    "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "hn:51085231",
+    "title": "Show HN: DiodeBug – Open-source AI reviewer for PCB schematics",
+    "url": "https://github.com/giulioea/DiodeBug-core",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5380879",
+    "title": "Stop Blindly Importing AWS Resources: A Safer Approach with Terraform Query and Terragrunt",
+    "url": "https://dev.to/jeancy/stop-blindly-importing-aws-resources-a-safer-approach-with-terraform-query-and-terragrunt-1dja",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5394300",
+    "title": "How to Connect Flutter on a Real Phone to localhost (FastAPI / Ollama) Over Encrypted Wi-Fi",
+    "url": "https://dev.to/varshan/how-to-connect-flutter-on-a-real-phone-to-localhost-fastapi-ollama-over-encrypted-wi-fi-1n36",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
     "momentum": 88
   },
   {
@@ -25826,7 +25867,8 @@
     "url": "https://ivysly.com/blog/i-give-up-on-games",
     "source": "hn_front",
     "firstPeak": "2026-12-28",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "hn:50825217",
