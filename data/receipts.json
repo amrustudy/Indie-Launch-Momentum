@@ -8095,6 +8095,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5392643",
+    "title": "How to Prioritize Leads Automatically Using Lead Scoring in Horilla CRM",
+    "url": "https://dev.to/mubashira_mubi/how-to-prioritize-leads-automatically-using-lead-scoring-in-horilla-crm-4ma1",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -19252,6 +19260,15 @@
     "lastPeak": "2026-12-28"
   },
   {
+    "id": "hn:51083774",
+    "title": "Show HN: Clangwerk – Ultrafast compiling patch for Clang",
+    "url": "https://github.com/bonninr/clangwerk",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 89,
+    "lastPeak": "2026-12-28"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -28961,7 +28978,8 @@
     "url": "https://github.com/canaone-ca/canada-one",
     "source": "github_new",
     "firstPeak": "2026-12-28",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "hn:50831767",
@@ -30598,19 +30616,12 @@
     "momentum": 85
   },
   {
-    "id": "hn:51083774",
-    "title": "Show HN: Clangwerk – Ultrafast compiling patch for Clang",
-    "url": "https://github.com/bonninr/clangwerk",
-    "source": "hn_show",
-    "firstPeak": "2026-12-28",
-    "momentum": 85
-  },
-  {
     "id": "hn:51083748",
     "title": "Show HN: Zero-import Idris 2 Wasm64 formal proofs running in browser (2.8us)",
     "url": "https://verify.neuramance.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-28",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-28"
   }
 ]
