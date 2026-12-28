@@ -8230,6 +8230,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5397219",
+    "title": "Resizing Discord & Slack Emojis to Twitch Emotes (112/56/28px) Without Blurry Text — Python Script + Free 3D Sampler",
+    "url": "https://dev.to/gjsdly1star/resizing-discord-slack-emojis-to-twitch-emotes-1125628px-without-blurry-text-python-script-noa",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -24080,6 +24088,14 @@
     "firstPeak": "2026-12-28",
     "momentum": 88,
     "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "hn:51090336",
+    "title": "Claymation with Three.js",
+    "url": "https://github.com/fournarin/claymation",
+    "source": "hn_front",
+    "firstPeak": "2026-12-28",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
