@@ -8317,6 +8317,15 @@
     "lastPeak": "2026-12-28"
   },
   {
+    "id": "hn:51093501",
+    "title": "Linux man-pages are no longer maintained due to lack of funding",
+    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-28",
+    "momentum": 91,
+    "lastPeak": "2026-12-28"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -16089,15 +16098,6 @@
     "lastPeak": "2026-12-28"
   },
   {
-    "id": "hn:51093501",
-    "title": "Linux man-pages are no longer maintained due to lack of funding",
-    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-28",
-    "momentum": 90,
-    "lastPeak": "2026-12-28"
-  },
-  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -19866,6 +19866,30 @@
     "id": "devto:5394188",
     "title": "Let people listen to your blog: 3 free GitHub repos that turn text into audio",
     "url": "https://dev.to/ianwieds/let-people-listen-to-your-blog-3-free-github-repos-that-turn-text-into-audio-dgb",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5281172",
+    "title": "Azure Workload Identity: Ending Service Principal Secrets in Your AKS Pods",
+    "url": "https://dev.to/florient/azure-workload-identity-ending-service-principal-secrets-in-your-aks-pods-3pk7",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5270472",
+    "title": "Kubernetes FinOps: Hunting Over-Provisioned Workloads with VPA in Recommendation Mode",
+    "url": "https://dev.to/florient/kubernetes-finops-hunting-over-provisioned-workloads-with-vpa-in-recommendation-mode-2bbg",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5260899",
+    "title": "Kubernetes Secrets: Moving from base64 to External Secrets Operator and Vault, Smoothly",
+    "url": "https://dev.to/florient/kubernetes-secrets-moving-from-base64-to-external-secrets-operator-and-vault-smoothly-1cng",
     "source": "devto_launches",
     "firstPeak": "2026-12-28",
     "momentum": 89
@@ -24341,6 +24365,23 @@
     "lastPeak": "2026-12-28"
   },
   {
+    "id": "hn:51093837",
+    "title": "Time to DeClaude",
+    "url": "https://de-claude.net/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-28",
+    "momentum": 88,
+    "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "hn:51094059",
+    "title": "Show HN: Conway's Game of Life as a small village",
+    "url": "https://maratmingazov.github.io/conway-village/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -26480,14 +26521,6 @@
     "firstPeak": "2026-12-28",
     "momentum": 87,
     "lastPeak": "2026-12-28"
-  },
-  {
-    "id": "hn:51093837",
-    "title": "Time to DeClaude",
-    "url": "https://de-claude.net/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-28",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -31554,5 +31587,13 @@
     "firstPeak": "2026-12-28",
     "momentum": 85,
     "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "hn:51093851",
+    "title": "Check if Claude's trojan ran on your device",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "source": "hn_front",
+    "firstPeak": "2026-12-28",
+    "momentum": 85
   }
 ]
