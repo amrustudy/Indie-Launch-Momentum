@@ -23261,6 +23261,38 @@
     "lastPeak": "2026-12-28"
   },
   {
+    "id": "devto:5390474",
+    "title": "Why Your USDT TRC20 Can Be Flagged by AML Even If You Did Nothing Wrong",
+    "url": "https://dev.to/coinmarket_pro/why-your-usdt-trc20-can-be-flagged-by-aml-even-if-you-did-nothing-wrong-13pm",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5390465",
+    "title": "Before You Accept USDT: The Missing Security Check in Every Crypto Payment Workflow",
+    "url": "https://dev.to/tronscan_pro/before-you-accept-usdt-the-missing-security-check-in-every-crypto-payment-workflow-5gp",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5390455",
+    "title": "You Received USDT. But Do You Know Its History? A Practical Guide to TRON AML Screening",
+    "url": "https://dev.to/telegraph_news/you-received-usdt-but-do-you-know-its-history-a-practical-guide-to-tron-aml-screening-3oa",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5390441",
+    "title": "How to Check USDT TRC-20 for AML Risk Before Receiving Crypto",
+    "url": "https://dev.to/coindesk_news1/how-to-check-usdt-trc-20-for-aml-risk-before-receiving-crypto-2gf1",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -25320,6 +25352,14 @@
     "firstPeak": "2026-12-28",
     "momentum": 87,
     "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "devto:5337277",
+    "title": "How to Self-Host an Open Source CRM with Docker",
+    "url": "https://dev.to/sreethulkrishna/how-to-self-host-an-open-source-crm-with-docker-obm",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
