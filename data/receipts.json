@@ -8179,6 +8179,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5394799",
+    "title": "From 6K+ to 50K+ npm downloads in just five months!",
+    "url": "https://dev.to/sai_krishna_m/from-6k-to-50k-npm-downloads-in-just-five-months-27i1",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -15814,7 +15822,8 @@
     "url": "https://charterhq.io/",
     "source": "hn_show",
     "firstPeak": "2026-12-28",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "hn:50822944",
