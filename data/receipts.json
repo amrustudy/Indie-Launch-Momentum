@@ -16053,6 +16053,14 @@
     "lastPeak": "2026-12-28"
   },
   {
+    "id": "hn:51092997",
+    "title": "Show HN: Still Baby Sitting your agents?",
+    "url": "https://github.com/traccia-ai/traccia-py",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -31421,5 +31429,29 @@
     "firstPeak": "2026-12-28",
     "momentum": 85,
     "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "hn:51093116",
+    "title": "Show HN: MCP Trust Lens – Static capability and rug-pull scanner for MCP servers",
+    "url": "https://pabloian92.github.io/mcp-trust-lens/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51092864",
+    "title": "Show HN: Pi Freehand Memory. 30% on token spend, and 40% on task time",
+    "url": "https://github.com/shovon/pi-freehand-memory",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51092471",
+    "title": "Show HN: Sup.horse – no-signup voice rooms for bad internet",
+    "url": "https://sup.horse/hall/1hackernews1bbg4xx3anf3zj6",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 85
   }
 ]
