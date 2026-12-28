@@ -8154,6 +8154,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:51085858",
+    "title": "Show HN: Compare countries' latitudes, longitudes, and sizes on many projections",
+    "url": "https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 91,
+    "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "devto:5394552",
+    "title": "Agentic Custom Store as Alternative to Shopify and Etsy Craftsman Agent Store for AI listing and capture design to manufacturing orders.",
+    "url": "https://dev.to/derekdd/agentic-custom-store-as-alternative-to-shopify-and-etsy-craftsman-agent-store-for-ai-listing-and-2k3o",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -15780,7 +15797,8 @@
     "url": "https://www.producthunt.com/r/YVVDMXHXQRLQD6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-28",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "hn:50822944",
@@ -19441,6 +19459,15 @@
     "id": "hn:51085835",
     "title": "Show HN: Free YouTube transcript extractor (TXT/SRT, no signup)",
     "url": "https://www.onestoplinkedin.com/free/youtube-transcript-extractor",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 89,
+    "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "hn:51085802",
+    "title": "Show HN: Sculta – Parametric CAD and 3D Modeling for AI Agents",
+    "url": "https://sculta.net/",
     "source": "hn_show",
     "firstPeak": "2026-12-28",
     "momentum": 89,
@@ -23757,15 +23784,6 @@
     "lastPeak": "2026-12-28"
   },
   {
-    "id": "hn:51085858",
-    "title": "Show HN: Compare countries' latitudes, longitudes, and sizes on many projections",
-    "url": "https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1",
-    "source": "hn_show",
-    "firstPeak": "2026-12-28",
-    "momentum": 88,
-    "lastPeak": "2026-12-28"
-  },
-  {
     "id": "hn:51085231",
     "title": "Show HN: DiodeBug – Open-source AI reviewer for PCB schematics",
     "url": "https://github.com/giulioea/DiodeBug-core",
@@ -23791,20 +23809,13 @@
     "momentum": 88
   },
   {
-    "id": "hn:51085802",
-    "title": "Show HN: Sculta – Parametric CAD and 3D Modeling for AI Agents",
-    "url": "https://sculta.net/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-28",
-    "momentum": 88
-  },
-  {
     "id": "ph:1369654",
     "title": "AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
     "url": "https://www.producthunt.com/r/5GQDS7FAUM3QKJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-28",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "hn:50825398",
@@ -29242,7 +29253,8 @@
     "url": "https://www.producthunt.com/r/XEV7VMXSHEOQ6F?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-28",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "hn:50831767",
