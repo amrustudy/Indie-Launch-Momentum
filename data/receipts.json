@@ -8239,6 +8239,14 @@
     "lastPeak": "2026-12-28"
   },
   {
+    "id": "devto:5397368",
+    "title": "I got roasted on my invoicing app's PDF & compliance gaps last week. Here's what I fixed (0% commission, direct-to-bank)",
+    "url": "https://dev.to/whizkevina/i-got-roasted-on-my-invoicing-apps-pdf-compliance-gaps-last-week-heres-what-i-fixed-0-4e9b",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -15948,6 +15956,14 @@
     "firstPeak": "2026-12-28",
     "momentum": 90,
     "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "hn:51091198",
+    "title": "Show HN: Autopilot(lic:MIT) – self-hosted agents that turn tickets to deployment",
+    "url": "https://github.com/skill-hub-xyz/autopilot-oss",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
