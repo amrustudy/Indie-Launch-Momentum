@@ -23647,6 +23647,15 @@
     "lastPeak": "2026-12-28"
   },
   {
+    "id": "hn:51084326",
+    "title": "US Has Attacked Cuba",
+    "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+    "source": "hn_front",
+    "firstPeak": "2026-12-28",
+    "momentum": 88,
+    "lastPeak": "2026-12-28"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -30734,7 +30743,8 @@
     "url": "https://tom-davies.itch.io/arid",
     "source": "hn_show",
     "firstPeak": "2026-12-28",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "hn:51084988",
@@ -30742,7 +30752,8 @@
     "url": "https://karaa.dev/",
     "source": "hn_show",
     "firstPeak": "2026-12-28",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "hn:51084967",
@@ -30750,14 +30761,7 @@
     "url": "https://github.com/Sliicy/open-iray-sensor",
     "source": "hn_show",
     "firstPeak": "2026-12-28",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51084326",
-    "title": "US Has Attacked Cuba",
-    "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-    "source": "hn_front",
-    "firstPeak": "2026-12-28",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-28"
   }
 ]
