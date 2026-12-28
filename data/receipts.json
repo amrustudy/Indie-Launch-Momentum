@@ -15967,6 +15967,22 @@
     "lastPeak": "2026-12-28"
   },
   {
+    "id": "devto:5397523",
+    "title": "# How to Monitor Your Mac Development Terminal From an Android Phone",
+    "url": "https://dev.to/bibek200619/-how-to-monitor-your-mac-development-terminal-from-an-android-phone-53d",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5397508",
+    "title": "Same Fix, Two Languages: The Obvious Line Was the Wrong One",
+    "url": "https://dev.to/aeirx/same-fix-two-languages-the-obvious-line-was-the-wrong-one-i11",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-28",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -19688,7 +19704,8 @@
     "url": "https://github.com/conquerorsengine/conqueror",
     "source": "hn_show",
     "firstPeak": "2026-12-28",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "devto:5397365",
