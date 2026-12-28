@@ -7699,7 +7699,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-27",
     "momentum": 91,
-    "lastPeak": "2026-12-27"
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "devto:5387009",
@@ -7825,7 +7825,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-27",
     "momentum": 91,
-    "lastPeak": "2026-12-27"
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "devto:5388185",
@@ -7858,6 +7858,15 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-27",
     "momentum": 91
+  },
+  {
+    "id": "hn:51079270",
+    "title": "Show HN: I made a tool to get better preview cards because I was sick of it",
+    "url": "https://shipcard.blendlines.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-27",
+    "momentum": 91,
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "hn:50825231",
@@ -15161,7 +15170,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-27",
     "momentum": 90,
-    "lastPeak": "2026-12-27"
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "hn:51077548",
@@ -15188,7 +15197,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-27",
     "momentum": 90,
-    "lastPeak": "2026-12-27"
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "hn:51078377",
@@ -15197,7 +15206,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-27",
     "momentum": 90,
-    "lastPeak": "2026-12-27"
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "devto:5388217",
@@ -15215,7 +15224,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-27",
     "momentum": 90,
-    "lastPeak": "2026-12-27"
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "hn:51079472",
@@ -15223,7 +15232,8 @@
     "url": "https://hellotxt.org/",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "hn:50822944",
@@ -25022,7 +25032,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-27",
     "momentum": 87,
-    "lastPeak": "2026-12-27"
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "hn:51077773",
@@ -28306,15 +28316,6 @@
     "lastPeak": "2026-12-27"
   },
   {
-    "id": "hn:51079270",
-    "title": "Show HN: I made a tool to get better preview cards because I was sick of it",
-    "url": "https://shipcard.blendlines.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-27",
-    "momentum": 86,
-    "lastPeak": "2026-12-27"
-  },
-  {
     "id": "hn:51079151",
     "title": "Show HN: gpucc – A C compiler that runs on the GPU",
     "url": "https://github.com/kklemon/gpucc",
@@ -28329,7 +28330,8 @@
     "url": "https://versyx.digital/versyxdesk/",
     "source": "hn_show",
     "firstPeak": "2026-12-27",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-28"
   },
   {
     "id": "hn:50831767",
@@ -29956,5 +29958,29 @@
     "firstPeak": "2026-12-27",
     "momentum": 85,
     "lastPeak": "2026-12-27"
+  },
+  {
+    "id": "hn:51079695",
+    "title": "Show HN: CheckMyMonitor – Local OLED burn-in and Hz test with blind recheck",
+    "url": "https://checkmymonitor.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51079573",
+    "title": "Show HN: GoalKicker, so the goal you planned with Claude or ChatGPT gets done",
+    "url": "https://goalkicker.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51079401",
+    "title": "Show HN: FeedNexus - Live Data Feeds for AI and Humans",
+    "url": "https://feednex.us",
+    "source": "hn_show",
+    "firstPeak": "2026-12-28",
+    "momentum": 85
   }
 ]
