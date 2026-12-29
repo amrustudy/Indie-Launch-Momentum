@@ -8603,6 +8603,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:51104011",
+    "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-29",
+    "momentum": 91,
+    "lastPeak": "2026-12-29"
+  },
+  {
+    "id": "devto:5406025",
+    "title": "Rolling out Kubernetes config changes with Argo CD and Kustomize",
+    "url": "https://dev.to/vikram_kaki/rolling-out-kubernetes-config-changes-with-argo-cd-and-kustomize-53j5",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-29",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -27341,14 +27358,6 @@
     "lastPeak": "2026-12-29"
   },
   {
-    "id": "hn:51104011",
-    "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-29",
-    "momentum": 87
-  },
-  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -30780,6 +30789,14 @@
     "firstPeak": "2026-12-29",
     "momentum": 86,
     "lastPeak": "2026-12-29"
+  },
+  {
+    "id": "hn:51104149",
+    "title": "Show HN: A malleable browser. GPUI-shell powers a new era of desktop apps",
+    "url": "https://github.com/MorganDavid/describe-browser",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
