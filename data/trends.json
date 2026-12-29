@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:08:35.427Z",
+  "generatedAt": "2026-12-29T17:18:54.112Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 46864,
+      "stars": 46869,
       "forks": 7676,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 3185.5,
+      "starsPerDay": 3184.3,
       "trendScore": 94.8,
       "scoreParts": {
         "velocity": 100,
@@ -51,11 +51,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 34294,
+      "stars": 34295,
       "forks": 2954,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 2838.5,
+      "starsPerDay": 2836.9,
       "trendScore": 94.3,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -73,11 +73,11 @@
       "url": "https://github.com/fursonek/smooth",
       "language": "Rust",
       "topics": [],
-      "stars": 11768,
-      "forks": 1295,
+      "stars": 11776,
+      "forks": 1297,
       "createdAt": "2026-12-24T22:29:12Z",
       "newAccountFlag": null,
-      "starsPerDay": 2463.3,
+      "starsPerDay": 2461.3,
       "trendScore": 89.3,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -95,11 +95,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 26067,
+      "stars": 26068,
       "forks": 745,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 2566.8,
+      "starsPerDay": 2565.1,
       "trendScore": 88.6,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -126,11 +126,11 @@
         "rust",
         "step"
       ],
-      "stars": 41756,
+      "stars": 41759,
       "forks": 3192,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1548.9,
+      "starsPerDay": 1548.6,
       "trendScore": 81.8,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -152,7 +152,7 @@
       "forks": 1682,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 998.1,
+      "starsPerDay": 997.5,
       "trendScore": 81.8,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -170,11 +170,11 @@
       "url": "https://github.com/yetone/alma",
       "language": "Go",
       "topics": [],
-      "stars": 8013,
+      "stars": 8014,
       "forks": 1258,
       "createdAt": "2026-12-24T12:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 1538.6,
+      "starsPerDay": 1536.7,
       "trendScore": 81.6,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -201,11 +201,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 23211,
+      "stars": 23216,
       "forks": 2580,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1150.3,
+      "starsPerDay": 1150.2,
       "trendScore": 80.7,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -229,11 +229,11 @@
         "programming-language",
         "refinement-types"
       ],
-      "stars": 21932,
-      "forks": 960,
+      "stars": 21957,
+      "forks": 961,
       "createdAt": "2026-12-12T01:26:58Z",
       "newAccountFlag": null,
-      "starsPerDay": 1242.3,
+      "starsPerDay": 1243.2,
       "trendScore": 80,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -272,11 +272,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 9669,
+      "stars": 9671,
       "forks": 1458,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 654.1,
+      "starsPerDay": 653.9,
       "trendScore": 74.8,
       "scoreParts": {
         "velocity": 71.42857142857143,
@@ -702,6 +702,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-29T17:08:35.427Z",
+  "githubFetchedAt": "2026-12-29T17:18:54.112Z",
   "huggingfaceFetchedAt": "2026-12-29T16:38:33.880Z"
 }
