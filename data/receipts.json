@@ -16883,6 +16883,22 @@
     "lastPeak": "2026-12-29"
   },
   {
+    "id": "devto:5407461",
+    "title": "How We Keep an All-in-One Go + Wails Desktop IDE Fast (Without Electron Bloat)",
+    "url": "https://dev.to/adomnia/how-we-keep-an-all-in-one-go-wails-desktop-ide-fast-without-electron-bloat-3c92",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-29",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5407460",
+    "title": "RAG in Node.js with no API key, using free local models (Ollama + TypeScript)",
+    "url": "https://dev.to/fares_mekni_9ffc54f9f459f/rag-in-nodejs-with-no-api-key-using-free-local-models-ollama-typescript-bhm",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-29",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
