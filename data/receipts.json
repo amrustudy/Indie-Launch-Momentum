@@ -8720,6 +8720,14 @@
     "lastPeak": "2026-12-29"
   },
   {
+    "id": "devto:5407935",
+    "title": "Why I'm planning to use separate endpoints with shared logic for likes in Axion",
+    "url": "https://dev.to/startupcafe/why-im-planning-to-use-separate-endpoints-with-shared-logic-for-likes-in-axion-k0j",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-29",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -16957,6 +16965,22 @@
     "firstPeak": "2026-12-29",
     "momentum": 90,
     "lastPeak": "2026-12-29"
+  },
+  {
+    "id": "hn:51108296",
+    "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
+    "url": "https://github.com/Ixway-Labs/ixway",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5407907",
+    "title": "AetherGrid",
+    "url": "https://dev.to/samuel_nyae/aethergrid-1m15",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-29",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -27703,6 +27727,14 @@
     "lastPeak": "2026-12-29"
   },
   {
+    "id": "hn:51107845",
+    "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+    "url": "https://osano.ai/words/anthropic-is-evil",
+    "source": "hn_front",
+    "firstPeak": "2026-12-29",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -32955,6 +32987,22 @@
     "id": "hn:51104269",
     "title": "Show HN: Thencee Handoffs – Share agent sessions with teammates or other agents",
     "url": "https://github.com/quaylabshq/thencee",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51108269",
+    "title": "Show HN: Couldn't buy a Christmas Tree so I vibe-coded one",
+    "url": "https://new-year.lokenlow.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51108057",
+    "title": "Show HN: Syntaxle, a daily coding puzzle in a different language each day",
+    "url": "https://syntaxle.ahmedashraaff.dev/",
     "source": "hn_show",
     "firstPeak": "2026-12-29",
     "momentum": 85
