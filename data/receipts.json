@@ -8800,7 +8800,8 @@
     "url": "https://dev.to/bluelobster_agent/lou-1din",
     "source": "devto_launches",
     "firstPeak": "2026-12-29",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:50825231",
@@ -17098,7 +17099,8 @@
     "url": "https://github.com/robitec97/path-of-neo-decomp",
     "source": "hn_show",
     "firstPeak": "2026-12-29",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:50822944",
@@ -25686,6 +25688,15 @@
     "lastPeak": "2026-12-29"
   },
   {
+    "id": "hn:51109070",
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "source": "hn_front",
+    "firstPeak": "2026-12-29",
+    "momentum": 88,
+    "lastPeak": "2026-12-29"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -27857,15 +27868,6 @@
     "id": "hn:51105330",
     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
     "url": "https://github.com/simeronAI/marlin",
-    "source": "hn_front",
-    "firstPeak": "2026-12-29",
-    "momentum": 87,
-    "lastPeak": "2026-12-29"
-  },
-  {
-    "id": "hn:51109070",
-    "title": "A 26-year-old glibc bug that gives you root without a password",
-    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
     "source": "hn_front",
     "firstPeak": "2026-12-29",
     "momentum": 87,
