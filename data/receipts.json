@@ -8653,6 +8653,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5406754",
+    "title": "Choosing a movement reminder in Kotlin: filter fallbacks and weighted random selection",
+    "url": "https://dev.to/tryreclaim/choosing-a-movement-reminder-in-kotlin-filter-fallbacks-and-weighted-random-selection-132o",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-29",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -16787,6 +16795,15 @@
     "momentum": 90
   },
   {
+    "id": "hn:51104148",
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "source": "hn_front",
+    "firstPeak": "2026-12-29",
+    "momentum": 90,
+    "lastPeak": "2026-12-29"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -20664,6 +20681,15 @@
     "id": "hn:51103697",
     "title": "Show HN: Session Handoff Kit – Markdown templates so coding agents resume work",
     "url": "https://github.com/thebuilderspatch/session-handoff-kit",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 89,
+    "lastPeak": "2026-12-29"
+  },
+  {
+    "id": "hn:51105024",
+    "title": "Show HN: Open-source rubric and MCP index auditing 1,473 APIs for AI agents",
+    "url": "https://agentnativeregistry.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-29",
     "momentum": 89,
@@ -25282,10 +25308,10 @@
     "momentum": 88
   },
   {
-    "id": "hn:51104148",
-    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-    "source": "hn_front",
+    "id": "hn:51104864",
+    "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+    "url": "https://john-leitch.github.io/win31.html",
+    "source": "hn_show",
     "firstPeak": "2026-12-29",
     "momentum": 88,
     "lastPeak": "2026-12-29"
@@ -30910,22 +30936,12 @@
     "lastPeak": "2026-12-29"
   },
   {
-    "id": "hn:51105024",
-    "title": "Show HN: Open-source rubric and MCP index auditing 1,473 APIs for AI agents",
-    "url": "https://agentnativeregistry.com/",
+    "id": "hn:51105807",
+    "title": "Show HN: Gamingcouch.com a year later, party games with phones as controllers",
+    "url": "https://play.gamingcouch.com",
     "source": "hn_show",
     "firstPeak": "2026-12-29",
-    "momentum": 86,
-    "lastPeak": "2026-12-29"
-  },
-  {
-    "id": "hn:51104864",
-    "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-    "url": "https://john-leitch.github.io/win31.html",
-    "source": "hn_show",
-    "firstPeak": "2026-12-29",
-    "momentum": 86,
-    "lastPeak": "2026-12-29"
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
