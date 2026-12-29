@@ -16187,6 +16187,15 @@
     "lastPeak": "2026-12-29"
   },
   {
+    "id": "hn:51096951",
+    "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+    "url": "https://omalled.com/projects/apps/uncraq/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 90,
+    "lastPeak": "2026-12-29"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -24502,13 +24511,12 @@
     "lastPeak": "2026-12-29"
   },
   {
-    "id": "hn:51096951",
-    "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-    "url": "https://omalled.com/projects/apps/uncraq/",
+    "id": "hn:51096636",
+    "title": "Show HN: Vortex / Go (faster than rust)",
+    "url": "https://fclairamb.github.io/vortex-go/rust.html",
     "source": "hn_show",
     "firstPeak": "2026-12-29",
-    "momentum": 88,
-    "lastPeak": "2026-12-29"
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
