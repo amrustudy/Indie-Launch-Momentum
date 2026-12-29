@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T09:26:50.659Z",
+  "generatedAt": "2026-12-29T09:27:22.347Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -33,7 +33,7 @@
       "forks": 7629,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 3237.8,
+      "starsPerDay": 3237.7,
       "trendScore": 95.1,
       "scoreParts": {
         "velocity": 100,
@@ -51,7 +51,7 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 34196,
+      "stars": 34197,
       "forks": 2944,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
@@ -73,11 +73,11 @@
       "url": "https://github.com/fursonek/smooth",
       "language": "Rust",
       "topics": [],
-      "stars": 11259,
+      "stars": 11261,
       "forks": 1234,
       "createdAt": "2026-12-24T22:29:12Z",
       "newAccountFlag": null,
-      "starsPerDay": 2526.3,
+      "starsPerDay": 2526.6,
       "trendScore": 89.3,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -99,7 +99,7 @@
       "forks": 742,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 2638.2,
+      "starsPerDay": 2638.1,
       "trendScore": 88.9,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -139,11 +139,11 @@
       "url": "https://github.com/yetone/alma",
       "language": "Go",
       "topics": [],
-      "stars": 7900,
+      "stars": 7901,
       "forks": 1233,
       "createdAt": "2026-12-24T12:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 1616.5,
+      "starsPerDay": 1616.6,
       "trendScore": 82.8,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -170,7 +170,7 @@
         "rust",
         "step"
       ],
-      "stars": 41519,
+      "stars": 41520,
       "forks": 3174,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
@@ -201,7 +201,7 @@
         "tvos",
         "watchos"
       ],
-      "stars": 22950,
+      "stars": 22951,
       "forks": 2554,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
@@ -698,6 +698,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-29T09:26:50.659Z",
+  "githubFetchedAt": "2026-12-29T09:27:22.347Z",
   "huggingfaceFetchedAt": "2026-12-29T08:32:38.919Z"
 }
