@@ -25012,6 +25012,14 @@
     "lastPeak": "2026-12-29"
   },
   {
+    "id": "hn:51102759",
+    "title": "Show HN: ScreenDock – Your Android tablet as 2nd screen for you Mac",
+    "url": "https://github.com/tarek369/screendock",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -32330,5 +32338,13 @@
     "firstPeak": "2026-12-29",
     "momentum": 85,
     "lastPeak": "2026-12-29"
+  },
+  {
+    "id": "hn:51101985",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "source": "hn_front",
+    "firstPeak": "2026-12-29",
+    "momentum": 85
   }
 ]
