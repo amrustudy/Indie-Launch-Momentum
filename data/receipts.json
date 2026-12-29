@@ -8809,7 +8809,8 @@
     "url": "https://dev.to/last-half-blood-prin/i-kept-failing-to-get-an-internship-so-i-built-a-tool-to-find-my-first-open-source-issue-5216",
     "source": "devto_launches",
     "firstPeak": "2026-12-29",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:50825231",
@@ -17131,6 +17132,14 @@
     "id": "devto:5408670",
     "title": "I made my portfolio a train ride through a painting",
     "url": "https://dev.to/sarthwa8/i-made-my-portfolio-a-train-ride-through-a-painting-10ik",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-29",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5408796",
+    "title": "HackerRank Orchestrate December 2026: Engineering an AI Agent for Budget Decisions",
+    "url": "https://dev.to/mayank_singh_io/hackerrank-orchestrate-december-2026-engineering-an-ai-agent-for-budget-decisions-4hk9",
     "source": "devto_launches",
     "firstPeak": "2026-12-29",
     "momentum": 90
