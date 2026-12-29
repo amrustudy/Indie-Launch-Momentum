@@ -8543,6 +8543,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5404758",
+    "title": "Ali & Billu",
+    "url": "https://dev.to/umer_siddique/ali-billu-1m0o",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-29",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -16563,7 +16571,8 @@
     "url": "https://onekeystroke.com/sounds/jade",
     "source": "hn_show",
     "firstPeak": "2026-12-29",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "ph:1386100",
@@ -16571,7 +16580,17 @@
     "url": "https://www.producthunt.com/r/IEGVHC2KGFNX4R?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-29",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-29"
+  },
+  {
+    "id": "hn:51102137",
+    "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+    "url": "https://github.com/colombo-77/trapman",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 90,
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:50822944",
@@ -24948,18 +24967,28 @@
     "lastPeak": "2026-12-29"
   },
   {
-    "id": "hn:51102137",
-    "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-    "url": "https://github.com/colombo-77/trapman",
-    "source": "hn_show",
-    "firstPeak": "2026-12-29",
-    "momentum": 88
-  },
-  {
     "id": "ph:1368437",
     "title": "Mito Upload Your Existing Labs — Upload your last labs, get a cheaper retest plan",
     "url": "https://www.producthunt.com/r/PU4OQRCZVZRWEC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
+    "firstPeak": "2026-12-29",
+    "momentum": 88,
+    "lastPeak": "2026-12-29"
+  },
+  {
+    "id": "hn:51102198",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "source": "hn_front",
+    "firstPeak": "2026-12-29",
+    "momentum": 88,
+    "lastPeak": "2026-12-29"
+  },
+  {
+    "id": "hn:51102423",
+    "title": "Show HN: Coffee – A self-hosted, zero-LLVM language with a 500 KB native JIT",
+    "url": "https://github.com/nostalgiatan/coffee",
+    "source": "hn_show",
     "firstPeak": "2026-12-29",
     "momentum": 88
   },
@@ -30525,7 +30554,8 @@
     "url": "https://www.producthunt.com/r/N5B3WDQDNB5OO2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-29",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:50831767",
@@ -32281,13 +32311,5 @@
     "firstPeak": "2026-12-29",
     "momentum": 85,
     "lastPeak": "2026-12-29"
-  },
-  {
-    "id": "hn:51102198",
-    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-    "source": "hn_front",
-    "firstPeak": "2026-12-29",
-    "momentum": 85
   }
 ]
