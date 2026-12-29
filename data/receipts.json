@@ -16529,6 +16529,15 @@
     "url": "https://github.com/5hadow-A/Pentominoed",
     "source": "hn_show",
     "firstPeak": "2026-12-29",
+    "momentum": 90,
+    "lastPeak": "2026-12-29"
+  },
+  {
+    "id": "hn:51101973",
+    "title": "Show HN: Feedprint: Print your RSS feeds, subreddits and HN as a morning paper",
+    "url": "https://feedprint.app/login",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
     "momentum": 90
   },
   {
