@@ -8452,6 +8452,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:51101162",
+    "title": "Show HN: LullaDesk – Web Audio ambient desk with a playable Excel/VS Code mode",
+    "url": "https://lulladesk.com/?lang=en&utm_source=hn",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 91,
+    "lastPeak": "2026-12-29"
+  },
+  {
+    "id": "devto:5403685",
+    "title": "5 mistakes an AI made with insurance letters, and how code caught them",
+    "url": "https://dev.to/aayush-bharadva/5-mistakes-an-ai-made-with-insurance-letters-and-how-code-caught-them-3bda",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-29",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -16382,15 +16399,6 @@
     "lastPeak": "2026-12-29"
   },
   {
-    "id": "hn:51101162",
-    "title": "Show HN: LullaDesk – Web Audio ambient desk with a playable Excel/VS Code mode",
-    "url": "https://lulladesk.com/?lang=en&utm_source=hn",
-    "source": "hn_show",
-    "firstPeak": "2026-12-29",
-    "momentum": 90,
-    "lastPeak": "2026-12-29"
-  },
-  {
     "id": "devto:5403552",
     "title": "From 3-Hour Autonomous Runs to 58-Second Shallow Tables: The Quiet Regression in Google's AI Lineup",
     "url": "https://dev.to/kaushikcoderpy/from-3-hour-autonomous-runs-to-58-second-shallow-tables-the-quiet-regression-in-googles-ai-3kd2",
@@ -16402,6 +16410,14 @@
     "id": "devto:5403543",
     "title": "Quick success vs. steady growth",
     "url": "https://dev.to/mahmudumar/quick-success-vs-steady-growth-17bm",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-29",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5403697",
+    "title": "VeriBill AI: Self-Healing Multilingual Invoice Extraction with Gemma 4 (No Tesseract Required)",
+    "url": "https://dev.to/yash_6189/veribill-ai-self-healing-multilingual-invoice-extraction-with-gemma-4-no-tesseract-required-2edg",
     "source": "devto_launches",
     "firstPeak": "2026-12-29",
     "momentum": 90
