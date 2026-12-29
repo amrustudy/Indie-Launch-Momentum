@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:39:25.796Z",
+  "generatedAt": "2026-12-29T21:49:26.824Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -30,10 +30,10 @@
         "windows"
       ],
       "stars": 46977,
-      "forks": 7689,
+      "forks": 7690,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 3152.8,
+      "starsPerDay": 3151.4,
       "trendScore": 94.8,
       "scoreParts": {
         "velocity": 100,
@@ -51,11 +51,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 34340,
+      "stars": 34342,
       "forks": 2960,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 2798.7,
+      "starsPerDay": 2797.3,
       "trendScore": 94.6,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -73,11 +73,11 @@
       "url": "https://github.com/fursonek/smooth",
       "language": "Rust",
       "topics": [],
-      "stars": 11945,
+      "stars": 11951,
       "forks": 1316,
       "createdAt": "2026-12-24T22:29:12Z",
       "newAccountFlag": null,
-      "starsPerDay": 2405.6,
+      "starsPerDay": 2403.5,
       "trendScore": 89.6,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -99,7 +99,7 @@
       "forks": 747,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 2522.7,
+      "starsPerDay": 2521,
       "trendScore": 88.9,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -121,7 +121,7 @@
       "forks": 1686,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 984.4,
+      "starsPerDay": 983.9,
       "trendScore": 83,
       "scoreParts": {
         "velocity": 79.59183673469387,
@@ -143,7 +143,7 @@
       "forks": 1264,
       "createdAt": "2026-12-24T12:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 1487.6,
+      "starsPerDay": 1485.7,
       "trendScore": 81.9,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -174,7 +174,7 @@
       "forks": 3201,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1541.7,
+      "starsPerDay": 1541.3,
       "trendScore": 81.8,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -198,11 +198,11 @@
         "programming-language",
         "refinement-types"
       ],
-      "stars": 22671,
-      "forks": 1008,
+      "stars": 22704,
+      "forks": 1013,
       "createdAt": "2026-12-12T01:26:58Z",
       "newAccountFlag": null,
-      "starsPerDay": 1270.7,
+      "starsPerDay": 1272,
       "trendScore": 81.1,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -229,11 +229,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 23311,
+      "stars": 23313,
       "forks": 2582,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1144.6,
+      "starsPerDay": 1144.3,
       "trendScore": 80.7,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -272,11 +272,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 9709,
+      "stars": 9710,
       "forks": 1461,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 648.6,
+      "starsPerDay": 648.3,
       "trendScore": 75.6,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -702,6 +702,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-29T21:39:25.796Z",
+  "githubFetchedAt": "2026-12-29T21:49:26.824Z",
   "huggingfaceFetchedAt": "2026-12-29T21:39:25.796Z"
 }
