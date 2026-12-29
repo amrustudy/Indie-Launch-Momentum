@@ -8469,6 +8469,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5401918",
+    "title": "Wikipedia scraping bandwidth and pricing with Lightpanda + Kasaro: a measured benchmark",
+    "url": "https://dev.to/ranjancse/wikipedia-scraping-bandwidth-and-pricing-with-lightpanda-kasaro-a-measured-benchmark-11gi",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-29",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -16418,6 +16426,14 @@
     "id": "devto:5403697",
     "title": "VeriBill AI: Self-Healing Multilingual Invoice Extraction with Gemma 4 (No Tesseract Required)",
     "url": "https://dev.to/yash_6189/veribill-ai-self-healing-multilingual-invoice-extraction-with-gemma-4-no-tesseract-required-2edg",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-29",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5403817",
+    "title": "What happened in 2026 in cybersecurity world, told through the people affected",
+    "url": "https://dev.to/simonrr/what-happened-in-2026-in-cybersecurity-world-told-through-the-people-affected-396j",
     "source": "devto_launches",
     "firstPeak": "2026-12-29",
     "momentum": 90
