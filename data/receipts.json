@@ -8401,6 +8401,22 @@
     "momentum": 91
   },
   {
+    "id": "gh:naryuki/droidmony",
+    "title": "NarYuki/Droidmony — HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+    "url": "https://github.com/NarYuki/Droidmony",
+    "source": "github_new",
+    "firstPeak": "2026-12-29",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5402723",
+    "title": "A Practical Guide to CRM Implementation: From Business Requirements to Automation",
+    "url": "https://dev.to/crmmastersinfotech/a-practical-guide-to-crm-implementation-from-business-requirements-to-automation-bnb",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-29",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -16273,6 +16289,38 @@
     "title": "Sales Pipeline Management: How to Build and Track a Sales Pipeline in a CRM",
     "url": "https://dev.to/nihanasherin/sales-pipeline-management-how-to-build-and-track-a-sales-pipeline-in-a-crm-3po4",
     "source": "devto_launches",
+    "firstPeak": "2026-12-29",
+    "momentum": 90
+  },
+  {
+    "id": "hn:51100534",
+    "title": "Show HN: Reducing the FFT leading coefficient from 8/3 to 7/3 with FMA",
+    "url": "https://github.com/gen740/algorithm/tree/main/fft/reflect-fft",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 90
+  },
+  {
+    "id": "hn:51099929",
+    "title": "Show HN: Job-outreach: agent skill that checks if a remote job is open to you",
+    "url": "https://github.com/Sanoy24/job-outreach-skill",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 90
+  },
+  {
+    "id": "hn:51099731",
+    "title": "Show HN: Open Marketing Agency – Autonomous SEO, Social, UGC, Launches on Hermes",
+    "url": "https://github.com/useoma/openmarketing.agency",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 90
+  },
+  {
+    "id": "gh:farrashaykar/not-just-x",
+    "title": "farrashaykar/not-just-x — Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+    "url": "https://github.com/farrashaykar/not-just-x",
+    "source": "github_new",
     "firstPeak": "2026-12-29",
     "momentum": 90
   },
@@ -26742,6 +26790,14 @@
     "lastPeak": "2026-12-28"
   },
   {
+    "id": "hn:51099219",
+    "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+    "url": "https://melb.now/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -30119,6 +30175,38 @@
     "firstPeak": "2026-12-29",
     "momentum": 86,
     "lastPeak": "2026-12-29"
+  },
+  {
+    "id": "hn:51100780",
+    "title": "Show HN: Browser converter for 100 PCB CAD formats, tested on 200k boards",
+    "url": "https://pcbx.tools/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51100721",
+    "title": "Show HN: Tenmyth – Ad-free BaZi calculator with VSOP87B solar terms and DST",
+    "url": "https://tenmyth.com/bazi-calculator",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51097445",
+    "title": "Removing a fraud prevention test from Claude",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "source": "hn_front",
+    "firstPeak": "2026-12-29",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51098769",
+    "title": "Every \"rogue AI\" incident was prompted to go rogue",
+    "url": "https://emeraldbook.org/news/dec-2526-2/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-29",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
