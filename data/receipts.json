@@ -60,7 +60,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-26",
     "momentum": 99,
-    "lastPeak": "2026-12-28"
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "gh:user-fpj/-nsfw-ai-image-video-generator",
@@ -69,7 +69,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-26",
     "momentum": 99,
-    "lastPeak": "2026-12-28"
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "gh:the-shop/mitnc",
@@ -87,7 +87,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-24",
     "momentum": 98,
-    "lastPeak": "2026-12-28"
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "gh:51bodila/quant-trading-math",
@@ -123,7 +123,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-25",
     "momentum": 97,
-    "lastPeak": "2026-12-28"
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "gh:saadkamal/opensky",
@@ -267,7 +267,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-26",
     "momentum": 95,
-    "lastPeak": "2026-12-28"
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "gh:larpcity/larp",
@@ -385,6 +385,14 @@
     "firstPeak": "2026-12-24",
     "momentum": 92,
     "lastPeak": "2026-12-26"
+  },
+  {
+    "id": "gh:zhinea/tinydroid",
+    "title": "zhinea/tinydroid — An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+    "url": "https://github.com/zhinea/tinydroid",
+    "source": "github_new",
+    "firstPeak": "2026-12-29",
+    "momentum": 92
   },
   {
     "id": "hn:50825765",
@@ -8219,7 +8227,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-26",
     "momentum": 91,
-    "lastPeak": "2026-12-28"
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "devto:5352250",
@@ -15269,7 +15277,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-26",
     "momentum": 90,
-    "lastPeak": "2026-12-28"
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:51065996",
@@ -15970,7 +15978,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-28",
     "momentum": 90,
-    "lastPeak": "2026-12-28"
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:51086381",
@@ -19873,7 +19881,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-28",
     "momentum": 89,
-    "lastPeak": "2026-12-28"
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:51089914",
@@ -19958,6 +19966,14 @@
     "firstPeak": "2026-12-28",
     "momentum": 89,
     "lastPeak": "2026-12-28"
+  },
+  {
+    "id": "gh:eddizege/nobody",
+    "title": "EddizEge/nobody — A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+    "url": "https://github.com/EddizEge/nobody",
+    "source": "github_new",
+    "firstPeak": "2026-12-29",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
