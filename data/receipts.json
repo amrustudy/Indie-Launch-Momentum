@@ -16767,7 +16767,8 @@
     "url": "https://p.migdal.pl/balfolk-molecules/",
     "source": "hn_show",
     "firstPeak": "2026-12-29",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:50822944",
@@ -27438,7 +27439,8 @@
     "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
     "source": "hn_front",
     "firstPeak": "2026-12-29",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:50825217",
@@ -30865,6 +30867,47 @@
     "lastPeak": "2026-12-29"
   },
   {
+    "id": "hn:51104627",
+    "title": "Show HN: Browsernetes: k3s in WebAssembly, one Linux node per browser tab",
+    "url": "https://github.com/michidk/browsernetes",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 86,
+    "lastPeak": "2026-12-29"
+  },
+  {
+    "id": "hn:51105200",
+    "title": "Show HN: The right start for vibe coding business apps",
+    "url": "https://dayeye.dev/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51105057",
+    "title": "Show HN: Leap, a Lean toolchain with faster wall time than AWS Doppio",
+    "url": "https://github.com/zksecurity/leap",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51105024",
+    "title": "Show HN: Open-source rubric and MCP index auditing 1,473 APIs for AI agents",
+    "url": "https://agentnativeregistry.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51104864",
+    "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+    "url": "https://john-leitch.github.io/win31.html",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -32652,14 +32695,6 @@
     "firstPeak": "2026-12-29",
     "momentum": 85,
     "lastPeak": "2026-12-29"
-  },
-  {
-    "id": "hn:51104627",
-    "title": "Show HN: Browsernetes: k3s in WebAssembly, one Linux node per browser tab",
-    "url": "https://github.com/michidk/browsernetes",
-    "source": "hn_show",
-    "firstPeak": "2026-12-29",
-    "momentum": 85
   },
   {
     "id": "hn:51104269",
