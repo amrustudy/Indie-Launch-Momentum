@@ -16654,6 +16654,14 @@
     "momentum": 90
   },
   {
+    "id": "hn:51103590",
+    "title": "Show HN: The BeanDex – Pour-over brew log with anonymized grind size recs",
+    "url": "https://beandex.net/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -20493,6 +20501,30 @@
     "firstPeak": "2026-12-29",
     "momentum": 89,
     "lastPeak": "2026-12-29"
+  },
+  {
+    "id": "devto:5405533",
+    "title": "GBase Database Engineering: Integrating Memory, Durability, Recovery, and Operational Observability",
+    "url": "https://dev.to/scale_b4260f8ecad7f02306d/gbase-database-engineering-integrating-memory-durability-recovery-and-operational-observability-8bk",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-29",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5405526",
+    "title": "GBase Database Technology Strategy: Balancing Independent Innovation with Open-Source Ecosystems",
+    "url": "https://dev.to/scale_b4260f8ecad7f02306d/gbase-database-technology-strategy-balancing-independent-innovation-with-open-source-ecosystems-2f5b",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-29",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5405521",
+    "title": "GBase Database Architecture: Mapping Node Responsibilities Before Cluster Deployment",
+    "url": "https://dev.to/scale_b4260f8ecad7f02306d/gbase-database-architecture-mapping-node-responsibilities-before-cluster-deployment-3b5i",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-29",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
