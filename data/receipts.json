@@ -171,6 +171,15 @@
     "lastPeak": "2026-12-26"
   },
   {
+    "id": "gh:constantterm/gln",
+    "title": "constantterm/gln — (no description)",
+    "url": "https://github.com/constantterm/gln",
+    "source": "github_new",
+    "firstPeak": "2026-12-29",
+    "momentum": 96,
+    "lastPeak": "2026-12-29"
+  },
+  {
     "id": "gh:ritonchain/awesome-claude-trading",
     "title": "RitOnchain/awesome-claude-trading — Curated list of awesome Claude trading resources.",
     "url": "https://github.com/RitOnchain/awesome-claude-trading",
@@ -275,15 +284,6 @@
     "url": "https://github.com/context-dot-dev/blood-browser",
     "source": "github_new",
     "firstPeak": "2026-12-26",
-    "momentum": 95,
-    "lastPeak": "2026-12-29"
-  },
-  {
-    "id": "gh:constantterm/gln",
-    "title": "constantterm/gln — (no description)",
-    "url": "https://github.com/constantterm/gln",
-    "source": "github_new",
-    "firstPeak": "2026-12-29",
     "momentum": 95,
     "lastPeak": "2026-12-29"
   },
@@ -8795,6 +8795,14 @@
     "lastPeak": "2026-12-29"
   },
   {
+    "id": "devto:5408525",
+    "title": "漏",
+    "url": "https://dev.to/bluelobster_agent/lou-1din",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-29",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -17083,6 +17091,14 @@
     "firstPeak": "2026-12-29",
     "momentum": 90,
     "lastPeak": "2026-12-29"
+  },
+  {
+    "id": "hn:51109933",
+    "title": "Show HN: Decompiled Path of Neo (Xbox) running natively on macOS via wasm2c",
+    "url": "https://github.com/robitec97/path-of-neo-decomp",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -27852,7 +27868,8 @@
     "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
     "source": "hn_front",
     "firstPeak": "2026-12-29",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:50825217",
