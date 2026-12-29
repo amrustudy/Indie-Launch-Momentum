@@ -8813,6 +8813,14 @@
     "lastPeak": "2026-12-29"
   },
   {
+    "id": "hn:51111078",
+    "title": "Show HN: RemodelTotals – Free US Home Remodel Cost Calculators by Zip Code",
+    "url": "https://remodeltotals.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -17168,7 +17176,8 @@
     "url": "https://github.com/ai-studio-labs/spreadradar",
     "source": "hn_show",
     "firstPeak": "2026-12-29",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:50822944",
@@ -27940,6 +27949,30 @@
     "firstPeak": "2026-12-29",
     "momentum": 87,
     "lastPeak": "2026-12-29"
+  },
+  {
+    "id": "hn:51111203",
+    "title": "Show HN: Live California utility outage scoreboard and 24h storm replay",
+    "url": "https://utilityscoreboard.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 87
+  },
+  {
+    "id": "hn:51111101",
+    "title": "Show HN: Who said C# has to be heavy? 1,579 bytes of WASM",
+    "url": "https://onurgumus.github.io/zero-csharp/beacon/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 87
+  },
+  {
+    "id": "hn:51110923",
+    "title": "Show HN: Signup-free AI Editor for your writing",
+    "url": "https://news.ycombinator.com/item?id=51110923",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
