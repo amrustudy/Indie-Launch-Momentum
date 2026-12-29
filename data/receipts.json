@@ -392,7 +392,8 @@
     "url": "https://github.com/zhinea/tinydroid",
     "source": "github_new",
     "firstPeak": "2026-12-29",
-    "momentum": 92
+    "momentum": 92,
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:50825765",
@@ -8322,7 +8323,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-28",
     "momentum": 91,
-    "lastPeak": "2026-12-28"
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:51093501",
@@ -8331,7 +8332,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-28",
     "momentum": 91,
-    "lastPeak": "2026-12-28"
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:51093837",
@@ -8340,7 +8341,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-28",
     "momentum": 91,
-    "lastPeak": "2026-12-28"
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "devto:5281172",
@@ -16059,7 +16060,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-28",
     "momentum": 90,
-    "lastPeak": "2026-12-28"
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:51090456",
@@ -16129,7 +16130,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-28",
     "momentum": 90,
-    "lastPeak": "2026-12-28"
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:51094059",
@@ -16147,7 +16148,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-28",
     "momentum": 90,
-    "lastPeak": "2026-12-28"
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:51095001",
@@ -16156,7 +16157,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-28",
     "momentum": 90,
-    "lastPeak": "2026-12-28"
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:51093851",
@@ -16165,7 +16166,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-28",
     "momentum": 90,
-    "lastPeak": "2026-12-28"
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "devto:5270472",
@@ -19965,13 +19966,22 @@
     "source": "hn_show",
     "firstPeak": "2026-12-28",
     "momentum": 89,
-    "lastPeak": "2026-12-28"
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "gh:eddizege/nobody",
     "title": "EddizEge/nobody — A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
     "url": "https://github.com/EddizEge/nobody",
     "source": "github_new",
+    "firstPeak": "2026-12-29",
+    "momentum": 89,
+    "lastPeak": "2026-12-29"
+  },
+  {
+    "id": "hn:51096558",
+    "title": "Show HN: FilmElo – Crowdsourcing film rankings with the Elo rating system",
+    "url": "https://filmelo.com",
+    "source": "hn_show",
     "firstPeak": "2026-12-29",
     "momentum": 89
   },
@@ -24461,7 +24471,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-28",
     "momentum": 88,
-    "lastPeak": "2026-12-28"
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:51095465",
@@ -24479,7 +24489,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-28",
     "momentum": 88,
-    "lastPeak": "2026-12-28"
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:51095813",
@@ -24488,7 +24498,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-28",
     "momentum": 88,
-    "lastPeak": "2026-12-28"
+    "lastPeak": "2026-12-29"
   },
   {
     "id": "hn:50825398",
