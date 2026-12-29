@@ -16840,6 +16840,15 @@
     "lastPeak": "2026-12-29"
   },
   {
+    "id": "hn:51105914",
+    "title": "Show HN: A lakeside plot in Poland, rendered in the browser from open Lidar",
+    "url": "https://viahorizon.com/?lang=en&mtm_source=hackernews&mtm_medium=showhn&mtm_campaign=launch2026",
+    "source": "hn_show",
+    "firstPeak": "2026-12-29",
+    "momentum": 90,
+    "lastPeak": "2026-12-29"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -32783,14 +32792,7 @@
     "url": "https://github.com/Zyme-Research/ZymeOS",
     "source": "hn_show",
     "firstPeak": "2026-12-29",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51105914",
-    "title": "Show HN: A lakeside plot in Poland, rendered in the browser from open Lidar",
-    "url": "https://viahorizon.com/?lang=en&mtm_source=hackernews&mtm_medium=showhn&mtm_campaign=launch2026",
-    "source": "hn_show",
-    "firstPeak": "2026-12-29",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-29"
   }
 ]
