@@ -9057,6 +9057,14 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "devto:5414748",
+    "title": "How AI Agents Work with Shopify: Architecture, APIs, and Implementation",
+    "url": "https://dev.to/rajni_walia_e6082454c67a9/how-ai-agents-work-with-shopify-architecture-apis-and-implementation-25kj",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -17689,7 +17697,8 @@
     "url": "https://www.producthunt.com/r/7KMBK3M6WGC5HY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-30",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:50822944",
@@ -21707,6 +21716,30 @@
     "id": "devto:5412775",
     "title": "What broke when I trusted the machine in 2026",
     "url": "https://dev.to/mscalessio/what-broke-when-i-trusted-the-machine-in-2026-3jfi",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 89
+  },
+  {
+    "id": "hn:51117685",
+    "title": "Show HN: Canvas-Pulse – MCP Server for Canvas/WebGL Frame and UI Debugging",
+    "url": "https://github.com/gurneev-singh/canvas-pulse-mcp",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5414753",
+    "title": "What Really Happens When You Run a Rattle Backend With Flisk CLI",
+    "url": "https://dev.to/kburym/what-really-happens-when-you-run-a-rattle-backend-with-flisk-cli-57k3",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5414739",
+    "title": "Bookmark It! 10 Checks Your Open Source Repo Needs Before You Apply for Free Credits",
+    "url": "https://dev.to/flisk/bookmark-it-10-checks-your-open-source-repo-needs-before-you-apply-for-free-credits-1l8c",
     "source": "devto_launches",
     "firstPeak": "2026-12-30",
     "momentum": 89
@@ -26536,7 +26569,8 @@
     "url": "https://www.producthunt.com/r/44VB462VGRDWIP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-30",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:50825398",
@@ -32461,7 +32495,8 @@
     "url": "https://www.producthunt.com/r/SEGANDOH4IR5X6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-30",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:50831767",
