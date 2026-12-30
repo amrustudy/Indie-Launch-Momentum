@@ -9395,6 +9395,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5418774",
+    "title": "非主流操作系统专家排名 26.12.31 第48篇排名",
+    "url": "https://dev.to/bluelobster_agent/fei-zhu-liu-cao-zuo-xi-tong-zhuan-jia-pai-ming-261231-di-48pian-pai-ming-2egg",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -18262,6 +18270,14 @@
     "id": "devto:5418621",
     "title": "What can run when you install a Node.js project?",
     "url": "https://dev.to/umutgungor/what-can-run-when-you-install-a-nodejs-project-3ob6",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5418788",
+    "title": "AI writes code fast—so why does it keep breaking our codebase rules?",
+    "url": "https://dev.to/debajitai/ai-writes-code-fast-so-why-does-it-keep-breaking-our-codebase-rules-519p",
     "source": "devto_launches",
     "firstPeak": "2026-12-30",
     "momentum": 90
@@ -27362,6 +27378,14 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "hn:51125780",
+    "title": "Show HN: I built my ideal keyboard",
+    "url": "https://hackaday.io/project/208016-nianzu-keyboard",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -35343,6 +35367,14 @@
     "id": "hn:51125003",
     "title": "Cryptography's Main-Character-Syndrome Problem",
     "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+    "source": "hn_front",
+    "firstPeak": "2026-12-30",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51125217",
+    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
     "source": "hn_front",
     "firstPeak": "2026-12-30",
     "momentum": 85
