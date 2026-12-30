@@ -8924,6 +8924,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:51115188",
+    "title": "Show HN: Godot 4.8 game template with Gemini (Planner) & Antigravity (Builder)",
+    "url": "https://github.com/sanjsanj/godot-gemini-antigravity",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 91,
+    "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "devto:5406608",
+    "title": "APIC v2: Stop Guessing Image Quality. JPEG vs WebP vs AVIF, Measured",
+    "url": "https://dev.to/akhouri-systems/apic-v2-stop-guessing-image-quality-jpeg-vs-webp-vs-avif-measured-4494",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -17398,15 +17415,6 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-30",
     "momentum": 90
-  },
-  {
-    "id": "hn:51115188",
-    "title": "Show HN: Godot 4.8 game template with Gemini (Planner) & Antigravity (Builder)",
-    "url": "https://github.com/sanjsanj/godot-gemini-antigravity",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 90,
-    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:50822944",
@@ -28425,6 +28433,33 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "hn:51115277",
+    "title": "Show HN: Everything-like disk file searcher, even unplugged, and cross platform",
+    "url": "https://github.com/printfapp/anydisk",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 87,
+    "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51115324",
+    "title": "Show HN: Apricus – A Browser Engine from Scratch",
+    "url": "https://github.com/hey-arofia/apricus-engine",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 87,
+    "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51115294",
+    "title": "Show HN: ActualRemote – Direct-ATS remote job search with ghost-job filtering",
+    "url": "https://actualremote.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 87,
+    "lastPeak": "2026-12-30"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -31964,31 +31999,6 @@
     "firstPeak": "2026-12-30",
     "momentum": 86,
     "lastPeak": "2026-12-30"
-  },
-  {
-    "id": "hn:51115277",
-    "title": "Show HN: Everything-like disk file searcher, even unplugged, and cross platform",
-    "url": "https://github.com/printfapp/anydisk",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 86,
-    "lastPeak": "2026-12-30"
-  },
-  {
-    "id": "hn:51115324",
-    "title": "Show HN: Apricus – A Browser Engine from Scratch",
-    "url": "https://github.com/hey-arofia/apricus-engine",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 86
-  },
-  {
-    "id": "hn:51115294",
-    "title": "Show HN: ActualRemote – Direct-ATS remote job search with ghost-job filtering",
-    "url": "https://actualremote.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 86
   },
   {
     "id": "hn:50831767",
