@@ -28460,6 +28460,46 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "devto:5412373",
+    "title": "AI Agents for Healthcare: Clinical Workflows, Compliance, and Build Requirements",
+    "url": "https://dev.to/evagreenmds/ai-agents-for-healthcare-clinical-workflows-compliance-and-build-requirements-4hh2",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 87
+  },
+  {
+    "id": "devto:5412372",
+    "title": "Designing and Testing a Static AST Checker for SQLAlchemy MissingGreenlet Errors",
+    "url": "https://dev.to/toai/designing-and-testing-a-static-ast-checker-for-sqlalchemy-missinggreenlet-errors-4ho2",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 87
+  },
+  {
+    "id": "devto:5412370",
+    "title": "Webflow Accessibility Issues: Where Sites Fail and How to Fix",
+    "url": "https://dev.to/chille87/webflow-accessibility-issues-where-sites-fail-and-how-to-fix-49ep",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 87
+  },
+  {
+    "id": "devto:5412369",
+    "title": "I'm a MacBook notch. Claude Code built me an app it couldn't see.",
+    "url": "https://dev.to/ronak_shishangia/im-a-macbook-notch-claude-code-built-me-an-app-it-couldnt-see-1ji1",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 87
+  },
+  {
+    "id": "devto:5412367",
+    "title": "I tested whether my AI agent's rules actually help. They didn't. Now I sell that test.",
+    "url": "https://dev.to/kopekijay11hub/i-tested-whether-my-ai-agents-rules-actually-help-they-didnt-now-i-sell-that-test-1nfl",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
