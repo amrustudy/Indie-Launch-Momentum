@@ -9403,6 +9403,15 @@
     "momentum": 91
   },
   {
+    "id": "devto:5418788",
+    "title": "AI writes code fast—so why does it keep breaking our codebase rules?",
+    "url": "https://dev.to/debajitai/ai-writes-code-fast-so-why-does-it-keep-breaking-our-codebase-rules-519p",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 91,
+    "lastPeak": "2026-12-30"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -18275,14 +18284,6 @@
     "momentum": 90
   },
   {
-    "id": "devto:5418788",
-    "title": "AI writes code fast—so why does it keep breaking our codebase rules?",
-    "url": "https://dev.to/debajitai/ai-writes-code-fast-so-why-does-it-keep-breaking-our-codebase-rules-519p",
-    "source": "devto_launches",
-    "firstPeak": "2026-12-30",
-    "momentum": 90
-  },
-  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -22418,6 +22419,15 @@
     "id": "hn:51124342",
     "title": "Show HN: Whodis – SEE WHICH AGENTS VISIT YOUR SITE AND WHERE THEY GET STUCK",
     "url": "https://news.ycombinator.com/item?id=51124342",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 89,
+    "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51125780",
+    "title": "Show HN: I built my ideal keyboard",
+    "url": "https://hackaday.io/project/208016-nianzu-keyboard",
     "source": "hn_show",
     "firstPeak": "2026-12-30",
     "momentum": 89,
@@ -27378,14 +27388,6 @@
     "lastPeak": "2026-12-30"
   },
   {
-    "id": "hn:51125780",
-    "title": "Show HN: I built my ideal keyboard",
-    "url": "https://hackaday.io/project/208016-nianzu-keyboard",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 88
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -29746,6 +29748,15 @@
     "title": "Show HN: Goodbye Rosetta – Analyzer and Migration CLI for Rosetta 2 Deprecation",
     "url": "https://github.com/nickaustinlee/goodbye-rosetta",
     "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 87,
+    "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51125217",
+    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+    "source": "hn_front",
     "firstPeak": "2026-12-30",
     "momentum": 87,
     "lastPeak": "2026-12-30"
@@ -33534,6 +33545,22 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "hn:51125896",
+    "title": "Show HN: Museum of Ancient Software Engineering",
+    "url": "https://greenere.github.io/mase/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51125497",
+    "title": "Show HN: Estimate the AI token bill of any GitHub repo",
+    "url": "https://repobankroll.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -35369,14 +35396,7 @@
     "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
     "source": "hn_front",
     "firstPeak": "2026-12-30",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51125217",
-    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-    "source": "hn_front",
-    "firstPeak": "2026-12-30",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-30"
   }
 ]
