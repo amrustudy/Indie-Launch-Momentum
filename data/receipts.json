@@ -33392,6 +33392,24 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "hn:51124471",
+    "title": "Show HN: Nodra",
+    "url": "https://playnodra.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 86,
+    "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51124429",
+    "title": "Show HN: Paulette 1, a frontier model with 8 billion experts",
+    "url": "https://askpaulette.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 86,
+    "lastPeak": "2026-12-30"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -35208,22 +35226,6 @@
     "id": "hn:51121885",
     "title": "Show HN: Master File Picker – Reuse saved files on any upload form",
     "url": "https://chromewebstore.google.com/detail/master-file-picker-quick/gmcopibhoenpmgbbfdnhgopbciokokdg",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51124471",
-    "title": "Show HN: Nodra",
-    "url": "https://playnodra.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51124429",
-    "title": "Show HN: Paulette 1, a frontier model with 8 billion experts",
-    "url": "https://askpaulette.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-30",
     "momentum": 85
