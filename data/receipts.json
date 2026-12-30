@@ -9347,6 +9347,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5418471",
+    "title": "Why our AI agents kept grabbing the same task, and how leases fixed it",
+    "url": "https://dev.to/matuslazy/why-our-ai-agents-kept-grabbing-the-same-task-and-how-leases-fixed-it-42k5",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -27297,6 +27305,14 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "hn:51124342",
+    "title": "Show HN: Whodis – SEE WHICH AGENTS VISIT YOUR SITE AND WHERE THEY GET STUCK",
+    "url": "https://news.ycombinator.com/item?id=51124342",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -33423,7 +33439,8 @@
     "url": "https://github.com/robinsadeghpour/mx-agents",
     "source": "hn_show",
     "firstPeak": "2026-12-30",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:50831767",
