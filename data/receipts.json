@@ -17607,6 +17607,30 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "hn:51117176",
+    "title": "Show HN: Websites that closed for the holidays for security reasons",
+    "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5414086",
+    "title": "Open Source hunters checkout my new project",
+    "url": "https://dev.to/last-half-blood-prin/-164e",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5281268",
+    "title": "Why not just use one of the hundreds of persistent memory projects with Codex CLI/Codex App?",
+    "url": "https://dev.to/izgorodin/why-not-just-use-one-of-the-hundreds-of-persistent-memory-projects-with-codex-clicodex-app-196l",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
