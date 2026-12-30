@@ -9339,6 +9339,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5418374",
+    "title": "How I built a bank statement converter that runs in your browser",
+    "url": "https://dev.to/sskninja/how-i-built-a-bank-statement-converter-that-runs-in-your-browser-ipk",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -27280,6 +27288,15 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "hn:51124471",
+    "title": "Show HN: Nodra",
+    "url": "https://playnodra.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 88,
+    "lastPeak": "2026-12-30"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -33392,15 +33409,6 @@
     "lastPeak": "2026-12-30"
   },
   {
-    "id": "hn:51124471",
-    "title": "Show HN: Nodra",
-    "url": "https://playnodra.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 86,
-    "lastPeak": "2026-12-30"
-  },
-  {
     "id": "hn:51124429",
     "title": "Show HN: Paulette 1, a frontier model with 8 billion experts",
     "url": "https://askpaulette.com/",
@@ -33408,6 +33416,14 @@
     "firstPeak": "2026-12-30",
     "momentum": 86,
     "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51124521",
+    "title": "Show HN: Mx, a coordination layer for parallel coding agents",
+    "url": "https://github.com/robinsadeghpour/mx-agents",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
