@@ -8891,6 +8891,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5411077",
+    "title": "Who’s at Your Table? Come Sit for a While at The Third Cup",
+    "url": "https://dev.to/thethirdcup/whos-at-your-table-come-sit-for-a-while-at-the-third-cup-399c",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -17354,6 +17362,14 @@
     "id": "devto:5411632",
     "title": "How Sales Cadences Help Teams Automate Lead Follow-Ups",
     "url": "https://dev.to/mubashira_mubi/how-sales-cadences-help-teams-automate-lead-follow-ups-1ngb",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5411701",
+    "title": "I Read a Big JSON File with jq --stream and the First id Vanished",
+    "url": "https://dev.to/merbayerp/i-read-a-big-json-file-with-jq-stream-and-the-first-id-vanished-5d6o",
     "source": "devto_launches",
     "firstPeak": "2026-12-30",
     "momentum": 90
@@ -26099,6 +26115,14 @@
     "firstPeak": "2026-12-30",
     "momentum": 88,
     "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51114959",
+    "title": "Show HN: Tik2Text – No-Signup TikTok/Douyin Transcription API, Remote MCP, Skill",
+    "url": "https://tik2text.com/developers",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
