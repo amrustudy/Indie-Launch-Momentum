@@ -17292,6 +17292,31 @@
     "momentum": 90
   },
   {
+    "id": "hn:51113770",
+    "title": "Show HN: ProvenChance, A new Lean library for randomized algorithms",
+    "url": "https://github.com/facebookresearch/ProvenChance",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 90,
+    "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "devto:5410771",
+    "title": "How to Handle FAISS -1 Labels Before Applying Shard Offsets",
+    "url": "https://dev.to/jackm-singularity/how-to-handle-faiss-1-labels-before-applying-shard-offsets-4lee",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5410477",
+    "title": "Deploying Octo #06: Verifying Availability After the First Boot",
+    "url": "https://dev.to/mininglamp/deploying-octo-06-verifying-availability-after-the-first-boot-3bpm",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -25947,6 +25972,33 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "hn:51113653",
+    "title": "Show HN: PulseAgent AX Audit – Free check if AI agents can parse your site",
+    "url": "https://pulseagent.io/leaderboard",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 88,
+    "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51113757",
+    "title": "Show HN: Browser-local 3MF to STL splitter for MakerWorld/Bambu files",
+    "url": "https://craft.yxtk.click/tools/3mf-to-stl",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 88,
+    "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51113875",
+    "title": "Show HN: Wikis.ai – Ask once and compare answers from leading AI models",
+    "url": "https://www.wikis.ai",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 88,
+    "lastPeak": "2026-12-30"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -28162,24 +28214,6 @@
     "id": "hn:51113555",
     "title": "Show HN: Reference Checker – Parse citations locally, verify against databases",
     "url": "https://referencechecker.app/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 87,
-    "lastPeak": "2026-12-30"
-  },
-  {
-    "id": "hn:51113653",
-    "title": "Show HN: PulseAgent AX Audit – Free check if AI agents can parse your site",
-    "url": "https://pulseagent.io/leaderboard",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 87,
-    "lastPeak": "2026-12-30"
-  },
-  {
-    "id": "hn:51113757",
-    "title": "Show HN: Browser-local 3MF to STL splitter for MakerWorld/Bambu files",
-    "url": "https://craft.yxtk.click/tools/3mf-to-stl",
     "source": "hn_show",
     "firstPeak": "2026-12-30",
     "momentum": 87,
@@ -31703,24 +31737,6 @@
     "id": "hn:51112966",
     "title": "Show HN: Didakt – Search papers and read PDFs in your terminal",
     "url": "https://github.com/hexaquarks/didakt",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 86,
-    "lastPeak": "2026-12-30"
-  },
-  {
-    "id": "hn:51113875",
-    "title": "Show HN: Wikis.ai – Ask once and compare answers from leading AI models",
-    "url": "https://www.wikis.ai",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 86,
-    "lastPeak": "2026-12-30"
-  },
-  {
-    "id": "hn:51113770",
-    "title": "Show HN: ProvenChance, A new Lean library for randomized algorithms",
-    "url": "https://github.com/facebookresearch/ProvenChance",
     "source": "hn_show",
     "firstPeak": "2026-12-30",
     "momentum": 86,
