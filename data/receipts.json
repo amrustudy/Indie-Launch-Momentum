@@ -8981,6 +8981,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5413059",
+    "title": "The CEO Quit. The Company Split the Job Among Four Partners and AI.",
+    "url": "https://dev.to/976905690/the-ceo-quit-the-company-split-the-job-among-four-partners-and-ai-3bnp",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -21535,6 +21543,15 @@
     "momentum": 89
   },
   {
+    "id": "hn:51114459",
+    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "source": "hn_front",
+    "firstPeak": "2026-12-30",
+    "momentum": 89,
+    "lastPeak": "2026-12-30"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -28574,15 +28591,6 @@
     "lastPeak": "2026-12-30"
   },
   {
-    "id": "hn:51114459",
-    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-    "source": "hn_front",
-    "firstPeak": "2026-12-30",
-    "momentum": 87,
-    "lastPeak": "2026-12-30"
-  },
-  {
     "id": "hn:51115277",
     "title": "Show HN: Everything-like disk file searcher, even unplugged, and cross platform",
     "url": "https://github.com/printfapp/anydisk",
@@ -28646,7 +28654,8 @@
     "url": "https://marksnip.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-30",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:50825217",
@@ -32188,6 +32197,22 @@
     "firstPeak": "2026-12-30",
     "momentum": 86,
     "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51116201",
+    "title": "Show HN: ClipVault – Free macOS clipboard manager with text transforms",
+    "url": "https://github.com/creazyadmin/clipvault",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51116199",
+    "title": "Show HN: I built an app that locks me out of MT5 at my daily limit",
+    "url": "https://tradelog.ai/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
