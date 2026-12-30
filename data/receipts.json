@@ -22301,6 +22301,15 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "hn:51121955",
+    "title": "SpaceX covertly used Anthropic AI to train Grok",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "source": "hn_front",
+    "firstPeak": "2026-12-30",
+    "momentum": 89,
+    "lastPeak": "2026-12-30"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -27237,19 +27246,19 @@
     "lastPeak": "2026-12-30"
   },
   {
-    "id": "hn:51121955",
-    "title": "SpaceX covertly used Anthropic AI to train Grok",
-    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-    "source": "hn_front",
+    "id": "hn:51123527",
+    "title": "Show HN: I parse the NBA's injury report PDFs to warn fantasy players",
+    "url": "https://courtriskradar.com/",
+    "source": "hn_show",
     "firstPeak": "2026-12-30",
     "momentum": 88,
     "lastPeak": "2026-12-30"
   },
   {
-    "id": "hn:51123527",
-    "title": "Show HN: I parse the NBA's injury report PDFs to warn fantasy players",
-    "url": "https://courtriskradar.com/",
-    "source": "hn_show",
+    "id": "hn:51123718",
+    "title": "RSS is the best social media network/platform/protocol",
+    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "source": "hn_front",
     "firstPeak": "2026-12-30",
     "momentum": 88,
     "lastPeak": "2026-12-30"
@@ -29618,14 +29627,6 @@
     "firstPeak": "2026-12-30",
     "momentum": 87,
     "lastPeak": "2026-12-30"
-  },
-  {
-    "id": "hn:51123718",
-    "title": "RSS is the best social media network/platform/protocol",
-    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-    "source": "hn_front",
-    "firstPeak": "2026-12-30",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -33357,6 +33358,24 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "hn:51123956",
+    "title": "Show HN: Run 5x as many Claude Code sessions as you currently do",
+    "url": "https://github.com/trailhq/Trail-Code",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 86,
+    "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51123786",
+    "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
+    "url": "https://github.com/mishafyi/OpenDesign-MCP",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 86,
+    "lastPeak": "2026-12-30"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -35173,23 +35192,6 @@
     "id": "hn:51121885",
     "title": "Show HN: Master File Picker – Reuse saved files on any upload form",
     "url": "https://chromewebstore.google.com/detail/master-file-picker-quick/gmcopibhoenpmgbbfdnhgopbciokokdg",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51123956",
-    "title": "Show HN: Run 5x as many Claude Code sessions as you currently do",
-    "url": "https://github.com/trailhq/Trail-Code",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 85,
-    "lastPeak": "2026-12-30"
-  },
-  {
-    "id": "hn:51123786",
-    "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
-    "url": "https://github.com/mishafyi/OpenDesign-MCP",
     "source": "hn_show",
     "firstPeak": "2026-12-30",
     "momentum": 85
