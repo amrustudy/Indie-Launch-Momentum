@@ -9176,6 +9176,14 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "devto:5417048",
+    "title": "How I Built My Own AI Jarvis for Free (Runs 100% on My Laptop)",
+    "url": "https://dev.to/harshilpatel10/how-i-built-my-own-ai-jarvis-for-free-runs-100-on-my-laptop-dec",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -26959,6 +26967,14 @@
     "firstPeak": "2026-12-30",
     "momentum": 88,
     "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51121110",
+    "title": "Show HN: A fake company network for your AI agent to break into",
+    "url": "https://agent-gym.olib.dev/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
