@@ -60,7 +60,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-26",
     "momentum": 99,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "gh:user-fpj/-nsfw-ai-image-video-generator",
@@ -78,7 +78,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-29",
     "momentum": 99,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "gh:the-shop/mitnc",
@@ -96,7 +96,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-24",
     "momentum": 98,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "gh:51bodila/quant-trading-math",
@@ -132,7 +132,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-25",
     "momentum": 97,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "gh:saadkamal/opensky",
@@ -177,7 +177,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-29",
     "momentum": 96,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "gh:ritonchain/awesome-claude-trading",
@@ -285,7 +285,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-26",
     "momentum": 95,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "gh:larpcity/larp",
@@ -411,7 +411,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-29",
     "momentum": 92,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:50825765",
@@ -8246,7 +8246,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-26",
     "momentum": 91,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "devto:5352250",
@@ -8425,7 +8425,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-29",
     "momentum": 91,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "devto:5402723",
@@ -8618,7 +8618,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-29",
     "momentum": 91,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "devto:5406025",
@@ -8792,7 +8792,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-29",
     "momentum": 91,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "devto:5408525",
@@ -8819,7 +8819,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-29",
     "momentum": 91,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:51111203",
@@ -8828,7 +8828,15 @@
     "source": "hn_show",
     "firstPeak": "2026-12-29",
     "momentum": 91,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "devto:5409494",
+    "title": "Your API Works Perfectly Until Two Users Update the Same Record",
+    "url": "https://dev.to/obed_avorlenu/your-api-works-perfectly-until-two-users-update-the-same-record-2o29",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 91
   },
   {
     "id": "hn:50825231",
@@ -16852,7 +16860,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-29",
     "momentum": 90,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:51102137",
@@ -17187,7 +17195,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-29",
     "momentum": 90,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:51111258",
@@ -17196,7 +17204,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-29",
     "momentum": 90,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "devto:5409273",
@@ -21053,7 +21061,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-29",
     "momentum": 89,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "devto:5405533",
@@ -21149,7 +21157,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-29",
     "momentum": 89,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:51111101",
@@ -21158,7 +21166,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-29",
     "momentum": 89,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:50825833",
@@ -25709,7 +25717,7 @@
     "source": "ph_posts",
     "firstPeak": "2026-12-29",
     "momentum": 88,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:51102423",
@@ -25788,7 +25796,7 @@
     "source": "hn_front",
     "firstPeak": "2026-12-29",
     "momentum": 88,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:51107730",
@@ -25824,7 +25832,7 @@
     "source": "hn_show",
     "firstPeak": "2026-12-29",
     "momentum": 88,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:51110905",
@@ -25833,7 +25841,15 @@
     "source": "hn_front",
     "firstPeak": "2026-12-29",
     "momentum": 88,
-    "lastPeak": "2026-12-29"
+    "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "gh:anomalyco/switchblade",
+    "title": "anomalyco/switchblade — A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
+    "url": "https://github.com/anomalyco/switchblade",
+    "source": "github_new",
+    "firstPeak": "2026-12-30",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
