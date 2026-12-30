@@ -27397,6 +27397,15 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "hn:51125896",
+    "title": "Show HN: Museum of Ancient Software Engineering",
+    "url": "https://greenere.github.io/mase/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 88,
+    "lastPeak": "2026-12-30"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -29771,9 +29780,9 @@
     "lastPeak": "2026-12-30"
   },
   {
-    "id": "hn:51125896",
-    "title": "Show HN: Museum of Ancient Software Engineering",
-    "url": "https://greenere.github.io/mase/",
+    "id": "hn:51125497",
+    "title": "Show HN: Estimate the AI token bill of any GitHub repo",
+    "url": "https://repobankroll.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-30",
     "momentum": 87,
@@ -33557,15 +33566,6 @@
     "id": "hn:51125453",
     "title": "Show HN: Refactory, automated TypeScript refactoring with Lean 4 proofs",
     "url": "https://refactory.uriv.me/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 86,
-    "lastPeak": "2026-12-30"
-  },
-  {
-    "id": "hn:51125497",
-    "title": "Show HN: Estimate the AI token bill of any GitHub repo",
-    "url": "https://repobankroll.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-30",
     "momentum": 86,
