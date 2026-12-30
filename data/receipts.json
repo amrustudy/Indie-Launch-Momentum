@@ -18284,6 +18284,15 @@
     "momentum": 90
   },
   {
+    "id": "hn:51125780",
+    "title": "Show HN: I built my ideal keyboard",
+    "url": "https://hackaday.io/project/208016-nianzu-keyboard",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 90,
+    "lastPeak": "2026-12-30"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -22419,15 +22428,6 @@
     "id": "hn:51124342",
     "title": "Show HN: Whodis – SEE WHICH AGENTS VISIT YOUR SITE AND WHERE THEY GET STUCK",
     "url": "https://news.ycombinator.com/item?id=51124342",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 89,
-    "lastPeak": "2026-12-30"
-  },
-  {
-    "id": "hn:51125780",
-    "title": "Show HN: I built my ideal keyboard",
-    "url": "https://hackaday.io/project/208016-nianzu-keyboard",
     "source": "hn_show",
     "firstPeak": "2026-12-30",
     "momentum": 89,
@@ -29762,6 +29762,14 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "hn:51125724",
+    "title": "NIST – Cryptographic Algorithm Transitions",
+    "url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "source": "hn_front",
+    "firstPeak": "2026-12-30",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -33550,7 +33558,8 @@
     "url": "https://greenere.github.io/mase/",
     "source": "hn_show",
     "firstPeak": "2026-12-30",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:51125497",
@@ -33558,7 +33567,8 @@
     "url": "https://repobankroll.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-30",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:50831767",
