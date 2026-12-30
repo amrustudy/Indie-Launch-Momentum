@@ -17742,6 +17742,15 @@
     "momentum": 90
   },
   {
+    "id": "ph:1390754",
+    "title": "Wislet — Your weather as a small living 3D island",
+    "url": "https://www.producthunt.com/r/44VB462VGRDWIP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-30",
+    "momentum": 90,
+    "lastPeak": "2026-12-30"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -26597,15 +26606,6 @@
     "lastPeak": "2026-12-30"
   },
   {
-    "id": "ph:1390754",
-    "title": "Wislet — Your weather as a small living 3D island",
-    "url": "https://www.producthunt.com/r/44VB462VGRDWIP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
-    "source": "ph_posts",
-    "firstPeak": "2026-12-30",
-    "momentum": 88,
-    "lastPeak": "2026-12-30"
-  },
-  {
     "id": "ph:1388999",
     "title": "GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
     "url": "https://www.producthunt.com/r/SEGANDOH4IR5X6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
@@ -32530,6 +32530,14 @@
     "firstPeak": "2026-12-30",
     "momentum": 86,
     "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "gh:stlin256/paper-broadside",
+    "title": "stlin256/paper-broadside — 岸舰导弹-向海军论文开炮！ | Paper Broadside · Open research evidence registry",
+    "url": "https://github.com/stlin256/paper-broadside",
+    "source": "github_new",
+    "firstPeak": "2026-12-30",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
