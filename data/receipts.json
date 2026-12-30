@@ -9030,6 +9030,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:51116731",
+    "title": "Show HN: A small image compressor that guesses and stores only its mistakes",
+    "url": "https://github.com/eran-str/blocks-and-guessing",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 91,
+    "lastPeak": "2026-12-30"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -17593,15 +17602,6 @@
     "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
     "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
     "source": "hn_front",
-    "firstPeak": "2026-12-30",
-    "momentum": 90,
-    "lastPeak": "2026-12-30"
-  },
-  {
-    "id": "hn:51116731",
-    "title": "Show HN: A small image compressor that guesses and stores only its mistakes",
-    "url": "https://github.com/eran-str/blocks-and-guessing",
-    "source": "hn_show",
     "firstPeak": "2026-12-30",
     "momentum": 90,
     "lastPeak": "2026-12-30"
@@ -32341,7 +32341,8 @@
     "url": "https://joaquimrocha.com/introducing-robotchichi/",
     "source": "hn_show",
     "firstPeak": "2026-12-30",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:50831767",
