@@ -17276,6 +17276,22 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "devto:5410575",
+    "title": "I Turned My AI Privacy Project Into a Published AI Agent Skill",
+    "url": "https://dev.to/riddhi_patel_9037515e365a/i-turned-my-ai-privacy-project-into-a-published-ai-agent-skill-4ef7",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5410547",
+    "title": "What happens when an AI agent tries to write to your database",
+    "url": "https://dev.to/developerz-ai/what-happens-when-an-ai-agent-tries-to-write-to-your-database-1cn6",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -28152,6 +28168,23 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "hn:51113653",
+    "title": "Show HN: PulseAgent AX Audit – Free check if AI agents can parse your site",
+    "url": "https://pulseagent.io/leaderboard",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 87,
+    "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51113757",
+    "title": "Show HN: Browser-local 3MF to STL splitter for MakerWorld/Bambu files",
+    "url": "https://craft.yxtk.click/tools/3mf-to-stl",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -31673,14 +31706,6 @@
     "firstPeak": "2026-12-30",
     "momentum": 86,
     "lastPeak": "2026-12-30"
-  },
-  {
-    "id": "hn:51113653",
-    "title": "Show HN: PulseAgent AX Audit – Free check if AI agents can parse your site",
-    "url": "https://pulseagent.io/leaderboard",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 86
   },
   {
     "id": "hn:50831767",
