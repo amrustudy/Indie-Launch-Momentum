@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:33:33.392Z",
+  "generatedAt": "2026-12-30T22:43:34.093Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 47715,
-      "forks": 7790,
+      "stars": 47721,
+      "forks": 7789,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 2993.9,
+      "starsPerDay": 2993,
       "trendScore": 94.5,
       "scoreParts": {
         "velocity": 100,
@@ -51,11 +51,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 34565,
+      "stars": 34567,
       "forks": 2998,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 2597.4,
+      "starsPerDay": 2596.2,
       "trendScore": 94,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -73,11 +73,11 @@
       "url": "https://github.com/fursonek/smooth",
       "language": "Rust",
       "topics": [],
-      "stars": 13143,
+      "stars": 13147,
       "forks": 1432,
       "createdAt": "2026-12-24T22:29:12Z",
       "newAccountFlag": null,
-      "starsPerDay": 2189.4,
+      "starsPerDay": 2187.5,
       "trendScore": 89.6,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -99,7 +99,7 @@
       "forks": 758,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 2313.8,
+      "starsPerDay": 2312.4,
       "trendScore": 87.7,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -123,11 +123,11 @@
         "programming-language",
         "refinement-types"
       ],
-      "stars": 28504,
-      "forks": 1389,
+      "stars": 28529,
+      "forks": 1391,
       "createdAt": "2026-12-12T01:26:58Z",
       "newAccountFlag": null,
-      "starsPerDay": 1509.8,
+      "starsPerDay": 1510.5,
       "trendScore": 84.9,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -149,7 +149,7 @@
       "forks": 1700,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 916.5,
+      "starsPerDay": 916.1,
       "trendScore": 80.9,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -176,11 +176,11 @@
         "rust",
         "step"
       ],
-      "stars": 42476,
+      "stars": 42481,
       "forks": 3260,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1507.1,
+      "starsPerDay": 1506.9,
       "trendScore": 80.4,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -207,11 +207,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 24086,
+      "stars": 24089,
       "forks": 2643,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1125.3,
+      "starsPerDay": 1125.1,
       "trendScore": 79.8,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -233,7 +233,7 @@
       "forks": 1319,
       "createdAt": "2026-12-24T12:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 1284.2,
+      "starsPerDay": 1282.8,
       "trendScore": 79.4,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -251,11 +251,11 @@
       "url": "https://github.com/anomalyco/bloodshot",
       "language": "C",
       "topics": [],
-      "stars": 7679,
+      "stars": 7682,
       "forks": 463,
       "createdAt": "2026-12-25T22:13:37Z",
       "newAccountFlag": null,
-      "starsPerDay": 1531.6,
+      "starsPerDay": 1530,
       "trendScore": 76.2,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -284,9 +284,9 @@
         "deploy:azure",
         "region:us"
       ],
-      "likes": 12467,
+      "likes": 12478,
       "downloads": 620206,
-      "trendingScore": 568,
+      "trendingScore": 567,
       "createdAt": "2026-12-03T02:45:46.000Z",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "trendScore": 82,
@@ -335,9 +335,9 @@
         "license:other",
         "region:us"
       ],
-      "likes": 18146,
+      "likes": 18162,
       "downloads": 3930808,
-      "trendingScore": 379,
+      "trendingScore": 381,
       "createdAt": "2026-07-23T07:55:24.000Z",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "trendScore": 78.2,
@@ -369,7 +369,7 @@
         "region:us",
         "conversational"
       ],
-      "likes": 5352,
+      "likes": 5359,
       "downloads": 50615288,
       "trendingScore": 387,
       "createdAt": "2026-12-03T04:11:31.000Z",
@@ -404,9 +404,9 @@
         "deploy:azure",
         "region:us"
       ],
-      "likes": 5649,
+      "likes": 5652,
       "downloads": 268634,
-      "trendingScore": 409,
+      "trendingScore": 407,
       "createdAt": "2026-12-12T15:40:56.000Z",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "trendScore": 72,
@@ -437,7 +437,7 @@
         "endpoints_compatible",
         "region:us"
       ],
-      "likes": 2505,
+      "likes": 2514,
       "downloads": 106653,
       "trendingScore": 557,
       "createdAt": "2026-12-10T21:32:05.000Z",
@@ -448,41 +448,6 @@
         "downloads": 44.89795918367347,
         "likes": 69.38775510204081,
         "likeRate": 65.3061224489796
-      }
-    },
-    {
-      "id": "hf:zai-org/glm-5.4",
-      "name": "zai-org/GLM-5.4",
-      "author": "zai-org",
-      "model": "GLM-5.4",
-      "pipeline": "text-generation",
-      "library": "transformers",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "glm_loop",
-        "text-generation",
-        "conversational",
-        "en",
-        "zh",
-        "arxiv:2602.15763",
-        "license:other",
-        "eval-results",
-        "endpoints_compatible",
-        "mxfp8",
-        "region:us"
-      ],
-      "likes": 1407,
-      "downloads": 23342,
-      "trendingScore": 613,
-      "createdAt": "2026-12-01T12:44:53.000Z",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "trendScore": 70.7,
-      "scoreParts": {
-        "trending": 95.91836734693877,
-        "downloads": 32.6530612244898,
-        "likes": 61.224489795918366,
-        "likeRate": 79.59183673469387
       }
     },
     {
@@ -549,9 +514,9 @@
         "eval-results",
         "region:us"
       ],
-      "likes": 3243,
+      "likes": 3247,
       "downloads": 60383,
-      "trendingScore": 455,
+      "trendingScore": 454,
       "createdAt": "2026-12-16T13:29:19.000Z",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "trendScore": 70.5,
@@ -560,6 +525,41 @@
         "downloads": 40.816326530612244,
         "likes": 77.55102040816327,
         "likeRate": 75.51020408163265
+      }
+    },
+    {
+      "id": "hf:zai-org/glm-5.4",
+      "name": "zai-org/GLM-5.4",
+      "author": "zai-org",
+      "model": "GLM-5.4",
+      "pipeline": "text-generation",
+      "library": "transformers",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "glm_loop",
+        "text-generation",
+        "conversational",
+        "en",
+        "zh",
+        "arxiv:2602.15763",
+        "license:other",
+        "eval-results",
+        "endpoints_compatible",
+        "mxfp8",
+        "region:us"
+      ],
+      "likes": 1415,
+      "downloads": 23342,
+      "trendingScore": 599,
+      "createdAt": "2026-12-01T12:44:53.000Z",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "trendScore": 69.9,
+      "scoreParts": {
+        "trending": 93.87755102040816,
+        "downloads": 32.6530612244898,
+        "likes": 61.224489795918366,
+        "likeRate": 79.59183673469387
       }
     },
     {
@@ -584,9 +584,9 @@
         "license:apache-2.0",
         "region:us"
       ],
-      "likes": 5434,
+      "likes": 5442,
       "downloads": 21597927,
-      "trendingScore": 217.7,
+      "trendingScore": 218.39999999999998,
       "createdAt": "2026-12-04T06:23:33.000Z",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "trendScore": 69.6,
@@ -619,9 +619,9 @@
         "license:other",
         "region:us"
       ],
-      "likes": 6354,
+      "likes": 6364,
       "downloads": 1240185,
-      "trendingScore": 203,
+      "trendingScore": 202,
       "createdAt": "2026-10-14T12:00:13.000Z",
       "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
       "trendScore": 68.2,
@@ -667,9 +667,9 @@
         "license:other",
         "region:us"
       ],
-      "likes": 1141,
+      "likes": 1150,
       "downloads": 19361,
-      "trendingScore": 694,
+      "trendingScore": 689,
       "createdAt": "2026-12-23T13:48:21.000Z",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "trendScore": 67.8,
@@ -681,6 +681,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-30T22:33:33.392Z",
-  "huggingfaceFetchedAt": "2026-12-30T21:43:25.816Z"
+  "githubFetchedAt": "2026-12-30T22:43:34.093Z",
+  "huggingfaceFetchedAt": "2026-12-30T22:43:34.093Z"
 }
