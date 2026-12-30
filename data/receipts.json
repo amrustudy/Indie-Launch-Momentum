@@ -9371,6 +9371,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5418599",
+    "title": "How should we learn programming languages in the time of LLMs",
+    "url": "https://dev.to/ivangavlik/how-should-we-learn-programming-languages-in-the-time-of-llms-5d25",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -18230,6 +18238,14 @@
     "id": "devto:5418389",
     "title": "How to send the launch email to your Supabase waitlist",
     "url": "https://dev.to/lakiidev/how-to-send-the-launch-email-to-your-supabase-waitlist-4622",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5418621",
+    "title": "What can run when you install a Node.js project?",
+    "url": "https://dev.to/umutgungor/what-can-run-when-you-install-a-nodejs-project-3ob6",
     "source": "devto_launches",
     "firstPeak": "2026-12-30",
     "momentum": 90
@@ -33460,6 +33476,15 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "hn:51125228",
+    "title": "Show HN: Clarena – memory, reasoning, ear training and mental math exercises",
+    "url": "https://clarena.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 86,
+    "lastPeak": "2026-12-30"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -35288,13 +35313,5 @@
     "firstPeak": "2026-12-30",
     "momentum": 85,
     "lastPeak": "2026-12-30"
-  },
-  {
-    "id": "hn:51125228",
-    "title": "Show HN: Clarena – memory, reasoning, ear training and mental math exercises",
-    "url": "https://clarena.app/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 85
   }
 ]
