@@ -8957,6 +8957,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5412721",
+    "title": "AI-Assisted vs. Traditional Application Modernization: Key Tradeoffs",
+    "url": "https://dev.to/melissadissouza/ai-assisted-vs-traditional-application-modernization-key-tradeoffs-3144",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -17445,6 +17453,23 @@
     "title": "A defense checklist for LLM apps and agents (the 4 attacks that actually land)",
     "url": "https://dev.to/windexm/a-defense-checklist-for-llm-apps-and-agents-the-4-attacks-that-actually-land-343",
     "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 90
+  },
+  {
+    "id": "hn:51115793",
+    "title": "Show HN: Daystack: Video Collage – stack a day's clips into one vertical video",
+    "url": "https://buraksakalli.org/daystack/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 90,
+    "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51115819",
+    "title": "Show HN: a tiny app to track your learning in CS",
+    "url": "https://upskill.sh/",
+    "source": "hn_show",
     "firstPeak": "2026-12-30",
     "momentum": 90
   },
@@ -26245,20 +26270,13 @@
     "lastPeak": "2026-12-30"
   },
   {
-    "id": "hn:51115793",
-    "title": "Show HN: Daystack: Video Collage – stack a day's clips into one vertical video",
-    "url": "https://buraksakalli.org/daystack/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 88
-  },
-  {
     "id": "hn:51115721",
     "title": "Show HN:Immortal Chess",
     "url": "https://trexgamestudio.com/games/immortal-rex-chess",
     "source": "hn_show",
     "firstPeak": "2026-12-30",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:50825398",
