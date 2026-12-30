@@ -17794,6 +17794,22 @@
     "momentum": 90
   },
   {
+    "id": "devto:5415886",
+    "title": "GBase SQL Expression Engineering: Improving Data Quality with Numeric, Conditional, and NULL-Aware Logic",
+    "url": "https://dev.to/scale_b4260f8ecad7f02306d/gbase-sql-expression-engineering-improving-data-quality-with-numeric-conditional-and-null-aware-2c5n",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5415879",
+    "title": "GBase 8s SQL Analytics: Mastering Aggregate Functions for Reliable Business Reporting",
+    "url": "https://dev.to/scale_b4260f8ecad7f02306d/gbase-8s-sql-analytics-mastering-aggregate-functions-for-reliable-business-reporting-blm",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -21861,6 +21877,33 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-30",
     "momentum": 89
+  },
+  {
+    "id": "hn:51118720",
+    "title": "Show HN: Make a religion and install it on your AI agent",
+    "url": "https://sayaimen.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 89,
+    "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51119144",
+    "title": "Show HN: Oragon – Like Ollama, but for production and many requests at once",
+    "url": "https://github.com/OragonLabs/oragon-sdk",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 89,
+    "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51118998",
+    "title": "Show HN: Agent Deck: control deck for AI coding agents (queue, tokens, verified)",
+    "url": "https://github.com/may215/agent-deck",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 89,
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:50825833",
@@ -26691,15 +26734,6 @@
     "lastPeak": "2026-12-30"
   },
   {
-    "id": "hn:51118720",
-    "title": "Show HN: Make a religion and install it on your AI agent",
-    "url": "https://sayaimen.com",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 88,
-    "lastPeak": "2026-12-30"
-  },
-  {
     "id": "hn:51118543",
     "title": "Show HN: TellCAD – Parametric B-rep CAD in the browser with sliders and AI",
     "url": "https://tellcad.com/",
@@ -26707,22 +26741,6 @@
     "firstPeak": "2026-12-30",
     "momentum": 88,
     "lastPeak": "2026-12-30"
-  },
-  {
-    "id": "hn:51119144",
-    "title": "Show HN: Oragon – Like Ollama, but for production and many requests at once",
-    "url": "https://github.com/OragonLabs/oragon-sdk",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 88
-  },
-  {
-    "id": "hn:51118998",
-    "title": "Show HN: Agent Deck: control deck for AI coding agents (queue, tokens, verified)",
-    "url": "https://github.com/may215/agent-deck",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 88
   },
   {
     "id": "hn:50825398",
@@ -34479,6 +34497,7 @@
     "url": "https://www.producthunt.com/r/3H65WDHSUUJWIC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
     "firstPeak": "2026-12-30",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-30"
   }
 ]
