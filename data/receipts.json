@@ -9262,6 +9262,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5417072",
+    "title": "Built Without Code",
+    "url": "https://dev.to/thethirdcup/built-without-code-198l",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -22215,6 +22223,15 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "hn:51121815",
+    "title": "Show HN: NewTube – Curated discovery for YouTube videos Ünder 500 views",
+    "url": "https://newtube.tech",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 89,
+    "lastPeak": "2026-12-30"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -27106,15 +27123,6 @@
     "lastPeak": "2026-12-30"
   },
   {
-    "id": "hn:51121815",
-    "title": "Show HN: NewTube – Curated discovery for YouTube videos Ünder 500 views",
-    "url": "https://newtube.tech",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 88,
-    "lastPeak": "2026-12-30"
-  },
-  {
     "id": "hn:51121697",
     "title": "Show HN: Simpac – 56 KB zero-dep SQLite causal memory ledger with taint rollback",
     "url": "https://github.com/jimiejosh/Simpac",
@@ -27128,6 +27136,15 @@
     "title": "Show HN: What Hacker News read in 2026 – 3.8M comments analysed",
     "url": "https://hn-readings.pages.dev/",
     "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 88,
+    "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51121758",
+    "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
+    "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+    "source": "hn_front",
     "firstPeak": "2026-12-30",
     "momentum": 88,
     "lastPeak": "2026-12-30"
@@ -29487,6 +29504,14 @@
     "firstPeak": "2026-12-30",
     "momentum": 87,
     "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51122408",
+    "title": "Show HN: JASM, a 797 KB J2ME emulator in Blood WASM (down from 6.9 MB Rust)",
+    "url": "https://jasm.devfunsho.me/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -34969,10 +34994,10 @@
     "momentum": 85
   },
   {
-    "id": "hn:51121758",
-    "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
-    "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-    "source": "hn_front",
+    "id": "hn:51121456",
+    "title": "Show HN: I made a RTS game using Opus 5.6",
+    "url": "https://rtsonline.io/",
+    "source": "hn_show",
     "firstPeak": "2026-12-30",
     "momentum": 85
   }
