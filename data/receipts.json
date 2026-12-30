@@ -8865,6 +8865,15 @@
     "momentum": 91
   },
   {
+    "id": "hn:51113247",
+    "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+    "url": "https://github.com/Kaiyao-Ge/vg-api",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 91,
+    "lastPeak": "2026-12-30"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -28134,15 +28143,6 @@
     "lastPeak": "2026-12-30"
   },
   {
-    "id": "hn:51113247",
-    "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
-    "url": "https://github.com/Kaiyao-Ge/vg-api",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 87,
-    "lastPeak": "2026-12-30"
-  },
-  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -31664,6 +31664,14 @@
     "firstPeak": "2026-12-30",
     "momentum": 86,
     "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51113555",
+    "title": "Show HN: Reference Checker – Parse citations locally, verify against databases",
+    "url": "https://referencechecker.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
