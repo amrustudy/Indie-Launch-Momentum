@@ -9331,6 +9331,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5418324",
+    "title": "80 problems around the Earth",
+    "url": "https://dev.to/thethirdcup/80-problems-around-the-earth-26fi",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -18173,6 +18181,23 @@
     "id": "devto:5417906",
     "title": "Counting Clicks From 13 Channels With Cloudflare Pages and KV — No Analytics Script",
     "url": "https://dev.to/sunsky1001/counting-clicks-from-13-channels-with-cloudflare-pages-and-kv-no-analytics-script-94c",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 90
+  },
+  {
+    "id": "hn:51123718",
+    "title": "RSS is the best social media network/platform/protocol",
+    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "source": "hn_front",
+    "firstPeak": "2026-12-30",
+    "momentum": 90,
+    "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "devto:5418389",
+    "title": "How to send the launch email to your Supabase waitlist",
+    "url": "https://dev.to/lakiidev/how-to-send-the-launch-email-to-your-supabase-waitlist-4622",
     "source": "devto_launches",
     "firstPeak": "2026-12-30",
     "momentum": 90
@@ -27255,15 +27280,6 @@
     "lastPeak": "2026-12-30"
   },
   {
-    "id": "hn:51123718",
-    "title": "RSS is the best social media network/platform/protocol",
-    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-    "source": "hn_front",
-    "firstPeak": "2026-12-30",
-    "momentum": 88,
-    "lastPeak": "2026-12-30"
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -35192,6 +35208,22 @@
     "id": "hn:51121885",
     "title": "Show HN: Master File Picker – Reuse saved files on any upload form",
     "url": "https://chromewebstore.google.com/detail/master-file-picker-quick/gmcopibhoenpmgbbfdnhgopbciokokdg",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51124471",
+    "title": "Show HN: Nodra",
+    "url": "https://playnodra.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51124429",
+    "title": "Show HN: Paulette 1, a frontier model with 8 billion experts",
+    "url": "https://askpaulette.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-30",
     "momentum": 85
