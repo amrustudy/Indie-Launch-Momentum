@@ -17343,6 +17343,22 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "devto:5316880",
+    "title": "# Django Tutorial #15: Build a Complete Django Project | A Practical Beginner's Guide",
+    "url": "https://dev.to/sp_randhawa/-django-tutorial-15-build-a-complete-django-project-a-practical-beginners-guide-4o23",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5411632",
+    "title": "How Sales Cadences Help Teams Automate Lead Follow-Ups",
+    "url": "https://dev.to/mubashira_mubi/how-sales-cadences-help-teams-automate-lead-follow-ups-1ngb",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -26058,6 +26074,33 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "hn:51114525",
+    "title": "Show HN: Tantu – An embedded graph database with Git-like branching and merging",
+    "url": "https://tantudb.dev/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 88,
+    "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51114539",
+    "title": "Show HN: GPU Pipeline – A shared local AI inference scheduler for Apple Silicon",
+    "url": "https://github.com/allengeer/gpupipeline",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 88,
+    "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51114684",
+    "title": "Show HN: Turn normal English into instructions for AI code-writing software",
+    "url": "https://github.com/OpenComets/velocity-skills",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 88,
+    "lastPeak": "2026-12-30"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -28279,39 +28322,21 @@
     "lastPeak": "2026-12-30"
   },
   {
-    "id": "hn:51114525",
-    "title": "Show HN: Tantu – An embedded graph database with Git-like branching and merging",
-    "url": "https://tantudb.dev/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 87,
-    "lastPeak": "2026-12-30"
-  },
-  {
-    "id": "hn:51114539",
-    "title": "Show HN: GPU Pipeline – A shared local AI inference scheduler for Apple Silicon",
-    "url": "https://github.com/allengeer/gpupipeline",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 87,
-    "lastPeak": "2026-12-30"
-  },
-  {
-    "id": "hn:51114684",
-    "title": "Show HN: Turn normal English into instructions for AI code-writing software",
-    "url": "https://github.com/OpenComets/velocity-skills",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 87,
-    "lastPeak": "2026-12-30"
-  },
-  {
     "id": "hn:51114833",
     "title": "Show HN: Airing – a modern TV guide your AI assistant can read and update",
     "url": "https://airing.carelsen.dev/",
     "source": "hn_show",
     "firstPeak": "2026-12-30",
     "momentum": 87
+  },
+  {
+    "id": "hn:51114379",
+    "title": "Show HN: VibeHour – Happy hours on across 20 US cities",
+    "url": "https://vibehour.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 87,
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:50825217",
@@ -31831,15 +31856,6 @@
     "id": "hn:51112966",
     "title": "Show HN: Didakt – Search papers and read PDFs in your terminal",
     "url": "https://github.com/hexaquarks/didakt",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 86,
-    "lastPeak": "2026-12-30"
-  },
-  {
-    "id": "hn:51114379",
-    "title": "Show HN: VibeHour – Happy hours on across 20 US cities",
-    "url": "https://vibehour.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-30",
     "momentum": 86,
