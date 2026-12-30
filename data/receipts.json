@@ -17939,6 +17939,15 @@
     "lastPeak": "2026-12-30"
   },
   {
+    "id": "hn:51120460",
+    "title": "Show HN: Openloss – Benchmarking 172 open-weight base LLMs by compression",
+    "url": "https://openloss.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 90,
+    "lastPeak": "2026-12-30"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -29240,15 +29249,6 @@
     "lastPeak": "2026-12-30"
   },
   {
-    "id": "hn:51120460",
-    "title": "Show HN: Openloss – Benchmarking 172 open-weight base LLMs by compression",
-    "url": "https://openloss.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 87,
-    "lastPeak": "2026-12-30"
-  },
-  {
     "id": "hn:51120331",
     "title": "Show HN: Git Orbit – Your GitHub activity as a pixel-art planet",
     "url": "https://mowhry.github.io/git-orbit/",
@@ -29256,6 +29256,14 @@
     "firstPeak": "2026-12-30",
     "momentum": 87,
     "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51120846",
+    "title": "Show HN: Cadence – Plan your whole year on one screen without scrolling",
+    "url": "https://github.com/ianchitdas/Cadence",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -32922,6 +32930,14 @@
     "firstPeak": "2026-12-30",
     "momentum": 86,
     "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51119124",
+    "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+    "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+    "source": "hn_front",
+    "firstPeak": "2026-12-30",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
