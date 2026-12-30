@@ -8965,6 +8965,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5374817",
+    "title": "Dead Internet Theory: Is AI Taking Over the Internet?",
+    "url": "https://dev.to/asyncinnovator/dead-internet-theory-is-ai-taking-over-the-internet-57do",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -17471,7 +17479,8 @@
     "url": "https://upskill.sh/",
     "source": "hn_show",
     "firstPeak": "2026-12-30",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-30"
   },
   {
     "id": "hn:50822944",
@@ -21464,6 +21473,31 @@
     "id": "devto:5411336",
     "title": "China leads global LLM usage — how to cut your API bill with tiered routing",
     "url": "https://dev.to/rolltok/china-leads-global-llm-usage-how-to-cut-your-api-bill-with-tiered-routing-3211",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 89
+  },
+  {
+    "id": "hn:51115721",
+    "title": "Show HN:Immortal Chess",
+    "url": "https://trexgamestudio.com/games/immortal-rex-chess",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 89,
+    "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "devto:5412796",
+    "title": "How To Check Pitra Dosh In Kundli: Signs, Causes, And Best Remedies",
+    "url": "https://dev.to/pitradoshpujain_trimbakes/how-to-check-pitra-dosh-in-kundli-signs-causes-and-best-remedies-2be",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5412775",
+    "title": "What broke when I trusted the machine in 2026",
+    "url": "https://dev.to/mscalessio/what-broke-when-i-trusted-the-machine-in-2026-3jfi",
     "source": "devto_launches",
     "firstPeak": "2026-12-30",
     "momentum": 89
@@ -26264,15 +26298,6 @@
     "id": "hn:51115531",
     "title": "Show HN: Iris – offline thin-film coating designer (Rust, Android and desktop)",
     "url": "https://simoesctt.github.io/iris-coating/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 88,
-    "lastPeak": "2026-12-30"
-  },
-  {
-    "id": "hn:51115721",
-    "title": "Show HN:Immortal Chess",
-    "url": "https://trexgamestudio.com/games/immortal-rex-chess",
     "source": "hn_show",
     "firstPeak": "2026-12-30",
     "momentum": 88,
@@ -32114,6 +32139,14 @@
     "firstPeak": "2026-12-30",
     "momentum": 86,
     "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51115913",
+    "title": "Show HN: I built an offline iPhone dictation keyboard using Telegram's TinyASR",
+    "url": "https://github.com/kapunakap/tinyasr-ios",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
