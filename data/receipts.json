@@ -8973,6 +8973,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5412970",
+    "title": "Security Headers Explained: A Practical Browser-Side Defense for Websites",
+    "url": "https://dev.to/lfazioli/security-headers-explained-a-practical-browser-side-defense-for-websites-56f2",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -17494,6 +17502,14 @@
     "id": "devto:5412850",
     "title": "Submit Errors Nobody Hears: A Keyboard Test, a Live Region Console Audit, and Common Mistakes",
     "url": "https://dev.to/a11y_practice_be4b9244508/submit-errors-nobody-hears-a-keyboard-test-a-live-region-console-audit-and-common-mistakes-242p",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-30",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5412982",
+    "title": "Delete Old Files in CMD: FORFILES Command Explained",
+    "url": "https://dev.to/arnostorg/delete-old-files-in-cmd-forfiles-command-explained-47a2",
     "source": "devto_launches",
     "firstPeak": "2026-12-30",
     "momentum": 90
@@ -28623,6 +28639,14 @@
     "firstPeak": "2026-12-30",
     "momentum": 87,
     "lastPeak": "2026-12-30"
+  },
+  {
+    "id": "hn:51116132",
+    "title": "Show HN: MarkSnip – 100% local screenshot annotator with WASM OCR auto-redact",
+    "url": "https://marksnip.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
