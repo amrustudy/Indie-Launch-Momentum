@@ -9558,6 +9558,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5424340",
+    "title": "7 Best AI Customer Service Tools for Healthcare & Wellness Ecommerce in 2027",
+    "url": "https://dev.to/harvey_a7kd/7-best-ai-customer-service-tools-for-healthcare-wellness-ecommerce-in-2027-4b22",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -18579,6 +18587,14 @@
     "lastPeak": "2026-12-31"
   },
   {
+    "id": "devto:5424346",
+    "title": "2026: The Year I Built, Learned, Failed, and Kept Going — My Technology Journey.",
+    "url": "https://dev.to/richard_dorglo_73b9ac0455/2026-the-year-i-built-learned-failed-and-kept-going-my-technology-journey-2b96",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -22787,6 +22803,15 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-31",
     "momentum": 89
+  },
+  {
+    "id": "hn:51131673",
+    "title": "Show HN: Build a website in Blood or C++ in one file (with an AI agent)",
+    "url": "https://github.com/skprasad-korture/blood-cpp-website-kit",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 89,
+    "lastPeak": "2026-12-31"
   },
   {
     "id": "hn:50825833",
@@ -34098,15 +34123,6 @@
     "lastPeak": "2026-12-31"
   },
   {
-    "id": "hn:51131673",
-    "title": "Show HN: Build a website in Blood or C++ in one file (with an AI agent)",
-    "url": "https://github.com/skprasad-korture/blood-cpp-website-kit",
-    "source": "hn_show",
-    "firstPeak": "2026-12-31",
-    "momentum": 86,
-    "lastPeak": "2026-12-31"
-  },
-  {
     "id": "ph:1393047",
     "title": "Unsloth Creative Studio — Create images, video and audio with local AI",
     "url": "https://www.producthunt.com/r/TIQZCFUPZRSEBM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
@@ -34123,6 +34139,14 @@
     "firstPeak": "2026-12-31",
     "momentum": 86,
     "lastPeak": "2026-12-31"
+  },
+  {
+    "id": "ph:1384029",
+    "title": "Notion Custom Blocks — Build your own tools inside Notion by describing them",
+    "url": "https://www.producthunt.com/r/PLYF5FKY7VVWYI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
+    "source": "ph_posts",
+    "firstPeak": "2026-12-31",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
