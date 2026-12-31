@@ -18355,6 +18355,31 @@
     "lastPeak": "2026-12-31"
   },
   {
+    "id": "hn:51128367",
+    "title": "Show HN: Prometheus.md – bring Robert Anton Wilson's eight circuits to AI agents",
+    "url": "https://github.com/eliyastein/prometheus.md",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 90,
+    "lastPeak": "2026-12-31"
+  },
+  {
+    "id": "devto:5420693",
+    "title": "This organization is waiting for the DEV.to team to fix an issue. 🥺🙏",
+    "url": "https://dev.to/reptclip/this-organization-is-waiting-for-the-devto-team-to-fix-an-issue-5g2e",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5416852",
+    "title": "2026: The Year I Found My Identity. The Year That Changed Everything. ❤️",
+    "url": "https://dev.to/akhourianmolkumar/2026-the-year-i-found-my-identity-the-year-that-changed-everything-3ee9",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -22521,14 +22546,6 @@
     "firstPeak": "2026-12-31",
     "momentum": 89,
     "lastPeak": "2026-12-31"
-  },
-  {
-    "id": "hn:51128367",
-    "title": "Show HN: Prometheus.md – bring Robert Anton Wilson's eight circuits to AI agents",
-    "url": "https://github.com/eliyastein/prometheus.md",
-    "source": "hn_show",
-    "firstPeak": "2026-12-31",
-    "momentum": 89
   },
   {
     "id": "hn:50825833",
