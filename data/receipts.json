@@ -9524,6 +9524,15 @@
     "lastPeak": "2026-12-31"
   },
   {
+    "id": "hn:51129845",
+    "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+    "url": "https://github.com/sunmodza/picgrep",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 91,
+    "lastPeak": "2026-12-31"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -18476,15 +18485,6 @@
     "id": "hn:51129310",
     "title": "Show HN: Instrumental Maker – Local in-browser vocal remover via ONNX/WASM",
     "url": "https://instrumental-maker.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-31",
-    "momentum": 90,
-    "lastPeak": "2026-12-31"
-  },
-  {
-    "id": "hn:51129845",
-    "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
-    "url": "https://github.com/sunmodza/picgrep",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
     "momentum": 90,
@@ -35811,6 +35811,7 @@
     "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
     "source": "hn_front",
     "firstPeak": "2026-12-31",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-31"
   }
 ]
