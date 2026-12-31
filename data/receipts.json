@@ -35703,7 +35703,8 @@
     "url": "https://github.com/kichiemon/gsc-cannibal",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-31"
   },
   {
     "id": "hn:51129598",
@@ -35711,7 +35712,8 @@
     "url": "https://abacvia.com/calculators/eitc-cliff-calculator",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-31"
   },
   {
     "id": "hn:51129586",
@@ -35719,7 +35721,8 @@
     "url": "https://taiko.weichart.de",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-31"
   },
   {
     "id": "hn:51129566",
@@ -35727,6 +35730,7 @@
     "url": "https://nikspec.com/",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-31"
   }
 ]
