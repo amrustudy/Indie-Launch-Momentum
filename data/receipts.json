@@ -9639,6 +9639,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5014226",
+    "title": "Your Test Dashboard Lies by Omission",
+    "url": "https://dev.to/debashish_ghosal/your-test-dashboard-lies-by-omission-2dk3",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -18792,6 +18800,14 @@
     "firstPeak": "2026-12-31",
     "momentum": 90,
     "lastPeak": "2026-12-31"
+  },
+  {
+    "id": "devto:4859712",
+    "title": "The React Compiler Fixed 1 of My 4 Slow React Patterns. I Counted Every Re-render",
+    "url": "https://dev.to/lycore/the-react-compiler-fixed-1-of-my-4-slow-react-patterns-i-counted-every-re-render-4pk4",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -30533,6 +30549,23 @@
     "momentum": 87
   },
   {
+    "id": "hn:51133956",
+    "title": "Show HN: Rust-Nuke – PHP-Nuke rebuilt in Rust, one binary, one SQLite file",
+    "url": "https://github.com/emir/Rust-Nuke",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 87,
+    "lastPeak": "2026-12-31"
+  },
+  {
+    "id": "hn:51134559",
+    "title": "Show HN: I made a daily game playable inside email",
+    "url": "https://inboxed.fun",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -34455,15 +34488,6 @@
     "title": "blood-dav — WebDAV in one binary. Written in Blood.",
     "url": "https://www.producthunt.com/r/3OJRM5UHOECIJW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
     "source": "ph_posts",
-    "firstPeak": "2026-12-31",
-    "momentum": 86,
-    "lastPeak": "2026-12-31"
-  },
-  {
-    "id": "hn:51133956",
-    "title": "Show HN: Rust-Nuke – PHP-Nuke rebuilt in Rust, one binary, one SQLite file",
-    "url": "https://github.com/emir/Rust-Nuke",
-    "source": "hn_show",
     "firstPeak": "2026-12-31",
     "momentum": 86,
     "lastPeak": "2026-12-31"
