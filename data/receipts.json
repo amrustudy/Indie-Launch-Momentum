@@ -9825,7 +9825,8 @@
     "url": "https://dev.to/missteaaa/i-turned-my-2026-into-a-crime-scene-7l5",
     "source": "devto_launches",
     "firstPeak": "2026-12-31",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-31"
   },
   {
     "id": "hn:50825231",
@@ -36855,6 +36856,7 @@
     "url": "https://river.ai/river-1-base",
     "source": "hn_front",
     "firstPeak": "2026-12-31",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-31"
   }
 ]
