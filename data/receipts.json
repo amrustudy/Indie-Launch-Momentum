@@ -9574,6 +9574,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5424563",
+    "title": "My KV Cache Has Trust Issues",
+    "url": "https://dev.to/solivagus17/my-kv-cache-has-trust-issues-5hb2",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -18625,7 +18633,8 @@
     "url": "https://pixel-mystery.pixel-mystery.workers.dev",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-31"
   },
   {
     "id": "devto:5416425",
