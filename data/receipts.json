@@ -9606,6 +9606,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5425561",
+    "title": "Spring Boot @Profile, @PropertySource: Why Prod Sends No Email",
+    "url": "https://dev.to/lotusteksolution/spring-boot-profile-propertysource-why-prod-sends-no-email-2pb7",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -18757,7 +18765,8 @@
     "url": "https://github.com/stevius10/Proxmox-GitOps",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-31"
   },
   {
     "id": "hn:50822944",
@@ -36322,6 +36331,14 @@
     "title": "Show HN: Jump-Kick – VS Code-style command palette for Firefox tabs",
     "url": "https://github.com/gsluthra/jump-kick",
     "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51133672",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "source": "hn_front",
     "firstPeak": "2026-12-31",
     "momentum": 85
   }
