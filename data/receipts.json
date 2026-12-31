@@ -9631,6 +9631,14 @@
     "lastPeak": "2026-12-31"
   },
   {
+    "id": "devto:5425725",
+    "title": "My 2026 Stats: 0.83% False-Positive Rate, 18 Failed Solvers, and 0 Paid Users (My 2027 Goals)",
+    "url": "https://dev.to/raja_rajak/my-2026-stats-083-false-positive-rate-18-failed-solvers-and-0-paid-users-my-2027-goals-1kp9",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -34457,7 +34465,8 @@
     "url": "https://github.com/emir/Rust-Nuke",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-31"
   },
   {
     "id": "hn:51133719",
@@ -34465,7 +34474,8 @@
     "url": "https://simone.computer/xbill/",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-31"
   },
   {
     "id": "hn:51133678",
@@ -34473,7 +34483,8 @@
     "url": "https://github.com/1timnightingale/neuroSymbolic",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2026-12-31"
   },
   {
     "id": "hn:50831767",
