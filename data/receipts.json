@@ -18620,6 +18620,30 @@
     "momentum": 90
   },
   {
+    "id": "hn:51132013",
+    "title": "Show HN: Pixel Mystery – strangers reveal a hidden picture together",
+    "url": "https://pixel-mystery.pixel-mystery.workers.dev",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5416425",
+    "title": "🌐 General Assembly #1: Our Gates Are Open",
+    "url": "https://dev.to/united-nations/general-assembly-1-our-gates-are-open-54pd",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5423214",
+    "title": "Show DEV: You Broke readme-common-sense v1.4.0 — Here's Everything Fixed in v1.5.0",
+    "url": "https://dev.to/necoz/show-dev-you-broke-readme-common-sense-v140-heres-everything-fixed-in-v150-48g5",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -22825,6 +22849,14 @@
     "id": "devto:5423960",
     "title": "Search intent in practice: read page one before you build the page",
     "url": "https://dev.to/wsupmate/search-intent-in-practice-read-page-one-before-you-build-the-page-3bbf",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5424477",
+    "title": "I made a skill that turns any website into a curved 3D page 🌀",
+    "url": "https://dev.to/m_ahmad/i-made-a-skill-that-turns-any-website-into-a-curved-3d-page-6ka",
     "source": "devto_launches",
     "firstPeak": "2026-12-31",
     "momentum": 89
