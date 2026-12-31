@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:46:57.906Z",
+  "generatedAt": "2026-12-31T21:57:12.983Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 48254,
-      "forks": 7860,
+      "stars": 48256,
+      "forks": 7862,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 2854.4,
+      "starsPerDay": 2853.3,
       "trendScore": 93.4,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -55,7 +55,7 @@
       "forks": 3016,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 2433,
+      "starsPerDay": 2431.8,
       "trendScore": 92.6,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -73,11 +73,11 @@
       "url": "https://github.com/fursonek/smooth",
       "language": "Rust",
       "topics": [],
-      "stars": 14194,
+      "stars": 14196,
       "forks": 1528,
       "createdAt": "2026-12-24T22:29:12Z",
       "newAccountFlag": null,
-      "starsPerDay": 2036.2,
+      "starsPerDay": 2034.5,
       "trendScore": 87.9,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -95,11 +95,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 26653,
+      "stars": 26655,
       "forks": 773,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 2158.4,
+      "starsPerDay": 2157.3,
       "trendScore": 86.2,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -123,11 +123,11 @@
         "programming-language",
         "refinement-types"
       ],
-      "stars": 32237,
-      "forks": 1622,
+      "stars": 32256,
+      "forks": 1623,
       "createdAt": "2026-12-12T01:26:58Z",
       "newAccountFlag": null,
-      "starsPerDay": 1624.3,
+      "starsPerDay": 1624.6,
       "trendScore": 85.2,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -154,11 +154,11 @@
         "rust",
         "step"
       ],
-      "stars": 43067,
+      "stars": 43069,
       "forks": 3306,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1477.4,
+      "starsPerDay": 1477.1,
       "trendScore": 80.1,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -185,11 +185,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 24807,
+      "stars": 24811,
       "forks": 2696,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1108.9,
+      "starsPerDay": 1108.7,
       "trendScore": 78.7,
       "scoreParts": {
         "velocity": 79.59183673469387,
@@ -211,7 +211,7 @@
       "forks": 1717,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 861.9,
+      "starsPerDay": 861.5,
       "trendScore": 78.7,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -233,7 +233,7 @@
       "forks": 1372,
       "createdAt": "2026-12-24T12:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 1144.1,
+      "starsPerDay": 1143,
       "trendScore": 78.3,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -251,15 +251,15 @@
       "url": "https://github.com/anomalyco/bloodshot",
       "language": "C",
       "topics": [],
-      "stars": 8440,
+      "stars": 8444,
       "forks": 517,
       "createdAt": "2026-12-25T22:13:37Z",
       "newAccountFlag": null,
-      "starsPerDay": 1411,
-      "trendScore": 74.4,
+      "starsPerDay": 1410,
+      "trendScore": 75,
       "scoreParts": {
         "velocity": 85.71428571428571,
-        "stars": 65.3061224489796,
+        "stars": 67.3469387755102,
         "forks": 46.93877551020408,
         "recency": 89.79591836734694
       }
@@ -687,6 +687,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-31T21:46:57.906Z",
+  "githubFetchedAt": "2026-12-31T21:57:12.983Z",
   "huggingfaceFetchedAt": "2026-12-31T21:46:57.906Z"
 }
