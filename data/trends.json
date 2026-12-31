@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:24:06.335Z",
+  "generatedAt": "2026-12-31T00:33:53.718Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 47751,
+      "stars": 47753,
       "forks": 7798,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 2981.8,
+      "starsPerDay": 2980.6,
       "trendScore": 94.5,
       "scoreParts": {
         "velocity": 100,
@@ -51,11 +51,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 34584,
+      "stars": 34585,
       "forks": 3000,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 2583.9,
+      "starsPerDay": 2582.7,
       "trendScore": 94,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -73,11 +73,11 @@
       "url": "https://github.com/fursonek/smooth",
       "language": "Rust",
       "topics": [],
-      "stars": 13197,
-      "forks": 1438,
+      "stars": 13201,
+      "forks": 1440,
       "createdAt": "2026-12-24T22:29:12Z",
       "newAccountFlag": null,
-      "starsPerDay": 2170.6,
+      "starsPerDay": 2168.9,
       "trendScore": 89.6,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -95,11 +95,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 26355,
-      "forks": 760,
+      "stars": 26358,
+      "forks": 761,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 2300.2,
+      "starsPerDay": 2299.1,
       "trendScore": 87.7,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -123,11 +123,11 @@
         "programming-language",
         "refinement-types"
       ],
-      "stars": 28819,
-      "forks": 1410,
+      "stars": 28848,
+      "forks": 1414,
       "createdAt": "2026-12-12T01:26:58Z",
       "newAccountFlag": null,
-      "starsPerDay": 1520.3,
+      "starsPerDay": 1521.3,
       "trendScore": 85.7,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -149,7 +149,7 @@
       "forks": 1702,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 911.9,
+      "starsPerDay": 911.4,
       "trendScore": 80.9,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -176,11 +176,11 @@
         "rust",
         "step"
       ],
-      "stars": 42510,
-      "forks": 3262,
+      "stars": 42515,
+      "forks": 3264,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1504.2,
+      "starsPerDay": 1504,
       "trendScore": 80.1,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -207,11 +207,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 24113,
+      "stars": 24116,
       "forks": 2646,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1122.6,
+      "starsPerDay": 1122.4,
       "trendScore": 79.8,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -233,7 +233,7 @@
       "forks": 1320,
       "createdAt": "2026-12-24T12:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 1269.5,
+      "starsPerDay": 1268.2,
       "trendScore": 79.4,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -251,11 +251,11 @@
       "url": "https://github.com/anomalyco/bloodshot",
       "language": "C",
       "topics": [],
-      "stars": 7717,
-      "forks": 466,
+      "stars": 7720,
+      "forks": 467,
       "createdAt": "2026-12-25T22:13:37Z",
       "newAccountFlag": null,
-      "starsPerDay": 1515.9,
+      "starsPerDay": 1514.5,
       "trendScore": 75.4,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -681,6 +681,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2026-12-31T00:24:06.335Z",
+  "githubFetchedAt": "2026-12-31T00:33:53.718Z",
   "huggingfaceFetchedAt": "2026-12-30T23:43:45.550Z"
 }
