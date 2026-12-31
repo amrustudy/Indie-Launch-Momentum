@@ -446,7 +446,8 @@
     "url": "https://github.com/xraymemory/shrooms.md",
     "source": "github_new",
     "firstPeak": "2026-12-31",
-    "momentum": 92
+    "momentum": 92,
+    "lastPeak": "2026-12-31"
   },
   {
     "id": "hn:50825765",
@@ -35477,6 +35478,7 @@
     "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
     "source": "hn_front",
     "firstPeak": "2026-12-31",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2026-12-31"
   }
 ]
