@@ -9672,6 +9672,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5350250",
+    "title": "Our 11th Year, and a New Home: DEV's 2026 in Review 🎉",
+    "url": "https://dev.to/devteam/our-10th-year-and-a-new-home-devs-2026-in-review-2lhb",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -18867,6 +18875,14 @@
     "firstPeak": "2026-12-31",
     "momentum": 90,
     "lastPeak": "2026-12-31"
+  },
+  {
+    "id": "devto:5426234",
+    "title": "2026 Recap for Developers in 60 Seconds: Did You Miss #1?",
+    "url": "https://dev.to/thedevcheatcode/2026-recap-for-developers-in-60-seconds-did-you-miss-1-3bi1",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -34571,6 +34587,40 @@
     "lastPeak": "2026-12-31"
   },
   {
+    "id": "hn:51134895",
+    "title": "Show HN: Maiar – a mindmap-like environment for multi-agent work",
+    "url": "https://github.com/freetonik/maiar",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 86,
+    "lastPeak": "2026-12-31"
+  },
+  {
+    "id": "hn:51134780",
+    "title": "Show HN: Hand-drawn anatomy of a 300ms card tap (ISO 8583 to Fedwire) [video]",
+    "url": "https://www.youtube.com/watch?v=7KaDrGmG-5k",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 86,
+    "lastPeak": "2026-12-31"
+  },
+  {
+    "id": "hn:51135512",
+    "title": "Show HN: New Year's Bingo – make a bingo board of your goals for the year",
+    "url": "https://newyearsbingo.app/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51135410",
+    "title": "Show HN: Big Wide – A social network built on RSS",
+    "url": "https://bigwide.net/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -36477,24 +36527,6 @@
     "source": "hn_show",
     "firstPeak": "2026-12-31",
     "momentum": 85
-  },
-  {
-    "id": "hn:51134895",
-    "title": "Show HN: Maiar – a mindmap-like environment for multi-agent work",
-    "url": "https://github.com/freetonik/maiar",
-    "source": "hn_show",
-    "firstPeak": "2026-12-31",
-    "momentum": 85,
-    "lastPeak": "2026-12-31"
-  },
-  {
-    "id": "hn:51134780",
-    "title": "Show HN: Hand-drawn anatomy of a 300ms card tap (ISO 8583 to Fedwire) [video]",
-    "url": "https://www.youtube.com/watch?v=7KaDrGmG-5k",
-    "source": "hn_show",
-    "firstPeak": "2026-12-31",
-    "momentum": 85,
-    "lastPeak": "2026-12-31"
   },
   {
     "id": "hn:51134613",
