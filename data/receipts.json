@@ -9721,6 +9721,15 @@
     "momentum": 91
   },
   {
+    "id": "devto:5426408",
+    "title": "Skills vs MCP vs Plugins vs Connectors: Why the Same Claude Gave Two Answers",
+    "url": "https://dev.to/thebytemechanics/skills-vs-mcp-vs-plugins-vs-connectors-why-the-same-claude-gave-two-answers-5727",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 91,
+    "lastPeak": "2026-12-31"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -18935,9 +18944,9 @@
     "lastPeak": "2026-12-31"
   },
   {
-    "id": "devto:5426408",
-    "title": "Skills vs MCP vs Plugins vs Connectors: Why the Same Claude Gave Two Answers",
-    "url": "https://dev.to/thebytemechanics/skills-vs-mcp-vs-plugins-vs-connectors-why-the-same-claude-gave-two-answers-5727",
+    "id": "devto:5426409",
+    "title": "Voice AI for Kids: The Safety Architecture Nobody Sees",
+    "url": "https://dev.to/naizi_online/voice-ai-for-kids-the-safety-architecture-nobody-sees-5b50",
     "source": "devto_launches",
     "firstPeak": "2026-12-31",
     "momentum": 90
@@ -23193,7 +23202,8 @@
     "url": "https://github.com/viditvidit/helios-ade",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2026-12-31"
   },
   {
     "id": "devto:5426383",
@@ -28246,6 +28256,30 @@
     "firstPeak": "2026-12-31",
     "momentum": 88,
     "lastPeak": "2026-12-31"
+  },
+  {
+    "id": "hn:51135759",
+    "title": "Most frontier labs are tracking you, and you cannot stop them",
+    "url": "https://awfulaitools.com/blog",
+    "source": "hn_front",
+    "firstPeak": "2026-12-31",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5426437",
+    "title": "Your PDFs, Your Privacy 🔒\r\n\r\nPrivacy matters when working with PDF files. MyPDFEasy lets you convert, compress, merge and split documents directly in your browser without uploading files to a server. Your files stay on your device, giving you more control",
+    "url": "https://dev.to/novabyte_studio/your-pdfs-your-privacy-privacy-matters-when-working-with-pdf-files-mypdfeasy-lets-you-7b7",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5426407",
+    "title": "Day 59: Structured Output Prompting (JSON Mode, Function Calling)",
+    "url": "https://dev.to/priyeshdave6/day-59-structured-output-prompting-json-mode-function-calling-542j",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
