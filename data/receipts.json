@@ -9439,6 +9439,14 @@
     "lastPeak": "2026-12-31"
   },
   {
+    "id": "devto:5420703",
+    "title": "AI Image Layer Separation: A Practical Workflow and Five Use Cases",
+    "url": "https://dev.to/nova_jay/ai-image-layer-separation-a-practical-workflow-and-five-use-cases-d49",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -22513,6 +22521,14 @@
     "firstPeak": "2026-12-31",
     "momentum": 89,
     "lastPeak": "2026-12-31"
+  },
+  {
+    "id": "hn:51128367",
+    "title": "Show HN: Prometheus.md – bring Robert Anton Wilson's eight circuits to AI agents",
+    "url": "https://github.com/eliyastein/prometheus.md",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
