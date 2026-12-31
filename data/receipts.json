@@ -9900,6 +9900,14 @@
     "lastPeak": "2026-12-31"
   },
   {
+    "id": "devto:5427717",
+    "title": "I lit 72 fireworks in 2026. Most were out in 2 days.",
+    "url": "https://dev.to/codeswithroh/i-lit-72-fireworks-in-2026-most-were-out-in-2-days-dje",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -28599,6 +28607,22 @@
     "firstPeak": "2026-12-31",
     "momentum": 88,
     "lastPeak": "2026-12-31"
+  },
+  {
+    "id": "hn:51140038",
+    "title": "Show HN: Peace-keeping at speed (Vulkan procedural world, C++)",
+    "url": "https://axelhj.github.io/site/index.html",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 88
+  },
+  {
+    "id": "hn:51139993",
+    "title": "Show HN: SmartLanguage – Native Swift macOS input switcher (per-app, URL, docs)",
+    "url": "https://github.com/feihanwen/SmartLanguage",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
