@@ -9829,6 +9829,15 @@
     "lastPeak": "2026-12-31"
   },
   {
+    "id": "hn:51137807",
+    "title": "Show HN: Flame Fusion, a Rust-to-Ruby Compiler",
+    "url": "https://github.com/LucasBrandt/flame-fusion",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 91,
+    "lastPeak": "2026-12-31"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -19106,15 +19115,6 @@
     "title": "Every new Democrat in the House has campaign money from people at Anthropic",
     "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
     "source": "hn_front",
-    "firstPeak": "2026-12-31",
-    "momentum": 90,
-    "lastPeak": "2026-12-31"
-  },
-  {
-    "id": "hn:51137807",
-    "title": "Show HN: Flame Fusion, a Rust-to-Ruby Compiler",
-    "url": "https://github.com/LucasBrandt/flame-fusion",
-    "source": "hn_show",
     "firstPeak": "2026-12-31",
     "momentum": 90,
     "lastPeak": "2026-12-31"
@@ -36858,5 +36858,29 @@
     "firstPeak": "2026-12-31",
     "momentum": 85,
     "lastPeak": "2026-12-31"
+  },
+  {
+    "id": "hn:51138160",
+    "title": "Show HN: Medict – Offline dictation for Windows with a pure-Rust speech engine",
+    "url": "https://ajroas.github.io/medict/en/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51138088",
+    "title": "Show HN: Brainz – CPU, GPU, NPU and tasks in one terminal view, written in Blood",
+    "url": "https://ajroas.github.io/brainz/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51137804",
+    "title": "Show HN: Gnirehtet community fork brings IPv6 – reverse tethering for Android",
+    "url": "https://github.com/DavidMANZI-093/gnirehtet",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 85
   }
 ]
