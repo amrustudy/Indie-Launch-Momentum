@@ -27460,6 +27460,14 @@
     "lastPeak": "2026-12-31"
   },
   {
+    "id": "hn:51127603",
+    "title": "Show HN: Code with Dory 2 (looped) on Mac 92 tps",
+    "url": "https://github.com/maralski/dory2-metal",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -29848,6 +29856,15 @@
     "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
     "source": "hn_front",
     "firstPeak": "2026-12-31",
+    "momentum": 87,
+    "lastPeak": "2026-12-31"
+  },
+  {
+    "id": "hn:51123786",
+    "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
+    "url": "https://github.com/mishafyi/OpenDesign-MCP",
+    "source": "hn_show",
+    "firstPeak": "2026-12-30",
     "momentum": 87,
     "lastPeak": "2026-12-31"
   },
@@ -33588,15 +33605,6 @@
     "firstPeak": "2026-12-30",
     "momentum": 86,
     "lastPeak": "2026-12-30"
-  },
-  {
-    "id": "hn:51123786",
-    "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
-    "url": "https://github.com/mishafyi/OpenDesign-MCP",
-    "source": "hn_show",
-    "firstPeak": "2026-12-30",
-    "momentum": 86,
-    "lastPeak": "2026-12-31"
   },
   {
     "id": "hn:51124429",
