@@ -9652,6 +9652,15 @@
     "url": "https://github.com/kanishkpaul/mnistiny",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
+    "momentum": 91,
+    "lastPeak": "2026-12-31"
+  },
+  {
+    "id": "devto:5425904",
+    "title": "My AI Agent Follows Instructions. Even the Malware's.",
+    "url": "https://dev.to/sharma07/my-ai-agent-follows-instructions-even-the-malwares-3n9f",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
     "momentum": 91
   },
   {
@@ -18823,7 +18832,8 @@
     "url": "https://dasatomic.com/ai/2026/12/23/are-you-smarter-than-fruit-fly-larvae.html",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2026-12-31"
   },
   {
     "id": "devto:5425862",
@@ -18838,6 +18848,14 @@
     "title": "Google SpannerCG vs Graphify: 39 of 40 against 31 when the graph is all your agent has",
     "url": "https://dev.to/graphify/google-spannercg-vs-graphify-39-of-40-against-31-when-the-graph-is-all-your-agent-has-31kk",
     "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 90
+  },
+  {
+    "id": "hn:51134738",
+    "title": "Show HN: MCP Bridge – Let AI agents use Chrome, only on sites you allow",
+    "url": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain",
+    "source": "hn_show",
     "firstPeak": "2026-12-31",
     "momentum": 90
   },
@@ -30595,7 +30613,8 @@
     "url": "https://inboxed.fun",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2026-12-31"
   },
   {
     "id": "hn:50825217",
@@ -36446,6 +36465,30 @@
     "id": "hn:51133452",
     "title": "Show HN: Engo – A natural-English scripting language and bytecode VM in Go",
     "url": "https://github.com/sabtain05/engo",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51134895",
+    "title": "Show HN: Maiar – a mindmap-like environment for multi-agent work",
+    "url": "https://github.com/freetonik/maiar",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51134780",
+    "title": "Show HN: Hand-drawn anatomy of a 300ms card tap (ISO 8583 to Fedwire) [video]",
+    "url": "https://www.youtube.com/watch?v=7KaDrGmG-5k",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51134613",
+    "title": "Show HN: Syncthing-history – Read-only web viewer and diff for .stversions",
+    "url": "https://github.com/romnovi/syncthing-history",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
     "momentum": 85
