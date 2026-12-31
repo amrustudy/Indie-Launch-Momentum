@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:36:52.957Z",
+  "generatedAt": "2026-12-31T20:46:55.070Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,17 +29,17 @@
         "voice-control",
         "windows"
       ],
-      "stars": 48237,
+      "stars": 48238,
       "forks": 7859,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 2861.6,
-      "trendScore": 93.1,
+      "starsPerDay": 2860.5,
+      "trendScore": 93.4,
       "scoreParts": {
         "velocity": 97.95918367346938,
         "stars": 100,
         "forks": 100,
-        "recency": 59.183673469387756
+        "recency": 61.224489795918366
       }
     },
     {
@@ -55,7 +55,7 @@
       "forks": 3017,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 2441.1,
+      "starsPerDay": 2439.9,
       "trendScore": 92.6,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -73,11 +73,11 @@
       "url": "https://github.com/fursonek/smooth",
       "language": "Rust",
       "topics": [],
-      "stars": 14179,
-      "forks": 1525,
+      "stars": 14182,
+      "forks": 1526,
       "createdAt": "2026-12-24T22:29:12Z",
       "newAccountFlag": null,
-      "starsPerDay": 2048.4,
+      "starsPerDay": 2046.8,
       "trendScore": 87.9,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -95,11 +95,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 26644,
+      "stars": 26647,
       "forks": 771,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 2166.2,
+      "starsPerDay": 2165.2,
       "trendScore": 86.2,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -123,17 +123,17 @@
         "programming-language",
         "refinement-types"
       ],
-      "stars": 32076,
-      "forks": 1609,
+      "stars": 32102,
+      "forks": 1612,
       "createdAt": "2026-12-12T01:26:58Z",
       "newAccountFlag": null,
-      "starsPerDay": 1620.1,
-      "trendScore": 84.9,
+      "starsPerDay": 1620.9,
+      "trendScore": 85.2,
       "scoreParts": {
         "velocity": 89.79591836734694,
         "stars": 93.87755102040816,
         "forks": 85.71428571428571,
-        "recency": 53.06122448979592
+        "recency": 55.10204081632652
       }
     },
     {
@@ -154,39 +154,17 @@
         "rust",
         "step"
       ],
-      "stars": 43053,
+      "stars": 43054,
       "forks": 3306,
       "createdAt": "2026-12-02T18:09:07Z",
       "newAccountFlag": null,
-      "starsPerDay": 1479.4,
+      "starsPerDay": 1479,
       "trendScore": 80.1,
       "scoreParts": {
         "velocity": 87.75510204081633,
         "stars": 97.95918367346938,
         "forks": 97.95918367346938,
         "recency": 6.122448979591836
-      }
-    },
-    {
-      "id": "gh:jonathanmuller/nomodem",
-      "name": "jonathanmuller/NoModem",
-      "owner": "jonathanmuller",
-      "repo": "NoModem",
-      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "language": "C",
-      "topics": [],
-      "stars": 12530,
-      "forks": 1716,
-      "createdAt": "2026-12-17T08:51:46Z",
-      "newAccountFlag": null,
-      "starsPerDay": 864.8,
-      "trendScore": 78.7,
-      "scoreParts": {
-        "velocity": 73.46938775510205,
-        "stars": 83.6734693877551,
-        "forks": 89.79591836734694,
-        "recency": 71.42857142857143
       }
     },
     {
@@ -207,17 +185,39 @@
         "tvos",
         "watchos"
       ],
-      "stars": 24799,
+      "stars": 24800,
       "forks": 2695,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1111,
-      "trendScore": 78.4,
+      "starsPerDay": 1110.7,
+      "trendScore": 78.7,
       "scoreParts": {
         "velocity": 79.59183673469387,
         "stars": 89.79591836734694,
         "forks": 93.87755102040816,
-        "recency": 36.734693877551024
+        "recency": 38.775510204081634
+      }
+    },
+    {
+      "id": "gh:jonathanmuller/nomodem",
+      "name": "jonathanmuller/NoModem",
+      "owner": "jonathanmuller",
+      "repo": "NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "language": "C",
+      "topics": [],
+      "stars": 12530,
+      "forks": 1716,
+      "createdAt": "2026-12-17T08:51:46Z",
+      "newAccountFlag": null,
+      "starsPerDay": 864.3,
+      "trendScore": 78.7,
+      "scoreParts": {
+        "velocity": 73.46938775510205,
+        "stars": 83.6734693877551,
+        "forks": 89.79591836734694,
+        "recency": 71.42857142857143
       }
     },
     {
@@ -233,7 +233,7 @@
       "forks": 1372,
       "createdAt": "2026-12-24T12:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 1151.6,
+      "starsPerDay": 1150.5,
       "trendScore": 78.3,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -251,11 +251,11 @@
       "url": "https://github.com/anomalyco/bloodshot",
       "language": "C",
       "topics": [],
-      "stars": 8396,
+      "stars": 8405,
       "forks": 513,
       "createdAt": "2026-12-25T22:13:37Z",
       "newAccountFlag": null,
-      "starsPerDay": 1415.2,
+      "starsPerDay": 1415,
       "trendScore": 74.4,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -284,8 +284,8 @@
         "deploy:azure",
         "region:us"
       ],
-      "likes": 12647,
-      "downloads": 620206,
+      "likes": 12649,
+      "downloads": 639930,
       "trendingScore": 583,
       "createdAt": "2026-12-03T02:45:46.000Z",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -335,17 +335,17 @@
         "license:other",
         "region:us"
       ],
-      "likes": 18273,
+      "likes": 18278,
       "downloads": 3953660,
       "trendingScore": 378,
       "createdAt": "2026-07-23T07:55:24.000Z",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "trendScore": 79.2,
+      "trendScore": 79.5,
       "scoreParts": {
         "trending": 75.51020408163265,
         "downloads": 87.75510204081633,
         "likes": 100,
-        "likeRate": 46.93877551020408
+        "likeRate": 48.97959183673469
       }
     },
     {
@@ -369,9 +369,9 @@
         "region:us",
         "conversational"
       ],
-      "likes": 5439,
-      "downloads": 50615288,
-      "trendingScore": 407,
+      "likes": 5440,
+      "downloads": 52172787,
+      "trendingScore": 406,
       "createdAt": "2026-12-03T04:11:31.000Z",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "trendScore": 75.8,
@@ -404,85 +404,17 @@
         "deploy:azure",
         "region:us"
       ],
-      "likes": 5727,
-      "downloads": 268634,
-      "trendingScore": 384,
+      "likes": 5729,
+      "downloads": 279586,
+      "trendingScore": 383,
       "createdAt": "2026-12-12T15:40:56.000Z",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "trendScore": 73,
+      "trendScore": 72.4,
       "scoreParts": {
         "trending": 77.55102040816327,
-        "downloads": 59.183673469387756,
+        "downloads": 57.14285714285714,
         "likes": 89.79591836734694,
         "likeRate": 61.224489795918366
-      }
-    },
-    {
-      "id": "hf:meta-models/muse-glimmer-1.5-30b",
-      "name": "meta-models/Muse-Glimmer-1.5-30B",
-      "author": "meta-models",
-      "model": "Muse-Glimmer-1.5-30B",
-      "pipeline": "image-text-to-text",
-      "library": "transformers",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "muse_glimmer",
-        "image-text-to-text",
-        "conversational",
-        "arxiv:2504.13181",
-        "arxiv:2609.19969",
-        "license:apache-2.0",
-        "eval-results",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "likes": 2600,
-      "downloads": 106653,
-      "trendingScore": 510,
-      "createdAt": "2026-12-10T21:32:05.000Z",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "trendScore": 71.8,
-      "scoreParts": {
-        "trending": 89.79591836734694,
-        "downloads": 48.97959183673469,
-        "likes": 69.38775510204081,
-        "likeRate": 65.3061224489796
-      }
-    },
-    {
-      "id": "hf:atomicchat/qwen4-35b-a3b-uncensored-gguf",
-      "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "author": "AtomicChat",
-      "model": "Qwen4-35B-A3B-Uncensored-GGUF",
-      "pipeline": "image-text-to-text",
-      "library": "gguf",
-      "tags": [
-        "gguf",
-        "safetensors",
-        "llama.cpp",
-        "qwen4",
-        "uncensored",
-        "abliteration",
-        "imatrix",
-        "atomic-chat",
-        "image-text-to-text",
-        "base_model:Qwen/Qwen4-35B-A3B",
-        "base_model:quantized:Qwen/Qwen4-35B-A3B",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "likes": 5522,
-      "downloads": 21597927,
-      "trendingScore": 228.2,
-      "createdAt": "2026-12-04T06:23:33.000Z",
-      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "trendScore": 71.7,
-      "scoreParts": {
-        "trending": 67.3469387755102,
-        "downloads": 97.95918367346938,
-        "likes": 87.75510204081633,
-        "likeRate": 18.367346938775512
       }
     },
     {
@@ -549,17 +481,85 @@
         "eval-results",
         "region:us"
       ],
-      "likes": 3301,
-      "downloads": 60383,
-      "trendingScore": 411,
+      "likes": 3305,
+      "downloads": 63506,
+      "trendingScore": 412,
       "createdAt": "2026-12-16T13:29:19.000Z",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "trendScore": 71.1,
+      "trendScore": 71.4,
       "scoreParts": {
-        "trending": 81.63265306122449,
-        "downloads": 46.93877551020408,
+        "trending": 83.6734693877551,
+        "downloads": 44.89795918367347,
         "likes": 75.51020408163265,
         "likeRate": 77.55102040816327
+      }
+    },
+    {
+      "id": "hf:meta-models/muse-glimmer-1.5-30b",
+      "name": "meta-models/Muse-Glimmer-1.5-30B",
+      "author": "meta-models",
+      "model": "Muse-Glimmer-1.5-30B",
+      "pipeline": "image-text-to-text",
+      "library": "transformers",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "muse_glimmer",
+        "image-text-to-text",
+        "conversational",
+        "arxiv:2504.13181",
+        "arxiv:2609.19969",
+        "license:apache-2.0",
+        "eval-results",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "likes": 2600,
+      "downloads": 115570,
+      "trendingScore": 505,
+      "createdAt": "2026-12-10T21:32:05.000Z",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "trendScore": 71.3,
+      "scoreParts": {
+        "trending": 89.79591836734694,
+        "downloads": 46.93877551020408,
+        "likes": 69.38775510204081,
+        "likeRate": 65.3061224489796
+      }
+    },
+    {
+      "id": "hf:atomicchat/qwen4-35b-a3b-uncensored-gguf",
+      "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "author": "AtomicChat",
+      "model": "Qwen4-35B-A3B-Uncensored-GGUF",
+      "pipeline": "image-text-to-text",
+      "library": "gguf",
+      "tags": [
+        "gguf",
+        "safetensors",
+        "llama.cpp",
+        "qwen4",
+        "uncensored",
+        "abliteration",
+        "imatrix",
+        "atomic-chat",
+        "image-text-to-text",
+        "base_model:Qwen/Qwen4-35B-A3B",
+        "base_model:quantized:Qwen/Qwen4-35B-A3B",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "likes": 5523,
+      "downloads": 22086841,
+      "trendingScore": 226.1,
+      "createdAt": "2026-12-04T06:23:33.000Z",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "trendScore": 70.9,
+      "scoreParts": {
+        "trending": 65.3061224489796,
+        "downloads": 97.95918367346938,
+        "likes": 87.75510204081633,
+        "likeRate": 18.367346938775512
       }
     },
     {
@@ -584,17 +584,17 @@
         "license:other",
         "region:us"
       ],
-      "likes": 6440,
+      "likes": 6441,
       "downloads": 1256045,
       "trendingScore": 200,
       "createdAt": "2026-10-14T12:00:13.000Z",
       "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
-      "trendScore": 69.6,
+      "trendScore": 69.4,
       "scoreParts": {
         "trending": 61.224489795918366,
-        "downloads": 77.55102040816327,
+        "downloads": 75.51020408163265,
         "likes": 91.83673469387756,
-        "likeRate": 48.97959183673469
+        "likeRate": 51.02040816326531
       }
     },
     {
@@ -632,9 +632,9 @@
         "license:other",
         "region:us"
       ],
-      "likes": 1231,
-      "downloads": 19361,
-      "trendingScore": 602,
+      "likes": 1232,
+      "downloads": 21384,
+      "trendingScore": 587,
       "createdAt": "2026-12-23T13:48:21.000Z",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "trendScore": 69.1,
@@ -673,20 +673,20 @@
         "license:apache-2.0",
         "region:us"
       ],
-      "likes": 934,
-      "downloads": 702,
-      "trendingScore": 779,
+      "likes": 937,
+      "downloads": 3182,
+      "trendingScore": 782,
       "createdAt": "2026-12-28T07:14:29.000Z",
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
-      "trendScore": 66.4,
+      "trendScore": 67.7,
       "scoreParts": {
         "trending": 97.95918367346938,
-        "downloads": 14.285714285714285,
+        "downloads": 20.408163265306122,
         "likes": 44.89795918367347,
-        "likeRate": 97.95918367346938
+        "likeRate": 95.91836734693877
       }
     }
   ],
-  "githubFetchedAt": "2026-12-31T20:36:52.957Z",
-  "huggingfaceFetchedAt": "2026-12-31T19:46:40.780Z"
+  "githubFetchedAt": "2026-12-31T20:46:55.070Z",
+  "huggingfaceFetchedAt": "2026-12-31T20:46:55.070Z"
 }
