@@ -28641,7 +28641,8 @@
     "url": "https://befaithfultoday.com/christian-wallpaper",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-31"
   },
   {
     "id": "hn:51140230",
@@ -28649,7 +28650,8 @@
     "url": "https://ohrwin.com",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-31"
   },
   {
     "id": "hn:50825398",
@@ -35153,6 +35155,22 @@
     "firstPeak": "2026-12-31",
     "momentum": 86,
     "lastPeak": "2026-12-31"
+  },
+  {
+    "id": "hn:51140376",
+    "title": "Show HN: Apparatus – Atlas of scientific apparatus with port-based setups",
+    "url": "https://apparatus.p10node.org/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51140372",
+    "title": "Show HN: Viz to show DNSSEC validation chains",
+    "url": "https://viz.evilbit.de/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
