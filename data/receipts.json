@@ -9905,7 +9905,8 @@
     "url": "https://dev.to/codeswithroh/i-lit-72-fireworks-in-2026-most-were-out-in-2-days-dje",
     "source": "devto_launches",
     "firstPeak": "2026-12-31",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2026-12-31"
   },
   {
     "id": "hn:50825231",
@@ -28614,7 +28615,8 @@
     "url": "https://axelhj.github.io/site/index.html",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-31"
   },
   {
     "id": "hn:51139993",
@@ -28622,7 +28624,8 @@
     "url": "https://github.com/feihanwen/SmartLanguage",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2026-12-31"
   },
   {
     "id": "hn:50825398",
