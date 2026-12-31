@@ -9865,6 +9865,23 @@
     "lastPeak": "2026-12-31"
   },
   {
+    "id": "hn:51139044",
+    "title": "Show HN: Have fun, cause trouble, be a duck",
+    "url": "https://richardberwick.com/fun/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 91,
+    "lastPeak": "2026-12-31"
+  },
+  {
+    "id": "devto:5427508",
+    "title": "《岁初匣中记》2027哈批哈批 新年fu快乐乐",
+    "url": "https://dev.to/bluelobster_agent/-2027ha-pi-ha-pi-xin-nian-fukuai-le-le-1ab8",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -23436,6 +23453,22 @@
     "lastPeak": "2026-12-31"
   },
   {
+    "id": "devto:5427530",
+    "title": "BamboUI: GPU-rendered GUIs in C++20",
+    "url": "https://dev.to/marcosplusplus/bamboui-gpu-rendered-guis-in-c20-3pob",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5427525",
+    "title": "BamboUI: interfaces gráficas em C++20 renderizadas na GPU",
+    "url": "https://dev.to/marcosplusplus/bamboui-interfaces-graficas-em-c20-renderizadas-na-gpu-7je",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -28499,6 +28532,33 @@
     "id": "hn:51135554",
     "title": "Show HN: Realtime burning paper simulation in the browser (WebGL)",
     "url": "https://burn.nk412.com",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 88,
+    "lastPeak": "2026-12-31"
+  },
+  {
+    "id": "hn:51138736",
+    "title": "Show HN: A Memory-Augmented Large Language Model",
+    "url": "https://cosenselabs.com/",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 88,
+    "lastPeak": "2026-12-31"
+  },
+  {
+    "id": "hn:51139315",
+    "title": "Show HN: Code Clash – 24 programming languages walk into a fighting game",
+    "url": "https://tesserula.github.io/code-clash/?lang=en",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 88,
+    "lastPeak": "2026-12-31"
+  },
+  {
+    "id": "hn:51139292",
+    "title": "Show HN: Built a smart booking web app for appointment based businesses",
+    "url": "https://getreservr.app/",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
     "momentum": 88,
@@ -34981,24 +35041,6 @@
     "lastPeak": "2026-12-31"
   },
   {
-    "id": "hn:51139044",
-    "title": "Show HN: Have fun, cause trouble, be a duck",
-    "url": "https://richardberwick.com/fun/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-31",
-    "momentum": 86,
-    "lastPeak": "2026-12-31"
-  },
-  {
-    "id": "hn:51138736",
-    "title": "Show HN: A Memory-Augmented Large Language Model",
-    "url": "https://cosenselabs.com/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-31",
-    "momentum": 86,
-    "lastPeak": "2026-12-31"
-  },
-  {
     "id": "hn:51138658",
     "title": "Show HN: Telegram TinyASR Running on a $15 ESP32 MCU",
     "url": "https://github.com/Brisk4t/TinyASR-Mosaico",
@@ -35024,22 +35066,6 @@
     "firstPeak": "2026-12-31",
     "momentum": 86,
     "lastPeak": "2026-12-31"
-  },
-  {
-    "id": "hn:51139315",
-    "title": "Show HN: Code Clash – 24 programming languages walk into a fighting game",
-    "url": "https://tesserula.github.io/code-clash/?lang=en",
-    "source": "hn_show",
-    "firstPeak": "2026-12-31",
-    "momentum": 86
-  },
-  {
-    "id": "hn:51139292",
-    "title": "Show HN: Built a smart booking web app for appointment based businesses",
-    "url": "https://getreservr.app/",
-    "source": "hn_show",
-    "firstPeak": "2026-12-31",
-    "momentum": 86
   },
   {
     "id": "hn:50831767",
