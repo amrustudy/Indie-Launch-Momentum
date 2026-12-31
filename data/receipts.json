@@ -405,6 +405,15 @@
     "lastPeak": "2026-12-24"
   },
   {
+    "id": "gh:zhinea/tinydroid",
+    "title": "zhinea/tinydroid — An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+    "url": "https://github.com/zhinea/tinydroid",
+    "source": "github_new",
+    "firstPeak": "2026-12-29",
+    "momentum": 93,
+    "lastPeak": "2026-12-31"
+  },
+  {
     "id": "gh:hkuds/game-anything",
     "title": "HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
@@ -430,15 +439,6 @@
     "firstPeak": "2026-12-24",
     "momentum": 92,
     "lastPeak": "2026-12-26"
-  },
-  {
-    "id": "gh:zhinea/tinydroid",
-    "title": "zhinea/tinydroid — An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-    "url": "https://github.com/zhinea/tinydroid",
-    "source": "github_new",
-    "firstPeak": "2026-12-29",
-    "momentum": 92,
-    "lastPeak": "2026-12-31"
   },
   {
     "id": "hn:50825765",
