@@ -18718,6 +18718,22 @@
     "momentum": 90
   },
   {
+    "id": "devto:5425172",
+    "title": "GBase Database Security Architecture: Applying Least Privilege Across Applications and Operations",
+    "url": "https://dev.to/scale_b4260f8ecad7f02306d/gbase-database-security-architecture-applying-least-privilege-across-applications-and-operations-3fm1",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5425124",
+    "title": "GBase Database High Availability: Designing Service Continuity Beyond Database Uptime",
+    "url": "https://dev.to/scale_b4260f8ecad7f02306d/gbase-database-high-availability-designing-service-continuity-beyond-database-uptime-5h9o",
+    "source": "devto_launches",
+    "firstPeak": "2026-12-31",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -22934,6 +22950,33 @@
     "source": "devto_launches",
     "firstPeak": "2026-12-31",
     "momentum": 89
+  },
+  {
+    "id": "hn:51132805",
+    "title": "Show HN: Generating a Face from Voice",
+    "url": "https://huggingface.co/spaces/ProgramComputer/Speech2Face",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 89,
+    "lastPeak": "2026-12-31"
+  },
+  {
+    "id": "hn:51132611",
+    "title": "Show HN: Spark – A self-hosted workshop for humans and AI agents",
+    "url": "https://github.com/sime443/Spark",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 89,
+    "lastPeak": "2026-12-31"
+  },
+  {
+    "id": "hn:51132561",
+    "title": "Show HN: BeeHerd – a board where my AI agents talk, I approve the risky stuff",
+    "url": "https://github.com/Githarold/beeherd",
+    "source": "hn_show",
+    "firstPeak": "2026-12-31",
+    "momentum": 89,
+    "lastPeak": "2026-12-31"
   },
   {
     "id": "hn:50825833",
@@ -27971,33 +28014,6 @@
     "lastPeak": "2026-12-31"
   },
   {
-    "id": "hn:51132805",
-    "title": "Show HN: Generating a Face from Voice",
-    "url": "https://huggingface.co/spaces/ProgramComputer/Speech2Face",
-    "source": "hn_show",
-    "firstPeak": "2026-12-31",
-    "momentum": 88,
-    "lastPeak": "2026-12-31"
-  },
-  {
-    "id": "hn:51132611",
-    "title": "Show HN: Spark – A self-hosted workshop for humans and AI agents",
-    "url": "https://github.com/sime443/Spark",
-    "source": "hn_show",
-    "firstPeak": "2026-12-31",
-    "momentum": 88,
-    "lastPeak": "2026-12-31"
-  },
-  {
-    "id": "hn:51132561",
-    "title": "Show HN: BeeHerd – a board where my AI agents talk, I approve the risky stuff",
-    "url": "https://github.com/Githarold/beeherd",
-    "source": "hn_show",
-    "firstPeak": "2026-12-31",
-    "momentum": 88,
-    "lastPeak": "2026-12-31"
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -30402,6 +30418,15 @@
     "id": "hn:51130327",
     "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
     "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+    "source": "hn_front",
+    "firstPeak": "2026-12-31",
+    "momentum": 87,
+    "lastPeak": "2026-12-31"
+  },
+  {
+    "id": "hn:51131916",
+    "title": "4chan has now banned real pornography site-wide",
+    "url": "https://news.ycombinator.com/item?id=51131916",
     "source": "hn_front",
     "firstPeak": "2026-12-31",
     "momentum": 87,
@@ -36231,14 +36256,6 @@
     "title": "Show HN: Jump-Kick – VS Code-style command palette for Firefox tabs",
     "url": "https://github.com/gsluthra/jump-kick",
     "source": "hn_show",
-    "firstPeak": "2026-12-31",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51131916",
-    "title": "4chan has now banned real pornography site-wide",
-    "url": "https://news.ycombinator.com/item?id=51131916",
-    "source": "hn_front",
     "firstPeak": "2026-12-31",
     "momentum": 85
   }
