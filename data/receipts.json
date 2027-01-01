@@ -19607,7 +19607,17 @@
     "url": "https://github.com/zerotrustiq/umberwatch/",
     "source": "hn_show",
     "firstPeak": "2027-01-01",
-    "momentum": 90
+    "momentum": 90,
+    "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51145206",
+    "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+    "url": "https://github.com/ianchitdas/Cadence",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 90,
+    "lastPeak": "2027-01-01"
   },
   {
     "id": "hn:50822944",
@@ -37696,14 +37706,6 @@
     "id": "hn:51145317",
     "title": "Show HN: EquipSetu – A managed marketplace for construction equipment rentals",
     "url": "https://equipsetu.co.in/search",
-    "source": "hn_show",
-    "firstPeak": "2027-01-01",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51145206",
-    "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
-    "url": "https://github.com/ianchitdas/Cadence",
     "source": "hn_show",
     "firstPeak": "2027-01-01",
     "momentum": 85
