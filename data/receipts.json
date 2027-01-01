@@ -10070,6 +10070,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5421381",
+    "title": "Breaking WebMCP Spec Change Going Into 2027: window.toolManager and effectHint Migration Diff",
+    "url": "https://dev.to/webmcply/breaking-webmcp-spec-change-going-into-2027-windowtoolmanager-and-effecthint-migration-diff-4l65",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -19544,6 +19552,22 @@
     "title": "2027 ChatGPT Plus / Pro、Claude Pro / Max 与 Codex 额度怎么选最省钱？国内开通避坑指南",
     "url": "https://dev.to/elqovra/2027-chatgpt-plus-pro-claude-pro-max-yu-codex-e-du-zen-yao-xuan-zui-sheng-qian-guo-nei-kai-tong-bi-keng-zhi-nan-2kdn",
     "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 90
+  },
+  {
+    "id": "hn:51144177",
+    "title": "Show HN: Airmill – A game that you play with your heart",
+    "url": "https://airmill.fit/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 90
+  },
+  {
+    "id": "hn:51143997",
+    "title": "Show HN: Swap arxiv.org to soeasypaper.com to understand dense papers",
+    "url": "https://soeasypaper.com/en",
+    "source": "hn_show",
     "firstPeak": "2027-01-01",
     "momentum": 90
   },
