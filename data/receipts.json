@@ -23894,7 +23894,8 @@
     "url": "https://www.npmjs.com/package/pss-langserver",
     "source": "hn_show",
     "firstPeak": "2027-01-01",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2027-01-01"
   },
   {
     "id": "hn:50825833",
@@ -31578,6 +31579,14 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "hn:51143872",
+    "title": "Show HN: Pipolia – Your own little city that grows every day",
+    "url": "https://pipolia.com",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -37609,6 +37618,7 @@
     "url": "https://github.com/openai/codex/issues/71902",
     "source": "hn_front",
     "firstPeak": "2027-01-01",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2027-01-01"
   }
 ]
