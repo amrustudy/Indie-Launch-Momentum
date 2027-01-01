@@ -10158,6 +10158,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:51151198",
+    "title": "Show HN: Explore New York City in Lego",
+    "url": "https://brandonbarker.me/brick-nyc/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 91,
+    "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "devto:5434750",
+    "title": "The Quantum Threat Arrived Without a Quantum Computer",
+    "url": "https://dev.to/khalisollis/the-quantum-threat-arrived-without-a-quantum-computer-nom",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -19780,13 +19797,12 @@
     "lastPeak": "2027-01-01"
   },
   {
-    "id": "hn:51151198",
-    "title": "Show HN: Explore New York City in Lego",
-    "url": "https://brandonbarker.me/brick-nyc/",
-    "source": "hn_show",
+    "id": "devto:5434744",
+    "title": "I Cut My MCP Server's Context Overhead by 97% Using a 5-Tool Progressive Router (Grepless v1.0)",
+    "url": "https://dev.to/raghurammrsd/i-cut-my-mcp-servers-context-overhead-by-97-using-a-5-tool-progressive-router-grepless-v10-f0o",
+    "source": "devto_launches",
     "firstPeak": "2027-01-01",
-    "momentum": 90,
-    "lastPeak": "2027-01-01"
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -24200,6 +24216,22 @@
     "firstPeak": "2027-01-01",
     "momentum": 89,
     "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51151994",
+    "title": "Show HN: Doomscrolling, but for essays",
+    "url": "https://readforever.sdan.io/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5434715",
+    "title": "Twentysix: my 2026 as a survey atlas, 894 commits and the quiet months included",
+    "url": "https://dev.to/leogalli/twentysix-my-2026-as-a-survey-atlas-894-commits-and-the-quiet-months-included-320n",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -29494,6 +29526,22 @@
     "firstPeak": "2027-01-01",
     "momentum": 88,
     "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51151955",
+    "title": "Show HN: Headphone Dial – Control your Sony headphones from the Mac menu bar",
+    "url": "https://github.com/kulaklikkontrol/headphone-dial",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5434727",
+    "title": "Oracle and Broadcom partner on OpenAI chip financing",
+    "url": "https://dev.to/vpodk/oracle-and-broadcom-partner-on-openai-chip-financing-18c7",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
