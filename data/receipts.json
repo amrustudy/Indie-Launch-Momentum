@@ -19575,6 +19575,15 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "hn:51144026",
+    "title": "Show HN: A language server for PSS, the chip-verification stimulus language",
+    "url": "https://www.npmjs.com/package/pss-langserver",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 90,
+    "lastPeak": "2027-01-01"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -23883,15 +23892,6 @@
     "id": "hn:51142501",
     "title": "Show HN: Real-time, photorealistic, paper burn simulation in the browser",
     "url": "https://github.com/nk412/burn",
-    "source": "hn_show",
-    "firstPeak": "2027-01-01",
-    "momentum": 89,
-    "lastPeak": "2027-01-01"
-  },
-  {
-    "id": "hn:51144026",
-    "title": "Show HN: A language server for PSS, the chip-verification stimulus language",
-    "url": "https://www.npmjs.com/package/pss-langserver",
     "source": "hn_show",
     "firstPeak": "2027-01-01",
     "momentum": 89,
@@ -31584,7 +31584,8 @@
     "url": "https://pipolia.com",
     "source": "hn_show",
     "firstPeak": "2027-01-01",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2027-01-01"
   },
   {
     "id": "hn:50825217",
