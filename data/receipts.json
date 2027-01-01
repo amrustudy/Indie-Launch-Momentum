@@ -35889,7 +35889,8 @@
     "url": "https://github.com/anomalyco/bleed",
     "source": "github_new",
     "firstPeak": "2027-01-01",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2027-01-01"
   },
   {
     "id": "hn:50831767",
