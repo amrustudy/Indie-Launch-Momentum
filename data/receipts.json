@@ -19692,6 +19692,15 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "hn:51148915",
+    "title": "TRELLIS.3",
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "source": "hn_front",
+    "firstPeak": "2027-01-01",
+    "momentum": 90,
+    "lastPeak": "2027-01-01"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -29381,15 +29390,6 @@
     "lastPeak": "2027-01-01"
   },
   {
-    "id": "hn:51148915",
-    "title": "TRELLIS.3",
-    "url": "https://microsoft.github.io/TRELLIS.3/",
-    "source": "hn_front",
-    "firstPeak": "2027-01-01",
-    "momentum": 88,
-    "lastPeak": "2027-01-01"
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -36054,6 +36054,32 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "hn:51149483",
+    "title": "Show HN: A workflow-agnostic software factory factory",
+    "url": "https://github.com/the-open-engine/zeroshot",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 86,
+    "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51149361",
+    "title": "Show HN: Build a live job index from company career websites",
+    "url": "https://recuity.ai/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 86,
+    "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51149752",
+    "title": "Show HN: KWOP – Can you land the cat on all fours?",
+    "url": "https://specr.net/kwop/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -38085,22 +38111,5 @@
     "firstPeak": "2027-01-01",
     "momentum": 85,
     "lastPeak": "2027-01-01"
-  },
-  {
-    "id": "hn:51149483",
-    "title": "Show HN: A workflow-agnostic software factory factory",
-    "url": "https://github.com/the-open-engine/zeroshot",
-    "source": "hn_show",
-    "firstPeak": "2027-01-01",
-    "momentum": 85,
-    "lastPeak": "2027-01-01"
-  },
-  {
-    "id": "hn:51149361",
-    "title": "Show HN: Build a live job index from company career websites",
-    "url": "https://recuity.ai/",
-    "source": "hn_show",
-    "firstPeak": "2027-01-01",
-    "momentum": 85
   }
 ]
