@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T18:20:15.897Z",
+  "generatedAt": "2027-01-01T18:30:15.340Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 48666,
+      "stars": 48670,
       "forks": 7903,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 2740,
+      "starsPerDay": 2739.1,
       "trendScore": 93.6,
       "scoreParts": {
         "velocity": 100,
@@ -51,15 +51,15 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 34832,
+      "stars": 34833,
       "forks": 2931,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 2302,
-      "trendScore": 93.2,
+      "starsPerDay": 2301,
+      "trendScore": 92.6,
       "scoreParts": {
         "velocity": 95.91836734693877,
-        "stars": 97.95918367346938,
+        "stars": 95.91836734693877,
         "forks": 97.95918367346938,
         "recency": 71.42857142857143
       }
@@ -73,11 +73,11 @@
       "url": "https://github.com/fursonek/smooth",
       "language": "Rust",
       "topics": [],
-      "stars": 15134,
-      "forks": 1639,
+      "stars": 15139,
+      "forks": 1641,
       "createdAt": "2026-12-24T22:29:12Z",
       "newAccountFlag": null,
-      "starsPerDay": 1933.5,
+      "starsPerDay": 1932.5,
       "trendScore": 89.7,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -95,11 +95,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 26777,
+      "stars": 26779,
       "forks": 781,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 2027.8,
+      "starsPerDay": 2026.9,
       "trendScore": 87.1,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -123,15 +123,15 @@
         "programming-language",
         "refinement-types"
       ],
-      "stars": 34826,
+      "stars": 34849,
       "forks": 1804,
       "createdAt": "2026-12-12T01:26:58Z",
       "newAccountFlag": null,
-      "starsPerDay": 1682.1,
-      "trendScore": 86.4,
+      "starsPerDay": 1682.7,
+      "trendScore": 87,
       "scoreParts": {
         "velocity": 89.79591836734694,
-        "stars": 95.91836734693877,
+        "stars": 97.95918367346938,
         "forks": 93.87755102040816,
         "recency": 51.02040816326531
       }
@@ -149,7 +149,7 @@
       "forks": 1728,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 816.7,
+      "starsPerDay": 816.3,
       "trendScore": 80.4,
       "scoreParts": {
         "velocity": 75.51020408163265,
@@ -176,39 +176,17 @@
         "tvos",
         "watchos"
       ],
-      "stars": 25470,
-      "forks": 2748,
+      "stars": 25474,
+      "forks": 2749,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1096.6,
+      "starsPerDay": 1096.4,
       "trendScore": 80.3,
       "scoreParts": {
         "velocity": 83.6734693877551,
         "stars": 91.83673469387756,
         "forks": 95.91836734693877,
         "recency": 32.6530612244898
-      }
-    },
-    {
-      "id": "gh:yetone/alma",
-      "name": "yetone/alma",
-      "owner": "yetone",
-      "repo": "alma",
-      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "url": "https://github.com/yetone/alma",
-      "language": "Go",
-      "topics": [],
-      "stars": 8590,
-      "forks": 1398,
-      "createdAt": "2026-12-24T12:09:19Z",
-      "newAccountFlag": null,
-      "starsPerDay": 1040.3,
-      "trendScore": 79.8,
-      "scoreParts": {
-        "velocity": 81.63265306122449,
-        "stars": 73.46938775510205,
-        "forks": 83.6734693877551,
-        "recency": 83.6734693877551
       }
     },
     {
@@ -220,17 +198,39 @@
       "url": "https://github.com/anomalyco/bloodshot",
       "language": "C",
       "topics": [],
-      "stars": 8930,
+      "stars": 8932,
       "forks": 571,
       "createdAt": "2026-12-25T22:13:37Z",
       "newAccountFlag": null,
-      "starsPerDay": 1305.9,
+      "starsPerDay": 1304.9,
       "trendScore": 79.2,
       "scoreParts": {
         "velocity": 87.75510204081633,
         "stars": 75.51020408163265,
         "forks": 55.10204081632652,
         "recency": 87.75510204081633
+      }
+    },
+    {
+      "id": "gh:yetone/alma",
+      "name": "yetone/alma",
+      "owner": "yetone",
+      "repo": "alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "url": "https://github.com/yetone/alma",
+      "language": "Go",
+      "topics": [],
+      "stars": 8592,
+      "forks": 1398,
+      "createdAt": "2026-12-24T12:09:19Z",
+      "newAccountFlag": null,
+      "starsPerDay": 1039.6,
+      "trendScore": 79.2,
+      "scoreParts": {
+        "velocity": 81.63265306122449,
+        "stars": 71.42857142857143,
+        "forks": 83.6734693877551,
+        "recency": 83.6734693877551
       }
     },
     {
@@ -263,11 +263,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 10270,
+      "stars": 10271,
       "forks": 1556,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 576,
+      "starsPerDay": 575.8,
       "trendScore": 73.2,
       "scoreParts": {
         "velocity": 67.3469387755102,
@@ -761,6 +761,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2027-01-01T18:20:15.897Z",
+  "githubFetchedAt": "2027-01-01T18:30:15.340Z",
   "huggingfaceFetchedAt": "2027-01-01T17:50:04.643Z"
 }
