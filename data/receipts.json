@@ -29372,6 +29372,15 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "hn:51148773",
+    "title": "Show HN: mi1gba – run Monkey Island 1 on a gba",
+    "url": "https://github.com/iamjackg/mi1gba",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 88,
+    "lastPeak": "2027-01-01"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -31938,13 +31947,12 @@
     "momentum": 87
   },
   {
-    "id": "hn:51148773",
-    "title": "Show HN: mi1gba – run Monkey Island 1 on a gba",
-    "url": "https://github.com/iamjackg/mi1gba",
-    "source": "hn_show",
+    "id": "hn:51148915",
+    "title": "TRELLIS.3",
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "source": "hn_front",
     "firstPeak": "2027-01-01",
-    "momentum": 87,
-    "lastPeak": "2027-01-01"
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -38056,12 +38064,22 @@
     "url": "https://www.opshelp.com/services/software-cost-reduction/",
     "source": "hn_show",
     "firstPeak": "2027-01-01",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2027-01-01"
   },
   {
     "id": "hn:51148705",
     "title": "Show HN: WikiRunnr - Race from one Wikipedia article to another",
     "url": "https://wikirunnr.com/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 85,
+    "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51149483",
+    "title": "Show HN: A workflow-agnostic software factory factory",
+    "url": "https://github.com/the-open-engine/zeroshot",
     "source": "hn_show",
     "firstPeak": "2027-01-01",
     "momentum": 85
