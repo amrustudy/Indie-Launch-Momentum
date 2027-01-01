@@ -108,6 +108,14 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "gh:codeknightrivet/gta-6-kytyps5-gta6-gtavi",
+    "title": "codeknightrivet/GTA-6-KytyPS5-GTA6-GTAVI — GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5",
+    "url": "https://github.com/codeknightrivet/GTA-6-KytyPS5-GTA6-GTAVI",
+    "source": "github_new",
+    "firstPeak": "2027-01-01",
+    "momentum": 99
+  },
+  {
     "id": "gh:the-shop/mitnc",
     "title": "the-shop/mitnc — MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
     "url": "https://github.com/the-shop/mitnc",
@@ -19638,6 +19646,15 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "hn:51146184",
+    "title": "localhost has automatic subdomains",
+    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "source": "hn_front",
+    "firstPeak": "2027-01-01",
+    "momentum": 90,
+    "lastPeak": "2027-01-01"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -29201,15 +29218,6 @@
     "lastPeak": "2027-01-01"
   },
   {
-    "id": "hn:51146184",
-    "title": "localhost has automatic subdomains",
-    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-    "source": "hn_front",
-    "firstPeak": "2027-01-01",
-    "momentum": 88,
-    "lastPeak": "2027-01-01"
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -31764,7 +31772,17 @@
     "url": "https://ooopsie.dev/",
     "source": "hn_show",
     "firstPeak": "2027-01-01",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51145835",
+    "title": "Tell HN: You can't ever change your Anthropic email",
+    "url": "https://news.ycombinator.com/item?id=51145835",
+    "source": "hn_front",
+    "firstPeak": "2027-01-01",
+    "momentum": 87,
+    "lastPeak": "2027-01-01"
   },
   {
     "id": "hn:50825217",
@@ -37860,14 +37878,5 @@
     "source": "hn_show",
     "firstPeak": "2027-01-01",
     "momentum": 85
-  },
-  {
-    "id": "hn:51145835",
-    "title": "Tell HN: You can't ever change your Anthropic email",
-    "url": "https://news.ycombinator.com/item?id=51145835",
-    "source": "hn_front",
-    "firstPeak": "2027-01-01",
-    "momentum": 85,
-    "lastPeak": "2027-01-01"
   }
 ]
