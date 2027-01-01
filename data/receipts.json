@@ -10150,6 +10150,14 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "devto:5434643",
+    "title": "Speed up Rust CI: cut a 21-minute build to 7 minutes with a remote cache",
+    "url": "https://dev.to/celesto/speed-up-rust-ci-cut-a-21-minute-build-to-7-minutes-with-a-remote-cache-ehc",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
