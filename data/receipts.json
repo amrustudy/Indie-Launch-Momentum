@@ -10189,7 +10189,8 @@
     "url": "https://dev.to/enock_viyerah/how-i-built-an-app-in-uganda-with-ai-and-zero-code-5ha7",
     "source": "devto_launches",
     "firstPeak": "2027-01-01",
-    "momentum": 91
+    "momentum": 91,
+    "lastPeak": "2027-01-01"
   },
   {
     "id": "hn:50825231",
@@ -24238,6 +24239,22 @@
     "id": "devto:5434715",
     "title": "Twentysix: my 2026 as a survey atlas, 894 commits and the quiet months included",
     "url": "https://dev.to/leogalli/twentysix-my-2026-as-a-survey-atlas-894-commits-and-the-quiet-months-included-320n",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5434888",
+    "title": "Vörwatch 0.17.0: From Watching Your Server to Reading Your Code",
+    "url": "https://dev.to/vektor_memory_43f51a32376/vorwatch-0170-from-watching-your-server-to-reading-your-code-2ple",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5434876",
+    "title": "Why I Built an Open-Source Windows Cleaner with Dry-Run, MoveFileExW, and CBS.log SFC Monitoring",
+    "url": "https://dev.to/yasseragn/why-i-built-an-open-source-windows-cleaner-with-dry-run-movefileexw-and-cbslog-sfc-monitoring-4aab",
     "source": "devto_launches",
     "firstPeak": "2027-01-01",
     "momentum": 89
