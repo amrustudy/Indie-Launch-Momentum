@@ -10115,6 +10115,15 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "hn:51148915",
+    "title": "TRELLIS.3",
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "source": "hn_front",
+    "firstPeak": "2027-01-01",
+    "momentum": 91,
+    "lastPeak": "2027-01-01"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -19692,15 +19701,6 @@
     "lastPeak": "2027-01-01"
   },
   {
-    "id": "hn:51148915",
-    "title": "TRELLIS.3",
-    "url": "https://microsoft.github.io/TRELLIS.3/",
-    "source": "hn_front",
-    "firstPeak": "2027-01-01",
-    "momentum": 90,
-    "lastPeak": "2027-01-01"
-  },
-  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -24094,6 +24094,23 @@
     "firstPeak": "2027-01-01",
     "momentum": 89,
     "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51149752",
+    "title": "Show HN: KWOP – Can you land the cat on all fours?",
+    "url": "https://specr.net/kwop/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 89,
+    "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51149719",
+    "title": "Show HN: Tico – Run Autonomous Companies",
+    "url": "https://tico.dev/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -36070,14 +36087,6 @@
     "firstPeak": "2027-01-01",
     "momentum": 86,
     "lastPeak": "2027-01-01"
-  },
-  {
-    "id": "hn:51149752",
-    "title": "Show HN: KWOP – Can you land the cat on all fours?",
-    "url": "https://specr.net/kwop/",
-    "source": "hn_show",
-    "firstPeak": "2027-01-01",
-    "momentum": 86
   },
   {
     "id": "hn:50831767",
