@@ -31313,6 +31313,15 @@
     "lastPeak": "2026-12-31"
   },
   {
+    "id": "hn:51141737",
+    "title": "Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked",
+    "url": "https://cozec.github.io/silentdiff/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 87,
+    "lastPeak": "2027-01-01"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -35321,21 +35330,13 @@
     "lastPeak": "2027-01-01"
   },
   {
-    "id": "hn:51141737",
-    "title": "Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked",
-    "url": "https://cozec.github.io/silentdiff/",
-    "source": "hn_show",
-    "firstPeak": "2027-01-01",
-    "momentum": 86,
-    "lastPeak": "2027-01-01"
-  },
-  {
     "id": "hn:51140369",
     "title": "What Do People Do All Day?",
     "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
     "source": "hn_front",
     "firstPeak": "2027-01-01",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2027-01-01"
   },
   {
     "id": "hn:50831767",
