@@ -19857,6 +19857,22 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "devto:5435054",
+    "title": "Top Muse AI GitHub Projects: 237 Public Repos in One Searchable Catalog",
+    "url": "https://dev.to/gitfedai/top-muse-ai-github-projects-237-public-repos-in-one-searchable-catalog-gp0",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5434945",
+    "title": "Malachi v0.30.0",
+    "url": "https://dev.to/hectorifc/malachi-v0300-6ao",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -29610,7 +29626,8 @@
     "url": "https://github.com/aabiji/page",
     "source": "hn_show",
     "firstPeak": "2027-01-01",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2027-01-01"
   },
   {
     "id": "hn:50825398",
