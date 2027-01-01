@@ -9968,6 +9968,14 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "devto:5427672",
+    "title": "Monitoring Stream Lag: Iterator Age vs. Consumer Lag",
+    "url": "https://dev.to/aniketsoni/monitoring-stream-lag-iterator-age-vs-consumer-lag-2cb4",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -19319,6 +19327,15 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "hn:51141279",
+    "title": "Show HN: Voxel Viewer – Inspect 3D prints and sliced G-code as voxels in browser",
+    "url": "https://stephenwil.github.io/voxel-viewer/?demo=gcode",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 90,
+    "lastPeak": "2027-01-01"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -23611,15 +23628,6 @@
     "url": "https://apparatus.p10node.org/",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
-    "momentum": 89,
-    "lastPeak": "2027-01-01"
-  },
-  {
-    "id": "hn:51141279",
-    "title": "Show HN: Voxel Viewer – Inspect 3D prints and sliced G-code as voxels in browser",
-    "url": "https://stephenwil.github.io/voxel-viewer/?demo=gcode",
-    "source": "hn_show",
-    "firstPeak": "2027-01-01",
     "momentum": 89,
     "lastPeak": "2027-01-01"
   },
@@ -28765,6 +28773,15 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "hn:51141439",
+    "title": "Show HN: Creating lean proofs for more minor theories with public agents",
+    "url": "https://github.com/rubberduckmaths/octonary-cubic",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 88,
+    "lastPeak": "2027-01-01"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -31267,14 +31284,6 @@
     "firstPeak": "2026-12-31",
     "momentum": 87,
     "lastPeak": "2026-12-31"
-  },
-  {
-    "id": "hn:51141439",
-    "title": "Show HN: Creating lean proofs for more minor theories with public agents",
-    "url": "https://github.com/rubberduckmaths/octonary-cubic",
-    "source": "hn_show",
-    "firstPeak": "2027-01-01",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
