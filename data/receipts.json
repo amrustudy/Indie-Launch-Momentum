@@ -24006,6 +24006,15 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "hn:51146998",
+    "title": "Show HN: Agent Gym, a made-up company network",
+    "url": "https://agent-gym.olib.dev",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 89,
+    "lastPeak": "2027-01-01"
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -29231,15 +29240,6 @@
     "id": "hn:51146851",
     "title": "Show HN: Router, An iOS appblock that requires an intention to open apps",
     "url": "https://apps.apple.com/us/app/router-screentime-manager/id6789087623",
-    "source": "hn_show",
-    "firstPeak": "2027-01-01",
-    "momentum": 88,
-    "lastPeak": "2027-01-01"
-  },
-  {
-    "id": "hn:51146998",
-    "title": "Show HN: Agent Gym, a made-up company network",
-    "url": "https://agent-gym.olib.dev",
     "source": "hn_show",
     "firstPeak": "2027-01-01",
     "momentum": 88,
@@ -35882,6 +35882,14 @@
     "firstPeak": "2027-01-01",
     "momentum": 86,
     "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "gh:anomalyco/bleed",
+    "title": "anomalyco/bleed — A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+    "url": "https://github.com/anomalyco/bleed",
+    "source": "github_new",
+    "firstPeak": "2027-01-01",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
