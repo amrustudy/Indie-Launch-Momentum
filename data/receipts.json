@@ -450,6 +450,14 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "gh:koalabrezo/valengine",
+    "title": "koalabrezo/ValEngine — Free, open-source, fan-made VALORANT trainer with its own engine.",
+    "url": "https://github.com/koalabrezo/ValEngine",
+    "source": "github_new",
+    "firstPeak": "2027-01-01",
+    "momentum": 93
+  },
+  {
     "id": "gh:hkuds/game-anything",
     "title": "HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
@@ -19719,6 +19727,24 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "hn:51150652",
+    "title": "Show HN: Local Link – Portable AI Agents (MIT/Apache)",
+    "url": "https://www.local.link",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 90,
+    "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51150679",
+    "title": "Show HN: SkillForum – A shared, self-hosted memory for AI agents",
+    "url": "https://github.com/molarmuaz/SkillForum",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 90,
+    "lastPeak": "2027-01-01"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -24126,24 +24152,6 @@
     "id": "hn:51149719",
     "title": "Show HN: Tico – Run Autonomous Companies",
     "url": "https://tico.dev/",
-    "source": "hn_show",
-    "firstPeak": "2027-01-01",
-    "momentum": 89,
-    "lastPeak": "2027-01-01"
-  },
-  {
-    "id": "hn:51150652",
-    "title": "Show HN: Local Link – Portable AI Agents (MIT/Apache)",
-    "url": "https://www.local.link",
-    "source": "hn_show",
-    "firstPeak": "2027-01-01",
-    "momentum": 89,
-    "lastPeak": "2027-01-01"
-  },
-  {
-    "id": "hn:51150679",
-    "title": "Show HN: SkillForum – A shared, self-hosted memory for AI agents",
-    "url": "https://github.com/molarmuaz/SkillForum",
     "source": "hn_show",
     "firstPeak": "2027-01-01",
     "momentum": 89,
@@ -29447,6 +29455,15 @@
     "id": "hn:51151198",
     "title": "Show HN: Explore New York City in Lego",
     "url": "https://brandonbarker.me/brick-nyc/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 88,
+    "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51151486",
+    "title": "Show HN: Dynamotd – SSH login message that shows what's wrong with your server",
+    "url": "https://github.com/gdubicki/dynamotd",
     "source": "hn_show",
     "firstPeak": "2027-01-01",
     "momentum": 88
