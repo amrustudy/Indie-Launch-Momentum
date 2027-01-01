@@ -19656,6 +19656,15 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "hn:51147606",
+    "title": "Show HN: I typeset 27,000 books to make a new literature archive",
+    "url": "https://whimsy.fm/archive",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 90,
+    "lastPeak": "2027-01-01"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -24024,19 +24033,19 @@
     "lastPeak": "2027-01-01"
   },
   {
-    "id": "hn:51147606",
-    "title": "Show HN: I typeset 27,000 books to make a new literature archive",
-    "url": "https://whimsy.fm/archive",
-    "source": "hn_show",
+    "id": "gh:mino-minomushi/natupy",
+    "title": "mino-minomushi/NatuPy — 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+    "url": "https://github.com/mino-minomushi/NatuPy",
+    "source": "github_new",
     "firstPeak": "2027-01-01",
     "momentum": 89,
     "lastPeak": "2027-01-01"
   },
   {
-    "id": "gh:mino-minomushi/natupy",
-    "title": "mino-minomushi/NatuPy — 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
-    "url": "https://github.com/mino-minomushi/NatuPy",
-    "source": "github_new",
+    "id": "hn:51148106",
+    "title": "Show HN: Big Dill – Pickleball in the Browser",
+    "url": "https://playbigdill.com/",
+    "source": "hn_show",
     "firstPeak": "2027-01-01",
     "momentum": 89,
     "lastPeak": "2027-01-01"
@@ -29291,15 +29300,6 @@
     "lastPeak": "2027-01-01"
   },
   {
-    "id": "hn:51148106",
-    "title": "Show HN: Big Dill – Pickleball in the Browser",
-    "url": "https://playbigdill.com/",
-    "source": "hn_show",
-    "firstPeak": "2027-01-01",
-    "momentum": 88,
-    "lastPeak": "2027-01-01"
-  },
-  {
     "id": "hn:51147543",
     "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
     "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
@@ -31872,7 +31872,8 @@
     "url": "https://timjansen.id/p/feed/post/21",
     "source": "hn_front",
     "firstPeak": "2027-01-01",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2027-01-01"
   },
   {
     "id": "hn:50825217",
