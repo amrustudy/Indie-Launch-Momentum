@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:28:58.424Z",
+  "generatedAt": "2027-01-01T10:38:58.351Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 48459,
+      "stars": 48467,
       "forks": 7888,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 2779.5,
+      "starsPerDay": 2778.9,
       "trendScore": 93.6,
       "scoreParts": {
         "velocity": 100,
@@ -51,11 +51,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 34780,
+      "stars": 34782,
       "forks": 2928,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 2349.3,
+      "starsPerDay": 2348.4,
       "trendScore": 93.2,
       "scoreParts": {
         "velocity": 95.91836734693877,
@@ -73,11 +73,11 @@
       "url": "https://github.com/fursonek/smooth",
       "language": "Rust",
       "topics": [],
-      "stars": 14498,
+      "stars": 14499,
       "forks": 1573,
       "createdAt": "2026-12-24T22:29:12Z",
       "newAccountFlag": null,
-      "starsPerDay": 1933.1,
+      "starsPerDay": 1931.5,
       "trendScore": 89.7,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -95,11 +95,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 26725,
+      "stars": 26726,
       "forks": 780,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 2075.3,
+      "starsPerDay": 2074.2,
       "trendScore": 87.1,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -123,11 +123,11 @@
         "programming-language",
         "refinement-types"
       ],
-      "stars": 33533,
-      "forks": 1717,
+      "stars": 33554,
+      "forks": 1718,
       "createdAt": "2026-12-12T01:26:58Z",
       "newAccountFlag": null,
-      "starsPerDay": 1645.7,
+      "starsPerDay": 1646.1,
       "trendScore": 85.8,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -154,11 +154,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 25162,
+      "stars": 25166,
       "forks": 2726,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1098.8,
+      "starsPerDay": 1098.6,
       "trendScore": 80.3,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -176,11 +176,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 12552,
+      "stars": 12555,
       "forks": 1722,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 833.1,
+      "starsPerDay": 832.9,
       "trendScore": 79.9,
       "scoreParts": {
         "velocity": 73.46938775510205,
@@ -202,7 +202,7 @@
       "forks": 1385,
       "createdAt": "2026-12-24T12:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 1076.4,
+      "starsPerDay": 1075.4,
       "trendScore": 79.8,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -220,11 +220,11 @@
       "url": "https://github.com/anomalyco/bloodshot",
       "language": "C",
       "topics": [],
-      "stars": 8673,
-      "forks": 540,
+      "stars": 8677,
+      "forks": 541,
       "createdAt": "2026-12-25T22:13:37Z",
       "newAccountFlag": null,
-      "starsPerDay": 1332.1,
+      "starsPerDay": 1331.3,
       "trendScore": 79.2,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -267,7 +267,7 @@
       "forks": 1541,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 582.6,
+      "starsPerDay": 582.4,
       "trendScore": 73.2,
       "scoreParts": {
         "velocity": 67.3469387755102,
@@ -699,6 +699,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2027-01-01T10:28:58.424Z",
+  "githubFetchedAt": "2027-01-01T10:38:58.351Z",
   "huggingfaceFetchedAt": "2027-01-01T09:48:48.465Z"
 }
