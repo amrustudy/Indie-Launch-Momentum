@@ -9976,6 +9976,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:51141609",
+    "title": "Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit",
+    "url": "https://off-by-some.github.io/VectorRabbit/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 91,
+    "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "devto:5428355",
+    "title": "14 Days Left: How to Test Shopify /api/ucp/mcp (ask_business) & Fix Duplicate Product Schema Before Jan 15, 2027",
+    "url": "https://dev.to/tradeflowtools/14-days-left-how-to-test-shopify-apiucpmcp-askbusiness-fix-duplicate-product-schema-before-bho",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -19345,13 +19362,12 @@
     "lastPeak": "2027-01-01"
   },
   {
-    "id": "hn:51141609",
-    "title": "Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit",
-    "url": "https://off-by-some.github.io/VectorRabbit/",
-    "source": "hn_show",
+    "id": "devto:5428356",
+    "title": "First day in search: 17 visits from Bing, 0 from Google",
+    "url": "https://dev.to/ojarbas/first-day-in-search-17-visits-from-bing-0-from-google-5b66",
+    "source": "devto_launches",
     "firstPeak": "2027-01-01",
-    "momentum": 90,
-    "lastPeak": "2027-01-01"
+    "momentum": 90
   },
   {
     "id": "hn:50822944",
@@ -35308,7 +35324,8 @@
     "url": "https://cozec.github.io/silentdiff/",
     "source": "hn_show",
     "firstPeak": "2027-01-01",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2027-01-01"
   },
   {
     "id": "hn:50831767",
