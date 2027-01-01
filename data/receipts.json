@@ -35330,6 +35330,14 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "hn:51140369",
+    "title": "What Do People Do All Day?",
+    "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+    "source": "hn_front",
+    "firstPeak": "2027-01-01",
+    "momentum": 86
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
