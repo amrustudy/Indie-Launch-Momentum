@@ -29661,7 +29661,8 @@
     "url": "https://leetdeck.com",
     "source": "hn_show",
     "firstPeak": "2027-01-01",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2027-01-01"
   },
   {
     "id": "devto:5435172",
@@ -29684,6 +29685,14 @@
     "title": "No proof, no date: how I check what AI tells me",
     "url": "https://dev.to/toptech5419/no-proof-no-date-how-i-check-what-ai-tells-me-2jea",
     "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 88
+  },
+  {
+    "id": "hn:51153183",
+    "title": "Show HN: I made an improved octave clone using OSS projects for TDD",
+    "url": "https://michaeltesch.com/blog/eigenkleid/",
+    "source": "hn_show",
     "firstPeak": "2027-01-01",
     "momentum": 88
   },
@@ -38464,5 +38473,13 @@
     "firstPeak": "2027-01-01",
     "momentum": 85,
     "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51152680",
+    "title": "Show HN: What if we vibe coded together?",
+    "url": "https://madesofar.com/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 85
   }
 ]
