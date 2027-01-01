@@ -19602,6 +19602,14 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "hn:51145126",
+    "title": "Show HN: Umberwatch – see what AI desktop apps sent from your machine",
+    "url": "https://github.com/zerotrustiq/umberwatch/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -37680,6 +37688,46 @@
     "id": "hn:51144269",
     "title": "Show HN: Map a job description to SFIA skills and responsibility levels",
     "url": "https://sfia.prdai.dev/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51145317",
+    "title": "Show HN: EquipSetu – A managed marketplace for construction equipment rentals",
+    "url": "https://equipsetu.co.in/search",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51145206",
+    "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+    "url": "https://github.com/ianchitdas/Cadence",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51145064",
+    "title": "Show HN: EverydaySpace lets you plan and write offline in the browser",
+    "url": "https://everydayspace.codrea.dev",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51145050",
+    "title": "Show HN: Claude Account Switcher for Windows",
+    "url": "https://github.com/akon47/claude-account-switcher-windows",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51145040",
+    "title": "Show HN: F1 News – HN Style Site for F1 Fans",
+    "url": "https://f1news.fyi/",
     "source": "hn_show",
     "firstPeak": "2027-01-01",
     "momentum": 85
