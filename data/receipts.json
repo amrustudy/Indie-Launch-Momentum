@@ -29408,6 +29408,15 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "hn:51149483",
+    "title": "Show HN: A workflow-agnostic software factory factory",
+    "url": "https://github.com/the-open-engine/zeroshot",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 88,
+    "lastPeak": "2027-01-01"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -31981,6 +31990,14 @@
     "firstPeak": "2027-01-01",
     "momentum": 87,
     "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51150652",
+    "title": "Show HN: Local Link – Portable AI Agents (MIT/Apache)",
+    "url": "https://www.local.link",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -36072,15 +36089,6 @@
     "lastPeak": "2027-01-01"
   },
   {
-    "id": "hn:51149483",
-    "title": "Show HN: A workflow-agnostic software factory factory",
-    "url": "https://github.com/the-open-engine/zeroshot",
-    "source": "hn_show",
-    "firstPeak": "2027-01-01",
-    "momentum": 86,
-    "lastPeak": "2027-01-01"
-  },
-  {
     "id": "hn:51149361",
     "title": "Show HN: Build a live job index from company career websites",
     "url": "https://recuity.ai/",
@@ -36088,6 +36096,14 @@
     "firstPeak": "2027-01-01",
     "momentum": 86,
     "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51147917",
+    "title": "What if the bottleneck is software demand, not supply?",
+    "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+    "source": "hn_front",
+    "firstPeak": "2027-01-01",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
