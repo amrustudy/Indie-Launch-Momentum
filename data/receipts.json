@@ -10202,6 +10202,15 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "devto:5435054",
+    "title": "Top Muse AI GitHub Projects: 237 Public Repos in One Searchable Catalog",
+    "url": "https://dev.to/gitfedai/top-muse-ai-github-projects-237-public-repos-in-one-searchable-catalog-gp0",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 91,
+    "lastPeak": "2027-01-01"
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -19855,14 +19864,6 @@
     "firstPeak": "2027-01-01",
     "momentum": 90,
     "lastPeak": "2027-01-01"
-  },
-  {
-    "id": "devto:5435054",
-    "title": "Top Muse AI GitHub Projects: 237 Public Repos in One Searchable Catalog",
-    "url": "https://dev.to/gitfedai/top-muse-ai-github-projects-237-public-repos-in-one-searchable-catalog-gp0",
-    "source": "devto_launches",
-    "firstPeak": "2027-01-01",
-    "momentum": 90
   },
   {
     "id": "devto:5434945",
@@ -38397,5 +38398,13 @@
     "firstPeak": "2027-01-01",
     "momentum": 85,
     "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51148930",
+    "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
+    "url": "https://github.com/calebj0seph/yonder",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 85
   }
 ]
