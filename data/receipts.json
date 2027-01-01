@@ -19584,6 +19584,15 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "hn:51143884",
+    "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+    "url": "https://github.com/openai/codex/issues/71902",
+    "source": "hn_front",
+    "firstPeak": "2027-01-01",
+    "momentum": 90,
+    "lastPeak": "2027-01-01"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -37609,15 +37618,6 @@
     "title": "DavidBellamy/claude-sift-beacon-evidence — (no description)",
     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
     "source": "github_new",
-    "firstPeak": "2027-01-01",
-    "momentum": 85,
-    "lastPeak": "2027-01-01"
-  },
-  {
-    "id": "hn:51143884",
-    "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-    "url": "https://github.com/openai/codex/issues/71902",
-    "source": "hn_front",
     "firstPeak": "2027-01-01",
     "momentum": 85,
     "lastPeak": "2027-01-01"
