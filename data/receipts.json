@@ -10053,6 +10053,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5430050",
+    "title": "2027: New year, New goals",
+    "url": "https://dev.to/necoz/2027-new-year-new-goals-3913",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -19506,6 +19514,14 @@
     "momentum": 90
   },
   {
+    "id": "devto:5430028",
+    "title": "I didn't realized that my first FastAPI Project would reach at this level!",
+    "url": "https://dev.to/necoz/i-didnt-realized-that-my-first-fastapi-project-would-reach-at-this-level-5949",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -23825,7 +23841,8 @@
     "url": "https://github.com/anshghone44-dotcom/Delvy-demo",
     "source": "hn_show",
     "firstPeak": "2027-01-01",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2027-01-01"
   },
   {
     "id": "hn:50825833",
