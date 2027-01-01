@@ -10028,6 +10028,22 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "hn:51143447",
+    "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+    "url": "https://henrygetz.github.io/PhotoBomb3D/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5429871",
+    "title": "Most dashboards are a definition problem wearing a chart costume",
+    "url": "https://dev.to/renless/most-dashboards-are-a-definition-problem-wearing-a-chart-costume-35jn",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -37482,6 +37498,7 @@
     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
     "source": "github_new",
     "firstPeak": "2027-01-01",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2027-01-01"
   }
 ]
