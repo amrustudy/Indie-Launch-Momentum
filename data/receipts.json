@@ -10193,6 +10193,14 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "hn:51152027",
+    "title": "Show HN: Math Skill Trees",
+    "url": "https://mathy.game/skill-trees",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -19818,6 +19826,22 @@
     "id": "devto:5434744",
     "title": "I Cut My MCP Server's Context Overhead by 97% Using a 5-Tool Progressive Router (Grepless v1.0)",
     "url": "https://dev.to/raghurammrsd/i-cut-my-mcp-servers-context-overhead-by-97-using-a-5-tool-progressive-router-grepless-v10-f0o",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5399408",
+    "title": "One Solar Camera, Two Cities: Designing Off-Grid CCTV with Verkada",
+    "url": "https://dev.to/andriislobodskyi/one-solar-camera-two-cities-designing-off-grid-cctv-with-verkada-1m05",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5434902",
+    "title": "How I Extract Structured Data From PDFs and Screenshots With a Vision Model - By Gopi Gugan",
+    "url": "https://dev.to/gopigugan/how-i-extract-structured-data-from-pdfs-and-screenshots-with-a-vision-model-by-gopi-gugan-g23",
     "source": "devto_launches",
     "firstPeak": "2027-01-01",
     "momentum": 90
@@ -32155,6 +32179,33 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "hn:51152264",
+    "title": "Show HN: Reverse engineering bet365's bytecode VM and integrity header in Rust",
+    "url": "https://github.com/0xARYA/bet365-solver",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 87,
+    "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51152257",
+    "title": "Show HN: Hollywood is a multi-stem screen recorder for the web",
+    "url": "https://github.com/chuanqisun/hollywood",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 87,
+    "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51152246",
+    "title": "Show HN: Rowfox – Catch wrong rows in CSV exports even when totals match",
+    "url": "https://github.com/danielfullsite/rowfox",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 87,
+    "lastPeak": "2027-01-01"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -36259,33 +36310,6 @@
     "source": "hn_front",
     "firstPeak": "2027-01-01",
     "momentum": 86
-  },
-  {
-    "id": "hn:51152264",
-    "title": "Show HN: Reverse engineering bet365's bytecode VM and integrity header in Rust",
-    "url": "https://github.com/0xARYA/bet365-solver",
-    "source": "hn_show",
-    "firstPeak": "2027-01-01",
-    "momentum": 86,
-    "lastPeak": "2027-01-01"
-  },
-  {
-    "id": "hn:51152257",
-    "title": "Show HN: Hollywood is a multi-stem screen recorder for the web",
-    "url": "https://github.com/chuanqisun/hollywood",
-    "source": "hn_show",
-    "firstPeak": "2027-01-01",
-    "momentum": 86,
-    "lastPeak": "2027-01-01"
-  },
-  {
-    "id": "hn:51152246",
-    "title": "Show HN: Rowfox – Catch wrong rows in CSV exports even when totals match",
-    "url": "https://github.com/danielfullsite/rowfox",
-    "source": "hn_show",
-    "firstPeak": "2027-01-01",
-    "momentum": 86,
-    "lastPeak": "2027-01-01"
   },
   {
     "id": "hn:51152207",
