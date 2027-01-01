@@ -19372,6 +19372,15 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "hn:51141439",
+    "title": "Show HN: Creating lean proofs for more minor theories with public agents",
+    "url": "https://github.com/rubberduckmaths/octonary-cubic",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 90,
+    "lastPeak": "2027-01-01"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -23664,6 +23673,15 @@
     "url": "https://apparatus.p10node.org/",
     "source": "hn_show",
     "firstPeak": "2026-12-31",
+    "momentum": 89,
+    "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51141737",
+    "title": "Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked",
+    "url": "https://cozec.github.io/silentdiff/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
     "momentum": 89,
     "lastPeak": "2027-01-01"
   },
@@ -28800,15 +28818,6 @@
     "lastPeak": "2027-01-01"
   },
   {
-    "id": "hn:51141439",
-    "title": "Show HN: Creating lean proofs for more minor theories with public agents",
-    "url": "https://github.com/rubberduckmaths/octonary-cubic",
-    "source": "hn_show",
-    "firstPeak": "2027-01-01",
-    "momentum": 88,
-    "lastPeak": "2027-01-01"
-  },
-  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -31311,15 +31320,6 @@
     "firstPeak": "2026-12-31",
     "momentum": 87,
     "lastPeak": "2026-12-31"
-  },
-  {
-    "id": "hn:51141737",
-    "title": "Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked",
-    "url": "https://cozec.github.io/silentdiff/",
-    "source": "hn_show",
-    "firstPeak": "2027-01-01",
-    "momentum": 87,
-    "lastPeak": "2027-01-01"
   },
   {
     "id": "hn:50825217",
@@ -35337,6 +35337,22 @@
     "firstPeak": "2027-01-01",
     "momentum": 86,
     "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51142198",
+    "title": "Show HN: A CLI Program to Memorize Words and Sheet Music",
+    "url": "https://github.com/Bozar/vocabulary-builder",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 86
+  },
+  {
+    "id": "hn:51142195",
+    "title": "Show HN: ZeroBloc MCP: Offline textures, sprites, audio, vision QA for web games",
+    "url": "https://github.com/GeoffreyKnobloch/zerobloc-mcp",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 86
   },
   {
     "id": "hn:50831767",
