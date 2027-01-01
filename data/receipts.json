@@ -29417,6 +29417,33 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "hn:51150652",
+    "title": "Show HN: Local Link – Portable AI Agents (MIT/Apache)",
+    "url": "https://www.local.link",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 88,
+    "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51150679",
+    "title": "Show HN: SkillForum – A shared, self-hosted memory for AI agents",
+    "url": "https://github.com/molarmuaz/SkillForum",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 88,
+    "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51150192",
+    "title": "OoOpsie: A new project from Matt Godbolt",
+    "url": "https://ooopsie.dev/#program=sum-array",
+    "source": "hn_front",
+    "firstPeak": "2027-01-01",
+    "momentum": 88,
+    "lastPeak": "2027-01-01"
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -31990,31 +32017,6 @@
     "firstPeak": "2027-01-01",
     "momentum": 87,
     "lastPeak": "2027-01-01"
-  },
-  {
-    "id": "hn:51150652",
-    "title": "Show HN: Local Link – Portable AI Agents (MIT/Apache)",
-    "url": "https://www.local.link",
-    "source": "hn_show",
-    "firstPeak": "2027-01-01",
-    "momentum": 87,
-    "lastPeak": "2027-01-01"
-  },
-  {
-    "id": "hn:51150679",
-    "title": "Show HN: SkillForum – A shared, self-hosted memory for AI agents",
-    "url": "https://github.com/molarmuaz/SkillForum",
-    "source": "hn_show",
-    "firstPeak": "2027-01-01",
-    "momentum": 87
-  },
-  {
-    "id": "hn:51150192",
-    "title": "OoOpsie: A new project from Matt Godbolt",
-    "url": "https://ooopsie.dev/#program=sum-array",
-    "source": "hn_front",
-    "firstPeak": "2027-01-01",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
@@ -38154,5 +38156,13 @@
     "firstPeak": "2027-01-01",
     "momentum": 85,
     "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51150413",
+    "title": "Travis CI shutting down by July 2027",
+    "url": "https://news.ycombinator.com/item?id=51150413",
+    "source": "hn_front",
+    "firstPeak": "2027-01-01",
+    "momentum": 85
   }
 ]
