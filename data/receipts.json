@@ -10019,6 +10019,14 @@
     "lastPeak": "2027-01-01"
   },
   {
+    "id": "devto:5429679",
+    "title": "A cache hit is still a generated answer: scoping response reuse for LLM APIs",
+    "url": "https://dev.to/mrchen1225/a-cache-hit-is-still-a-generated-answer-scoping-response-reuse-for-llm-apis-3lem",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -19427,6 +19435,14 @@
     "title": "Codex sent code with analytics switched off. Here's how I'd make an off switch that works.",
     "url": "https://dev.to/manthanbhatt/codex-sent-code-with-analytics-switched-off-heres-how-id-make-an-off-switch-that-works-19je",
     "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 90
+  },
+  {
+    "id": "hn:51143334",
+    "title": "Show HN: A ~1400 ELO chess engine in a single HTML/CSS file. No JavaScript/WASM",
+    "url": "https://github.com/mitchazj/pure-css-chess",
+    "source": "hn_show",
     "firstPeak": "2027-01-01",
     "momentum": 90
   },
@@ -31413,7 +31429,8 @@
     "url": "https://aithatsee.com/docs/board-mcp",
     "source": "hn_show",
     "firstPeak": "2027-01-01",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2027-01-01"
   },
   {
     "id": "hn:50825217",
