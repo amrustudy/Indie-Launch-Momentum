@@ -19490,6 +19490,22 @@
     "momentum": 90
   },
   {
+    "id": "devto:5430018",
+    "title": "When Code Shows You What You Don't Know",
+    "url": "https://dev.to/lawrence_felix/when-code-shows-you-what-you-dont-know-36fe",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5430004",
+    "title": "Four People, Sixty Days, 7.5 Million Dollars: River-1-Base Puts a 2.66-Trillion-Parameter Model in Open Weights",
+    "url": "https://dev.to/976905690/four-people-sixty-days-75-million-dollars-river-1-base-puts-a-266-trillion-parameter-model-in-2303",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-01",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -23802,6 +23818,14 @@
     "firstPeak": "2027-01-01",
     "momentum": 89,
     "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51143657",
+    "title": "Show HN: Delvy – local MCP gate for test integrity and review before agent PRs",
+    "url": "https://github.com/anshghone44-dotcom/Delvy-demo",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
