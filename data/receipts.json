@@ -37322,5 +37322,29 @@
     "firstPeak": "2027-01-01",
     "momentum": 85,
     "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51142501",
+    "title": "Show HN: Real-time, photorealistic, paper burn simulation in the browser",
+    "url": "https://github.com/nk412/burn",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51142419",
+    "title": "Show HN: LudoKeep – A game library with backups to your own cloud storage",
+    "url": "https://ludokeep.com",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51142347",
+    "title": "Show HN: ProofSeal – Zero-upload Bitcoin OpenTimestamps vault and remote e-Sign",
+    "url": "https://seal.aldianapps.com",
+    "source": "hn_show",
+    "firstPeak": "2027-01-01",
+    "momentum": 85
   }
 ]
