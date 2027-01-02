@@ -20154,6 +20154,23 @@
     "url": "https://github.com/Oliprg3/openSee",
     "source": "hn_show",
     "firstPeak": "2027-01-02",
+    "momentum": 90,
+    "lastPeak": "2027-01-02"
+  },
+  {
+    "id": "devto:5438304",
+    "title": "Your JSON.parse Can Run Someone Else’s Code: Patching Node.js 26",
+    "url": "https://dev.to/sanjay_singh_1/your-jsonparse-can-run-someone-elses-code-patching-nodejs-26-1c75",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
+    "momentum": 90
+  },
+  {
+    "id": "devto:5433804",
+    "title": "AWS in December 2026: The Monthly Recap, Grouped by Theme",
+    "url": "https://dev.to/damogallagher/aws-in-december-2026-the-monthly-recap-grouped-by-theme-59g2",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
     "momentum": 90
   },
   {
@@ -24729,6 +24746,15 @@
     "id": "hn:51157584",
     "title": "Show HN: Snaipr – trying to bring some order to LLM research",
     "url": "https://snaipr.com/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 89,
+    "lastPeak": "2027-01-02"
+  },
+  {
+    "id": "hn:51157322",
+    "title": "Show HN: Tailr is a free and open-source job application autofiller using MCP",
+    "url": "https://tailr-oxzj.onrender.com/",
     "source": "hn_show",
     "firstPeak": "2027-01-02",
     "momentum": 89,
@@ -30147,15 +30173,6 @@
     "momentum": 88
   },
   {
-    "id": "hn:51157322",
-    "title": "Show HN: Tailr is a free and open-source job application autofiller using MCP",
-    "url": "https://tailr-oxzj.onrender.com/",
-    "source": "hn_show",
-    "firstPeak": "2027-01-02",
-    "momentum": 88,
-    "lastPeak": "2027-01-02"
-  },
-  {
     "id": "hn:51157290",
     "title": "Show HN: I Made a Chess Variant",
     "url": "https://buffchess.com",
@@ -32826,7 +32843,8 @@
     "url": "https://aceamc.app/",
     "source": "hn_show",
     "firstPeak": "2027-01-02",
-    "momentum": 87
+    "momentum": 87,
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "hn:50825217",
@@ -39152,6 +39170,22 @@
     "id": "hn:51157008",
     "title": "Show HN: Web Crawl Platformer Game",
     "url": "https://news.ycombinator.com/item?id=51157008",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51157912",
+    "title": "Show HN: SieveRoute – Deterministic LLM eval (SQLite WASM) and cascade router",
+    "url": "https://github.com/veracust-HQ/sieveroute",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51157869",
+    "title": "Show HN: Bloodright, a browser test driver that checks the click was saved",
+    "url": "https://github.com/test-zeus-ai/bloodright",
     "source": "hn_show",
     "firstPeak": "2027-01-02",
     "momentum": 85
