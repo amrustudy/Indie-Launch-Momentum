@@ -10536,6 +10536,14 @@
     "lastPeak": "2027-01-02"
   },
   {
+    "id": "devto:5440467",
+    "title": "Stop Treating Developers Like Prompt-Typing Machines",
+    "url": "https://dev.to/united-nations/stop-treating-developers-like-prompt-typing-machines-4fjb",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -20372,6 +20380,14 @@
     "lastPeak": "2027-01-02"
   },
   {
+    "id": "devto:5433839",
+    "title": "LocalWriteAgent-MCP Part 5: Community-Driven Hardening — Hardlink Guard, --tracked-only, Undo/Redo, and PR CI",
+    "url": "https://dev.to/necoz/localwriteagent-mcp-part-5-community-driven-hardening-hardlink-guard-tracked-only-undoredo-17gh",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
+    "momentum": 90
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -25057,7 +25073,8 @@
     "url": "https://fadimarayati.github.io/triloom-sync/",
     "source": "hn_show",
     "firstPeak": "2027-01-02",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "hn:50825833",
@@ -33308,6 +33325,15 @@
     "lastPeak": "2027-01-02"
   },
   {
+    "id": "hn:51159838",
+    "title": "CoMaps release 2026.12.27 – Indoor maps",
+    "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+    "source": "hn_front",
+    "firstPeak": "2027-01-02",
+    "momentum": 87,
+    "lastPeak": "2027-01-02"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -37595,6 +37621,15 @@
     "lastPeak": "2027-01-02"
   },
   {
+    "id": "gh:chayanforyou/openscanner",
+    "title": "chayanforyou/OpenScanner — A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads.",
+    "url": "https://github.com/chayanforyou/OpenScanner",
+    "source": "github_new",
+    "firstPeak": "2027-01-02",
+    "momentum": 86,
+    "lastPeak": "2027-01-02"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -39679,23 +39714,5 @@
     "source": "hn_show",
     "firstPeak": "2027-01-02",
     "momentum": 85
-  },
-  {
-    "id": "hn:51159838",
-    "title": "CoMaps release 2026.12.27 – Indoor maps",
-    "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
-    "source": "hn_front",
-    "firstPeak": "2027-01-02",
-    "momentum": 85,
-    "lastPeak": "2027-01-02"
-  },
-  {
-    "id": "gh:chayanforyou/openscanner",
-    "title": "chayanforyou/OpenScanner — A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads.",
-    "url": "https://github.com/chayanforyou/OpenScanner",
-    "source": "github_new",
-    "firstPeak": "2027-01-02",
-    "momentum": 85,
-    "lastPeak": "2027-01-02"
   }
 ]
