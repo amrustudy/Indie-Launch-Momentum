@@ -20319,6 +20319,24 @@
     "lastPeak": "2027-01-02"
   },
   {
+    "id": "hn:51159371",
+    "title": "Show HN: CyberSense – 660 hacks explained, with sources and animated replays",
+    "url": "https://cyber6sense.co",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 90,
+    "lastPeak": "2027-01-02"
+  },
+  {
+    "id": "hn:51159484",
+    "title": "Show HN: Arxveil – Android ad blocker, offline APK X-Ray, scam guard",
+    "url": "https://arxveil.web.app/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 90,
+    "lastPeak": "2027-01-02"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -33202,15 +33220,6 @@
     "lastPeak": "2027-01-02"
   },
   {
-    "id": "hn:51159371",
-    "title": "Show HN: CyberSense – 660 hacks explained, with sources and animated replays",
-    "url": "https://cyber6sense.co",
-    "source": "hn_show",
-    "firstPeak": "2027-01-02",
-    "momentum": 87,
-    "lastPeak": "2027-01-02"
-  },
-  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -37453,15 +37462,6 @@
     "lastPeak": "2027-01-02"
   },
   {
-    "id": "hn:51159484",
-    "title": "Show HN: Arxveil – Android ad blocker, offline APK X-Ray, scam guard",
-    "url": "https://arxveil.web.app/",
-    "source": "hn_show",
-    "firstPeak": "2027-01-02",
-    "momentum": 86,
-    "lastPeak": "2027-01-02"
-  },
-  {
     "id": "hn:51159444",
     "title": "Show HN: Ice, an intuitive network monitor and firewall for macOS",
     "url": "https://github.com/mihaicristianfarcas/ice",
@@ -39571,12 +39571,22 @@
     "url": "https://loopdrills.com",
     "source": "hn_show",
     "firstPeak": "2027-01-02",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "hn:51159570",
     "title": "Show HN: Margin, click the Mac clock to see tasks, calendar and agent limits",
     "url": "https://github.com/StampUI/margin",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 85,
+    "lastPeak": "2027-01-02"
+  },
+  {
+    "id": "hn:51159684",
+    "title": "Show HN: Zero-dependency Node CLI for LLM Arena rankings by workload",
+    "url": "https://github.com/bwdeng1/bestllmmodels-cli",
     "source": "hn_show",
     "firstPeak": "2027-01-02",
     "momentum": 85
