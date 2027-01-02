@@ -10277,6 +10277,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5436418",
+    "title": "I gave AI agents office jobs. The truth was in their diaries",
+    "url": "https://dev.to/vadim_albarov/i-gave-ai-agents-office-jobs-the-truth-was-in-their-diaries-162d",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -32478,6 +32486,14 @@
     "firstPeak": "2027-01-02",
     "momentum": 87,
     "lastPeak": "2027-01-02"
+  },
+  {
+    "id": "hn:51156035",
+    "title": "Show HN: A CUDA and Vulkan 3D CFD Multiphysics",
+    "url": "https://github.com/tsun3doku/ParaMetal",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 87
   },
   {
     "id": "hn:50825217",
