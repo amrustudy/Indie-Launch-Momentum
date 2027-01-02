@@ -96,7 +96,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-30",
     "momentum": 99,
-    "lastPeak": "2027-01-01"
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "gh:indahcajames65/wan-video-cost-comparison",
@@ -105,7 +105,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-31",
     "momentum": 99,
-    "lastPeak": "2027-01-01"
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "gh:codeknightrivet/gta-6-kytyps5-gta6-gtavi",
@@ -177,7 +177,7 @@
     "source": "github_new",
     "firstPeak": "2027-01-01",
     "momentum": 97,
-    "lastPeak": "2027-01-01"
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "gh:saadkamal/opensky",
@@ -222,7 +222,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-29",
     "momentum": 96,
-    "lastPeak": "2027-01-01"
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "gh:affpapa/kaban",
@@ -393,7 +393,7 @@
     "source": "github_new",
     "firstPeak": "2027-01-01",
     "momentum": 94,
-    "lastPeak": "2027-01-01"
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "gh:bunnymarcus/nano-banana-3-api",
@@ -447,7 +447,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-29",
     "momentum": 93,
-    "lastPeak": "2027-01-01"
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "gh:xraymemory/shrooms.md",
@@ -8497,7 +8497,7 @@
     "source": "github_new",
     "firstPeak": "2026-12-29",
     "momentum": 91,
-    "lastPeak": "2027-01-01"
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "devto:5402723",
@@ -10224,6 +10224,14 @@
     "url": "https://dev.to/neilxbt/a-copy-paste-2026-year-in-review-prompt-for-builders-what-worked-what-flopped-and-what-to-watch-253o",
     "source": "devto_launches",
     "firstPeak": "2027-01-01",
+    "momentum": 91
+  },
+  {
+    "id": "devto:5435321",
+    "title": "React Router 404 on Refresh: Fix Your Vite App in Production",
+    "url": "https://dev.to/lotusteksolution/react-router-404-on-refresh-fix-your-vite-app-in-production-bea",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
     "momentum": 91
   },
   {
@@ -19765,7 +19773,7 @@
     "source": "ph_posts",
     "firstPeak": "2027-01-01",
     "momentum": 90,
-    "lastPeak": "2027-01-01"
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "hn:51146184",
@@ -24264,7 +24272,7 @@
     "source": "github_new",
     "firstPeak": "2027-01-01",
     "momentum": 89,
-    "lastPeak": "2027-01-01"
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "hn:51148106",
@@ -29535,7 +29543,7 @@
     "source": "ph_posts",
     "firstPeak": "2027-01-01",
     "momentum": 88,
-    "lastPeak": "2027-01-01"
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "hn:51146604",
@@ -29607,7 +29615,7 @@
     "source": "github_new",
     "firstPeak": "2027-01-01",
     "momentum": 88,
-    "lastPeak": "2027-01-01"
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "hn:51148697",
@@ -36420,7 +36428,7 @@
     "source": "github_new",
     "firstPeak": "2027-01-01",
     "momentum": 86,
-    "lastPeak": "2027-01-01"
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "hn:51149361",
