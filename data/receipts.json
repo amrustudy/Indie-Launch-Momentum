@@ -24417,6 +24417,40 @@
     "url": "https://benwinding.com/mushroom-designer/?v=2&seed=ooBMWzPDwzPvdukJ1c1gZxb9e2ZSwDYSdKry9JYDaqWqt53GKo4&c=5QCmaZoAebb1iRl2FDN4SjBQbWJIXmBfUCXH4xX6AXXA&grow=1",
     "source": "hn_show",
     "firstPeak": "2027-01-02",
+    "momentum": 89,
+    "lastPeak": "2027-01-02"
+  },
+  {
+    "id": "gh:yasirnoori/unslop-dashboard",
+    "title": "yasirnoori/unslop-dashboard — A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+    "url": "https://github.com/yasirnoori/unslop-dashboard",
+    "source": "github_new",
+    "firstPeak": "2027-01-01",
+    "momentum": 89,
+    "lastPeak": "2027-01-02"
+  },
+  {
+    "id": "devto:5435992",
+    "title": "How to Convert HEIC, Video and Broken CSV Files in the Browser, With No Upload",
+    "url": "https://dev.to/feiyang313/how-to-convert-heic-video-and-broken-csv-files-in-the-browser-with-no-upload-4al3",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5435981",
+    "title": "January 32? Date Bugs and CI/CD Habits for 2027",
+    "url": "https://dev.to/aitoolsdaily/january-32-date-bugs-and-cicd-habits-for-2027-18gl",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5435978",
+    "title": "AI Said Done? Verify Before You Ship in 2027",
+    "url": "https://dev.to/aitoolsdaily/ai-said-done-verify-before-you-ship-in-2027-2m0g",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
     "momentum": 89
   },
   {
@@ -29660,15 +29694,6 @@
     "lastPeak": "2027-01-01"
   },
   {
-    "id": "gh:yasirnoori/unslop-dashboard",
-    "title": "yasirnoori/unslop-dashboard — A Claude skill that turns a vibecoded dashboard into one that looks designed.",
-    "url": "https://github.com/yasirnoori/unslop-dashboard",
-    "source": "github_new",
-    "firstPeak": "2027-01-01",
-    "momentum": 88,
-    "lastPeak": "2027-01-02"
-  },
-  {
     "id": "hn:51148697",
     "title": "Show HN: Daily 45-second blind-listening ear test from 5M+ movie/TV lines",
     "url": "https://www.xoenglish.com/daily/",
@@ -29795,6 +29820,15 @@
     "title": "Show HN: Mochi – free, offline dictation for Windows and Mac, written in Blood",
     "url": "https://github.com/hatif03/mochi",
     "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 88,
+    "lastPeak": "2027-01-02"
+  },
+  {
+    "id": "hn:51155182",
+    "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+    "url": "https://www.petervijeh.com/projects/iran-strike",
+    "source": "hn_front",
     "firstPeak": "2027-01-02",
     "momentum": 88,
     "lastPeak": "2027-01-02"
@@ -32409,14 +32443,6 @@
     "firstPeak": "2027-01-01",
     "momentum": 87,
     "lastPeak": "2027-01-01"
-  },
-  {
-    "id": "hn:51155182",
-    "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-    "url": "https://www.petervijeh.com/projects/iran-strike",
-    "source": "hn_front",
-    "firstPeak": "2027-01-02",
-    "momentum": 87
   },
   {
     "id": "hn:50825217",
