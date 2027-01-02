@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T03:01:36.567Z",
+  "generatedAt": "2027-01-02T03:11:38.646Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 48798,
+      "stars": 48802,
       "forks": 7921,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 2692.5,
+      "starsPerDay": 2691.7,
       "trendScore": 93.6,
       "scoreParts": {
         "velocity": 100,
@@ -55,7 +55,7 @@
       "forks": 2936,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 2250.6,
+      "starsPerDay": 2249.6,
       "trendScore": 93.4,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -73,11 +73,11 @@
       "url": "https://github.com/fursonek/smooth",
       "language": "Rust",
       "topics": [],
-      "stars": 15550,
-      "forks": 1685,
+      "stars": 15560,
+      "forks": 1686,
       "createdAt": "2026-12-24T22:29:12Z",
       "newAccountFlag": null,
-      "starsPerDay": 1898.8,
+      "starsPerDay": 1898.5,
       "trendScore": 89.7,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -99,7 +99,7 @@
       "forks": 784,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 1976.1,
+      "starsPerDay": 1975.1,
       "trendScore": 87.1,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -123,11 +123,11 @@
         "programming-language",
         "refinement-types"
       ],
-      "stars": 36024,
-      "forks": 1880,
+      "stars": 36043,
+      "forks": 1882,
       "createdAt": "2026-12-12T01:26:58Z",
       "newAccountFlag": null,
-      "starsPerDay": 1710.1,
+      "starsPerDay": 1710.4,
       "trendScore": 86.7,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -145,11 +145,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 12589,
-      "forks": 1731,
+      "stars": 12590,
+      "forks": 1732,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 799,
+      "starsPerDay": 798.7,
       "trendScore": 80.4,
       "scoreParts": {
         "velocity": 75.51020408163265,
@@ -176,7 +176,7 @@
         "tvos",
         "watchos"
       ],
-      "stars": 25637,
+      "stars": 25644,
       "forks": 2767,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
@@ -198,11 +198,11 @@
       "url": "https://github.com/anomalyco/bloodshot",
       "language": "C",
       "topics": [],
-      "stars": 9199,
+      "stars": 9203,
       "forks": 611,
       "createdAt": "2026-12-25T22:13:37Z",
       "newAccountFlag": null,
-      "starsPerDay": 1277.6,
+      "starsPerDay": 1277,
       "trendScore": 79.2,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -220,11 +220,11 @@
       "url": "https://github.com/yetone/alma",
       "language": "Go",
       "topics": [],
-      "stars": 8611,
+      "stars": 8615,
       "forks": 1403,
       "createdAt": "2026-12-24T12:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 999,
+      "starsPerDay": 998.7,
       "trendScore": 79.2,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -264,10 +264,10 @@
         "windows"
       ],
       "stars": 10325,
-      "forks": 1564,
+      "forks": 1565,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 567.5,
+      "starsPerDay": 567.3,
       "trendScore": 73.8,
       "scoreParts": {
         "velocity": 67.3469387755102,
@@ -761,6 +761,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2027-01-02T03:01:36.567Z",
+  "githubFetchedAt": "2027-01-02T03:11:38.646Z",
   "huggingfaceFetchedAt": "2027-01-02T02:51:34.366Z"
 }
