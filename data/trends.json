@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:11:44.080Z",
+  "generatedAt": "2027-01-02T04:21:45.105Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 48820,
+      "stars": 48825,
       "forks": 7922,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 2686.5,
+      "starsPerDay": 2685.7,
       "trendScore": 93.6,
       "scoreParts": {
         "velocity": 100,
@@ -51,11 +51,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 34872,
+      "stars": 34875,
       "forks": 2937,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 2243.7,
+      "starsPerDay": 2242.9,
       "trendScore": 93.4,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -73,11 +73,11 @@
       "url": "https://github.com/fursonek/smooth",
       "language": "Rust",
       "topics": [],
-      "stars": 15632,
-      "forks": 1694,
+      "stars": 15638,
+      "forks": 1695,
       "createdAt": "2026-12-24T22:29:12Z",
       "newAccountFlag": null,
-      "starsPerDay": 1897.6,
+      "starsPerDay": 1896.7,
       "trendScore": 89.7,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -99,7 +99,7 @@
       "forks": 786,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 1969.2,
+      "starsPerDay": 1968.2,
       "trendScore": 87.1,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -123,11 +123,11 @@
         "programming-language",
         "refinement-types"
       ],
-      "stars": 36158,
+      "stars": 36169,
       "forks": 1890,
       "createdAt": "2026-12-12T01:26:58Z",
       "newAccountFlag": null,
-      "starsPerDay": 1712.5,
+      "starsPerDay": 1712.4,
       "trendScore": 86.7,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -149,7 +149,7 @@
       "forks": 1733,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 796.8,
+      "starsPerDay": 796.5,
       "trendScore": 80.4,
       "scoreParts": {
         "velocity": 75.51020408163265,
@@ -176,11 +176,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 25677,
-      "forks": 2768,
+      "stars": 25681,
+      "forks": 2769,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1086.3,
+      "starsPerDay": 1086.1,
       "trendScore": 80.3,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -198,15 +198,15 @@
       "url": "https://github.com/anomalyco/bloodshot",
       "language": "C",
       "topics": [],
-      "stars": 9223,
+      "stars": 9227,
       "forks": 612,
       "createdAt": "2026-12-25T22:13:37Z",
       "newAccountFlag": null,
-      "starsPerDay": 1272.4,
-      "trendScore": 79.2,
+      "starsPerDay": 1271.7,
+      "trendScore": 79.8,
       "scoreParts": {
         "velocity": 87.75510204081633,
-        "stars": 75.51020408163265,
+        "stars": 77.55102040816327,
         "forks": 55.10204081632652,
         "recency": 87.75510204081633
       }
@@ -224,7 +224,7 @@
       "forks": 1405,
       "createdAt": "2026-12-24T12:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 994.8,
+      "starsPerDay": 994,
       "trendScore": 78.6,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -263,11 +263,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 10328,
+      "stars": 10330,
       "forks": 1565,
       "createdAt": "2026-12-14T22:23:08Z",
       "newAccountFlag": null,
-      "starsPerDay": 566.2,
+      "starsPerDay": 566.1,
       "trendScore": 73.8,
       "scoreParts": {
         "velocity": 67.3469387755102,
@@ -761,6 +761,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2027-01-02T04:11:44.080Z",
+  "githubFetchedAt": "2027-01-02T04:21:45.105Z",
   "huggingfaceFetchedAt": "2027-01-02T03:51:42.431Z"
 }
