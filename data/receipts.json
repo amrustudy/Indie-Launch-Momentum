@@ -10468,6 +10468,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5439567",
+    "title": "How to Find and Fix SQL Injection in Node.js (Hands-On Lab)",
+    "url": "https://dev.to/penstera/how-to-find-and-fix-sql-injection-in-nodejs-hands-on-lab-50nn",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -24887,6 +24895,22 @@
     "momentum": 89
   },
   {
+    "id": "devto:5439573",
+    "title": "Can AI Spot Phishing Emails Written in French? What the SignalSpam Corpus Shows",
+    "url": "https://dev.to/antooooony/can-ai-spot-phishing-emails-written-in-french-what-the-signalspam-corpus-shows-3df0",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5439566",
+    "title": "🙏BLESS🙏 Your Kawaii Computer Angel has descended onto DEV!! ๋࣭ ⭑✮💻🎀",
+    "url": "https://dev.to/chifuyunna/bless-your-kawaii-computer-angel-has-descended-onto-dev--2poj",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
+    "momentum": 89
+  },
+  {
     "id": "hn:50825833",
     "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
     "url": "https://crewtavo.com/",
@@ -30430,7 +30454,8 @@
     "url": "https://github.com/AkashPriyadarshii/pake-blood",
     "source": "hn_show",
     "firstPeak": "2027-01-02",
-    "momentum": 88
+    "momentum": 88,
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "hn:50825398",
