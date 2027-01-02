@@ -25012,7 +25012,8 @@
     "url": "https://dev.to/devopsraiz/como-automatizar-auditoria-de-seguranca-web-no-seu-pipeline-cicd-5hd6",
     "source": "devto_launches",
     "firstPeak": "2027-01-02",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "devto:5440077",
@@ -25020,7 +25021,8 @@
     "url": "https://dev.to/devopsraiz/gerenciando-multiplos-clusters-kubernetes-sem-agentes-58nf",
     "source": "devto_launches",
     "firstPeak": "2027-01-02",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "devto:5440084",
@@ -25028,7 +25030,8 @@
     "url": "https://dev.to/devopsraiz/troubleshooting-kubernetes-do-crashloopbackoff-a-solucao-38jd",
     "source": "devto_launches",
     "firstPeak": "2027-01-02",
-    "momentum": 89
+    "momentum": 89,
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "hn:50825833",
@@ -39638,6 +39641,30 @@
     "id": "hn:51157008",
     "title": "Show HN: Web Crawl Platformer Game",
     "url": "https://news.ycombinator.com/item?id=51157008",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51159916",
+    "title": "Show HN: Blobby Volley reimagined with language mascots hashing it out",
+    "url": "https://bloodyvolley.com",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51159908",
+    "title": "Show HN: Tinoc – a procedural systems language that compiles to C, in ~1.8 MB",
+    "url": "https://github.com/tinoc-lang/tinoc",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51159902",
+    "title": "Show HN: Free 18 AI-bot, llms.txt, and 5-tester SEO auditor without signup",
+    "url": "https://semcore.net/en/audit/",
     "source": "hn_show",
     "firstPeak": "2027-01-02",
     "momentum": 85
