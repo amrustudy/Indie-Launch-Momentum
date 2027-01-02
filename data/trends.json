@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T12:32:55.995Z",
+  "generatedAt": "2027-01-02T12:42:57.008Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 49047,
-      "forks": 7943,
+      "stars": 49055,
+      "forks": 7945,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 2648.3,
+      "starsPerDay": 2647.7,
       "trendScore": 93.6,
       "scoreParts": {
         "velocity": 100,
@@ -51,11 +51,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 34896,
-      "forks": 2934,
+      "stars": 34897,
+      "forks": 2935,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 2196.1,
+      "starsPerDay": 2195.2,
       "trendScore": 93.4,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -73,11 +73,11 @@
       "url": "https://github.com/fursonek/smooth",
       "language": "Rust",
       "topics": [],
-      "stars": 16109,
-      "forks": 1758,
+      "stars": 16118,
+      "forks": 1759,
       "createdAt": "2026-12-24T22:29:12Z",
       "newAccountFlag": null,
-      "starsPerDay": 1876.2,
+      "starsPerDay": 1875.7,
       "trendScore": 90.3,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -99,7 +99,7 @@
       "forks": 787,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 1922.2,
+      "starsPerDay": 1921.3,
       "trendScore": 86.8,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -123,11 +123,11 @@
         "programming-language",
         "refinement-types"
       ],
-      "stars": 37184,
-      "forks": 1969,
+      "stars": 37204,
+      "forks": 1970,
       "createdAt": "2026-12-12T01:26:58Z",
       "newAccountFlag": null,
-      "starsPerDay": 1732.5,
+      "starsPerDay": 1732.9,
       "trendScore": 86.7,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -149,7 +149,7 @@
       "forks": 1737,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 781.2,
+      "starsPerDay": 780.9,
       "trendScore": 81.2,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -176,11 +176,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 25954,
-      "forks": 2784,
+      "stars": 25964,
+      "forks": 2785,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1082,
+      "starsPerDay": 1082.1,
       "trendScore": 80.3,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -198,11 +198,11 @@
       "url": "https://github.com/anomalyco/bloodshot",
       "language": "C",
       "topics": [],
-      "stars": 9428,
+      "stars": 9432,
       "forks": 629,
       "createdAt": "2026-12-25T22:13:37Z",
       "newAccountFlag": null,
-      "starsPerDay": 1241.1,
+      "starsPerDay": 1240.4,
       "trendScore": 80.1,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -220,11 +220,11 @@
       "url": "https://github.com/yetone/alma",
       "language": "Go",
       "topics": [],
-      "stars": 8681,
-      "forks": 1420,
+      "stars": 8683,
+      "forks": 1421,
       "createdAt": "2026-12-24T12:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 962.8,
+      "starsPerDay": 962.3,
       "trendScore": 78.6,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -253,11 +253,11 @@
         "rust",
         "webassembly"
       ],
-      "stars": 5915,
+      "stars": 5925,
       "forks": 614,
       "createdAt": "2026-12-28T04:20:34Z",
       "newAccountFlag": null,
-      "starsPerDay": 1107.3,
+      "starsPerDay": 1107.7,
       "trendScore": 74.1,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -764,6 +764,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2027-01-02T12:32:55.995Z",
+  "githubFetchedAt": "2027-01-02T12:42:57.008Z",
   "huggingfaceFetchedAt": "2027-01-02T11:52:48.086Z"
 }
