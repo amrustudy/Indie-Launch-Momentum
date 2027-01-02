@@ -10260,6 +10260,23 @@
     "lastPeak": "2027-01-02"
   },
   {
+    "id": "hn:51155182",
+    "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+    "url": "https://www.petervijeh.com/projects/iran-strike",
+    "source": "hn_front",
+    "firstPeak": "2027-01-02",
+    "momentum": 91,
+    "lastPeak": "2027-01-02"
+  },
+  {
+    "id": "devto:5436050",
+    "title": "A failed check is not a lost backlink: the 4 statuses my tracker uses",
+    "url": "https://dev.to/bhavin-allinonetools/a-failed-check-is-not-a-lost-backlink-the-4-statuses-my-tracker-uses-1d0k",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -19927,15 +19944,6 @@
     "title": "Show HN: Elephant-1, a 123M model with 1M context and 512 bytes/token KV cache",
     "url": "https://github.com/francozanardi/elephant",
     "source": "hn_show",
-    "firstPeak": "2027-01-02",
-    "momentum": 90,
-    "lastPeak": "2027-01-02"
-  },
-  {
-    "id": "hn:51155182",
-    "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-    "url": "https://www.petervijeh.com/projects/iran-strike",
-    "source": "hn_front",
     "firstPeak": "2027-01-02",
     "momentum": 90,
     "lastPeak": "2027-01-02"
@@ -38637,5 +38645,37 @@
     "firstPeak": "2027-01-01",
     "momentum": 85,
     "lastPeak": "2027-01-01"
+  },
+  {
+    "id": "hn:51155412",
+    "title": "Show HN: PromptScrub – Local browser secret/PII scrubber with 1-click unmask",
+    "url": "https://faironce.com/app/promptscrub/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51155353",
+    "title": "Show HN: AgentCarry – Local CLI blocking weakened tests from coding agents",
+    "url": "https://github.com/cheah505-cyber/AgentCarry",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51155350",
+    "title": "Show HN: Jigsaw, a Mac app that draws a codebase as a map you can click through",
+    "url": "https://jigsaw.town",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51155321",
+    "title": "Show HN: Vision X",
+    "url": "https://github.com/mrdulasolutions/VisionX",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 85
   }
 ]
