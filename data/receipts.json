@@ -20363,6 +20363,15 @@
     "lastPeak": "2027-01-02"
   },
   {
+    "id": "hn:51159902",
+    "title": "Show HN: Free 18 AI-bot, llms.txt, and 5-tester SEO auditor without signup",
+    "url": "https://semcore.net/en/audit/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 90,
+    "lastPeak": "2027-01-02"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -37560,6 +37569,24 @@
     "lastPeak": "2027-01-02"
   },
   {
+    "id": "hn:51159916",
+    "title": "Show HN: Blobby Volley reimagined with language mascots hashing it out",
+    "url": "https://bloodyvolley.com",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 86,
+    "lastPeak": "2027-01-02"
+  },
+  {
+    "id": "hn:51159908",
+    "title": "Show HN: Tinoc – a procedural systems language that compiles to C, in ~1.8 MB",
+    "url": "https://github.com/tinoc-lang/tinoc",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 86,
+    "lastPeak": "2027-01-02"
+  },
+  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -39646,26 +39673,18 @@
     "momentum": 85
   },
   {
-    "id": "hn:51159916",
-    "title": "Show HN: Blobby Volley reimagined with language mascots hashing it out",
-    "url": "https://bloodyvolley.com",
-    "source": "hn_show",
+    "id": "hn:51159838",
+    "title": "CoMaps release 2026.12.27 – Indoor maps",
+    "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+    "source": "hn_front",
     "firstPeak": "2027-01-02",
     "momentum": 85
   },
   {
-    "id": "hn:51159908",
-    "title": "Show HN: Tinoc – a procedural systems language that compiles to C, in ~1.8 MB",
-    "url": "https://github.com/tinoc-lang/tinoc",
-    "source": "hn_show",
-    "firstPeak": "2027-01-02",
-    "momentum": 85
-  },
-  {
-    "id": "hn:51159902",
-    "title": "Show HN: Free 18 AI-bot, llms.txt, and 5-tester SEO auditor without signup",
-    "url": "https://semcore.net/en/audit/",
-    "source": "hn_show",
+    "id": "gh:chayanforyou/openscanner",
+    "title": "chayanforyou/OpenScanner — A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads.",
+    "url": "https://github.com/chayanforyou/OpenScanner",
+    "source": "github_new",
     "firstPeak": "2027-01-02",
     "momentum": 85
   }
