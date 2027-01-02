@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T13:33:06.298Z",
+  "generatedAt": "2027-01-02T13:43:08.268Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 49098,
-      "forks": 7950,
+      "stars": 49101,
+      "forks": 7949,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 2645.1,
+      "starsPerDay": 2644.2,
       "trendScore": 93.3,
       "scoreParts": {
         "velocity": 100,
@@ -51,11 +51,11 @@
       "url": "https://github.com/anthropics/rattle",
       "language": "Rust",
       "topics": [],
-      "stars": 34903,
+      "stars": 34904,
       "forks": 2936,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 2190.7,
+      "starsPerDay": 2189.8,
       "trendScore": 93.1,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -73,11 +73,11 @@
       "url": "https://github.com/fursonek/smooth",
       "language": "Rust",
       "topics": [],
-      "stars": 16191,
-      "forks": 1765,
+      "stars": 16208,
+      "forks": 1769,
       "createdAt": "2026-12-24T22:29:12Z",
       "newAccountFlag": null,
-      "starsPerDay": 1876.6,
+      "starsPerDay": 1877.1,
       "trendScore": 90,
       "scoreParts": {
         "velocity": 91.83673469387756,
@@ -95,11 +95,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 26848,
+      "stars": 26850,
       "forks": 787,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 1916.9,
+      "starsPerDay": 1916.1,
       "trendScore": 86.5,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -123,11 +123,11 @@
         "programming-language",
         "refinement-types"
       ],
-      "stars": 37357,
-      "forks": 1983,
+      "stars": 37381,
+      "forks": 1985,
       "createdAt": "2026-12-12T01:26:58Z",
       "newAccountFlag": null,
-      "starsPerDay": 1737.2,
+      "starsPerDay": 1737.7,
       "trendScore": 86.4,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -146,10 +146,10 @@
       "language": "C",
       "topics": [],
       "stars": 12625,
-      "forks": 1737,
+      "forks": 1738,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 779.5,
+      "starsPerDay": 779.2,
       "trendScore": 80.9,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -176,11 +176,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 26001,
+      "stars": 26003,
       "forks": 2789,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1082.1,
+      "starsPerDay": 1081.9,
       "trendScore": 80,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -198,11 +198,11 @@
       "url": "https://github.com/anomalyco/bloodshot",
       "language": "C",
       "topics": [],
-      "stars": 9461,
-      "forks": 630,
+      "stars": 9467,
+      "forks": 631,
       "createdAt": "2026-12-25T22:13:37Z",
       "newAccountFlag": null,
-      "starsPerDay": 1238.6,
+      "starsPerDay": 1238.2,
       "trendScore": 79.8,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -224,7 +224,7 @@
       "forks": 1423,
       "createdAt": "2026-12-24T12:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 959.8,
+      "starsPerDay": 959.1,
       "trendScore": 78.3,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -253,11 +253,11 @@
         "rust",
         "webassembly"
       ],
-      "stars": 5965,
-      "forks": 618,
+      "stars": 5972,
+      "forks": 621,
       "createdAt": "2026-12-28T04:20:34Z",
       "newAccountFlag": null,
-      "starsPerDay": 1108,
+      "starsPerDay": 1107.8,
       "trendScore": 73.8,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -755,6 +755,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2027-01-02T13:33:06.298Z",
+  "githubFetchedAt": "2027-01-02T13:43:08.268Z",
   "huggingfaceFetchedAt": "2027-01-02T12:52:58.244Z"
 }
