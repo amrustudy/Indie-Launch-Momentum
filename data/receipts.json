@@ -10451,6 +10451,23 @@
     "momentum": 91
   },
   {
+    "id": "hn:51158616",
+    "title": "Show HN: Bronskiy.Sequences",
+    "url": "https://github.com/bronsk1y/Bronskiy.Sequences",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 91,
+    "lastPeak": "2027-01-02"
+  },
+  {
+    "id": "devto:5437108",
+    "title": "Why my container ignored the shutdown signal I sent it",
+    "url": "https://dev.to/alexgeorgiev17/why-my-container-ignored-the-shutdown-signal-i-sent-it-5h7i",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -20242,14 +20259,6 @@
     "lastPeak": "2027-01-02"
   },
   {
-    "id": "hn:51158616",
-    "title": "Show HN: Bronskiy.Sequences",
-    "url": "https://github.com/bronsk1y/Bronskiy.Sequences",
-    "source": "hn_show",
-    "firstPeak": "2027-01-02",
-    "momentum": 90
-  },
-  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -24860,6 +24869,22 @@
     "firstPeak": "2027-01-02",
     "momentum": 89,
     "lastPeak": "2027-01-02"
+  },
+  {
+    "id": "devto:5439240",
+    "title": "Anscombe's quartet: the same summary statistics, four different datasets",
+    "url": "https://dev.to/landisaac1/anscombes-quartet-the-same-summary-statistics-four-different-datasets-1ach",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
+    "momentum": 89
+  },
+  {
+    "id": "devto:5439236",
+    "title": "Spotting live Ollama and vLLM models on production hosts without touching GPUs",
+    "url": "https://dev.to/karon_sh/spotting-live-ollama-and-vllm-models-on-production-hosts-without-touching-gpus-lm2",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
+    "momentum": 89
   },
   {
     "id": "hn:50825833",
@@ -30371,6 +30396,14 @@
     "firstPeak": "2027-01-02",
     "momentum": 88,
     "lastPeak": "2027-01-02"
+  },
+  {
+    "id": "hn:51158689",
+    "title": "Show HN: BuyWhenLow – shared shopping lists with cross-store price tracking",
+    "url": "https://buywhenlow.com/s/61d7ec42af77ba8fd676f5267bbddc92",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 88
   },
   {
     "id": "hn:50825398",
