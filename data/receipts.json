@@ -10343,6 +10343,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5437493",
+    "title": "GitLab CI masked variables: what they hide, what they don't, and how to use them safely",
+    "url": "https://dev.to/anujtiwaristudent/gitlab-ci-masked-variables-what-they-hide-what-they-dont-and-how-to-use-them-safely-bn9",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -20072,6 +20080,14 @@
     "title": "I moved my tools above the fold and rebuilt my homepage. Here's why",
     "url": "https://dev.to/abir_munjal_41e62985799c3/i-moved-my-tools-above-the-fold-and-rebuilt-my-homepage-heres-why-4mk4",
     "source": "devto_launches",
+    "firstPeak": "2027-01-02",
+    "momentum": 90
+  },
+  {
+    "id": "hn:51157085",
+    "title": "Show HN: An extension that makes HN comments Reddit-like",
+    "url": "https://github.com/gampu/hnest",
+    "source": "hn_show",
     "firstPeak": "2027-01-02",
     "momentum": 90
   },
