@@ -20293,6 +20293,15 @@
     "lastPeak": "2027-01-02"
   },
   {
+    "id": "hn:51159090",
+    "title": "Show HN: Font experiments (html.ttf, gcode.ttf, math.ttf)",
+    "url": "https://fonts.jonasdoesthings.com/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 90,
+    "lastPeak": "2027-01-02"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -30484,15 +30493,6 @@
     "lastPeak": "2027-01-02"
   },
   {
-    "id": "hn:51159090",
-    "title": "Show HN: Font experiments (html.ttf, gcode.ttf, math.ttf)",
-    "url": "https://fonts.jonasdoesthings.com/",
-    "source": "hn_show",
-    "firstPeak": "2027-01-02",
-    "momentum": 88,
-    "lastPeak": "2027-01-02"
-  },
-  {
     "id": "ph:1394231",
     "title": "Spotter — See every window on your Mac, and where it is",
     "url": "https://www.producthunt.com/r/RDW7EEFRRUNQHK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Momentum+%28ID%3A+329123%29",
@@ -33179,6 +33179,15 @@
     "id": "hn:51159294",
     "title": "Show HN: OhMyTab – Open-source new tab with WebGL2 Wallpaper Engine support",
     "url": "https://github.com/BG4JTS/ohmy-tab",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 87,
+    "lastPeak": "2027-01-02"
+  },
+  {
+    "id": "hn:51159371",
+    "title": "Show HN: CyberSense – 660 hacks explained, with sources and animated replays",
+    "url": "https://cyber6sense.co",
     "source": "hn_show",
     "firstPeak": "2027-01-02",
     "momentum": 87
@@ -39508,6 +39517,14 @@
     "title": "Show HN: Web Crawl Platformer Game",
     "url": "https://news.ycombinator.com/item?id=51157008",
     "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51159124",
+    "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+    "url": "https://data.pewdiepie.com/",
+    "source": "hn_front",
     "firstPeak": "2027-01-02",
     "momentum": 85
   }

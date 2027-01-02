@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T12:22:54.777Z",
+  "generatedAt": "2027-01-02T12:32:55.995Z",
   "github": [
     {
       "id": "gh:walidboulanouar/freefall",
@@ -29,11 +29,11 @@
         "voice-control",
         "windows"
       ],
-      "stars": 49040,
-      "forks": 7942,
+      "stars": 49047,
+      "forks": 7943,
       "createdAt": "2026-12-15T00:03:35Z",
       "newAccountFlag": null,
-      "starsPerDay": 2648.9,
+      "starsPerDay": 2648.3,
       "trendScore": 93.6,
       "scoreParts": {
         "velocity": 100,
@@ -55,7 +55,7 @@
       "forks": 2934,
       "createdAt": "2026-12-17T15:10:54Z",
       "newAccountFlag": null,
-      "starsPerDay": 2197,
+      "starsPerDay": 2196.1,
       "trendScore": 93.4,
       "scoreParts": {
         "velocity": 97.95918367346938,
@@ -73,8 +73,8 @@
       "url": "https://github.com/fursonek/smooth",
       "language": "Rust",
       "topics": [],
-      "stars": 16096,
-      "forks": 1755,
+      "stars": 16109,
+      "forks": 1758,
       "createdAt": "2026-12-24T22:29:12Z",
       "newAccountFlag": null,
       "starsPerDay": 1876.2,
@@ -95,11 +95,11 @@
       "url": "https://github.com/the-shop/mitnc",
       "language": "",
       "topics": [],
-      "stars": 26841,
+      "stars": 26842,
       "forks": 787,
       "createdAt": "2026-12-19T13:24:49Z",
       "newAccountFlag": null,
-      "starsPerDay": 1923.1,
+      "starsPerDay": 1922.2,
       "trendScore": 86.8,
       "scoreParts": {
         "velocity": 93.87755102040816,
@@ -123,11 +123,11 @@
         "programming-language",
         "refinement-types"
       ],
-      "stars": 37159,
+      "stars": 37184,
       "forks": 1969,
       "createdAt": "2026-12-12T01:26:58Z",
       "newAccountFlag": null,
-      "starsPerDay": 1731.9,
+      "starsPerDay": 1732.5,
       "trendScore": 86.7,
       "scoreParts": {
         "velocity": 89.79591836734694,
@@ -145,11 +145,11 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "language": "C",
       "topics": [],
-      "stars": 12617,
+      "stars": 12619,
       "forks": 1737,
       "createdAt": "2026-12-17T08:51:46Z",
       "newAccountFlag": null,
-      "starsPerDay": 781.4,
+      "starsPerDay": 781.2,
       "trendScore": 81.2,
       "scoreParts": {
         "velocity": 77.55102040816327,
@@ -176,11 +176,11 @@
         "tvos",
         "watchos"
       ],
-      "stars": 25942,
-      "forks": 2783,
+      "stars": 25954,
+      "forks": 2784,
       "createdAt": "2026-12-09T12:52:57Z",
       "newAccountFlag": null,
-      "starsPerDay": 1081.9,
+      "starsPerDay": 1082,
       "trendScore": 80.3,
       "scoreParts": {
         "velocity": 83.6734693877551,
@@ -198,11 +198,11 @@
       "url": "https://github.com/anomalyco/bloodshot",
       "language": "C",
       "topics": [],
-      "stars": 9422,
+      "stars": 9428,
       "forks": 629,
       "createdAt": "2026-12-25T22:13:37Z",
       "newAccountFlag": null,
-      "starsPerDay": 1241.4,
+      "starsPerDay": 1241.1,
       "trendScore": 80.1,
       "scoreParts": {
         "velocity": 87.75510204081633,
@@ -220,11 +220,11 @@
       "url": "https://github.com/yetone/alma",
       "language": "Go",
       "topics": [],
-      "stars": 8679,
+      "stars": 8681,
       "forks": 1420,
       "createdAt": "2026-12-24T12:09:19Z",
       "newAccountFlag": null,
-      "starsPerDay": 963.3,
+      "starsPerDay": 962.8,
       "trendScore": 78.6,
       "scoreParts": {
         "velocity": 81.63265306122449,
@@ -253,11 +253,11 @@
         "rust",
         "webassembly"
       ],
-      "stars": 5905,
-      "forks": 612,
+      "stars": 5915,
+      "forks": 614,
       "createdAt": "2026-12-28T04:20:34Z",
       "newAccountFlag": null,
-      "starsPerDay": 1106.8,
+      "starsPerDay": 1107.3,
       "trendScore": 74.1,
       "scoreParts": {
         "velocity": 85.71428571428571,
@@ -764,6 +764,6 @@
       }
     }
   ],
-  "githubFetchedAt": "2027-01-02T12:22:54.777Z",
+  "githubFetchedAt": "2027-01-02T12:32:55.995Z",
   "huggingfaceFetchedAt": "2027-01-02T11:52:48.086Z"
 }
