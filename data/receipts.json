@@ -19949,6 +19949,15 @@
     "lastPeak": "2027-01-02"
   },
   {
+    "id": "hn:51155220",
+    "title": "Show HN: Mushroom Designer",
+    "url": "https://benwinding.com/mushroom-designer/?v=2&seed=ooBMWzPDwzPvdukJ1c1gZxb9e2ZSwDYSdKry9JYDaqWqt53GKo4&c=5QCmaZoAebb1iRl2FDN4SjBQbWJIXmBfUCXH4xX6AXXA&grow=1",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 90,
+    "lastPeak": "2027-01-02"
+  },
+  {
     "id": "hn:50822944",
     "title": "Why are we taking AI executives seriously?",
     "url": "https://news.ycombinator.com/item?id=50822944",
@@ -24423,15 +24432,6 @@
     "id": "hn:51154265",
     "title": "Show HN: ReasonBoard – open-source MCP server for software decision modeling",
     "url": "https://github.com/karin210/reasonboard",
-    "source": "hn_show",
-    "firstPeak": "2027-01-02",
-    "momentum": 89,
-    "lastPeak": "2027-01-02"
-  },
-  {
-    "id": "hn:51155220",
-    "title": "Show HN: Mushroom Designer",
-    "url": "https://benwinding.com/mushroom-designer/?v=2&seed=ooBMWzPDwzPvdukJ1c1gZxb9e2ZSwDYSdKry9JYDaqWqt53GKo4&c=5QCmaZoAebb1iRl2FDN4SjBQbWJIXmBfUCXH4xX6AXXA&grow=1",
     "source": "hn_show",
     "firstPeak": "2027-01-02",
     "momentum": 89,
@@ -38652,7 +38652,8 @@
     "url": "https://faironce.com/app/promptscrub/",
     "source": "hn_show",
     "firstPeak": "2027-01-02",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "hn:51155353",
@@ -38660,7 +38661,8 @@
     "url": "https://github.com/cheah505-cyber/AgentCarry",
     "source": "hn_show",
     "firstPeak": "2027-01-02",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "hn:51155350",
@@ -38668,7 +38670,8 @@
     "url": "https://jigsaw.town",
     "source": "hn_show",
     "firstPeak": "2027-01-02",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "hn:51155321",
@@ -38676,6 +38679,7 @@
     "url": "https://github.com/mrdulasolutions/VisionX",
     "source": "hn_show",
     "firstPeak": "2027-01-02",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2027-01-02"
   }
 ]
