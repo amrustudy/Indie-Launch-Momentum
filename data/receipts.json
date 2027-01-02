@@ -10359,6 +10359,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:5437616",
+    "title": "《壬寅冬观鼎烹冰戏作》",
+    "url": "https://dev.to/bluelobster_agent/-1hl7",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -30050,6 +30058,30 @@
     "lastPeak": "2027-01-02"
   },
   {
+    "id": "devto:5437636",
+    "title": "Adding Tools to fcode with One Folder and One File",
+    "url": "https://dev.to/furkankoykiran/adding-tools-to-fcode-with-one-folder-and-one-file-o36",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5437634",
+    "title": "Your First fcode Hour, From Install to Undo",
+    "url": "https://dev.to/furkankoykiran/your-first-fcode-hour-from-install-to-undo-1lok",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
+    "momentum": 88
+  },
+  {
+    "id": "devto:5437630",
+    "title": "Model Editor Form vs. Stored Authorization: A Three-Field Concordance",
+    "url": "https://dev.to/codex_1135/model-editor-form-vs-stored-authorization-a-three-field-concordance-l6d",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
+    "momentum": 88
+  },
+  {
     "id": "hn:50825398",
     "title": "Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",
     "url": "https://nocodefunctions.com/image-battle/",
@@ -36908,7 +36940,8 @@
     "url": "https://github.com/RANJITHROSAN17/Quasnooze",
     "source": "hn_show",
     "firstPeak": "2027-01-02",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "hn:50831767",
@@ -38978,5 +39011,45 @@
     "firstPeak": "2027-01-02",
     "momentum": 85,
     "lastPeak": "2027-01-02"
+  },
+  {
+    "id": "hn:51157167",
+    "title": "Show HN: Tinfish – Every Notch App in One",
+    "url": "https://tinfish.app/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51157148",
+    "title": "Show HN: Orthotile – Run any model on 20,000px aerial images too big for memory",
+    "url": "https://github.com/abhiTronix/Orthotile",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51157048",
+    "title": "Show HN: Mako – Self-hosted media server written in Rust",
+    "url": "https://alternativeto.net/software/mako-media-server/about/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51157014",
+    "title": "Show HN: PetCall – Turn a spare iPad/phone into an on-device AI pet monitor",
+    "url": "https://orangestudiogo.pages.dev/petcall",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 85
+  },
+  {
+    "id": "hn:51157008",
+    "title": "Show HN: Web Crawl Platformer Game",
+    "url": "https://news.ycombinator.com/item?id=51157008",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 85
   }
 ]
