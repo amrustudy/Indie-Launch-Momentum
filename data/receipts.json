@@ -10319,6 +10319,14 @@
     "momentum": 91
   },
   {
+    "id": "devto:4875092",
+    "title": "Beyond \"Pilot Purgatory\": Structuring Forward-Deployed Teams for Permanent Change",
+    "url": "https://dev.to/debashish_ghosal/beyond-pilot-purgatory-structuring-forward-deployed-teams-for-permanent-change-c8h",
+    "source": "devto_launches",
+    "firstPeak": "2027-01-02",
+    "momentum": 91
+  },
+  {
     "id": "hn:50825231",
     "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "url": "https://techgenerous.com",
@@ -38836,6 +38844,7 @@
     "url": "https://ghost.hack.build",
     "source": "hn_front",
     "firstPeak": "2027-01-02",
-    "momentum": 85
+    "momentum": 85,
+    "lastPeak": "2027-01-02"
   }
 ]
