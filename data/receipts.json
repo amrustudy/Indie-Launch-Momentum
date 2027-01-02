@@ -37016,7 +37016,8 @@
     "url": "https://tailr-oxzj.onrender.com/",
     "source": "hn_show",
     "firstPeak": "2027-01-02",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "hn:51157290",
@@ -37024,7 +37025,8 @@
     "url": "https://buffchess.com",
     "source": "hn_show",
     "firstPeak": "2027-01-02",
-    "momentum": 86
+    "momentum": 86,
+    "lastPeak": "2027-01-02"
   },
   {
     "id": "hn:50831767",
