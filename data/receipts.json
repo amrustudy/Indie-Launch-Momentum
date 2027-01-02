@@ -32760,6 +32760,33 @@
     "lastPeak": "2027-01-02"
   },
   {
+    "id": "hn:51157167",
+    "title": "Show HN: Tinfish – Every Notch App in One",
+    "url": "https://tinfish.app/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 87,
+    "lastPeak": "2027-01-02"
+  },
+  {
+    "id": "hn:51157322",
+    "title": "Show HN: Tailr is a free and open-source job application autofiller using MCP",
+    "url": "https://tailr-oxzj.onrender.com/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 87,
+    "lastPeak": "2027-01-02"
+  },
+  {
+    "id": "hn:51157290",
+    "title": "Show HN: I Made a Chess Variant",
+    "url": "https://buffchess.com",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 87,
+    "lastPeak": "2027-01-02"
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -36984,15 +37011,6 @@
     "lastPeak": "2027-01-02"
   },
   {
-    "id": "hn:51157167",
-    "title": "Show HN: Tinfish – Every Notch App in One",
-    "url": "https://tinfish.app/",
-    "source": "hn_show",
-    "firstPeak": "2027-01-02",
-    "momentum": 86,
-    "lastPeak": "2027-01-02"
-  },
-  {
     "id": "hn:51157148",
     "title": "Show HN: Orthotile – Run any model on 20,000px aerial images too big for memory",
     "url": "https://github.com/abhiTronix/Orthotile",
@@ -37005,24 +37023,6 @@
     "id": "hn:51157048",
     "title": "Show HN: Mako – Self-hosted media server written in Rust",
     "url": "https://alternativeto.net/software/mako-media-server/about/",
-    "source": "hn_show",
-    "firstPeak": "2027-01-02",
-    "momentum": 86,
-    "lastPeak": "2027-01-02"
-  },
-  {
-    "id": "hn:51157322",
-    "title": "Show HN: Tailr is a free and open-source job application autofiller using MCP",
-    "url": "https://tailr-oxzj.onrender.com/",
-    "source": "hn_show",
-    "firstPeak": "2027-01-02",
-    "momentum": 86,
-    "lastPeak": "2027-01-02"
-  },
-  {
-    "id": "hn:51157290",
-    "title": "Show HN: I Made a Chess Variant",
-    "url": "https://buffchess.com",
     "source": "hn_show",
     "firstPeak": "2027-01-02",
     "momentum": 86,
