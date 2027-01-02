@@ -32557,6 +32557,23 @@
     "lastPeak": "2027-01-02"
   },
   {
+    "id": "hn:51156522",
+    "title": "Show HN: Wardori – Fail-closed AppSec brake for AI agents (Go, Apache-2.0)",
+    "url": "https://github.com/Nguyenybin2015/wardori",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 87,
+    "lastPeak": "2027-01-02"
+  },
+  {
+    "id": "hn:51156757",
+    "title": "Show HN: Lingomio – I built a Speaking-first language learning app",
+    "url": "https://lingomio.de/",
+    "source": "hn_show",
+    "firstPeak": "2027-01-02",
+    "momentum": 87
+  },
+  {
     "id": "hn:50825217",
     "title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
     "url": "https://taiji-os.huggingai.cn/#browser",
@@ -36754,15 +36771,6 @@
     "lastPeak": "2027-01-02"
   },
   {
-    "id": "hn:51156522",
-    "title": "Show HN: Wardori – Fail-closed AppSec brake for AI agents (Go, Apache-2.0)",
-    "url": "https://github.com/Nguyenybin2015/wardori",
-    "source": "hn_show",
-    "firstPeak": "2027-01-02",
-    "momentum": 86,
-    "lastPeak": "2027-01-02"
-  },
-  {
     "id": "hn:50831767",
     "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
     "url": "https://earthskip.com/?place=starbase&trace=hn",
@@ -38821,5 +38829,13 @@
     "firstPeak": "2027-01-02",
     "momentum": 85,
     "lastPeak": "2027-01-02"
+  },
+  {
+    "id": "hn:51156201",
+    "title": "StarCraft Ghost Full Game Restored (Mostly)",
+    "url": "https://ghost.hack.build",
+    "source": "hn_front",
+    "firstPeak": "2027-01-02",
+    "momentum": 85
   }
 ]
